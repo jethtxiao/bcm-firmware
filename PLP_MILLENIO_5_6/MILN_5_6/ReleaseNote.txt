@@ -1,0 +1,790 @@
+----------------------------------------------------------------------------------
+Version MILN_5_6
+----------------------------------------------------------------------------------
+Please note that EPDM package is required in order to use Millenio application.
+For more detail please refer to respective README file.
+
+i)  Incremental release
+This package needs EPDM version 4.2.3 or later
+
+ii) Supported Device family
+    Millenio
+
+iii) Compiled with gcc version-11.2.0
+
+iv) Firmware information
+    --------------------
+    1. Firmware version 0xD037
+
+v) List of APIs added/updated
+   --------------------------
+    bcm_plp_core_diagnostics_get
+
+vi) Known Limitations
+    -----------------
+    NONE
+
+viii)  Fixed issues
+    --------------------
+    Made changes to fix compiler warnings for GCC Version 11.2.0.
+    Fixed the BER projection issue.     
+    Reduced constant wait time in bcm_plp_core_diagnostics_get API.    
+
+----------------------------------------------------------------------------------
+Version MILN_5_5
+----------------------------------------------------------------------------------
+Please note that EPDM package is required in order to use Millenio application.
+For more detail please refer to respective README file.
+
+i)  Incremental release
+This package needs EPDM version 4.0.6 or later
+
+ii) Supported Device family
+    Millenio
+
+iii) Compiled with gcc version-8.2.0
+
+iv) Firmware information
+    --------------------
+    1. Firmware version 0xD037
+
+v) List of APIs added/enhanced :
+   ----------------------------------
+    bcm_plp_dsrds_firmware_lane_config_set
+    bcm_plp_dsrds_firmware_lane_config_get
+
+vi) Added/enhanced Features:
+    ---------------------
+    Added support for TxSquelchOrPrbs on DSP SerDes side.
+
+vii) Known Limitations:
+   --------------------
+   NONE
+
+viii)  Fixed issues
+    --------------------
+    bcm_plp_pcs_status_get API fixed for BIP error counters
+    Fixed FW Auto download issue
+    bcm_plp_mode_config_set/get API issue fixed for interface mismatch
+
+----------------------------------------------------------------------------------
+Version MILN_5_4
+----------------------------------------------------------------------------------
+Please note that EPDM package is required in order to use Millenio application.
+For more detail please refer to respective README file.
+
+i)  Incremental release
+This package needs EPDM version 4.0.2 or later
+
+ii) Supported Device family
+    Millenio
+
+iii) Compiled with gcc version-8.2.0
+
+iv) Firmware information
+    --------------------
+    1. Firmware version 0xD035
+
+v) List of APIs added/enhanced :
+   ----------------------------------
+   NONE
+
+vi) Added/enhanced Features:
+    ---------------------
+    AN NoFec ability support for 25G IEEE and 25G IEEE Short channel
+    Application mdio_write function modified for firmware download speed improvement using CL45 method.
+    Added SPI Flash support for FW upgrade feature
+
+vii) Known Limitations:
+   --------------------
+   NONE
+
+viii)  Fixed issues
+    --------------------
+    bcm_plp_firmware_info_get API updated to return failure for FW version and CRC mismatch.
+    bcm_plp_phy_status_dump API updated to return polarity based on lane map.
+    bcm_plp_core_diagnostics_t structure updated to support negative temperature.
+    Fixed the issue of reporting wrong recovered clock (syncE) divider ratios.
+
+-------------------------------------------------------------------------------------------------------------------------------------
+Version MILN_5_3
+-------------------------------------------------------------------------------------------------------------------------------------
+Please note that EPDM package is required in order to use Millenio application.
+For more detail please refer to respective README file.
+
+i)  Incremental release
+This package needs EPDM version 3.1.1 or later
+
+ii) Supported Device family
+    Millenio
+
+iii) Compiled with gcc version-9.1.0
+
+iv) Firmware information
+    --------------------
+    1. Firmware version 0xD034
+
+v) List of APIs added/enhanced :
+   ----------------------------------
+    bcm_plp_firmware_lane_config_set
+    bcm_plp_firmware_lane_config_get
+    bcm_plp_dsrds_firmware_lane_config_set
+    bcm_plp_dsrds_firmware_lane_config_get
+    bcm_plp_phy_pai_info_get
+    bcm_plp_cleanup
+    bcm_plp_init_fw_bcast
+
+vi) Added Features:
+    ---------------------
+    Added API and data structures and made corresponding code changes to support Open Compute Project for Switch/PHY Application Interface (SAI/PAI)
+    Added debug support for forcing Baud Rate CDR (BrDfe) for bcm_plp_firmware_lane_config_set/get APIs for Blackhawk receiver.
+    bcm_plp_dsrds_firmware_lane_config_t and bcm_plp_pm_firmware_lane_config_t structures updated
+        to support AN timer (AnTimer).  Please note that AnTimer has two options for PAM4 modes only:
+        Default is 3 seconds and it can be changed to 6 seconds.
+
+vii) Known Limitations:
+   --------------------
+   NONE
+
+viii)  Fixed issues
+    --------------------
+    Modified bcm_plp_mode_config_set API to program valid MediaType based on interface type.
+    bcm_plp_init_fw_bcast and bcm_plp_cleanup updated to handle HW and/or MDIO failures/removal
+
+-------------------------------------------------------------------------------------------------------------------------------------
+Version MILN_5_2
+-------------------------------------------------------------------------------------------------------------------------------------
+Please note that EPDM package is required in order to use Millenio application.
+For more detail please refer to respective README file.
+
+i)  Incremental release
+This package needs EPDM version 2.0.5 or later
+
+ii) Supported Device family
+    Millenio
+
+iii) Compiled with gcc version-8.1.0
+
+iv) Firmware information
+    --------------------
+    1. Firmware version 0xD032
+
+v) List of APIs added/enhanced :
+   ----------------------------------
+    bcm_plp_firmware_lane_config_set
+    bcm_plp_firmware_lane_config_get
+    bcm_plp_fec_status
+
+vi) Added Features:
+    ---------------------
+    Added support for BrDfe for bcm_plp_firmware_lane_config_set/get APIs for BH receiver.
+    bcm_plp_fec_dump_status_t updated to show pre-FEC BER, post-FEC BER and post-FEC BER projection.
+    bcm_plp_fec_status API modified to dump the FEC status first and then call the FEC status clear,
+        when the API is called with a "clear" flag.
+    Added .bin and .hex firmware files as part of package.
+    Added support to use uint64_t datatype from standard C library when defined
+
+vii) Known Limitations:
+   --------------------
+   NONE
+
+viii)  Fixed issues
+    --------------------
+   Fixed the FEC status clear issue on bcm_plp_fec_status API.
+   Fixed bcm_plp_phy_status_dump API for L3 dump level.
+
+-------------------------------------------------------------------------------------------------------------------------------------
+Version MILN_5_1
+-------------------------------------------------------------------------------------------------------------------------------------
+Please note that EPDM package is required in order to use Millenio application.
+For more detail please refer to respective README file.
+
+i)  Incremental release
+This package needs EPDM version 2.0.1 or later
+
+ii) Supported Device family
+    Millenio
+
+iii) Compiled with gcc version-8.1.0
+
+iv) Firmware information
+    --------------------
+    1. Firmware version 0xD029
+
+v) List of APIs added/enhanced :
+   ----------------------------------
+   bcm_plp_pam4_diag_get
+   bcm_plp_avs_config_set
+   bcm_plp_avs_config_get
+
+vi) Added Features:
+    ---------------------
+    Added new modes for 100G
+    bcm_plp_avs_config_t structure has been updated to add regulator_legs.
+    Logging mechanism enhanced to support debug, error and sub-layer debugging. Please refer to README for more instructions.
+    bcm_plp_pm_phy_pam4_diagnostics_t structure updated to support eye_size parameter to dynamically indicate eye size with live traffic.
+    Added support to get datapath fault status dump per port as a part of dsc dump
+    Added support SPI flash MX25U4033E
+
+vii) Known Limitations:
+   --------------------
+   NONE
+
+viii)  Fixed issues
+    --------------------
+    Fixed occasional bringup sequence for scrambled IDLE pattern generator
+
+-------------------------------------------------------------------------------------------------------------------------------------
+Version MILN_5_0
+-------------------------------------------------------------------------------------------------------------------------------------
+Please note that EPDM package is required in order to use Millenio application.
+For more detail please refer to respective README file.
+
+i)  Incremental release
+This package needs EPDM version 1.9.8 or later
+
+ii) Supported Device family
+    Millenio
+
+iii) Compiled with gcc version-8.1.0
+
+iv) Firmware information
+    --------------------
+    1. Firmware version 0xD022
+
+v) List of APIs added/enhanced :
+   ----------------------------------
+    Added below new APIs
+        bcm_plp_fw_init_params_get
+        bcm_plp_intr_status_get
+        bcm_plp_intr_enable_set
+        bcm_plp_intr_enable_get
+        bcm_plp_intr_status_clear
+        bcm_plp_autoneg_remote_ability_get
+
+vi) Added Features:
+    ---------------------
+    Auto-negotiation support added for BAM and Consortium modes
+    Added new modes for 400G and 200G for 81724 and 81725.
+    bcm_plp_fec_ability_t enum has been extended to support RS544, RS525 and RS272.
+    bcm_plp_techability enum has been extended to support BAM (Broadcom AN Mode) and Consortium AN tech abilities
+    bcm_plp_an_config_t structure has been updated to add tech_ability_ext to support additional tech abilities.
+    PCS Scrambled IDLE pattern support has been added to bcm_plp_pattern_enable_set API.
+    bcm_plp_phy_status_dump API has been updated to support additional dump flags. 
+
+vii) Known Limitations:
+    --------------------
+    bcm_plp_pattern_enable_get API is not supported for PCS Scrambled IDLE pattern.
+
+viii)  Fixed issues
+    --------------------
+    Fixed the LinkTrainingReStartTimeOut enable in bcm_plp_firmware_lane_config_set API on BH side.
+    Fixed bcm_plp_phy_status_dump API event logging issue for 81724
+
+-------------------------------------------------------------------------------------------------------------------------------------
+Version MILN_4_3
+-------------------------------------------------------------------------------------------------------------------------------------
+Please note that EPDM package is required in order to use Millenio application.
+For more detail please refer to respective README file.
+
+i)  Incremental release
+This package needs EPDM version 1.9.4 or later
+
+ii) Supported Device family
+    Millenio
+    
+iii) Compiled with gcc version-7.1.0
+
+iv) Firmware information
+    --------------------
+    1. Firmware version 0xD01E
+    
+v) List of APIs added/enhanced :
+   ----------------------------------
+    N/A
+    
+vi) Added Features:
+    ---------------------
+    Added support for EEPROM Firmware update without disrupting link.
+    
+vii) Known Limitations:
+    --------------------
+    N/A
+    
+viii)  Fixed issues
+    --------------------
+    N/A
+    
+ix) Misc:
+    --------------------
+    The EEPROM download without disrupting traffic feature is only supported for FW versions 0xD01E and later.
+
+--------------------------------------------------------------------------------------------------------------------------------------
+Version MILN_4_2
+-------------------------------------------------------------------------------------------------------------------------------------
+Please note that EPDM package is required in order to use Millenio application.
+For more detail please refer to respective README file.
+ 
+i)  Phase 6 release
+This package needs EPDM version 1.9.4 or later
+ 
+ii) Supported Device family
+    Millenio
+ 
+iii) Compiled with gcc version-7.1.0
+ 
+iv) Firmware information
+    --------------------
+    1. Firmware version 0xD01D
+ 
+v) List of APIs added/enhanced :
+   ----------------------------------
+    bcm_plp_cl73_get (see below)
+ 
+vi) Added Features:
+    ---------------------
+    - Auto-negotiation (CL73) support added for all IEEE data rates.
+    - Added support for OTN(OTU4.4 to OTU4.2) 27.95243NRZ and 55.9049 PAM4 data rates for applicable devices.
+    - Added support for Optical, Copper, PCB Trace, PCB Trace C2M and PCB Trace C2C for applicable devices.
+    - Added support for Incremental MDIO Firmware download.
+    - Performance improvement for few APIs (Mode config, Link status and RX PMD) by reducing MDIO transactions count.
+    - bcm_plp_cl73_get API enhanced to support an_done status and an_neg_fec.
+    - AVS API updated to support 4678 avs regulator type and return error for unsupported regulator types.
+    - bcm_plp_fec_ability_t enum extended to support NONE or NO FEC ability.
+    - bcm_plp_lane_data_rate_t enum extended to support new lane data rates.
+    - bcm_plp_dsrds_firmware_lane_config_t structure modified to support LinkTrainingTxAmpTuning and LpDfeOn.
+    - bcm_plp_firmware_lane_config_get API updated to return ena_dis to be TRUE if firmware_mode is not bcm_pm_fw_default.
+ 
+vii) Known Limitations:
+    --------------------
+     N/A
+
+viii)  Fixed issues
+    --------------------
+    - 81356/58 EEPROM FW download issue has been fixed.
+    - Fixed the issue with differential recovered clock out
+
+-------------------------------------------------------------------------------------------------------------------------------------
+Version MILN_4_1
+-------------------------------------------------------------------------------------------------------------------------------------
+Please note that EPDM package is required in order to use Millenio application.
+For more detail please refer to respective README file.
+
+i)  Phase 5 release
+This package needs EPDM version 1.8.3 or later
+
+ii) Supported Device family
+    Millenio
+
+iii) Compiled with gcc version-7.1.0
+
+iv) Firmware information
+    --------------------
+    1. Firmware version 0xD013
+
+v) List of APIs added:
+   ---------------------
+    bcm_plp_cl73_ability_set
+    bcm_plp_cl73_ability_get
+    bcm_plp_cl73_set
+    bcm_plp_cl73_get
+    bcm_plp_synce_config_set
+    bcm_plp_synce_config_get
+    bcm_plp_pattern_enable_set
+    bcm_plp_pattern_enable_get
+
+vi) Added Features:
+    ---------------------
+     - Auto-negotiation (cl73) support added on BH side for 100G CR4/KR4 and 40G CR4/KR4 speed.
+     - Added Recovered Clock output for synce application. 
+     - Pattern generator API (currently supporting SSPRQ and Square wave)
+     - Auto firmware download method (skips FW download if the same FW version exists on chip)
+     - Added support for 400G_BH815_DSP07  for applicable PHYs
+     - Added Warmboot support
+     - Eye margin projection API documentation updated for correct data rate (user needs to provide rate in MHz)
+     - Forward gearbox support added for applicable PHYs
+     - Added Unreliable LOS feature for BH side
+
+vii) Known Limitations:
+    --------------------
+     N/A
+
+-------------------------------------------------------------------------------------------------------------------------------------
+Version MILN_4_0
+-------------------------------------------------------------------------------------------------------------------------------------
+Please note that EPDM package is required in order to use Millenio application for more detail please refer to respective README file.
+
+i)  Phase 4 release
+This package needs EPDM version 1.7.4 or later
+
+ii) Supported Device family
+    Millenio
+
+iii) Compiled with gcc version-7.1.0
+
+iv) Firmware information
+    --------------------
+    1. Firmware version 0xD011
+
+v) List of APIs added:
+   ---------------------
+    N/A
+
+vi) Added Features:
+    ---------------------
+    - Updated Link training (CL72) support
+    - 50G speed support with FEC termination/Regeneration
+    - 40G speed support
+    - AVS config structure updated to include regulator slave address
+    - BE_HOST flag is added to enable compilation for Big Endian hosts
+
+vii) Known Limitations:
+    --------------------
+    N/A
+
+-------------------------------------------------------------------------------------------------------------------------------------
+Version MILN_3_1 [ENGINEERING RELEASE]
+-------------------------------------------------------------------------------------------------------------------------------------
+Please note that EPDM package is required in order to use Millenio application for more detail please refer to respective README file.
+
+i)  Engineering Release
+This package needs EPDM version 1.7.3 or later
+
+ii) Supported Device family
+    Millenio
+
+iii) Compiled with gcc version-7.1.0
+
+iv) Firmware information
+    --------------------
+    1. Firmware version D00D
+
+v) List of APIs added:
+   ---------------------
+    - bcm_plp_core_diagnostics_get
+    - bcm_plp_avs_config_set
+    - bcm_plp_avs_config_get
+    - bcm_plp_avs_status_get
+    - bcm_plp_force_tx_training_set
+    - bcm_plp_force_tx_training_get
+    - bcm_plp_force_tx_training_status_get
+
+vi) Added Features:
+    ---------------------
+    - AVS
+    - Link training
+
+vii) Known Limitations:
+    --------------------
+    N/A
+
+-------------------------------------------------------------------------------------------------------------------------------------
+Version MILN_3_0
+-------------------------------------------------------------------------------------------------------------------------------------
+Please note that EPDM package is required in order to use Millenio application for more detail please refer to respective README file.
+
+i)  Phase 3 release
+This package needs EPDM version 1.7.2 or later
+
+ii) Supported Device family
+    Millenio
+
+iii) Compiled with gcc version-7.1.0
+
+iv) Firmware information
+    --------------------
+    1. Firmware version D00C
+
+v) List of APIs added:
+   ---------------------
+     - bcm_plp_power_set/get
+     - bcm_plp_tx_lane_control_set/get  added datapath reset
+     - bcm_plp_rx_lane_control_set/get  added datapath reset
+     - bcm_plp_phy_lane_reset_set/get
+vi) Added Features:
+    ---------------------
+    - EEPROM Firmware Download
+    - 200G PAM4 FEC termination and regeneration
+    - 100G PAM4 FEC termination and regeneration
+    - 100G KP4/KR4 rate.
+    - 100G KP to KR (RS544 to RS528) and KP to PCS mode
+    - 50G  KP4 rate
+vii) Known Limitations:
+    --------------------
+    - Link training not supported.
+    - AVS feature not supported.
+    - BH receiver supports PRBS with Polynomial greater or equal to 31.
+
+--------------------------------------------------------------------------
+Version MILN_2_3 [ENGINEERING RELEASE]
+--------------------------------------------------------------------------
+Please note that this is an engineering version release
+of Millenio standalone driver. A fully tested version
+will be made available at a later date.
+
+i)  Engineering Release
+This package needs EPDM version 1.7.0 or later
+
+ii) Supported Device family
+    Millenio
+
+
+iii) Compiled with gcc version-7.1.0
+
+iv) Firmware information
+    --------------------
+    1. Firmware version D008
+
+v) Added Features:
+    ---------------------
+    200G repeater mode
+    200G repeater with FEC termination and regeneration
+    CR4 LT enable feature on Blackhawk
+
+--------------------------------------------------------------------------
+Version MILN_2_1 [ENGINEERING RELEASE]
+--------------------------------------------------------------------------
+Please note that this is an engineering version release
+of Millenio standalone driver. A fully tested version
+will be made available at a later date.
+
+i)  Engineering Release
+This package needs EPDM version 1.6.6 or later
+
+ii) Supported Device family
+    Millenio
+
+
+iii) Compiled with gcc version-7.1.0
+
+iv) Firmware information
+    --------------------
+    1. Firmware version D007
+
+---------------------------------------------------------------------------
+Version MILN_2_0 - Release for Millenio with limited features/functionality
+---------------------------------------------------------------------------
+ Please note that EPDM package is required in order to use Millenio application for more detail please refer to respective README file.
+
+i) Phase 2 release with limited features support
+   This package needs EPDM version 1.6.5 or later
+
+ii) Supported Device family
+    Millenio
+
+iii) Compiled with gcc version-7.1.0
+
+iv) Firmware information
+    --------------------
+    1. Firmware version D006
+
+v) List of APIs Added/Modified
+    --------------------
+    bcm_plp_pcs_status_get - Get the PCS status information
+    bcm_plp_fec_status - Get the FEC status information for FEC type KP4/KR4.  Note that
+       bcm_plp_fec_status_t structure has been updated to support bcm_plp_fec_dump_status_t for millenio
+
+vi) Added Features:
+    ---------------------
+    - Digital loopback support
+    - RS-528 and RS-544 FEC support
+    - Below features are supported on Line Side
+       - BER Eye Margin
+       - PRBS Error Analyzer
+       - Error Injection
+
+vii)  Miscellaneous Info
+     ------------------
+     - bcm_plp_mode_config_set API needs to be called on a per port basis. System side needs to be configured followed by line side.
+     - Use the bcm_plp_mode_config_set API to enable or disable the FEC. Do not use the bcm_plp_fec_enable_set API.
+
+viii) Known Limitations:
+      N/A
+
+--------------------------------------------------------------------------
+Version MILN_1_1 [ENGINEERING RELEASE]
+--------------------------------------------------------------------------
+Please note that this is an engineering version release
+of Millenio standalone driver. A fully tested version
+will be made available at a later date.
+
+i)  Engineering Release
+This package needs EPDM version 1.6.5 or later
+
+ii) Supported Device family
+    Millenio
+
+
+iii) Compiled with gcc version-7.1.0
+
+iv) Firmware information
+    --------------------
+    1. Firmware version D005
+
+v) List of APIs features (not fully tested)
+    --------------------
+    bcm_plp_pcs_status_get
+    bcm_plp_fec_status_get
+
+--------------------------------------------------------------------------------
+Version MILN.1.0 - Release for Millenio with limited features/functionality
+--------------------------------------------------------------------------------
+Please note that EPDM package is required in order to use Millenio application for more detail please refer to respective README file.
+
+i) Phase 1 release with limited features support
+   This package needs EPDM version 1.6.4 or later
+
+ii) Supported Device family
+    Millenio
+
+iii) Compiled with gcc version-7.1.0
+
+iv) Firmware information
+    --------------------
+    1. Firmware version D004
+
+v) List of APIs added/updated
+   -----------------
+   bcm_plp_init
+   bcm_plp_init_fw_bcast
+   bcm_plp_mode_config_set
+   bcm_plp_mode_config_get
+   bcm_plp_link_status_get
+   bcm_plp_rx_pmd_lock_get
+   bcm_plp_reg_value_set
+   bcm_plp_reg_value_get
+   bcm_plp_polarity_set
+   bcm_plp_polarity_get
+   bcm_plp_loopback_set : Only remote loopback supported in this release.
+   bcm_plp_loopback_get : Only remote loopback supported in this release.
+   bcm_plp_firmware_info_get
+   bcm_plp_rev_id
+   bcm_plp_version_get
+   bcm_plp_cleanup
+   bcm_plp_prbs_set
+   bcm_plp_prbs_get
+   bcm_plp_prbs_rx_stat
+   bcm_plp_prbs_clear
+   bcm_plp_prbs_config_get
+   bcm_plp_prbs_status_get
+   bcm_plp_pam4_tx_set
+   bcm_plp_pam4_tx_get
+   bcm_plp_rx_get
+   bcm_plp_rx_set
+   bcm_plp_tx_lane_control_set : Only squelch on/off are supported in this release.
+   bcm_plp_tx_lane_control_get : Only squelch on/off are supported in this release.
+   bcm_plp_rx_lane_control_set : Only squelch on/off are supported in this release.
+   bcm_plp_rx_lane_control_get : Only squelch on/off are supported in this release.
+   bcm_plp_firmware_lane_config_set
+   bcm_plp_firmware_lane_config_get
+   bcm_plp_dsrds_firmware_lane_config_set
+   bcm_plp_dsrds_firmware_lane_config_get
+   bcm_plp_display_eye_scan
+
+vi) Supported Features:
+    -----------------------
+    - 100G Reverse Gearbox mode with No-FEC
+    - Remote loopback Support
+
+vii) Known Limitations
+    -----------------
+  Remote loop-back needs to be disabled and re-enabled on line side, if the line side CDR lock goes away during remote loop-back.
+
+viii)  Miscellaneous Info
+     ------------------
+     bcm_plp_mode_config_set API needs to be called on a per port basis. System side needs to be configured followed by line side.
+
+-------------------------------------------------
+Version MILN_0_3 [ENGINEERING RELEASE]
+-------------------------------------------------
+Please note that this is an engineering version release
+of Millenio standalone driver. A fully tested version
+will be made available at a later date.
+
+i)  Engineering Release
+This package needs EPDM version 1.6.3 or later
+
+ii) Supported Device family
+    Millenio
+
+iii) Compiled with gcc version-7.1.0
+
+iv) Firmware information
+    --------------------
+    1. Firmware version D003
+
+v)  Fixed issues
+    --------------------
+    Updated FW to support PHY IDs other than 0
+
+-------------------------------------------------
+Version MILN_0_2 [ENGINEERING RELEASE]
+-------------------------------------------------
+Please note that this is an engineering version release
+of Millenio standalone driver. A fully tested version
+will be made available at a later date.
+
+i)  Engineering Release
+This package needs EPDM version 1.6.3 or later
+
+ii) Supported Device family
+    Millenio
+
+iii) Compiled with gcc version-7.1.0
+
+iv) Firmware information
+    --------------------
+    1. Firmware version E002
+
+v)  Fixed issues
+    --------------------
+    Fixed issue with set config API
+    Updated reference app to add configuration for Ports 3 and 4
+
+-------------------------------------------------
+Version MILN_0_1 [ENGINEERING RELEASE]
+-------------------------------------------------
+Please note that this is an engineering version release
+of Millenio standalone driver. A fully tested version
+will be made available at a later date.
+
+i)  Engineering Release
+This package needs EPDM version 1.6.3 or later
+
+ii) Supported Device family
+    Millenio
+
+iii) Compiled with gcc version-7.1.0
+
+iv) Firmware information
+    --------------------
+    1. Firmware version D002
+
+v) List of APIs (not fully tested)
+   -----------------
+bcm_plp_rev_id
+bcm_plp_init_bcast
+bcm_plp_firmware_info_get
+bcm_plp_mode_config_set (only RGB 100G bitmux support)
+bcm_plp_mode_config_get (only RGB 100G bitmux support)
+bcm_plp_reset_set
+bcm_plp_polarity_set
+bcm_plp_polarity_get
+bcm_plp_link_status_get
+bcm_plp_pam4_tx_set
+bcm_plp_pam4_tx_get
+bcm_plp_rx_set (for system side)
+bcm_plp_rx_get
+bcm_plp_prbs_set
+bcm_plp_prbs_get
+bcm_plp_prbs_rx_stat
+bcm_plp_prbs_status_get
+bcm_plp_prbs_clear
+
+vi) Known Limitations
+    -----------------
+This package has not been fully tested
+The reference application provided with this package is not fully
+functional.  It should be used as a reference.
+
+

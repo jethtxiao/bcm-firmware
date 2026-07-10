@@ -1,0 +1,24 @@
+<map id="bcm_plp_cfye_device_t" name="bcm_plp_cfye_device_t">
+<area shape="rect" id="node2" href="$structbcm__plp__cfye__statistics__control__t.html" title="bcm_plp_cfye_statistics\l_control_t" alt="" coords="757,50,935,91"/>
+<area shape="rect" id="node3" href="$structbcm__plp__cfye__stat__counter__t.html" title="bcm_plp_cfye_stat_counter_t" alt="" coords="341,24,553,51"/>
+<area shape="rect" id="node4" href="$structbcm__plp__cfye__control__packet__t.html" title="bcm_plp_cfye_control\l_packet_t" alt="" coords="764,175,928,217"/>
+<area shape="rect" id="node5" href="$structbcm__plp__cfye__mac__da__et__range__match__rule__t.html" title="bcm_plp_cfye_mac_da\l_et_range_match_rule_t" alt="" coords="358,138,537,179"/>
+<area shape="rect" id="node6" href="$structbcm__plp__cfye__mac__da__range__match__rule__t.html" title="bcm_plp_cfye_mac_da\l_range_match_rule_t" alt="" coords="23,86,194,127"/>
+<area shape="rect" id="node7" href="$structbcm__plp__cfye__mac__da__et__match__rule__t.html" title="bcm_plp_cfye_mac_da\l_et_match_rule_t" alt="" coords="362,203,533,245"/>
+<area shape="rect" id="node8" href="$structbcm__plp__cfye__eop__conf__t.html" title="bcm_plp_cfye_eop_conf_t" alt="" coords="751,377,941,404"/>
+<area shape="rect" id="node9" href="$structbcm__plp__cfye__header__parser__t.html" title="bcm_plp_cfye_header\l_parser_t" alt="" coords="764,429,928,470"/>
+<area shape="rect" id="node10" href="$structbcm__plp__cfye__ipsec__parser__t.html" title="bcm_plp_cfye_ipsec\l_parser_t" alt="" coords="371,269,524,310"/>
+<area shape="rect" id="node11" href="$structbcm__plp__cfye__vlan__parser__t.html" title="bcm_plp_cfye_vlan_parser_t" alt="" coords="344,335,551,361"/>
+<area shape="rect" id="node12" href="$structbcm__plp__cfye__vlan__parse__tag__t.html" title="bcm_plp_cfye_vlan_parse\l_tag_t" alt="" coords="13,323,204,365"/>
+<area shape="rect" id="node13" href="$structbcm__plp__cfye__pbb__parser__t.html" title="bcm_plp_cfye_pbb_parser_t" alt="" coords="346,385,549,412"/>
+<area shape="rect" id="node14" href="$structbcm__plp__cfye__pbb__etype__t.html" title="bcm_plp_cfye_pbb_etype_t" alt="" coords="9,389,208,416"/>
+<area shape="rect" id="node15" href="$structbcm__plp__cfye__l4__ports__t.html" title="bcm_plp_cfye_l4_ports_t" alt="" coords="356,436,539,463"/>
+<area shape="rect" id="node16" href="$structbcm__plp__cfye__mpls__parser__t.html" title="bcm_plp_cfye_mpls_parser_t" alt="" coords="342,487,553,513"/>
+<area shape="rect" id="node17" href="$structbcm__plp__cfye__mpls__etype__t.html" title="bcm_plp_cfye_mpls_etype_t" alt="" coords="5,487,212,513"/>
+<area shape="rect" id="node18" href="$structbcm__plp__cfye__egress__header__t.html" title="bcm_plp_cfye_egress\l_header_t" alt="" coords="366,538,529,579"/>
+<area shape="rect" id="node19" href="$structbcm__plp__cfye__sectag__parser__t.html" title="bcm_plp_cfye_sectag\l_parser_t" alt="" coords="366,603,529,645"/>
+<area shape="rect" id="node20" href="$structbcm__plp__cfye__device__control__t.html" title="bcm_plp_cfye_device\l_control_t" alt="" coords="765,581,927,622"/>
+<area shape="rect" id="node21" href="$structbcm__plp__cfye__device__exceptions__t.html" title="bcm_plp_cfye_device\l_exceptions_t" alt="" coords="366,669,529,710"/>
+<area shape="rect" id="node22" href="$structbcm__plp__cfye__channel__l3l4__t.html" title="bcm_plp_cfye_channel\l_l3l4_t" alt="" coords="362,734,533,775"/>
+<area shape="rect" id="node23" href="$structbcm__plp__cfye__ecc__conf__t.html" title="bcm_plp_cfye_ecc_conf_t" alt="" coords="752,647,940,673"/>
+</map>

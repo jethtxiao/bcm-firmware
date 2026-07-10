@@ -1,0 +1,11 @@
+<map id="bcm_plp_timesync_config_s" name="bcm_plp_timesync_config_s">
+<area shape="rect" id="node2" href="$structbcm__plp__timesync__mpls__ctrl__s.html" title="bcm_plp_timesync_mpls\l_ctrl_s" alt="" coords="278,5,445,47"/>
+<area shape="rect" id="node3" href="$structbcm__plp__timesync__mpls__label__s.html" title="bcm_plp_timesync_mpls\l_label_s" alt="" coords="5,5,172,47"/>
+<area shape="rect" id="node4" href="$structbcm__plp__timesync__syncout__s.html" title="bcm_plp_timesync_syncout_s" alt="" coords="262,71,461,98"/>
+<area shape="rect" id="node5" href="$structbcm__plp__timesync__inband__ctrl__s.html" title="bcm_plp_timesync_inband\l_ctrl_s" alt="" coords="273,123,449,164"/>
+<area shape="rect" id="node6" href="$structbcm__plp__timesync__sop__timestamp__capture__s.html" title="bcm_plp_timesync_sop\l_timestamp_capture_s" alt="" coords="282,188,441,229"/>
+<area shape="rect" id="node7" href="$structbcm__plp__timesync__timespec__s.html" title="bcm_plp_timesync_timespec_s" alt="" coords="259,254,464,281"/>
+<area shape="rect" id="node8" href="$structbcm__plp__timesync__inband__property__s.html" title="bcm_plp_timesync_inband\l_property_s" alt="" coords="273,305,449,347"/>
+<area shape="rect" id="node9" href="$structbcm__plp__timesync__option__s.html" title="bcm_plp_timesync_option_s" alt="" coords="268,373,455,399"/>
+<area shape="rect" id="node10" href="$structbcm__plp__timesync__timer__adjust__s.html" title="bcm_plp_timesync_timer\l_adjust_s" alt="" coords="278,424,445,465"/>
+</map>

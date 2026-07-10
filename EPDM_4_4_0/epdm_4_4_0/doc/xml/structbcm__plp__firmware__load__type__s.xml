@@ -1,0 +1,101 @@
+<?xml version='1.0' encoding='UTF-8' standalone='no'?>
+<doxygen xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="compound.xsd" version="1.8.5">
+  <compounddef id="structbcm__plp__firmware__load__type__s" kind="struct" prot="public">
+    <compoundname>bcm_plp_firmware_load_type_s</compoundname>
+    <includes local="no">epdm_bcm_common_defines.h</includes>
+      <sectiondef kind="public-attrib">
+      <memberdef kind="variable" id="structbcm__plp__firmware__load__type__s_1a665287b40bf119b0d6c486c6be75b319" prot="public" static="no" mutable="no">
+        <type><ref refid="epdm__bcm__common__defines_8h_1a0a4f3f9fefdd4c029f775f64140934d9" kindref="member">bcm_pm_firmware_load_method_t</ref></type>
+        <definition>bcm_pm_firmware_load_method_t bcm_plp_firmware_load_type_s::firmware_load_method</definition>
+        <argsstring></argsstring>
+        <name>firmware_load_method</name>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_common_defines.h" line="2055" column="1" bodyfile="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_common_defines.h" bodystart="2055" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="variable" id="structbcm__plp__firmware__load__type__s_1a4bfee3781d4d986ac739b52e38222177" prot="public" static="no" mutable="no">
+        <type><ref refid="epdm__bcm__common__defines_8h_1ab90635c1cdfd07a3afafacc870e746a7" kindref="member">bcm_pm_firmware_load_force_t</ref></type>
+        <definition>bcm_pm_firmware_load_force_t bcm_plp_firmware_load_type_s::force_load_method</definition>
+        <argsstring></argsstring>
+        <name>force_load_method</name>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_common_defines.h" line="2056" column="1" bodyfile="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_common_defines.h" bodystart="2056" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="variable" id="structbcm__plp__firmware__load__type__s_1a9a36882ed7a560668f0bf332b9449500" prot="public" static="no" mutable="no">
+        <type><ref refid="epdm__bcm__common__defines_8h_1a06e219deebed91937cd947e8a1420133" kindref="member">bcm_firmware_loader_f</ref></type>
+        <definition>bcm_firmware_loader_f bcm_plp_firmware_load_type_s::firmware_loader</definition>
+        <argsstring></argsstring>
+        <name>firmware_loader</name>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_common_defines.h" line="2057" column="1" bodyfile="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_common_defines.h" bodystart="2057" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="variable" id="structbcm__plp__firmware__load__type__s_1a0e37e0172bf1b65ab723fe7fdf746001" prot="public" static="no" mutable="no">
+        <type>void *</type>
+        <definition>void* bcm_plp_firmware_load_type_s::fw_init_params</definition>
+        <argsstring></argsstring>
+        <name>fw_init_params</name>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_common_defines.h" line="2058" column="1" bodyfile="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_common_defines.h" bodystart="2058" bodyend="-1"/>
+      </memberdef>
+      </sectiondef>
+    <briefdescription>
+    </briefdescription>
+    <detaileddescription>
+<para>bcm_plp_firmware_load_type_t <linebreak/>
+This structure is used to select firmware load method and firmware load type. It i salso used to register external firmware load function if external firmware load method is selected <linebreak/>
+<itemizedlist>
+<listitem><para>firmware_load_method <linebreak/>
+ Select the firmware load method <linebreak/>
+</para></listitem>
+<listitem><para>force_load_method <linebreak/>
+ Select the firmware load type as force, auto or none <linebreak/>
+</para></listitem>
+<listitem><para>firmware_loader <linebreak/>
+If external firmware load method is selected, application has to register a firmware load function. <linebreak/>
+</para></listitem>
+<listitem><para>fw_init_params <linebreak/>
+void pointer is used to pass the firmware init params <linebreak/>
+</para></listitem>
+</itemizedlist>
+</para>    </detaileddescription>
+    <collaborationgraph>
+      <node id="1264">
+        <label>bcm_plp_firmware_load_type_s</label>
+        <link refid="structbcm__plp__firmware__load__type__s"/>
+        <childnode refid="1265" relation="usage">
+          <edgelabel>firmware_loader</edgelabel>
+        </childnode>
+      </node>
+      <node id="1265">
+        <label>bcm_plp_ext_fw_params_s</label>
+        <link refid="structbcm__plp__ext__fw__params__s"/>
+      </node>
+    </collaborationgraph>
+    <location file="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_common_defines.h" line="2054" column="1" bodyfile="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_common_defines.h" bodystart="2054" bodyend="2059"/>
+    <listofallmembers>
+      <member refid="structbcm__plp__firmware__load__type__s_1a665287b40bf119b0d6c486c6be75b319" prot="public" virt="non-virtual"><scope>bcm_plp_firmware_load_type_s</scope><name>firmware_load_method</name></member>
+      <member refid="structbcm__plp__firmware__load__type__s_1a9a36882ed7a560668f0bf332b9449500" prot="public" virt="non-virtual"><scope>bcm_plp_firmware_load_type_s</scope><name>firmware_loader</name></member>
+      <member refid="structbcm__plp__firmware__load__type__s_1a4bfee3781d4d986ac739b52e38222177" prot="public" virt="non-virtual"><scope>bcm_plp_firmware_load_type_s</scope><name>force_load_method</name></member>
+      <member refid="structbcm__plp__firmware__load__type__s_1a0e37e0172bf1b65ab723fe7fdf746001" prot="public" virt="non-virtual"><scope>bcm_plp_firmware_load_type_s</scope><name>fw_init_params</name></member>
+    </listofallmembers>
+  </compounddef>
+</doxygen>

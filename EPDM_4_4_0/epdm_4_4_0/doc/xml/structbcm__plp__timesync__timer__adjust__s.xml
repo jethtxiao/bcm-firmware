@@ -1,0 +1,44 @@
+<?xml version='1.0' encoding='UTF-8' standalone='no'?>
+<doxygen xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="compound.xsd" version="1.8.5">
+  <compounddef id="structbcm__plp__timesync__timer__adjust__s" kind="struct" prot="public">
+    <compoundname>bcm_plp_timesync_timer_adjust_s</compoundname>
+    <includes local="no">epdm_bcm_common_defines.h</includes>
+      <sectiondef kind="public-attrib">
+      <memberdef kind="variable" id="structbcm__plp__timesync__timer__adjust__s_1a84e0f398060114141bcf9b64e177c229" prot="public" static="no" mutable="no">
+        <type><ref refid="epdm__bcm__common__defines_8h_1aeaf9cc5b8bb57c3a7e76a62a706c862f" kindref="member">bcm_plp_timesync_timer_mode_t</ref></type>
+        <definition>bcm_plp_timesync_timer_mode_t bcm_plp_timesync_timer_adjust_s::mode</definition>
+        <argsstring></argsstring>
+        <name>mode</name>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+<para>Timer mode </para>        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_common_defines.h" line="3485" column="1" bodyfile="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_common_defines.h" bodystart="3485" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="variable" id="structbcm__plp__timesync__timer__adjust__s_1aadde2a3a153e63e6037df426355f3e5f" prot="public" static="no" mutable="no">
+        <type>int</type>
+        <definition>int bcm_plp_timesync_timer_adjust_s::delta</definition>
+        <argsstring></argsstring>
+        <name>delta</name>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+<para>Delta </para>        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_common_defines.h" line="3486" column="1" bodyfile="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_common_defines.h" bodystart="3486" bodyend="-1"/>
+      </memberdef>
+      </sectiondef>
+    <briefdescription>
+    </briefdescription>
+    <detaileddescription>
+<para>bcm_plp_timesync_event_msg_action_t validation </para>    </detaileddescription>
+    <location file="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_common_defines.h" line="3484" column="1" bodyfile="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_common_defines.h" bodystart="3484" bodyend="3487"/>
+    <listofallmembers>
+      <member refid="structbcm__plp__timesync__timer__adjust__s_1aadde2a3a153e63e6037df426355f3e5f" prot="public" virt="non-virtual"><scope>bcm_plp_timesync_timer_adjust_s</scope><name>delta</name></member>
+      <member refid="structbcm__plp__timesync__timer__adjust__s_1a84e0f398060114141bcf9b64e177c229" prot="public" virt="non-virtual"><scope>bcm_plp_timesync_timer_adjust_s</scope><name>mode</name></member>
+    </listofallmembers>
+  </compounddef>
+</doxygen>

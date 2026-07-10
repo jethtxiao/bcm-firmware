@@ -1,0 +1,71 @@
+<?xml version='1.0' encoding='UTF-8' standalone='no'?>
+<doxygen xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="compound.xsd" version="1.8.5">
+  <compounddef id="structbcm__plp__pcs__status__s" kind="struct" prot="public">
+    <compoundname>bcm_plp_pcs_status_s</compoundname>
+    <includes local="no">epdm_bcm_common_defines.h</includes>
+      <sectiondef kind="public-attrib">
+      <memberdef kind="variable" id="structbcm__plp__pcs__status__s_1a47dfc47bc2a65c6a3af9a689ef6fd639" prot="public" static="no" mutable="no">
+        <type><ref refid="epdm__bcm__common__defines_8h_1a2bc87860cd09ff56a892d9edb7b0d7a8" kindref="member">bcm_plp_ieee_pcs_rx_status_t</ref></type>
+        <definition>bcm_plp_ieee_pcs_rx_status_t bcm_plp_pcs_status_s::ieee_pcs_sts</definition>
+        <argsstring></argsstring>
+        <name>ieee_pcs_sts</name>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_common_defines.h" line="3991" column="1" bodyfile="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_common_defines.h" bodystart="3991" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="variable" id="structbcm__plp__pcs__status__s_1a80815e7010de84f2fa1e3ca6f44b22ad" prot="public" static="no" mutable="no">
+        <type><ref refid="epdm__bcm__common__defines_8h_1a78610558355ea0c02dd18b9eaf512f15" kindref="member">bcm_plp_pcs_rx_status_t</ref></type>
+        <definition>bcm_plp_pcs_rx_status_t bcm_plp_pcs_status_s::pcs_sts</definition>
+        <argsstring></argsstring>
+        <name>pcs_sts</name>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_common_defines.h" line="3992" column="1" bodyfile="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_common_defines.h" bodystart="3992" bodyend="-1"/>
+      </memberdef>
+      </sectiondef>
+    <briefdescription>
+    </briefdescription>
+    <detaileddescription>
+    </detaileddescription>
+    <collaborationgraph>
+      <node id="1348">
+        <label>bcm_plp_ieee_pcs_rx_status_s</label>
+        <link refid="structbcm__plp__ieee__pcs__rx__status__s"/>
+      </node>
+      <node id="1349">
+        <label>bcm_plp_pcs_rx_status_s</label>
+        <link refid="structbcm__plp__pcs__rx__status__s"/>
+        <childnode refid="1350" relation="usage">
+          <edgelabel>pcs_status_phylane</edgelabel>
+        </childnode>
+      </node>
+      <node id="1350">
+        <label>bcm_plp_pcs_rx_status_phylane_s</label>
+        <link refid="structbcm__plp__pcs__rx__status__phylane__s"/>
+      </node>
+      <node id="1347">
+        <label>bcm_plp_pcs_status_s</label>
+        <link refid="structbcm__plp__pcs__status__s"/>
+        <childnode refid="1348" relation="usage">
+          <edgelabel>ieee_pcs_sts</edgelabel>
+        </childnode>
+        <childnode refid="1349" relation="usage">
+          <edgelabel>pcs_sts</edgelabel>
+        </childnode>
+      </node>
+    </collaborationgraph>
+    <location file="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_common_defines.h" line="3990" column="1" bodyfile="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_common_defines.h" bodystart="3990" bodyend="3993"/>
+    <listofallmembers>
+      <member refid="structbcm__plp__pcs__status__s_1a47dfc47bc2a65c6a3af9a689ef6fd639" prot="public" virt="non-virtual"><scope>bcm_plp_pcs_status_s</scope><name>ieee_pcs_sts</name></member>
+      <member refid="structbcm__plp__pcs__status__s_1a80815e7010de84f2fa1e3ca6f44b22ad" prot="public" virt="non-virtual"><scope>bcm_plp_pcs_status_s</scope><name>pcs_sts</name></member>
+    </listofallmembers>
+  </compounddef>
+</doxygen>

@@ -1,0 +1,12 @@
+<map id="bcm_plp_cfye_header_parser_t" name="bcm_plp_cfye_header_parser_t">
+<area shape="rect" id="node2" href="$structbcm__plp__cfye__ipsec__parser__t.html" title="bcm_plp_cfye_ipsec\l_parser_t" alt="" coords="370,5,523,47"/>
+<area shape="rect" id="node3" href="$structbcm__plp__cfye__vlan__parser__t.html" title="bcm_plp_cfye_vlan_parser_t" alt="" coords="343,71,550,98"/>
+<area shape="rect" id="node4" href="$structbcm__plp__cfye__vlan__parse__tag__t.html" title="bcm_plp_cfye_vlan_parse\l_tag_t" alt="" coords="13,60,204,101"/>
+<area shape="rect" id="node5" href="$structbcm__plp__cfye__pbb__parser__t.html" title="bcm_plp_cfye_pbb_parser_t" alt="" coords="345,122,548,149"/>
+<area shape="rect" id="node6" href="$structbcm__plp__cfye__pbb__etype__t.html" title="bcm_plp_cfye_pbb_etype_t" alt="" coords="9,126,208,153"/>
+<area shape="rect" id="node7" href="$structbcm__plp__cfye__l4__ports__t.html" title="bcm_plp_cfye_l4_ports_t" alt="" coords="355,173,538,199"/>
+<area shape="rect" id="node8" href="$structbcm__plp__cfye__mpls__parser__t.html" title="bcm_plp_cfye_mpls_parser_t" alt="" coords="341,223,552,250"/>
+<area shape="rect" id="node9" href="$structbcm__plp__cfye__mpls__etype__t.html" title="bcm_plp_cfye_mpls_etype_t" alt="" coords="5,223,212,250"/>
+<area shape="rect" id="node10" href="$structbcm__plp__cfye__egress__header__t.html" title="bcm_plp_cfye_egress\l_header_t" alt="" coords="365,275,528,316"/>
+<area shape="rect" id="node11" href="$structbcm__plp__cfye__sectag__parser__t.html" title="bcm_plp_cfye_sectag\l_parser_t" alt="" coords="365,340,528,381"/>
+</map>

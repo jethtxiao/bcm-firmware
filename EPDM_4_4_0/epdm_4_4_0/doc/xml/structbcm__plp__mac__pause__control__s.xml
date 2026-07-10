@@ -1,0 +1,72 @@
+<?xml version='1.0' encoding='UTF-8' standalone='no'?>
+<doxygen xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="compound.xsd" version="1.8.5">
+  <compounddef id="structbcm__plp__mac__pause__control__s" kind="struct" prot="public">
+    <compoundname>bcm_plp_mac_pause_control_s</compoundname>
+    <includes local="no">epdm_bcm_common_defines.h</includes>
+      <sectiondef kind="public-attrib">
+      <memberdef kind="variable" id="structbcm__plp__mac__pause__control__s_1a145c2302b0c3d54562c3e5b72318ae4a" prot="public" static="no" mutable="no">
+        <type>unsigned char</type>
+        <definition>unsigned char bcm_plp_mac_pause_control_s::rx_enable</definition>
+        <argsstring></argsstring>
+        <name>rx_enable</name>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_common_defines.h" line="2110" column="1" bodyfile="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_common_defines.h" bodystart="2110" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="variable" id="structbcm__plp__mac__pause__control__s_1aff0b3f43b2daa07dad75800a49678578" prot="public" static="no" mutable="no">
+        <type>unsigned char</type>
+        <definition>unsigned char bcm_plp_mac_pause_control_s::tx_enable</definition>
+        <argsstring></argsstring>
+        <name>tx_enable</name>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_common_defines.h" line="2111" column="1" bodyfile="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_common_defines.h" bodystart="2111" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="variable" id="structbcm__plp__mac__pause__control__s_1a6c4b1b3d94570839a5ddc16b7d9f08e2" prot="public" static="no" mutable="no">
+        <type>int</type>
+        <definition>int bcm_plp_mac_pause_control_s::refresh_timer</definition>
+        <argsstring></argsstring>
+        <name>refresh_timer</name>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+<para>use -1 for disable this feature; Threshold for pause timer to cause XOFF to be resent </para>        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_common_defines.h" line="2112" column="1" bodyfile="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_common_defines.h" bodystart="2112" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="variable" id="structbcm__plp__mac__pause__control__s_1a2a8d5c5ba63a471321c340525ff909fa" prot="public" static="no" mutable="no">
+        <type>int</type>
+        <definition>int bcm_plp_mac_pause_control_s::xoff_timer</definition>
+        <argsstring></argsstring>
+        <name>xoff_timer</name>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+<para>Time value sent in the Timer Field for classes in XOFF state </para>        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_common_defines.h" line="2113" column="1" bodyfile="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_common_defines.h" bodystart="2113" bodyend="-1"/>
+      </memberdef>
+      </sectiondef>
+    <briefdescription>
+    </briefdescription>
+    <detaileddescription>
+    </detaileddescription>
+    <location file="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_common_defines.h" line="2109" column="1" bodyfile="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_common_defines.h" bodystart="2109" bodyend="2114"/>
+    <listofallmembers>
+      <member refid="structbcm__plp__mac__pause__control__s_1a6c4b1b3d94570839a5ddc16b7d9f08e2" prot="public" virt="non-virtual"><scope>bcm_plp_mac_pause_control_s</scope><name>refresh_timer</name></member>
+      <member refid="structbcm__plp__mac__pause__control__s_1a145c2302b0c3d54562c3e5b72318ae4a" prot="public" virt="non-virtual"><scope>bcm_plp_mac_pause_control_s</scope><name>rx_enable</name></member>
+      <member refid="structbcm__plp__mac__pause__control__s_1aff0b3f43b2daa07dad75800a49678578" prot="public" virt="non-virtual"><scope>bcm_plp_mac_pause_control_s</scope><name>tx_enable</name></member>
+      <member refid="structbcm__plp__mac__pause__control__s_1a2a8d5c5ba63a471321c340525ff909fa" prot="public" virt="non-virtual"><scope>bcm_plp_mac_pause_control_s</scope><name>xoff_timer</name></member>
+    </listofallmembers>
+  </compounddef>
+</doxygen>

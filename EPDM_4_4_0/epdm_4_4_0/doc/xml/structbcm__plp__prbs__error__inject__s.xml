@@ -1,0 +1,30 @@
+<?xml version='1.0' encoding='UTF-8' standalone='no'?>
+<doxygen xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="compound.xsd" version="1.8.5">
+  <compounddef id="structbcm__plp__prbs__error__inject__s" kind="struct" prot="public">
+    <compoundname>bcm_plp_prbs_error_inject_s</compoundname>
+    <includes local="no">epdm_bcm_common_defines.h</includes>
+      <sectiondef kind="public-attrib">
+      <memberdef kind="variable" id="structbcm__plp__prbs__error__inject__s_1a3604f409426df117c5f527e5f105035c" prot="public" static="no" mutable="no">
+        <type>unsigned int</type>
+        <definition>unsigned int bcm_plp_prbs_error_inject_s::no_of_error_bits</definition>
+        <argsstring></argsstring>
+        <name>no_of_error_bits</name>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_common_defines.h" line="3777" column="1" bodyfile="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_common_defines.h" bodystart="3777" bodyend="-1"/>
+      </memberdef>
+      </sectiondef>
+    <briefdescription>
+    </briefdescription>
+    <detaileddescription>
+    </detaileddescription>
+    <location file="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_common_defines.h" line="3776" column="1" bodyfile="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_common_defines.h" bodystart="3776" bodyend="3778"/>
+    <listofallmembers>
+      <member refid="structbcm__plp__prbs__error__inject__s_1a3604f409426df117c5f527e5f105035c" prot="public" virt="non-virtual"><scope>bcm_plp_prbs_error_inject_s</scope><name>no_of_error_bits</name></member>
+    </listofallmembers>
+  </compounddef>
+</doxygen>

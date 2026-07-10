@@ -1,0 +1,212 @@
+<?xml version='1.0' encoding='UTF-8' standalone='no'?>
+<doxygen xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="compound.xsd" version="1.8.5">
+  <compounddef id="structbcm__plp__dsrds__firmware__lane__config__s" kind="struct" prot="public">
+    <compoundname>bcm_plp_dsrds_firmware_lane_config_s</compoundname>
+    <includes local="no">epdm_bcm_common_defines.h</includes>
+      <sectiondef kind="public-attrib">
+      <memberdef kind="variable" id="structbcm__plp__dsrds__firmware__lane__config__s_1a59ac4f18a37b27d89566486d7c59b166" prot="public" static="no" mutable="no">
+        <type>unsigned int</type>
+        <definition>unsigned int bcm_plp_dsrds_firmware_lane_config_s::DfeOn</definition>
+        <argsstring></argsstring>
+        <name>DfeOn</name>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+<para>Enable DFE </para>        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_common_defines.h" line="1914" column="1" bodyfile="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_common_defines.h" bodystart="1914" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="variable" id="structbcm__plp__dsrds__firmware__lane__config__s_1a6c66b7f00afd4ca6006a8f194d6b5d67" prot="public" static="no" mutable="no">
+        <type>unsigned int</type>
+        <definition>unsigned int bcm_plp_dsrds_firmware_lane_config_s::AnEnabled</definition>
+        <argsstring></argsstring>
+        <name>AnEnabled</name>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+<para>Autoneg </para>        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_common_defines.h" line="1915" column="1" bodyfile="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_common_defines.h" bodystart="1915" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="variable" id="structbcm__plp__dsrds__firmware__lane__config__s_1a56d1673be55e6e56faadf394c5e5ae01" prot="public" static="no" mutable="no">
+        <type><ref refid="epdm__bcm__common__defines_8h_1a8b8aa19fb8f901a51c37ea25c461f7c9" kindref="member">bcm_plp_pm_firmware_media_type_t</ref></type>
+        <definition>bcm_plp_pm_firmware_media_type_t bcm_plp_dsrds_firmware_lane_config_s::MediaType</definition>
+        <argsstring></argsstring>
+        <name>MediaType</name>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+<para>Media Type </para>        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_common_defines.h" line="1916" column="1" bodyfile="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_common_defines.h" bodystart="1916" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="variable" id="structbcm__plp__dsrds__firmware__lane__config__s_1a9127f26dc67437ec72498ce813ad846a" prot="public" static="no" mutable="no">
+        <type>unsigned int</type>
+        <definition>unsigned int bcm_plp_dsrds_firmware_lane_config_s::AutoPeakingEnable</definition>
+        <argsstring></argsstring>
+        <name>AutoPeakingEnable</name>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+<para>1:Enable, 0:Disable:Auto peaking algorithm in copper mode link training </para>        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_common_defines.h" line="1917" column="1" bodyfile="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_common_defines.h" bodystart="1917" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="variable" id="structbcm__plp__dsrds__firmware__lane__config__s_1a9950070a99c8fea335aa09577422a76d" prot="public" static="no" mutable="no">
+        <type>unsigned int</type>
+        <definition>unsigned int bcm_plp_dsrds_firmware_lane_config_s::OppositeCdrFirst</definition>
+        <argsstring></argsstring>
+        <name>OppositeCdrFirst</name>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+<para>1:Wait for opposite cdr_lock is ready before link training start, 0: Start link training first, then check opposite cdr_lock status </para>        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_common_defines.h" line="1918" column="1" bodyfile="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_common_defines.h" bodystart="1918" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="variable" id="structbcm__plp__dsrds__firmware__lane__config__s_1a6faed3af64da33f8801768f4e4a83a8d" prot="public" static="no" mutable="no">
+        <type>int</type>
+        <definition>int bcm_plp_dsrds_firmware_lane_config_s::DcWanderMu</definition>
+        <argsstring></argsstring>
+        <name>DcWanderMu</name>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+<para>RX value dc_wander_mu </para>        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_common_defines.h" line="1920" column="1" bodyfile="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_common_defines.h" bodystart="1920" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="variable" id="structbcm__plp__dsrds__firmware__lane__config__s_1a22655e8f3b9cfc81574d41c5ac5d078d" prot="public" static="no" mutable="no">
+        <type>int</type>
+        <definition>int bcm_plp_dsrds_firmware_lane_config_s::ExSlicer</definition>
+        <argsstring></argsstring>
+        <name>ExSlicer</name>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+<para>RX Extented Slicer </para>        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_common_defines.h" line="1921" column="1" bodyfile="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_common_defines.h" bodystart="1921" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="variable" id="structbcm__plp__dsrds__firmware__lane__config__s_1a11f6bb52c15c97d7e5a4348fed178deb" prot="public" static="no" mutable="no">
+        <type>unsigned int</type>
+        <definition>unsigned int bcm_plp_dsrds_firmware_lane_config_s::LinkTrainingReStartTimeOut</definition>
+        <argsstring></argsstring>
+        <name>LinkTrainingReStartTimeOut</name>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+<para>Link Training restart timeout </para>        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_common_defines.h" line="1922" column="1" bodyfile="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_common_defines.h" bodystart="1922" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="variable" id="structbcm__plp__dsrds__firmware__lane__config__s_1adc4e7dda35114fa12835252c4f8314b7" prot="public" static="no" mutable="no">
+        <type>unsigned int</type>
+        <definition>unsigned int bcm_plp_dsrds_firmware_lane_config_s::LinkTrainingCL72_CL93PresetEn</definition>
+        <argsstring></argsstring>
+        <name>LinkTrainingCL72_CL93PresetEn</name>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+<para>LT RX send cl72/cl93 preset request: 0:Disable (non-IEEE compatible mode); 1: Enable(IEEE compatible mode, default value) </para>        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_common_defines.h" line="1923" column="1" bodyfile="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_common_defines.h" bodystart="1923" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="variable" id="structbcm__plp__dsrds__firmware__lane__config__s_1a974e8d5fc251b6129d22bbba360ddd55" prot="public" static="no" mutable="no">
+        <type>unsigned int</type>
+        <definition>unsigned int bcm_plp_dsrds_firmware_lane_config_s::LinkTraining802_3CDPresetEn</definition>
+        <argsstring></argsstring>
+        <name>LinkTraining802_3CDPresetEn</name>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+<para>LT RX send 802.3cd preset1 request: 0:Disable (non-IEEE compatible mode); 1: Enable (IEEE compatible mode, default value) </para>        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_common_defines.h" line="1925" column="1" bodyfile="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_common_defines.h" bodystart="1925" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="variable" id="structbcm__plp__dsrds__firmware__lane__config__s_1ac03350e43142bf1af7b03994de727282" prot="public" static="no" mutable="no">
+        <type>unsigned int</type>
+        <definition>unsigned int bcm_plp_dsrds_firmware_lane_config_s::LinkTrainingTxAmpTuning</definition>
+        <argsstring></argsstring>
+        <name>LinkTrainingTxAmpTuning</name>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+<para>Copper PAM4 Link training, 0: RX adjust LP&apos;s TX TXFIR with fixed 7 steps; 1: Copper PAM4 Link training, RX adjust LP&apos;s TX TXFIR dynamically </para>        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_common_defines.h" line="1927" column="1" bodyfile="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_common_defines.h" bodystart="1927" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="variable" id="structbcm__plp__dsrds__firmware__lane__config__s_1a2e36671233fdcd43a2eba2a05562b8c0" prot="public" static="no" mutable="no">
+        <type>unsigned int</type>
+        <definition>unsigned int bcm_plp_dsrds_firmware_lane_config_s::LpDfeOn</definition>
+        <argsstring></argsstring>
+        <name>LpDfeOn</name>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+<para>Enable Low poer DFE </para>        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_common_defines.h" line="1929" column="1" bodyfile="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_common_defines.h" bodystart="1929" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="variable" id="structbcm__plp__dsrds__firmware__lane__config__s_1a6ecb08314e38cd49f92b07152e4dbee0" prot="public" static="no" mutable="no">
+        <type>unsigned int</type>
+        <definition>unsigned int bcm_plp_dsrds_firmware_lane_config_s::AnTimer</definition>
+        <argsstring></argsstring>
+        <name>AnTimer</name>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+<para>0:IEEE standard 3s link inhibit timer, 1:6s link inhibit timer: Applicable only PAM4 modes </para>        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_common_defines.h" line="1930" column="1" bodyfile="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_common_defines.h" bodystart="1930" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="variable" id="structbcm__plp__dsrds__firmware__lane__config__s_1ab9a59f7ab9dd1475561379b899444af1" prot="public" static="no" mutable="no">
+        <type>unsigned int</type>
+        <definition>unsigned int bcm_plp_dsrds_firmware_lane_config_s::TxSquelchOrPrbs</definition>
+        <argsstring></argsstring>
+        <name>TxSquelchOrPrbs</name>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+<para>Squelch TX or send PRBS58 pattern if a fault occurs. 0: Squelch TX, 1: Send PRBS58 </para>        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_common_defines.h" line="1932" column="1" bodyfile="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_common_defines.h" bodystart="1932" bodyend="-1"/>
+      </memberdef>
+      </sectiondef>
+    <briefdescription>
+    </briefdescription>
+    <detaileddescription>
+    </detaileddescription>
+    <location file="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_common_defines.h" line="1913" column="1" bodyfile="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_common_defines.h" bodystart="1913" bodyend="1934"/>
+    <listofallmembers>
+      <member refid="structbcm__plp__dsrds__firmware__lane__config__s_1a6c66b7f00afd4ca6006a8f194d6b5d67" prot="public" virt="non-virtual"><scope>bcm_plp_dsrds_firmware_lane_config_s</scope><name>AnEnabled</name></member>
+      <member refid="structbcm__plp__dsrds__firmware__lane__config__s_1a6ecb08314e38cd49f92b07152e4dbee0" prot="public" virt="non-virtual"><scope>bcm_plp_dsrds_firmware_lane_config_s</scope><name>AnTimer</name></member>
+      <member refid="structbcm__plp__dsrds__firmware__lane__config__s_1a9127f26dc67437ec72498ce813ad846a" prot="public" virt="non-virtual"><scope>bcm_plp_dsrds_firmware_lane_config_s</scope><name>AutoPeakingEnable</name></member>
+      <member refid="structbcm__plp__dsrds__firmware__lane__config__s_1a6faed3af64da33f8801768f4e4a83a8d" prot="public" virt="non-virtual"><scope>bcm_plp_dsrds_firmware_lane_config_s</scope><name>DcWanderMu</name></member>
+      <member refid="structbcm__plp__dsrds__firmware__lane__config__s_1a59ac4f18a37b27d89566486d7c59b166" prot="public" virt="non-virtual"><scope>bcm_plp_dsrds_firmware_lane_config_s</scope><name>DfeOn</name></member>
+      <member refid="structbcm__plp__dsrds__firmware__lane__config__s_1a22655e8f3b9cfc81574d41c5ac5d078d" prot="public" virt="non-virtual"><scope>bcm_plp_dsrds_firmware_lane_config_s</scope><name>ExSlicer</name></member>
+      <member refid="structbcm__plp__dsrds__firmware__lane__config__s_1a974e8d5fc251b6129d22bbba360ddd55" prot="public" virt="non-virtual"><scope>bcm_plp_dsrds_firmware_lane_config_s</scope><name>LinkTraining802_3CDPresetEn</name></member>
+      <member refid="structbcm__plp__dsrds__firmware__lane__config__s_1adc4e7dda35114fa12835252c4f8314b7" prot="public" virt="non-virtual"><scope>bcm_plp_dsrds_firmware_lane_config_s</scope><name>LinkTrainingCL72_CL93PresetEn</name></member>
+      <member refid="structbcm__plp__dsrds__firmware__lane__config__s_1a11f6bb52c15c97d7e5a4348fed178deb" prot="public" virt="non-virtual"><scope>bcm_plp_dsrds_firmware_lane_config_s</scope><name>LinkTrainingReStartTimeOut</name></member>
+      <member refid="structbcm__plp__dsrds__firmware__lane__config__s_1ac03350e43142bf1af7b03994de727282" prot="public" virt="non-virtual"><scope>bcm_plp_dsrds_firmware_lane_config_s</scope><name>LinkTrainingTxAmpTuning</name></member>
+      <member refid="structbcm__plp__dsrds__firmware__lane__config__s_1a2e36671233fdcd43a2eba2a05562b8c0" prot="public" virt="non-virtual"><scope>bcm_plp_dsrds_firmware_lane_config_s</scope><name>LpDfeOn</name></member>
+      <member refid="structbcm__plp__dsrds__firmware__lane__config__s_1a56d1673be55e6e56faadf394c5e5ae01" prot="public" virt="non-virtual"><scope>bcm_plp_dsrds_firmware_lane_config_s</scope><name>MediaType</name></member>
+      <member refid="structbcm__plp__dsrds__firmware__lane__config__s_1a9950070a99c8fea335aa09577422a76d" prot="public" virt="non-virtual"><scope>bcm_plp_dsrds_firmware_lane_config_s</scope><name>OppositeCdrFirst</name></member>
+      <member refid="structbcm__plp__dsrds__firmware__lane__config__s_1ab9a59f7ab9dd1475561379b899444af1" prot="public" virt="non-virtual"><scope>bcm_plp_dsrds_firmware_lane_config_s</scope><name>TxSquelchOrPrbs</name></member>
+    </listofallmembers>
+  </compounddef>
+</doxygen>

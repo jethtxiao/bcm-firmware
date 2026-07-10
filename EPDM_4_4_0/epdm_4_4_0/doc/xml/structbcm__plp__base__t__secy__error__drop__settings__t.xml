@@ -1,0 +1,86 @@
+<?xml version='1.0' encoding='UTF-8' standalone='no'?>
+<doxygen xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="compound.xsd" version="1.8.5">
+  <compounddef id="structbcm__plp__base__t__secy__error__drop__settings__t" kind="struct" prot="public">
+    <compoundname>bcm_plp_base_t_secy_error_drop_settings_t</compoundname>
+    <includes local="no">epdm_bcm_base_t_common_sec_defines.h</includes>
+      <sectiondef kind="public-attrib">
+      <memberdef kind="variable" id="structbcm__plp__base__t__secy__error__drop__settings__t_1a93f3088e062c15a79ec100a1c3519706" prot="public" static="no" mutable="no">
+        <type>unsigned char</type>
+        <definition>unsigned char bcm_plp_base_t_secy_error_drop_settings_t::fdrop_on_pkt_err</definition>
+        <argsstring></argsstring>
+        <name>fdrop_on_pkt_err</name>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+<para>1b = Drop frame on input packet error detect. </para>        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_base_t_common_sec_defines.h" line="901" column="1" bodyfile="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_base_t_common_sec_defines.h" bodystart="901" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="variable" id="structbcm__plp__base__t__secy__error__drop__settings__t_1a3fe8cc656e0350f3054d5f8afa639d8e" prot="public" static="no" mutable="no">
+        <type>unsigned char</type>
+        <definition>unsigned char bcm_plp_base_t_secy_error_drop_settings_t::fdrop_On_crc_err</definition>
+        <argsstring></argsstring>
+        <name>fdrop_On_crc_err</name>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+<para>1b = Drop frame on input CRC error detect. </para>        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_base_t_common_sec_defines.h" line="904" column="1" bodyfile="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_base_t_common_sec_defines.h" bodystart="904" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="variable" id="structbcm__plp__base__t__secy__error__drop__settings__t_1af22b3918ebf3a50b3038fc6bee3d7efe" prot="public" static="no" mutable="no">
+        <type><ref refid="epdm__bcm__base__t__common__sec__defines_8h_1aba5792b017ca50971dfd2a2ff8103f0f" kindref="member">bcm_plp_base_t_secy_drop_type_t</ref></type>
+        <definition>bcm_plp_base_t_secy_drop_type_t bcm_plp_base_t_secy_error_drop_settings_t::err_drop_action</definition>
+        <argsstring></argsstring>
+        <name>err_drop_action</name>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+<para>Defines the way the drop operation for header parser and (short) input packet/CRC error frames is performed. </para>        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_base_t_common_sec_defines.h" line="908" column="1" bodyfile="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_base_t_common_sec_defines.h" bodystart="908" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="variable" id="structbcm__plp__base__t__secy__error__drop__settings__t_1aacd5f1c3dd5cefce8d4cd39935927c85" prot="public" static="no" mutable="no">
+        <type><ref refid="epdm__bcm__base__t__common__sec__defines_8h_1a8d022c9b6703ba6cdda6e0afcabd22f1" kindref="member">bcm_plp_base_t_secy_port_type_t</ref></type>
+        <definition>bcm_plp_base_t_secy_port_type_t bcm_plp_base_t_secy_error_drop_settings_t::err_dest_port</definition>
+        <argsstring></argsstring>
+        <name>err_dest_port</name>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+<para>Dest port for header parser and (short) input packet/CRC error frames if not internal dropping. </para>        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_base_t_common_sec_defines.h" line="912" column="1" bodyfile="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_base_t_common_sec_defines.h" bodystart="912" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="variable" id="structbcm__plp__base__t__secy__error__drop__settings__t_1a61f255240008232f4c38f81c5f839254" prot="public" static="no" mutable="no">
+        <type>unsigned char</type>
+        <definition>unsigned char bcm_plp_base_t_secy_error_drop_settings_t::err_capt_reason</definition>
+        <argsstring></argsstring>
+        <name>err_capt_reason</name>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+<para>Capture reason code for header parser and (short) input packet/CRC error frames if not internal dropping </para>        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_base_t_common_sec_defines.h" line="916" column="1" bodyfile="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_base_t_common_sec_defines.h" bodystart="916" bodyend="-1"/>
+      </memberdef>
+      </sectiondef>
+    <briefdescription>
+    </briefdescription>
+    <detaileddescription>
+<para>Error drop rule settings </para>    </detaileddescription>
+    <location file="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_base_t_common_sec_defines.h" line="899" column="1" bodyfile="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_base_t_common_sec_defines.h" bodystart="898" bodyend="918"/>
+    <listofallmembers>
+      <member refid="structbcm__plp__base__t__secy__error__drop__settings__t_1a61f255240008232f4c38f81c5f839254" prot="public" virt="non-virtual"><scope>bcm_plp_base_t_secy_error_drop_settings_t</scope><name>err_capt_reason</name></member>
+      <member refid="structbcm__plp__base__t__secy__error__drop__settings__t_1aacd5f1c3dd5cefce8d4cd39935927c85" prot="public" virt="non-virtual"><scope>bcm_plp_base_t_secy_error_drop_settings_t</scope><name>err_dest_port</name></member>
+      <member refid="structbcm__plp__base__t__secy__error__drop__settings__t_1af22b3918ebf3a50b3038fc6bee3d7efe" prot="public" virt="non-virtual"><scope>bcm_plp_base_t_secy_error_drop_settings_t</scope><name>err_drop_action</name></member>
+      <member refid="structbcm__plp__base__t__secy__error__drop__settings__t_1a3fe8cc656e0350f3054d5f8afa639d8e" prot="public" virt="non-virtual"><scope>bcm_plp_base_t_secy_error_drop_settings_t</scope><name>fdrop_On_crc_err</name></member>
+      <member refid="structbcm__plp__base__t__secy__error__drop__settings__t_1a93f3088e062c15a79ec100a1c3519706" prot="public" virt="non-virtual"><scope>bcm_plp_base_t_secy_error_drop_settings_t</scope><name>fdrop_on_pkt_err</name></member>
+    </listofallmembers>
+  </compounddef>
+</doxygen>

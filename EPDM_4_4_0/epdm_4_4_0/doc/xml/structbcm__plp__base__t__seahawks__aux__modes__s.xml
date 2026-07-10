@@ -1,0 +1,161 @@
+<?xml version='1.0' encoding='UTF-8' standalone='no'?>
+<doxygen xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="compound.xsd" version="1.8.5">
+  <compounddef id="structbcm__plp__base__t__seahawks__aux__modes__s" kind="struct" prot="public">
+    <compoundname>bcm_plp_base_t_seahawks_aux_modes_s</compoundname>
+    <includes local="no">epdm_bcm_common_defines.h</includes>
+      <sectiondef kind="public-attrib">
+      <memberdef kind="variable" id="structbcm__plp__base__t__seahawks__aux__modes__s_1aca1df4c991ecbf9792a37935c2efcd05" prot="public" static="no" mutable="no">
+        <type>unsigned int</type>
+        <definition>unsigned int bcm_plp_base_t_seahawks_aux_modes_s::ctrl_select</definition>
+        <argsstring></argsstring>
+        <name>ctrl_select</name>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_common_defines.h" line="2696" column="1" bodyfile="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_common_defines.h" bodystart="2696" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="variable" id="structbcm__plp__base__t__seahawks__aux__modes__s_1aea72965f23f88f3f6baa6067ec44ab46" prot="public" static="no" mutable="no">
+        <type>unsigned int</type>
+        <definition>unsigned int bcm_plp_base_t_seahawks_aux_modes_s::ctrl_value</definition>
+        <argsstring></argsstring>
+        <name>ctrl_value</name>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_common_defines.h" line="2697" column="1" bodyfile="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_common_defines.h" bodystart="2697" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="variable" id="structbcm__plp__base__t__seahawks__aux__modes__s_1a979cbdd56d2dd520b8c2091252dee6a9" prot="public" static="no" mutable="no">
+        <type>void *</type>
+        <definition>void* bcm_plp_base_t_seahawks_aux_modes_s::ctrl_data_ptr</definition>
+        <argsstring></argsstring>
+        <name>ctrl_data_ptr</name>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_common_defines.h" line="2698" column="1" bodyfile="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_common_defines.h" bodystart="2698" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="variable" id="structbcm__plp__base__t__seahawks__aux__modes__s_1a96c67144c7140b19b7f50cda58530f9f" prot="public" static="no" mutable="no">
+        <type>int</type>
+        <definition>int bcm_plp_base_t_seahawks_aux_modes_s::macsec_enable</definition>
+        <argsstring></argsstring>
+        <name>macsec_enable</name>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_common_defines.h" line="2699" column="1" bodyfile="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_common_defines.h" bodystart="2699" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="variable" id="structbcm__plp__base__t__seahawks__aux__modes__s_1ac2b35f954e7580e16c3390e9f8499b42" prot="public" static="no" mutable="no">
+        <type>int</type>
+        <definition>int bcm_plp_base_t_seahawks_aux_modes_s::macsec_dev_addr</definition>
+        <argsstring></argsstring>
+        <name>macsec_dev_addr</name>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_common_defines.h" line="2700" column="1" bodyfile="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_common_defines.h" bodystart="2700" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="variable" id="structbcm__plp__base__t__seahawks__aux__modes__s_1a2d541a335f51d8c3573bbb04496428e2" prot="public" static="no" mutable="no">
+        <type>int</type>
+        <definition>int bcm_plp_base_t_seahawks_aux_modes_s::macsec_mac_policy</definition>
+        <argsstring></argsstring>
+        <name>macsec_mac_policy</name>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_common_defines.h" line="2701" column="1" bodyfile="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_common_defines.h" bodystart="2701" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="variable" id="structbcm__plp__base__t__seahawks__aux__modes__s_1a4a9b0fcbe363356e003369a6ea2df762" prot="public" static="no" mutable="no">
+        <type>unsigned int</type>
+        <definition>unsigned int bcm_plp_base_t_seahawks_aux_modes_s::automedium</definition>
+        <argsstring></argsstring>
+        <name>automedium</name>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+<para>Use bcm_plp_base_t_automedium_t to configure whether both copper and fiber media types are selected or not </para>        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_common_defines.h" line="2702" column="1" bodyfile="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_common_defines.h" bodystart="2702" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="variable" id="structbcm__plp__base__t__seahawks__aux__modes__s_1a6edf4d4771583b9d135882be2d225918" prot="public" static="no" mutable="no">
+        <type>unsigned int</type>
+        <definition>unsigned int bcm_plp_base_t_seahawks_aux_modes_s::media_preferred</definition>
+        <argsstring></argsstring>
+        <name>media_preferred</name>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+<para>Configure media precedence, Copper = 0, Fiber = 1 </para>        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_common_defines.h" line="2704" column="1" bodyfile="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_common_defines.h" bodystart="2704" bodyend="-1"/>
+      </memberdef>
+      </sectiondef>
+    <briefdescription>
+    </briefdescription>
+    <detaileddescription>
+<para>Seahawks device aux mode</para><para>This structure can be used to set chip specific feature. <linebreak/>
+ This structure is used in bcm_plp_mode_config_set/bcm_plp_mode_config_get APIs. <linebreak/>
+ <itemizedlist>
+<listitem><para>ctrl_select <linebreak/>
+ Optional: Seahawks duplex, mdix control and master select control setting can be selected <linebreak/>
+ Control parameter can be selected by the control select enum bcm_plp_base_t_ctrl_t. <linebreak/>
+ bcmplpBaseTCtrlDuplex = 0, bcmplpBaseTCtrlMdix = 1, bcmplpBaseTCtrlMdixStatus = 2, <linebreak/>
+ bcmplpBaseTCtrlMasterSlave = 3, plpBASETCtrlMacsecEn = 4, bcmplpBaseTCtrlCount = 5. <linebreak/>
+</para></listitem>
+<listitem><para>ctrl_value <linebreak/>
+ value to be passed for ctrl_select parameter.</para></listitem>
+</itemizedlist>
+<itemizedlist>
+<listitem><para>ctrl_data_ptr <linebreak/>
+ control data memory if required. </para></listitem>
+<listitem><para>macsec_enable <linebreak/>
+ If macsec feature is enabled <linebreak/>
+ 1 or plpBASETCtrlMacsecEn - Enable <linebreak/>
+ 0 - Disable <linebreak/>
+</para></listitem>
+<listitem><para>macsec_dev_addr <linebreak/>
+ MDIO address for MACSEC device <linebreak/>
+ This is calculated based on phy chip base address and number of lanes supported <linebreak/>
+ Like for BCM54190: macsec_dev_addr = BASE_PHY_ADDR[0] + 9 <linebreak/>
+ For BCM54194: macsec_dev_addr = BASE_PHY_ADDR[0] + 5 <linebreak/>
+ There is one exception for BCM54194 chip if system side interface is QSGMII macsec_dev_addr = BASE_PHY_ADDR[0] + 9 <linebreak/>
+ </para></listitem>
+<listitem><para>macsec_mac_policy <linebreak/>
+ Mac policy for switch side <linebreak/>
+ 1 - MACSEC_SWITCH_FOLLOWS_LINE <linebreak/>
+ 2 - PHY_MAC_SWITCH_DUPLEX_GATEWAY <linebreak/>
+</para></listitem>
+</itemizedlist>
+</para>    </detaileddescription>
+    <location file="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_common_defines.h" line="2695" column="1" bodyfile="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_common_defines.h" bodystart="2695" bodyend="2705"/>
+    <listofallmembers>
+      <member refid="structbcm__plp__base__t__seahawks__aux__modes__s_1a4a9b0fcbe363356e003369a6ea2df762" prot="public" virt="non-virtual"><scope>bcm_plp_base_t_seahawks_aux_modes_s</scope><name>automedium</name></member>
+      <member refid="structbcm__plp__base__t__seahawks__aux__modes__s_1a979cbdd56d2dd520b8c2091252dee6a9" prot="public" virt="non-virtual"><scope>bcm_plp_base_t_seahawks_aux_modes_s</scope><name>ctrl_data_ptr</name></member>
+      <member refid="structbcm__plp__base__t__seahawks__aux__modes__s_1aca1df4c991ecbf9792a37935c2efcd05" prot="public" virt="non-virtual"><scope>bcm_plp_base_t_seahawks_aux_modes_s</scope><name>ctrl_select</name></member>
+      <member refid="structbcm__plp__base__t__seahawks__aux__modes__s_1aea72965f23f88f3f6baa6067ec44ab46" prot="public" virt="non-virtual"><scope>bcm_plp_base_t_seahawks_aux_modes_s</scope><name>ctrl_value</name></member>
+      <member refid="structbcm__plp__base__t__seahawks__aux__modes__s_1ac2b35f954e7580e16c3390e9f8499b42" prot="public" virt="non-virtual"><scope>bcm_plp_base_t_seahawks_aux_modes_s</scope><name>macsec_dev_addr</name></member>
+      <member refid="structbcm__plp__base__t__seahawks__aux__modes__s_1a96c67144c7140b19b7f50cda58530f9f" prot="public" virt="non-virtual"><scope>bcm_plp_base_t_seahawks_aux_modes_s</scope><name>macsec_enable</name></member>
+      <member refid="structbcm__plp__base__t__seahawks__aux__modes__s_1a2d541a335f51d8c3573bbb04496428e2" prot="public" virt="non-virtual"><scope>bcm_plp_base_t_seahawks_aux_modes_s</scope><name>macsec_mac_policy</name></member>
+      <member refid="structbcm__plp__base__t__seahawks__aux__modes__s_1a6edf4d4771583b9d135882be2d225918" prot="public" virt="non-virtual"><scope>bcm_plp_base_t_seahawks_aux_modes_s</scope><name>media_preferred</name></member>
+    </listofallmembers>
+  </compounddef>
+</doxygen>

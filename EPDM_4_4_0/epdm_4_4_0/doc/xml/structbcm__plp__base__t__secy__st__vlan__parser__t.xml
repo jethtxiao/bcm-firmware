@@ -1,0 +1,44 @@
+<?xml version='1.0' encoding='UTF-8' standalone='no'?>
+<doxygen xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="compound.xsd" version="1.8.5">
+  <compounddef id="structbcm__plp__base__t__secy__st__vlan__parser__t" kind="struct" prot="public">
+    <compoundname>bcm_plp_base_t_secy_st_vlan_parser_t</compoundname>
+    <includes local="no">epdm_bcm_base_t_common_sec_defines.h</includes>
+      <sectiondef kind="public-attrib">
+      <memberdef kind="variable" id="structbcm__plp__base__t__secy__st__vlan__parser__t_1adc7d86109d6c5e06d3ea8ff6ee6d3f14" prot="public" static="no" mutable="no">
+        <type>unsigned char</type>
+        <definition>unsigned char bcm_plp_base_t_secy_st_vlan_parser_t::fenable</definition>
+        <argsstring></argsstring>
+        <name>fenable</name>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+<para>true - enabled </para>        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_base_t_common_sec_defines.h" line="1327" column="1" bodyfile="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_base_t_common_sec_defines.h" bodystart="1327" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="variable" id="structbcm__plp__base__t__secy__st__vlan__parser__t_1a38d39a2f517d288553a0dd19d5a17db3" prot="public" static="no" mutable="no">
+        <type>unsigned short int</type>
+        <definition>unsigned short int bcm_plp_base_t_secy_st_vlan_parser_t::st_vlan_etype</definition>
+        <argsstring></argsstring>
+        <name>st_vlan_etype</name>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+<para>STVLAN Etype </para>        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_base_t_common_sec_defines.h" line="1330" column="1" bodyfile="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_base_t_common_sec_defines.h" bodystart="1330" bodyend="-1"/>
+      </memberdef>
+      </sectiondef>
+    <briefdescription>
+    </briefdescription>
+    <detaileddescription>
+<para>ST-VLAN parser control </para>    </detaileddescription>
+    <location file="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_base_t_common_sec_defines.h" line="1325" column="1" bodyfile="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_base_t_common_sec_defines.h" bodystart="1324" bodyend="1332"/>
+    <listofallmembers>
+      <member refid="structbcm__plp__base__t__secy__st__vlan__parser__t_1adc7d86109d6c5e06d3ea8ff6ee6d3f14" prot="public" virt="non-virtual"><scope>bcm_plp_base_t_secy_st_vlan_parser_t</scope><name>fenable</name></member>
+      <member refid="structbcm__plp__base__t__secy__st__vlan__parser__t_1a38d39a2f517d288553a0dd19d5a17db3" prot="public" virt="non-virtual"><scope>bcm_plp_base_t_secy_st_vlan_parser_t</scope><name>st_vlan_etype</name></member>
+    </listofallmembers>
+  </compounddef>
+</doxygen>

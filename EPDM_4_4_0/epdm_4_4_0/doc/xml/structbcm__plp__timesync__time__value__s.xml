@@ -1,0 +1,114 @@
+<?xml version='1.0' encoding='UTF-8' standalone='no'?>
+<doxygen xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="compound.xsd" version="1.8.5">
+  <compounddef id="structbcm__plp__timesync__time__value__s" kind="struct" prot="public">
+    <compoundname>bcm_plp_timesync_time_value_s</compoundname>
+    <includes local="no">epdm_bcm_common_defines.h</includes>
+      <sectiondef kind="public-attrib">
+      <memberdef kind="variable" id="structbcm__plp__timesync__time__value__s_1a18c51b8ce0e9b505a96ae26d84b6265c" prot="public" static="no" mutable="no">
+        <type>unsigned int</type>
+        <definition>unsigned int bcm_plp_timesync_time_value_s::direction</definition>
+        <argsstring></argsstring>
+        <name>direction</name>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+<para>Tx or Rx direction </para>        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_common_defines.h" line="3474" column="1" bodyfile="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_common_defines.h" bodystart="3474" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="variable" id="structbcm__plp__timesync__time__value__s_1a57ea2427eab0fe25ca50ca60195bd510" prot="public" static="no" mutable="no">
+        <type>unsigned int</type>
+        <definition>unsigned int bcm_plp_timesync_time_value_s::op</definition>
+        <argsstring></argsstring>
+        <name>op</name>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+<para>addition or subtraction </para>        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_common_defines.h" line="3475" column="1" bodyfile="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_common_defines.h" bodystart="3475" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="variable" id="structbcm__plp__timesync__time__value__s_1a7f78db43079997be849f0e9953d53207" prot="public" static="no" mutable="no">
+        <type>unsigned int</type>
+        <definition>unsigned int bcm_plp_timesync_time_value_s::type</definition>
+        <argsstring></argsstring>
+        <name>type</name>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+<para>PTP message/counter/timer type </para>        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_common_defines.h" line="3476" column="1" bodyfile="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_common_defines.h" bodystart="3476" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="variable" id="structbcm__plp__timesync__time__value__s_1a044a0829479ccf09a1025024959fda64" prot="public" static="no" mutable="no">
+        <type><ref refid="epdm__bcm__common__defines_8h_1a3ee1c25876a0e309dec7178685f73f14" kindref="member">plp_uint64_t</ref></type>
+        <definition>plp_uint64_t bcm_plp_timesync_time_value_s::time_value</definition>
+        <argsstring></argsstring>
+        <name>time_value</name>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+<para>Time value </para>        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_common_defines.h" line="3477" column="1" bodyfile="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_common_defines.h" bodystart="3477" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="variable" id="structbcm__plp__timesync__time__value__s_1a8e4e4d2ee5d1d5bdad79ff7b05102b12" prot="public" static="no" mutable="no">
+        <type><ref refid="epdm__bcm__common__defines_8h_1a3ee1c25876a0e309dec7178685f73f14" kindref="member">plp_uint64_t</ref></type>
+        <definition>plp_uint64_t bcm_plp_timesync_time_value_s::time_value_hi</definition>
+        <argsstring></argsstring>
+        <name>time_value_hi</name>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+<para>Time value high(bit64-bit80) for 80-bit </para>        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_common_defines.h" line="3478" column="1" bodyfile="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_common_defines.h" bodystart="3478" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="variable" id="structbcm__plp__timesync__time__value__s_1ab1f4a5c8d69bc5cedd70a2bd253effd5" prot="public" static="no" mutable="no">
+        <type><ref refid="epdm__bcm__common__defines_8h_1a3ee1c25876a0e309dec7178685f73f14" kindref="member">plp_uint64_t</ref></type>
+        <definition>plp_uint64_t bcm_plp_timesync_time_value_s::dpll_time_value</definition>
+        <argsstring></argsstring>
+        <name>dpll_time_value</name>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+<para>DPLL time value </para>        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_common_defines.h" line="3479" column="1" bodyfile="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_common_defines.h" bodystart="3479" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="variable" id="structbcm__plp__timesync__time__value__s_1a704c1c26bfa34742383409e23acf4829" prot="public" static="no" mutable="no">
+        <type><ref refid="epdm__bcm__common__defines_8h_1a3ee1c25876a0e309dec7178685f73f14" kindref="member">plp_uint64_t</ref></type>
+        <definition>plp_uint64_t bcm_plp_timesync_time_value_s::dpll_time_value_hi</definition>
+        <argsstring></argsstring>
+        <name>dpll_time_value_hi</name>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+<para>DPLL time high(bit64-bit80) for 80-bit </para>        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_common_defines.h" line="3480" column="1" bodyfile="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_common_defines.h" bodystart="3480" bodyend="-1"/>
+      </memberdef>
+      </sectiondef>
+    <briefdescription>
+    </briefdescription>
+    <detaileddescription>
+<para>TimeSync 1588 time value data structure </para>    </detaileddescription>
+    <location file="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_common_defines.h" line="3473" column="1" bodyfile="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_common_defines.h" bodystart="3473" bodyend="3481"/>
+    <listofallmembers>
+      <member refid="structbcm__plp__timesync__time__value__s_1a18c51b8ce0e9b505a96ae26d84b6265c" prot="public" virt="non-virtual"><scope>bcm_plp_timesync_time_value_s</scope><name>direction</name></member>
+      <member refid="structbcm__plp__timesync__time__value__s_1ab1f4a5c8d69bc5cedd70a2bd253effd5" prot="public" virt="non-virtual"><scope>bcm_plp_timesync_time_value_s</scope><name>dpll_time_value</name></member>
+      <member refid="structbcm__plp__timesync__time__value__s_1a704c1c26bfa34742383409e23acf4829" prot="public" virt="non-virtual"><scope>bcm_plp_timesync_time_value_s</scope><name>dpll_time_value_hi</name></member>
+      <member refid="structbcm__plp__timesync__time__value__s_1a57ea2427eab0fe25ca50ca60195bd510" prot="public" virt="non-virtual"><scope>bcm_plp_timesync_time_value_s</scope><name>op</name></member>
+      <member refid="structbcm__plp__timesync__time__value__s_1a044a0829479ccf09a1025024959fda64" prot="public" virt="non-virtual"><scope>bcm_plp_timesync_time_value_s</scope><name>time_value</name></member>
+      <member refid="structbcm__plp__timesync__time__value__s_1a8e4e4d2ee5d1d5bdad79ff7b05102b12" prot="public" virt="non-virtual"><scope>bcm_plp_timesync_time_value_s</scope><name>time_value_hi</name></member>
+      <member refid="structbcm__plp__timesync__time__value__s_1a7f78db43079997be849f0e9953d53207" prot="public" virt="non-virtual"><scope>bcm_plp_timesync_time_value_s</scope><name>type</name></member>
+    </listofallmembers>
+  </compounddef>
+</doxygen>

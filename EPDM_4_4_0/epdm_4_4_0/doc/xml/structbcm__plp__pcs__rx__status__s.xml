@@ -1,0 +1,169 @@
+<?xml version='1.0' encoding='UTF-8' standalone='no'?>
+<doxygen xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="compound.xsd" version="1.8.5">
+  <compounddef id="structbcm__plp__pcs__rx__status__s" kind="struct" prot="public">
+    <compoundname>bcm_plp_pcs_rx_status_s</compoundname>
+    <includes local="no">epdm_bcm_common_defines.h</includes>
+      <sectiondef kind="public-attrib">
+      <memberdef kind="variable" id="structbcm__plp__pcs__rx__status__s_1aca2723e29d9d9156edf6e040babb633b" prot="public" static="no" mutable="no">
+        <type>unsigned char</type>
+        <definition>unsigned char bcm_plp_pcs_rx_status_s::pcs_igbox_clsn_sticky</definition>
+        <argsstring></argsstring>
+        <name>pcs_igbox_clsn_sticky</name>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+<para>per phy lane (one hot encoded) - read followed by clear </para>        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_common_defines.h" line="3978" column="1" bodyfile="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_common_defines.h" bodystart="3978" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="variable" id="structbcm__plp__pcs__rx__status__s_1a31f7ef2a1408070e4def036b3c2d4b40" prot="public" static="no" mutable="no">
+        <type><ref refid="epdm__bcm__common__defines_8h_1a18784d6438b9a16bfae78d9c6bd32234" kindref="member">bcm_plp_pcs_rx_status_phylane_t</ref></type>
+        <definition>bcm_plp_pcs_rx_status_phylane_t bcm_plp_pcs_rx_status_s::pcs_status_phylane[4]</definition>
+        <argsstring>[4]</argsstring>
+        <name>pcs_status_phylane</name>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+<para>per pcs core (max 100G) </para>        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_common_defines.h" line="3979" column="1" bodyfile="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_common_defines.h" bodystart="3979" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="variable" id="structbcm__plp__pcs__rx__status__s_1a3da9a16358d8d4f0db85bad05e7878e2" prot="public" static="no" mutable="no">
+        <type>unsigned char</type>
+        <definition>unsigned char bcm_plp_pcs_rx_status_s::pcs_dskw_align_stat</definition>
+        <argsstring></argsstring>
+        <name>pcs_dskw_align_stat</name>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+<para>per pcs core (deskew alignment) </para>        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_common_defines.h" line="3980" column="1" bodyfile="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_common_defines.h" bodystart="3980" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="variable" id="structbcm__plp__pcs__rx__status__s_1a749b7bc09321f21dce7b9cee8813db9f" prot="public" static="no" mutable="no">
+        <type>unsigned char</type>
+        <definition>unsigned char bcm_plp_pcs_rx_status_s::pcs_dskw_align_loss_sticky</definition>
+        <argsstring></argsstring>
+        <name>pcs_dskw_align_loss_sticky</name>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+<para>per pcs core (deskew alignment) - read followed by clear </para>        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_common_defines.h" line="3981" column="1" bodyfile="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_common_defines.h" bodystart="3981" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="variable" id="structbcm__plp__pcs__rx__status__s_1a698fdbc75af4a7087f637b50b42f7bfb" prot="public" static="no" mutable="no">
+        <type>unsigned char</type>
+        <definition>unsigned char bcm_plp_pcs_rx_status_s::pcs_hiber_stat</definition>
+        <argsstring></argsstring>
+        <name>pcs_hiber_stat</name>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+<para>per pcs core (high ber) </para>        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_common_defines.h" line="3982" column="1" bodyfile="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_common_defines.h" bodystart="3982" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="variable" id="structbcm__plp__pcs__rx__status__s_1a8047069e81af738688b549c95eb65c13" prot="public" static="no" mutable="no">
+        <type>unsigned char</type>
+        <definition>unsigned char bcm_plp_pcs_rx_status_s::pcs_hiber_sticky</definition>
+        <argsstring></argsstring>
+        <name>pcs_hiber_sticky</name>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+<para>per pcs core (high ber) - read followed by clear </para>        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_common_defines.h" line="3983" column="1" bodyfile="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_common_defines.h" bodystart="3983" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="variable" id="structbcm__plp__pcs__rx__status__s_1ab4edb54d9a38fef95f7892513531be49" prot="public" static="no" mutable="no">
+        <type>unsigned int</type>
+        <definition>unsigned int bcm_plp_pcs_rx_status_s::pcs_ber_cnt</definition>
+        <argsstring></argsstring>
+        <name>pcs_ber_cnt</name>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+<para>per pcs core (high ber counter) - latch and read </para>        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_common_defines.h" line="3984" column="1" bodyfile="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_common_defines.h" bodystart="3984" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="variable" id="structbcm__plp__pcs__rx__status__s_1ac4625d19b272eef107e45ad9b410b2d6" prot="public" static="no" mutable="no">
+        <type>unsigned char</type>
+        <definition>unsigned char bcm_plp_pcs_rx_status_s::pcs_link_stat</definition>
+        <argsstring></argsstring>
+        <name>pcs_link_stat</name>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+<para>1: link up; 0: link down </para>        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_common_defines.h" line="3985" column="1" bodyfile="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_common_defines.h" bodystart="3985" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="variable" id="structbcm__plp__pcs__rx__status__s_1ae1ea738fcbe742fd8573e9cca454f469" prot="public" static="no" mutable="no">
+        <type>unsigned char</type>
+        <definition>unsigned char bcm_plp_pcs_rx_status_s::pcs_link_stat_sticky</definition>
+        <argsstring></argsstring>
+        <name>pcs_link_stat_sticky</name>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+<para>1: link up; 0: link down - read followed by clear </para>        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_common_defines.h" line="3986" column="1" bodyfile="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_common_defines.h" bodystart="3986" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="variable" id="structbcm__plp__pcs__rx__status__s_1ab9a0f54542cdb2b8fb3ca5e7268db40e" prot="public" static="no" mutable="no">
+        <type>unsigned char</type>
+        <definition>unsigned char bcm_plp_pcs_rx_status_s::pcs_skew_stat_pcsln[BCM_PLP_PCS_ENCODED_BIT_STREAMS]</definition>
+        <argsstring>[BCM_PLP_PCS_ENCODED_BIT_STREAMS]</argsstring>
+        <name>pcs_skew_stat_pcsln</name>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+<para>per pcs lane ; valid from idx 0 till (pcsl_num - 1) </para>        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_common_defines.h" line="3987" column="1" bodyfile="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_common_defines.h" bodystart="3987" bodyend="-1"/>
+      </memberdef>
+      </sectiondef>
+    <briefdescription>
+    </briefdescription>
+    <detaileddescription>
+    </detaileddescription>
+    <collaborationgraph>
+      <node id="1344">
+        <label>bcm_plp_pcs_rx_status_s</label>
+        <link refid="structbcm__plp__pcs__rx__status__s"/>
+        <childnode refid="1345" relation="usage">
+          <edgelabel>pcs_status_phylane</edgelabel>
+        </childnode>
+      </node>
+      <node id="1345">
+        <label>bcm_plp_pcs_rx_status_phylane_s</label>
+        <link refid="structbcm__plp__pcs__rx__status__phylane__s"/>
+      </node>
+    </collaborationgraph>
+    <location file="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_common_defines.h" line="3977" column="1" bodyfile="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_common_defines.h" bodystart="3977" bodyend="3988"/>
+    <listofallmembers>
+      <member refid="structbcm__plp__pcs__rx__status__s_1ab4edb54d9a38fef95f7892513531be49" prot="public" virt="non-virtual"><scope>bcm_plp_pcs_rx_status_s</scope><name>pcs_ber_cnt</name></member>
+      <member refid="structbcm__plp__pcs__rx__status__s_1a749b7bc09321f21dce7b9cee8813db9f" prot="public" virt="non-virtual"><scope>bcm_plp_pcs_rx_status_s</scope><name>pcs_dskw_align_loss_sticky</name></member>
+      <member refid="structbcm__plp__pcs__rx__status__s_1a3da9a16358d8d4f0db85bad05e7878e2" prot="public" virt="non-virtual"><scope>bcm_plp_pcs_rx_status_s</scope><name>pcs_dskw_align_stat</name></member>
+      <member refid="structbcm__plp__pcs__rx__status__s_1a698fdbc75af4a7087f637b50b42f7bfb" prot="public" virt="non-virtual"><scope>bcm_plp_pcs_rx_status_s</scope><name>pcs_hiber_stat</name></member>
+      <member refid="structbcm__plp__pcs__rx__status__s_1a8047069e81af738688b549c95eb65c13" prot="public" virt="non-virtual"><scope>bcm_plp_pcs_rx_status_s</scope><name>pcs_hiber_sticky</name></member>
+      <member refid="structbcm__plp__pcs__rx__status__s_1aca2723e29d9d9156edf6e040babb633b" prot="public" virt="non-virtual"><scope>bcm_plp_pcs_rx_status_s</scope><name>pcs_igbox_clsn_sticky</name></member>
+      <member refid="structbcm__plp__pcs__rx__status__s_1ac4625d19b272eef107e45ad9b410b2d6" prot="public" virt="non-virtual"><scope>bcm_plp_pcs_rx_status_s</scope><name>pcs_link_stat</name></member>
+      <member refid="structbcm__plp__pcs__rx__status__s_1ae1ea738fcbe742fd8573e9cca454f469" prot="public" virt="non-virtual"><scope>bcm_plp_pcs_rx_status_s</scope><name>pcs_link_stat_sticky</name></member>
+      <member refid="structbcm__plp__pcs__rx__status__s_1ab9a0f54542cdb2b8fb3ca5e7268db40e" prot="public" virt="non-virtual"><scope>bcm_plp_pcs_rx_status_s</scope><name>pcs_skew_stat_pcsln</name></member>
+      <member refid="structbcm__plp__pcs__rx__status__s_1a31f7ef2a1408070e4def036b3c2d4b40" prot="public" virt="non-virtual"><scope>bcm_plp_pcs_rx_status_s</scope><name>pcs_status_phylane</name></member>
+    </listofallmembers>
+  </compounddef>
+</doxygen>

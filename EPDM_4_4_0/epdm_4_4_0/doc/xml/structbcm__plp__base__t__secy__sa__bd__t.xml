@@ -1,0 +1,31 @@
+<?xml version='1.0' encoding='UTF-8' standalone='no'?>
+<doxygen xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="compound.xsd" version="1.8.5">
+  <compounddef id="structbcm__plp__base__t__secy__sa__bd__t" kind="struct" prot="public">
+    <compoundname>bcm_plp_base_t_secy_sa_bd_t</compoundname>
+    <includes local="no">epdm_bcm_base_t_common_sec_defines.h</includes>
+      <sectiondef kind="public-attrib">
+      <memberdef kind="variable" id="structbcm__plp__base__t__secy__sa__bd__t_1a00d1b42edeed0fee8b9bc11750f6e3d9" prot="public" static="no" mutable="no">
+        <type>unsigned char</type>
+        <definition>unsigned char bcm_plp_base_t_secy_sa_bd_t::fsa_inuse</definition>
+        <argsstring></argsstring>
+        <name>fsa_inuse</name>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+<para>true - enable statistics counting for the associated SA<linebreak/>
+false - disable statistics counting for the associated SA </para>        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_base_t_common_sec_defines.h" line="560" column="1" bodyfile="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_base_t_common_sec_defines.h" bodystart="560" bodyend="-1"/>
+      </memberdef>
+      </sectiondef>
+    <briefdescription>
+    </briefdescription>
+    <detaileddescription>
+<para>SA parameters for Bypass/Drop action type </para>    </detaileddescription>
+    <location file="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_base_t_common_sec_defines.h" line="557" column="1" bodyfile="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_base_t_common_sec_defines.h" bodystart="556" bodyend="562"/>
+    <listofallmembers>
+      <member refid="structbcm__plp__base__t__secy__sa__bd__t_1a00d1b42edeed0fee8b9bc11750f6e3d9" prot="public" virt="non-virtual"><scope>bcm_plp_base_t_secy_sa_bd_t</scope><name>fsa_inuse</name></member>
+    </listofallmembers>
+  </compounddef>
+</doxygen>

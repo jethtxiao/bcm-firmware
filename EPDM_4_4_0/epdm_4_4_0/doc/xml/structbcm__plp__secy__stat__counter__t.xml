@@ -1,0 +1,44 @@
+<?xml version='1.0' encoding='UTF-8' standalone='no'?>
+<doxygen xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="compound.xsd" version="1.8.5">
+  <compounddef id="structbcm__plp__secy__stat__counter__t" kind="struct" prot="public">
+    <compoundname>bcm_plp_secy_stat_counter_t</compoundname>
+    <includes local="no">epdm_bcm_common_sec_defines.h</includes>
+      <sectiondef kind="public-attrib">
+      <memberdef kind="variable" id="structbcm__plp__secy__stat__counter__t_1a1ef2ce3cc305c581fbabe253250c4ba7" prot="public" static="no" mutable="no">
+        <type>unsigned int</type>
+        <definition>unsigned int bcm_plp_secy_stat_counter_t::lo</definition>
+        <argsstring></argsstring>
+        <name>lo</name>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_common_sec_defines.h" line="1325" column="1" bodyfile="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_common_sec_defines.h" bodystart="1325" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="variable" id="structbcm__plp__secy__stat__counter__t_1aa81d123322b5018177312f4ac4ed6295" prot="public" static="no" mutable="no">
+        <type>unsigned int</type>
+        <definition>unsigned int bcm_plp_secy_stat_counter_t::hi</definition>
+        <argsstring></argsstring>
+        <name>hi</name>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_common_sec_defines.h" line="1326" column="1" bodyfile="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_common_sec_defines.h" bodystart="1326" bodyend="-1"/>
+      </memberdef>
+      </sectiondef>
+    <briefdescription>
+    </briefdescription>
+    <detaileddescription>
+<para>Statistics counter </para>    </detaileddescription>
+    <location file="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_common_sec_defines.h" line="1324" column="1" bodyfile="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_common_sec_defines.h" bodystart="1324" bodyend="1327"/>
+    <listofallmembers>
+      <member refid="structbcm__plp__secy__stat__counter__t_1aa81d123322b5018177312f4ac4ed6295" prot="public" virt="non-virtual"><scope>bcm_plp_secy_stat_counter_t</scope><name>hi</name></member>
+      <member refid="structbcm__plp__secy__stat__counter__t_1a1ef2ce3cc305c581fbabe253250c4ba7" prot="public" virt="non-virtual"><scope>bcm_plp_secy_stat_counter_t</scope><name>lo</name></member>
+    </listofallmembers>
+  </compounddef>
+</doxygen>

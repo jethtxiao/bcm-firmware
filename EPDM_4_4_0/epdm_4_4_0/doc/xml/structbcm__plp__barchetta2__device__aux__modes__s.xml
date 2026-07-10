@@ -1,0 +1,143 @@
+<?xml version='1.0' encoding='UTF-8' standalone='no'?>
+<doxygen xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="compound.xsd" version="1.8.5">
+  <compounddef id="structbcm__plp__barchetta2__device__aux__modes__s" kind="struct" prot="public">
+    <compoundname>bcm_plp_barchetta2_device_aux_modes_s</compoundname>
+    <includes local="no">epdm_bcm_common_defines.h</includes>
+      <sectiondef kind="public-attrib">
+      <memberdef kind="variable" id="structbcm__plp__barchetta2__device__aux__modes__s_1a8b7063e96f4ef9eb291b0898e1b1b290" prot="public" static="no" mutable="no">
+        <type><ref refid="epdm__bcm__common__defines_8h_1a09bb062e5f8a4b90d39daea816b05370" kindref="member">bcm_plp_lane_data_rate_t</ref></type>
+        <definition>bcm_plp_lane_data_rate_t bcm_plp_barchetta2_device_aux_modes_s::lane_data_rate</definition>
+        <argsstring></argsstring>
+        <name>lane_data_rate</name>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_common_defines.h" line="1064" column="1" bodyfile="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_common_defines.h" bodystart="1064" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="variable" id="structbcm__plp__barchetta2__device__aux__modes__s_1a590cbd338411220c50ac5fe9fb8ffbb9" prot="public" static="no" mutable="no">
+        <type><ref refid="epdm__bcm__common__defines_8h_1a0821ba0d1bd19604fd78640af114e6d1" kindref="member">bcm_plp_modulation_mode_t</ref></type>
+        <definition>bcm_plp_modulation_mode_t bcm_plp_barchetta2_device_aux_modes_s::modulation_mode</definition>
+        <argsstring></argsstring>
+        <name>modulation_mode</name>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_common_defines.h" line="1065" column="1" bodyfile="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_common_defines.h" bodystart="1065" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="variable" id="structbcm__plp__barchetta2__device__aux__modes__s_1ae0ff3c58169dd0e9599e506c6817300e" prot="public" static="no" mutable="no">
+        <type><ref refid="epdm__bcm__common__defines_8h_1ab1925bcb62063472ae4908118db76cc5" kindref="member">bcm_plp_fec_mode_sel_t</ref></type>
+        <definition>bcm_plp_fec_mode_sel_t bcm_plp_barchetta2_device_aux_modes_s::fec_mode_sel</definition>
+        <argsstring></argsstring>
+        <name>fec_mode_sel</name>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_common_defines.h" line="1066" column="1" bodyfile="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_common_defines.h" bodystart="1066" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="variable" id="structbcm__plp__barchetta2__device__aux__modes__s_1abb5916ba710d9015fcc27700eb0b4b90" prot="public" static="no" mutable="no">
+        <type>unsigned char</type>
+        <definition>unsigned char bcm_plp_barchetta2_device_aux_modes_s::hitless_mux_mode</definition>
+        <argsstring></argsstring>
+        <name>hitless_mux_mode</name>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_common_defines.h" line="1067" column="1" bodyfile="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_common_defines.h" bodystart="1067" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="variable" id="structbcm__plp__barchetta2__device__aux__modes__s_1ae0a0d6b3a1dd192eef33f487449513ee" prot="public" static="no" mutable="no">
+        <type>unsigned char</type>
+        <definition>unsigned char bcm_plp_barchetta2_device_aux_modes_s::hybrid_port_mode</definition>
+        <argsstring></argsstring>
+        <name>hybrid_port_mode</name>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_common_defines.h" line="1068" column="1" bodyfile="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_common_defines.h" bodystart="1068" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="variable" id="structbcm__plp__barchetta2__device__aux__modes__s_1a9d40302d8d4aea608928c4583461514f" prot="public" static="no" mutable="no">
+        <type><ref refid="epdm__bcm__common__defines_8h_1a0ab6fe38cc1036f43d037feac94309c3" kindref="member">bcm_plp_fec_enc_type_t</ref></type>
+        <definition>bcm_plp_fec_enc_type_t bcm_plp_barchetta2_device_aux_modes_s::fec_enc</definition>
+        <argsstring></argsstring>
+        <name>fec_enc</name>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_common_defines.h" line="1069" column="1" bodyfile="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_common_defines.h" bodystart="1069" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="variable" id="structbcm__plp__barchetta2__device__aux__modes__s_1a961ef14593446a518330fd58230909cb" prot="public" static="no" mutable="no">
+        <type><ref refid="epdm__bcm__common__defines_8h_1ab40a0ad100f57df9d4770f1aaa819a5b" kindref="member">bcm_plp_fec_dec_type_t</ref></type>
+        <definition>bcm_plp_fec_dec_type_t bcm_plp_barchetta2_device_aux_modes_s::fec_dec</definition>
+        <argsstring></argsstring>
+        <name>fec_dec</name>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_common_defines.h" line="1070" column="1" bodyfile="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_common_defines.h" bodystart="1070" bodyend="-1"/>
+      </memberdef>
+      </sectiondef>
+    <briefdescription>
+    </briefdescription>
+    <detaileddescription>
+<para>Barchetta2 aux mode</para><para>This structure can be used to set up multiple modes that barchetta2 supports. <linebreak/>
+ This structure is used in bcm_plp_mode_config_set/bcm_plp_mode_config_get APIs. <linebreak/>
+ Gearbox or Inverse or Passthrough modes are created based on lane_map combinations on respective sides using bcm_plp_mode_config_set API.</para><para><itemizedlist>
+<listitem><para>lane_data_rate <linebreak/>
+ Barchetta2 supports multiple lane data rates on System and Line side based on FEC modes selected (bcm_plp_fec_mode_sel_t). <linebreak/>
+ When port is created of more than one lane; port speed is same as PCS/MAC port speed and lane data rate will be different based on number of lanes and FEC operations. <linebreak/>
+ Please refer the chip specific data sheet for supported modes <linebreak/>
+ </para></listitem>
+<listitem><para>modulation_mode <linebreak/>
+ Type of modulation used to configure the port. Modulation mode can be PAM4 or NRZ.<linebreak/>
+ This enum bcm_plp_modulation_mode_t has supported modes. <linebreak/>
+ </para></listitem>
+<listitem><para>fec_mode_sel <linebreak/>
+ Fec mode used to configure the port. This enum bcm_plp_fec_mode_sel_t has supported mode. <linebreak/>
+ User can choose different type of FECs on System/Line side of Barchetta2 based on the system requirements. <linebreak/>
+ </para></listitem>
+<listitem><para>hitless_mux_mode <linebreak/>
+ Select the hitless mux mode feature on the chip. <linebreak/>
+ </para></listitem>
+<listitem><para>hybrid_port_mode <linebreak/>
+ Select hybrid port mode for dual-die and non-contagious lanemap. <linebreak/>
+ </para></listitem>
+<listitem><para>fec_enc <linebreak/>
+ Select the FEC Encoder feature per lane. <linebreak/>
+ </para></listitem>
+<listitem><para>fec_dec <linebreak/>
+ Select the FEC Decoder feature per lane. <linebreak/>
+</para></listitem>
+</itemizedlist>
+</para>    </detaileddescription>
+    <location file="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_common_defines.h" line="1063" column="1" bodyfile="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_common_defines.h" bodystart="1063" bodyend="1071"/>
+    <listofallmembers>
+      <member refid="structbcm__plp__barchetta2__device__aux__modes__s_1a961ef14593446a518330fd58230909cb" prot="public" virt="non-virtual"><scope>bcm_plp_barchetta2_device_aux_modes_s</scope><name>fec_dec</name></member>
+      <member refid="structbcm__plp__barchetta2__device__aux__modes__s_1a9d40302d8d4aea608928c4583461514f" prot="public" virt="non-virtual"><scope>bcm_plp_barchetta2_device_aux_modes_s</scope><name>fec_enc</name></member>
+      <member refid="structbcm__plp__barchetta2__device__aux__modes__s_1ae0ff3c58169dd0e9599e506c6817300e" prot="public" virt="non-virtual"><scope>bcm_plp_barchetta2_device_aux_modes_s</scope><name>fec_mode_sel</name></member>
+      <member refid="structbcm__plp__barchetta2__device__aux__modes__s_1abb5916ba710d9015fcc27700eb0b4b90" prot="public" virt="non-virtual"><scope>bcm_plp_barchetta2_device_aux_modes_s</scope><name>hitless_mux_mode</name></member>
+      <member refid="structbcm__plp__barchetta2__device__aux__modes__s_1ae0a0d6b3a1dd192eef33f487449513ee" prot="public" virt="non-virtual"><scope>bcm_plp_barchetta2_device_aux_modes_s</scope><name>hybrid_port_mode</name></member>
+      <member refid="structbcm__plp__barchetta2__device__aux__modes__s_1a8b7063e96f4ef9eb291b0898e1b1b290" prot="public" virt="non-virtual"><scope>bcm_plp_barchetta2_device_aux_modes_s</scope><name>lane_data_rate</name></member>
+      <member refid="structbcm__plp__barchetta2__device__aux__modes__s_1a590cbd338411220c50ac5fe9fb8ffbb9" prot="public" virt="non-virtual"><scope>bcm_plp_barchetta2_device_aux_modes_s</scope><name>modulation_mode</name></member>
+    </listofallmembers>
+  </compounddef>
+</doxygen>

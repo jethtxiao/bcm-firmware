@@ -1,0 +1,193 @@
+
+--------------------------------------------------------------------------------------------------------------------------------
+Version MILN_5_6
+--------------------------------------------------------------------------------------------------------------------------------
+ Same as release MILN_5_5
+
+--------------------------------------------------------------------------------------------------------------------------------
+Version MILN_5_5
+--------------------------------------------------------------------------------------------------------------------------------
+BH uC    : D003_0E
+BH API   : A107_1F
+Firmware : D037
+
+ * Added a FW feature (only for 100G RGB configuration) to avoid squelch and send out PRBS58 from DSP serdes Tx when line link goes down.
+ * Allow 25GE Autoneg CR/KR port also advertise CR-S/KR-S and link up with a 25GE CR-S/KR-S link partner
+
+--------------------------------------------------------------------------------------------------------------------------------
+Version MILN_5_4
+--------------------------------------------------------------------------------------------------------------------------------
+BH uC    : D003_0E
+BH API   : A107_1F
+Firmware : D035
+
+* Non ethernet rate mode_config issue for multi lane bundle ports
+
+--------------------------------------------------------------------------------------------------------------------------------
+Version MILN_5_3
+--------------------------------------------------------------------------------------------------------------------------------
+BH uC    : D003_0E
+BH API   : A107_1F 
+Firmware : D034
+
+* DSP side link trainig enhancement for precoder request from LinkPartner
+* Autoneg change to not send out next page for IEEE data rates
+
+--------------------------------------------------------------------------------------------------------------------------------
+Version MILN_5_2
+--------------------------------------------------------------------------------------------------------------------------------
+BH uC    : D003_0E
+BH API   : A107_1F
+Firmware : D032
+
+ * Direct PAM4 bring up algorithm sequece change to handle a rare case of bitmux PRBS31 data pattern
+ * Reset the lane profile an_enable ram variable on port removal
+ * DSP side enable PLL DCC control for refclk doubler cases
+ * DSP side improvements to NRZ mode bringup w.r.t. dc offset and skew calibration
+ * BH side LT fix for Opposite_CDR_Lock=0 case.
+ * DSP side PAM4 link training improvements for short channels with higher amplitude signal
+ * Add firmware support for TPS546 avs regulator
+
+--------------------------------------------------------------------------------------------------------------------------------
+Version MILN_5_1
+--------------------------------------------------------------------------------------------------------------------------------
+BH uC    : D003_0C 
+BH API   : A107_1F
+Firmware : D029
+
+SERDES Level
+------------
+      * D003_0B : 
+            improved support for NRZ mode with unreliable_los feature to kick CDR out of false lock
+      * D003_0C : 
+            PAM4 NR - Fixed OS CDR calibration issue on certain very short channel cases
+            PAM4 - Added link training time-out check to a protocol step
+Chip Level 
+------------
+     * DSP serdes receiver performance improvement for Long Reach channels.
+     * Add support for 51.25Gx2 PAM4 100G repeater port
+     * fixed opfifo status read issue for 100G NRZ PCS (NO FEC) datapath towards blackhawk side
+--------------------------------------------------------------------------------------------------------------------------------
+Version MILN_5_0
+--------------------------------------------------------------------------------------------------------------------------------
+BH uC    : D003_0A
+BH API   : A107_1F
+Firmware : D022
+ 
+Firmware Enhancements/fixes
+--------------------------------------------------------------------------------------------------------------------------------
+*  Added support for new 400G PAM4 repeater and 200G NRZ repeater modes for 81725
+       host_lane_map 0x0F0F, line_lane_map 0xFF
+       host_lane_map 0xF0F0, line_lane_map 0xFF
+*  Blackhawk SERDES lane config updated for DME receiver (e.g. disable DFE) to make CL73 AN more robust
+*  Updated bandwith settings for 10G SFP or 40G QSFP module optical mode support for DSP SERDES
+*  DSP SERDES, directPAM4 autopeaking algorithm improvement for smoothening the dynamic peaking updates in steady state
+*  Added I2C flush sequence to AVS initialization routine to wake up regulator I2C state machine out of hung state 
+*  Added support for chip LASI interrupt 
+*  AN state machine improvements for TH3 AN interop
+*  Added an option for delaying FEC or PCS layer bring up sequence with optical module.
+*  AVS initialization time reduction.
+
+-----------------------------------------------------------------------------------------------------------------------------------
+Version MILN_4_3
+-----------------------------------------------------------------------------------------------------------------------------------
+BH uC    : D003_0A
+BH API   : A107_16
+Firmware : D01E
+ 
+Firmware Enhancements/fixes
+---------------------------------------------------------------------------------------------------------------------------------
+* Added support for EEPROM firmware update without disrupting traffic.
+
+-----------------------------------------------------------------------------------------------------------------------------------
+Version MILN_4_2
+-----------------------------------------------------------------------------------------------------------------------------------
+BH uC    : D003_0A
+BH API   : A107_16
+Firmware : D01D_0
+
+Firmware Enhancements/fixes
+---------------------------------------------------------------------------------------------------------------------------------
+* corner case bug for forced Peaking for directPAM4 copper mode, where the forced peaking value was not used for final CDR lock.
+* txfifo reset release sequence and gap change for fec encoder to maintain healthy read/write pointer gap at startup.
+* AutoPeaking algorithm imporovement in direct PAM4 copper mode for very short channels.
+* FW download time reduction from external spi_rom to internal memory.
+* Speed up get_port_status command execution.
+* spi_clk frequency changed to 4Mhz from default 5Mhz to get additional 50ns of "chip_selec_setup" time for Atmel EEPROM.
+* Rare coammand handler corner case fix for a race condition between API and FW.
+* PAM4 LT mode uses Normal Slicer as default.
+* Store LP AN abilities for user to read.
+* Various AN mode support for both BH and DSP side. 
+* AN 50G consortium support for enabling/disabling FEC inside the device based on AN resolution.
+* 81725 crossbar port support.
+* Fault handling improvement during BH side digital loopback.
+* DSP side LT algorithm improvement for high-amplitude signal from LP.
+
+Version MILN_4_1
+-----------------------------------------------------------------------------------------------------------------------------------
+BH uC: D003_06
+BH API: A107_11
+Firmware: D013_0
+ 
+[Firmware Enhancements/Fixes]
+ 
+* DSP Core: Added Auto Peaking and direct PAM4 bring up for for C2C and C2M application.  
+* DSP Core: Link Training in Copper mode is set by default to normal_slicer. 
+* Added support for CL73 AN for 40G-CR4, 100G-CR4 applications. 
+* Clean-up for FECPCS startup condition.
+* Added recovered clock API.
+* Added unreliable LOS support.  
+
+-----------------------------------------------------------------------------------------------------------------------------------
+Version MILN_4_0
+-----------------------------------------------------------------------------------------------------------------------------------
+BH uC: D003_06
+BH API: A107_11
+Firmware Image Version: 0xD011
+ 
+New features 
+* AVS: Add support of assigning regulator i2c address for the case of internal AVS master controlling the AVS regulator.
+      desc : AVS master inside the DUT now has the ability to use configurable i2c_slave address for i2c regulator. 
+ 
+ 
+Firmware Enhancements
+* Serdes NRZ and PAM4 link training and auto-peaking enhancement
+* Enhanced Serdes lane disable and enable with link training on 
+ 
+Firmware Fix
+* Updated 40G Reverse Gearbox mode
+
+-----------------------------------------------------------------------------------------------------------------------------------
+Version MILN_3_1 [ENGINEERING RELEASE]
+-----------------------------------------------------------------------------------------------------------------------------------
+Firmware Image Version: 0xD00D
+
+-----------------------------------------------------------------------------------------------------------------------------------
+Version MILN_3_0
+-----------------------------------------------------------------------------------------------------------------------------------
+Firmware Image Version: 0xD00C
+
+-----------------------------------------------------------------------------------------------------------------------------------
+Version MILN_2_3 [ENGINEERING RELEASE]
+-----------------------------------------------------------------------------------------------------------------------------------
+Firmware Image Version: 0xD008
+
+-----------------------------------------------------------------------------------------------------------------------------------
+Version MILN_2_1 [ENGINEERING RELEASE]
+-----------------------------------------------------------------------------------------------------------------------------------
+Firmware Image Version: 0xD007
+
+-----------------------------------------------------------------------------------------------------------------------------------
+Version MILN_2_0
+-----------------------------------------------------------------------------------------------------------------------------------
+Firmware Image Version: 0xD006
+
+-----------------------------------------------------------------------------------------------------------------------------------
+Version MILN_1_1 [ENGINEERING RELEASE]
+-----------------------------------------------------------------------------------------------------------------------------------
+Firmware Image Version: 0xD005
+
+-----------------------------------------------------------------------------------------------------------------------------------
+Version MILN.1.0
+-----------------------------------------------------------------------------------------------------------------------------------
+Firmware Image Version: 0xD004

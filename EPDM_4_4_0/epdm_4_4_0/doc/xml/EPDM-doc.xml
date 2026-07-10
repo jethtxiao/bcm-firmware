@@ -1,0 +1,19 @@
+<?xml version='1.0' encoding='UTF-8' standalone='no'?>
+<doxygen xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="compound.xsd" version="1.8.5">
+  <compounddef id="EPDM-doc" kind="page">
+    <compoundname>EPDM-doc</compoundname>
+    <title>External PHY Device Manager API Documentation</title>
+    <detaileddescription>
+<sect1 id="EPDM-doc_1EPDM-intro">
+<title>Introduction to EPDM</title>
+<para>EPDM layer is a collection of APIs</para><para>EPDM acts as an interface layer between user application and PLP chip family driver APIs to configure BCM external PHYs.</para><para>The documentation is stored in tabs. If you are reading this you are in the main tab (see the top left corner of the browser). The other tabs are &apos;classes&apos;, where the structs are visible, and &apos;files&apos;.</para><para><itemizedlist>
+<listitem><para><ref refid="epdm__documentation_8h" kindref="compound">epdm_documentation.h</ref> </para></listitem>
+<listitem><para><ref refid="epdm__sec__documentation_8h" kindref="compound">epdm_sec_documentation.h</ref> </para></listitem>
+<listitem><para><ref refid="epdm__bcm__common__defines_8h" kindref="compound">epdm_bcm_common_defines.h</ref> </para></listitem>
+<listitem><para><ref refid="epdm__bcm__common__sec__defines_8h" kindref="compound">epdm_bcm_common_sec_defines.h</ref> </para></listitem>
+<listitem><para><ref refid="epdm__bcm__base__t__common__sec__defines_8h" kindref="compound">epdm_bcm_base_t_common_sec_defines.h</ref> </para></listitem>
+</itemizedlist>
+</para></sect1>
+    </detaileddescription>
+  </compounddef>
+</doxygen>

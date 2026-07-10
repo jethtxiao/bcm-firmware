@@ -1,0 +1,137 @@
+<?xml version='1.0' encoding='UTF-8' standalone='no'?>
+<doxygen xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="compound.xsd" version="1.8.5">
+  <compounddef id="structbcm__plp__timesync__inband__filter__ctrl__s" kind="struct" prot="public">
+    <compoundname>bcm_plp_timesync_inband_filter_ctrl_s</compoundname>
+    <includes local="no">epdm_bcm_common_defines.h</includes>
+      <sectiondef kind="public-attrib">
+      <memberdef kind="variable" id="structbcm__plp__timesync__inband__filter__ctrl__s_1a50342f3fa86146d61d75de730b3449e6" prot="public" static="no" mutable="no">
+        <type><ref refid="epdm__bcm__common__defines_8h_1a5ce56fe4b7e48cc23e5360389e7e75cb" kindref="member">bcm_plp_mac_ip_addr_t</ref></type>
+        <definition>bcm_plp_mac_ip_addr_t bcm_plp_timesync_inband_filter_ctrl_s::match_addr</definition>
+        <argsstring></argsstring>
+        <name>match_addr</name>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_common_defines.h" line="2956" column="1" bodyfile="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_common_defines.h" bodystart="2956" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="variable" id="structbcm__plp__timesync__inband__filter__ctrl__s_1ac9da5d5885e8afa95d948fe302af644d" prot="public" static="no" mutable="no">
+        <type>unsigned short</type>
+        <definition>unsigned short bcm_plp_timesync_inband_filter_ctrl_s::msg_type</definition>
+        <argsstring></argsstring>
+        <name>msg_type</name>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_common_defines.h" line="2957" column="1" bodyfile="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_common_defines.h" bodystart="2957" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="variable" id="structbcm__plp__timesync__inband__filter__ctrl__s_1adef8a767574c40f09148ccf865d1b418" prot="public" static="no" mutable="no">
+        <type>unsigned int</type>
+        <definition>unsigned int bcm_plp_timesync_inband_filter_ctrl_s::flags</definition>
+        <argsstring></argsstring>
+        <name>flags</name>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_common_defines.h" line="2958" column="1" bodyfile="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_common_defines.h" bodystart="2958" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="variable" id="structbcm__plp__timesync__inband__filter__ctrl__s_1a78fe83e98f6a1992192d504bec4ebdb3" prot="public" static="no" mutable="no">
+        <type>unsigned short</type>
+        <definition>unsigned short bcm_plp_timesync_inband_filter_ctrl_s::reserved</definition>
+        <argsstring></argsstring>
+        <name>reserved</name>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_common_defines.h" line="2959" column="1" bodyfile="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_common_defines.h" bodystart="2959" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="variable" id="structbcm__plp__timesync__inband__filter__ctrl__s_1aba628b009bf433eea68c2a786979bb97" prot="public" static="no" mutable="no">
+        <type>unsigned short</type>
+        <definition>unsigned short bcm_plp_timesync_inband_filter_ctrl_s::action</definition>
+        <argsstring></argsstring>
+        <name>action</name>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_common_defines.h" line="2960" column="1" bodyfile="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_common_defines.h" bodystart="2960" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="variable" id="structbcm__plp__timesync__inband__filter__ctrl__s_1aec892d53c433c6c28ba409d0bf26d1ba" prot="public" static="no" mutable="no">
+        <type>unsigned short</type>
+        <definition>unsigned short bcm_plp_timesync_inband_filter_ctrl_s::valid</definition>
+        <argsstring></argsstring>
+        <name>valid</name>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_common_defines.h" line="2961" column="1" bodyfile="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_common_defines.h" bodystart="2961" bodyend="-1"/>
+      </memberdef>
+      </sectiondef>
+    <briefdescription>
+    </briefdescription>
+    <detaileddescription>
+<para>Inband Filter Configuration</para><para><itemizedlist>
+<listitem><para>match_addr <linebreak/>
+ mac address or ipv4 address to match and apply filter set using bcm_plp_mac_ip_addr_t</para></listitem>
+</itemizedlist>
+<itemizedlist>
+<listitem><para>msg_type <linebreak/>
+ unused</para></listitem>
+</itemizedlist>
+<itemizedlist>
+<listitem><para>flags <linebreak/>
+ flags to enable to apply filter on set using bcm_plp_timesync_inband_filter_flags_t bcmplpTimesyncFilterFlagMatchPtpver is for applicable PHYs only</para></listitem>
+</itemizedlist>
+<itemizedlist>
+<listitem><para>reserved <linebreak/>
+ reserved</para></listitem>
+</itemizedlist>
+<itemizedlist>
+<listitem><para>action <linebreak/>
+ Timesync action after matching filter criteria set using bcm_plp_timesync_inband_filter_action_t bcmplpTimesyncFilterActionInband32PtpverEgress is for applicable PHYs only</para></listitem>
+</itemizedlist>
+<itemizedlist>
+<listitem><para>valid <linebreak/>
+ validate or invalidate filter entry 0 : invalid/null filter entry 1 : valid filter entry </para></listitem>
+</itemizedlist>
+</para>    </detaileddescription>
+    <collaborationgraph>
+      <node id="1541">
+        <label>bcm_plp_mac_ip_addr_s</label>
+        <link refid="structbcm__plp__mac__ip__addr__s"/>
+      </node>
+      <node id="1540">
+        <label>bcm_plp_timesync_inband_filter_ctrl_s</label>
+        <link refid="structbcm__plp__timesync__inband__filter__ctrl__s"/>
+        <childnode refid="1541" relation="usage">
+          <edgelabel>match_addr</edgelabel>
+        </childnode>
+      </node>
+    </collaborationgraph>
+    <location file="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_common_defines.h" line="2955" column="1" bodyfile="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_common_defines.h" bodystart="2955" bodyend="2962"/>
+    <listofallmembers>
+      <member refid="structbcm__plp__timesync__inband__filter__ctrl__s_1aba628b009bf433eea68c2a786979bb97" prot="public" virt="non-virtual"><scope>bcm_plp_timesync_inband_filter_ctrl_s</scope><name>action</name></member>
+      <member refid="structbcm__plp__timesync__inband__filter__ctrl__s_1adef8a767574c40f09148ccf865d1b418" prot="public" virt="non-virtual"><scope>bcm_plp_timesync_inband_filter_ctrl_s</scope><name>flags</name></member>
+      <member refid="structbcm__plp__timesync__inband__filter__ctrl__s_1a50342f3fa86146d61d75de730b3449e6" prot="public" virt="non-virtual"><scope>bcm_plp_timesync_inband_filter_ctrl_s</scope><name>match_addr</name></member>
+      <member refid="structbcm__plp__timesync__inband__filter__ctrl__s_1ac9da5d5885e8afa95d948fe302af644d" prot="public" virt="non-virtual"><scope>bcm_plp_timesync_inband_filter_ctrl_s</scope><name>msg_type</name></member>
+      <member refid="structbcm__plp__timesync__inband__filter__ctrl__s_1a78fe83e98f6a1992192d504bec4ebdb3" prot="public" virt="non-virtual"><scope>bcm_plp_timesync_inband_filter_ctrl_s</scope><name>reserved</name></member>
+      <member refid="structbcm__plp__timesync__inband__filter__ctrl__s_1aec892d53c433c6c28ba409d0bf26d1ba" prot="public" virt="non-virtual"><scope>bcm_plp_timesync_inband_filter_ctrl_s</scope><name>valid</name></member>
+    </listofallmembers>
+  </compounddef>
+</doxygen>

@@ -1,0 +1,152 @@
+<?xml version='1.0' encoding='UTF-8' standalone='no'?>
+<doxygen xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="compound.xsd" version="1.8.5">
+  <compounddef id="structbcm__plp__sec__mutex__s" kind="struct" prot="public">
+    <compoundname>bcm_plp_sec_mutex_s</compoundname>
+    <includes local="no">epdm_bcm_common_sec_defines.h</includes>
+      <sectiondef kind="public-attrib">
+      <memberdef kind="variable" id="structbcm__plp__sec__mutex__s_1a9a6ad3b947dff5121f986e2f65362117" prot="public" static="no" mutable="no">
+        <type><ref refid="epdm__bcm__common__sec__defines_8h_1a4def50f1d8a117d20c53436ad1473aa7" kindref="member">bcm_plp_sec_mutex_take_f</ref></type>
+        <definition>bcm_plp_sec_mutex_take_f bcm_plp_sec_mutex_s::SecY0_mutex_take</definition>
+        <argsstring></argsstring>
+        <name>SecY0_mutex_take</name>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+<para>egress SecY mutex </para>        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_common_sec_defines.h" line="2694" column="1" bodyfile="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_common_sec_defines.h" bodystart="2694" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="variable" id="structbcm__plp__sec__mutex__s_1a4c3d5e0326d78e043b29f1a62ea2803a" prot="public" static="no" mutable="no">
+        <type><ref refid="epdm__bcm__common__sec__defines_8h_1a4def50f1d8a117d20c53436ad1473aa7" kindref="member">bcm_plp_sec_mutex_take_f</ref></type>
+        <definition>bcm_plp_sec_mutex_take_f bcm_plp_sec_mutex_s::SecY1_mutex_take</definition>
+        <argsstring></argsstring>
+        <name>SecY1_mutex_take</name>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+<para>igress SecY mutex </para>        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_common_sec_defines.h" line="2695" column="1" bodyfile="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_common_sec_defines.h" bodystart="2695" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="variable" id="structbcm__plp__sec__mutex__s_1acde461b029031c2647280b4a7320d960" prot="public" static="no" mutable="no">
+        <type><ref refid="epdm__bcm__common__sec__defines_8h_1aa2ede2666f8c52473f4f1bcfdd89edcc" kindref="member">bcm_plp_sec_mutex_give_f</ref></type>
+        <definition>bcm_plp_sec_mutex_give_f bcm_plp_sec_mutex_s::SecY0_mutex_give</definition>
+        <argsstring></argsstring>
+        <name>SecY0_mutex_give</name>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+<para>egress SecY mutex </para>        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_common_sec_defines.h" line="2696" column="1" bodyfile="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_common_sec_defines.h" bodystart="2696" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="variable" id="structbcm__plp__sec__mutex__s_1ad4d285f7d19b50ec5fe41bc6cb3e9646" prot="public" static="no" mutable="no">
+        <type><ref refid="epdm__bcm__common__sec__defines_8h_1aa2ede2666f8c52473f4f1bcfdd89edcc" kindref="member">bcm_plp_sec_mutex_give_f</ref></type>
+        <definition>bcm_plp_sec_mutex_give_f bcm_plp_sec_mutex_s::SecY1_mutex_give</definition>
+        <argsstring></argsstring>
+        <name>SecY1_mutex_give</name>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+<para>igress SecY mutex </para>        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_common_sec_defines.h" line="2697" column="1" bodyfile="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_common_sec_defines.h" bodystart="2697" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="variable" id="structbcm__plp__sec__mutex__s_1a5e0cb25e6348f5a0e02abfe9dc2c6377" prot="public" static="no" mutable="no">
+        <type><ref refid="epdm__bcm__common__sec__defines_8h_1a4def50f1d8a117d20c53436ad1473aa7" kindref="member">bcm_plp_sec_mutex_take_f</ref></type>
+        <definition>bcm_plp_sec_mutex_take_f bcm_plp_sec_mutex_s::CfyE0_mutex_take</definition>
+        <argsstring></argsstring>
+        <name>CfyE0_mutex_take</name>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+<para>egress CfyE mutex </para>        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_common_sec_defines.h" line="2698" column="1" bodyfile="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_common_sec_defines.h" bodystart="2698" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="variable" id="structbcm__plp__sec__mutex__s_1accc447bea6229a6b0e52a0bfc3e0edc0" prot="public" static="no" mutable="no">
+        <type><ref refid="epdm__bcm__common__sec__defines_8h_1a4def50f1d8a117d20c53436ad1473aa7" kindref="member">bcm_plp_sec_mutex_take_f</ref></type>
+        <definition>bcm_plp_sec_mutex_take_f bcm_plp_sec_mutex_s::CfyE1_mutex_take</definition>
+        <argsstring></argsstring>
+        <name>CfyE1_mutex_take</name>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+<para>igress CfyE mutex </para>        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_common_sec_defines.h" line="2699" column="1" bodyfile="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_common_sec_defines.h" bodystart="2699" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="variable" id="structbcm__plp__sec__mutex__s_1ab5f55b35dfdd46b94d392b84a6360984" prot="public" static="no" mutable="no">
+        <type><ref refid="epdm__bcm__common__sec__defines_8h_1aa2ede2666f8c52473f4f1bcfdd89edcc" kindref="member">bcm_plp_sec_mutex_give_f</ref></type>
+        <definition>bcm_plp_sec_mutex_give_f bcm_plp_sec_mutex_s::CfyE0_mutex_give</definition>
+        <argsstring></argsstring>
+        <name>CfyE0_mutex_give</name>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+<para>egress CfyE mutex </para>        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_common_sec_defines.h" line="2700" column="1" bodyfile="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_common_sec_defines.h" bodystart="2700" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="variable" id="structbcm__plp__sec__mutex__s_1af75bc27c164bc423a954d331a921921e" prot="public" static="no" mutable="no">
+        <type><ref refid="epdm__bcm__common__sec__defines_8h_1aa2ede2666f8c52473f4f1bcfdd89edcc" kindref="member">bcm_plp_sec_mutex_give_f</ref></type>
+        <definition>bcm_plp_sec_mutex_give_f bcm_plp_sec_mutex_s::CfyE1_mutex_give</definition>
+        <argsstring></argsstring>
+        <name>CfyE1_mutex_give</name>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+<para>igress CfyE mutex </para>        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_common_sec_defines.h" line="2701" column="1" bodyfile="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_common_sec_defines.h" bodystart="2701" bodyend="-1"/>
+      </memberdef>
+      </sectiondef>
+    <briefdescription>
+    </briefdescription>
+    <detaileddescription>
+<para>bcm_plp_sec_mutex_t bcm_plp_sec mutex struct <itemizedlist>
+<listitem><para>SecY0_mutex_take; Mutex lock function for egress SecY apis</para></listitem>
+</itemizedlist>
+<itemizedlist>
+<listitem><para>SecY1_mutex_take; Mutex lock function for ingress SecY apis</para></listitem>
+</itemizedlist>
+<itemizedlist>
+<listitem><para>SecY0_mutex_give; Mutex unlock function for egress SecY apis</para></listitem>
+</itemizedlist>
+<itemizedlist>
+<listitem><para>SecY1_mutex_give; Mutex unlock function for igress SecY apis</para></listitem>
+</itemizedlist>
+<itemizedlist>
+<listitem><para>CfyE0_mutex_take; Mutex lock function for egress CfyE apis</para></listitem>
+</itemizedlist>
+<itemizedlist>
+<listitem><para>CfyE1_mutex_take; Mutex lock function for igress CfyE apis</para></listitem>
+</itemizedlist>
+<itemizedlist>
+<listitem><para>CfyE0_mutex_give; Mutex unlock function for egress CfyE apis</para></listitem>
+</itemizedlist>
+<itemizedlist>
+<listitem><para>CfyE1_mutex_give; Mutex unlock function for igress CfyE apis </para></listitem>
+</itemizedlist>
+</para>    </detaileddescription>
+    <location file="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_common_sec_defines.h" line="2693" column="1" bodyfile="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_common_sec_defines.h" bodystart="2693" bodyend="2702"/>
+    <listofallmembers>
+      <member refid="structbcm__plp__sec__mutex__s_1ab5f55b35dfdd46b94d392b84a6360984" prot="public" virt="non-virtual"><scope>bcm_plp_sec_mutex_s</scope><name>CfyE0_mutex_give</name></member>
+      <member refid="structbcm__plp__sec__mutex__s_1a5e0cb25e6348f5a0e02abfe9dc2c6377" prot="public" virt="non-virtual"><scope>bcm_plp_sec_mutex_s</scope><name>CfyE0_mutex_take</name></member>
+      <member refid="structbcm__plp__sec__mutex__s_1af75bc27c164bc423a954d331a921921e" prot="public" virt="non-virtual"><scope>bcm_plp_sec_mutex_s</scope><name>CfyE1_mutex_give</name></member>
+      <member refid="structbcm__plp__sec__mutex__s_1accc447bea6229a6b0e52a0bfc3e0edc0" prot="public" virt="non-virtual"><scope>bcm_plp_sec_mutex_s</scope><name>CfyE1_mutex_take</name></member>
+      <member refid="structbcm__plp__sec__mutex__s_1acde461b029031c2647280b4a7320d960" prot="public" virt="non-virtual"><scope>bcm_plp_sec_mutex_s</scope><name>SecY0_mutex_give</name></member>
+      <member refid="structbcm__plp__sec__mutex__s_1a9a6ad3b947dff5121f986e2f65362117" prot="public" virt="non-virtual"><scope>bcm_plp_sec_mutex_s</scope><name>SecY0_mutex_take</name></member>
+      <member refid="structbcm__plp__sec__mutex__s_1ad4d285f7d19b50ec5fe41bc6cb3e9646" prot="public" virt="non-virtual"><scope>bcm_plp_sec_mutex_s</scope><name>SecY1_mutex_give</name></member>
+      <member refid="structbcm__plp__sec__mutex__s_1a4c3d5e0326d78e043b29f1a62ea2803a" prot="public" virt="non-virtual"><scope>bcm_plp_sec_mutex_s</scope><name>SecY1_mutex_take</name></member>
+    </listofallmembers>
+  </compounddef>
+</doxygen>

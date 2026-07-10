@@ -1,0 +1,76 @@
+<?xml version='1.0' encoding='UTF-8' standalone='no'?>
+<doxygen xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="compound.xsd" version="1.8.5">
+  <compounddef id="struct__bcm__plp__gallardo28__device__aux__modes__s" kind="struct" prot="public">
+    <compoundname>_bcm_plp_gallardo28_device_aux_modes_s</compoundname>
+    <includes local="no">epdm_bcm_common_defines.h</includes>
+      <sectiondef kind="public-attrib">
+      <memberdef kind="variable" id="struct__bcm__plp__gallardo28__device__aux__modes__s_1a943ad012624d17ce79e43eef7d25a7f4" prot="public" static="no" mutable="no">
+        <type><ref refid="epdm__bcm__common__defines_8h_1a4f0b43781864535e0a5c5970319312f0" kindref="member">bcm_plp_gallardo28_datapath_t</ref></type>
+        <definition>bcm_plp_gallardo28_datapath_t _bcm_plp_gallardo28_device_aux_modes_s::datapath</definition>
+        <argsstring></argsstring>
+        <name>datapath</name>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_common_defines.h" line="2746" column="1" bodyfile="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_common_defines.h" bodystart="2746" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="variable" id="struct__bcm__plp__gallardo28__device__aux__modes__s_1ab12df82e020a45ded3b77cd888f2e2df" prot="public" static="no" mutable="no">
+        <type>unsigned int</type>
+        <definition>unsigned int _bcm_plp_gallardo28_device_aux_modes_s::module_auto_detect_en</definition>
+        <argsstring></argsstring>
+        <name>module_auto_detect_en</name>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_common_defines.h" line="2747" column="1" bodyfile="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_common_defines.h" bodystart="2747" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="variable" id="struct__bcm__plp__gallardo28__device__aux__modes__s_1a27a3126daae86ab2a9c228ef4ce5c3bf" prot="public" static="no" mutable="no">
+        <type>unsigned int</type>
+        <definition>unsigned int _bcm_plp_gallardo28_device_aux_modes_s::rx_los_en</definition>
+        <argsstring></argsstring>
+        <name>rx_los_en</name>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_common_defines.h" line="2748" column="1" bodyfile="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_common_defines.h" bodystart="2748" bodyend="-1"/>
+      </memberdef>
+      </sectiondef>
+    <briefdescription>
+    </briefdescription>
+    <detaileddescription>
+<para>Gallardo28 device aux mode</para><para>This structure is used to set chip specific features in bcm_plp_mode_config_set/get APIs. <linebreak/>
+ <itemizedlist>
+<listitem><para>datapath <linebreak/>
+ Select datapath, e.g. bcm_plp_gallardo28_DATAPATH_20 etc. <linebreak/>
+ Note: 20 bit datapath is used during initialization (e.g. CL72 training, loopback mode and PRBS). 20 bit datapath is enabled after device reset, thus, 4 bit datapath needs to be <linebreak/>
+ explicitly enabled at the end of initialization procedure before data traffic commences. <linebreak/>
+ </para></listitem>
+<listitem><para>module_auto_detect_en <linebreak/>
+Enable auto module detection for SFP and QSFP modules <linebreak/>
+ 1 enable auto module detect <linebreak/>
+ 0 Disable auto module detect <linebreak/>
+</para></listitem>
+<listitem><para>rx_los_en <linebreak/>
+Enable RX LOS feature <linebreak/>
+ 1 enable RX LOS <linebreak/>
+ 0 Disable RX LOS <linebreak/>
+</para></listitem>
+</itemizedlist>
+</para>    </detaileddescription>
+    <location file="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_common_defines.h" line="2745" column="1" bodyfile="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_common_defines.h" bodystart="2745" bodyend="2749"/>
+    <listofallmembers>
+      <member refid="struct__bcm__plp__gallardo28__device__aux__modes__s_1a943ad012624d17ce79e43eef7d25a7f4" prot="public" virt="non-virtual"><scope>_bcm_plp_gallardo28_device_aux_modes_s</scope><name>datapath</name></member>
+      <member refid="struct__bcm__plp__gallardo28__device__aux__modes__s_1ab12df82e020a45ded3b77cd888f2e2df" prot="public" virt="non-virtual"><scope>_bcm_plp_gallardo28_device_aux_modes_s</scope><name>module_auto_detect_en</name></member>
+      <member refid="struct__bcm__plp__gallardo28__device__aux__modes__s_1a27a3126daae86ab2a9c228ef4ce5c3bf" prot="public" virt="non-virtual"><scope>_bcm_plp_gallardo28_device_aux_modes_s</scope><name>rx_los_en</name></member>
+    </listofallmembers>
+  </compounddef>
+</doxygen>

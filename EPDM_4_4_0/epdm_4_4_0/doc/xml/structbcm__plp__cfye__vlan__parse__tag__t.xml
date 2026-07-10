@@ -1,0 +1,103 @@
+<?xml version='1.0' encoding='UTF-8' standalone='no'?>
+<doxygen xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="compound.xsd" version="1.8.5">
+  <compounddef id="structbcm__plp__cfye__vlan__parse__tag__t" kind="struct" prot="public">
+    <compoundname>bcm_plp_cfye_vlan_parse_tag_t</compoundname>
+    <includes local="no">epdm_bcm_common_sec_defines.h</includes>
+      <sectiondef kind="public-attrib">
+      <memberdef kind="variable" id="structbcm__plp__cfye__vlan__parse__tag__t_1a42525d5b67798c19c349f64e7fc3d617" prot="public" static="no" mutable="no">
+        <type>unsigned char</type>
+        <definition>unsigned char bcm_plp_cfye_vlan_parse_tag_t::fparse_qtag</definition>
+        <argsstring></argsstring>
+        <name>fparse_qtag</name>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_common_sec_defines.h" line="341" column="1" bodyfile="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_common_sec_defines.h" bodystart="341" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="variable" id="structbcm__plp__cfye__vlan__parse__tag__t_1a697cd23cd0bf336978c51b69dac58287" prot="public" static="no" mutable="no">
+        <type>unsigned char</type>
+        <definition>unsigned char bcm_plp_cfye_vlan_parse_tag_t::fparse_stag1</definition>
+        <argsstring></argsstring>
+        <name>fparse_stag1</name>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_common_sec_defines.h" line="342" column="1" bodyfile="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_common_sec_defines.h" bodystart="342" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="variable" id="structbcm__plp__cfye__vlan__parse__tag__t_1ae4957acfefaf84828043163349fab8b3" prot="public" static="no" mutable="no">
+        <type>unsigned char</type>
+        <definition>unsigned char bcm_plp_cfye_vlan_parse_tag_t::fparse_stag2</definition>
+        <argsstring></argsstring>
+        <name>fparse_stag2</name>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_common_sec_defines.h" line="343" column="1" bodyfile="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_common_sec_defines.h" bodystart="343" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="variable" id="structbcm__plp__cfye__vlan__parse__tag__t_1aec322991c21c812b1578cc25a6e71cc0" prot="public" static="no" mutable="no">
+        <type>unsigned char</type>
+        <definition>unsigned char bcm_plp_cfye_vlan_parse_tag_t::fparse_stag3</definition>
+        <argsstring></argsstring>
+        <name>fparse_stag3</name>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_common_sec_defines.h" line="344" column="1" bodyfile="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_common_sec_defines.h" bodystart="344" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="variable" id="structbcm__plp__cfye__vlan__parse__tag__t_1a7bbb30df208c4890e1d16f9cb5690936" prot="public" static="no" mutable="no">
+        <type>unsigned char</type>
+        <definition>unsigned char bcm_plp_cfye_vlan_parse_tag_t::fparse_qinq</definition>
+        <argsstring></argsstring>
+        <name>fparse_qinq</name>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_common_sec_defines.h" line="345" column="1" bodyfile="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_common_sec_defines.h" bodystart="345" bodyend="-1"/>
+      </memberdef>
+      </sectiondef>
+    <briefdescription>
+    </briefdescription>
+    <detaileddescription>
+<para>VLAN tags parsing control</para><para><itemizedlist>
+<listitem><para>fparse_qtag <linebreak/>
+ Enable detection of VLAN tags matching qtag value <linebreak/>
+ </para></listitem>
+<listitem><para>fparse_stag1 <linebreak/>
+ Enable detection of VLAN tags matching stag1 value <linebreak/>
+ </para></listitem>
+<listitem><para>fparse_stag2 <linebreak/>
+ Enable detection of VLAN tags matching stag2 value <linebreak/>
+ </para></listitem>
+<listitem><para>fparse_stag3 <linebreak/>
+ Enable detection of VLAN tags matching stag3 value <linebreak/>
+ </para></listitem>
+<listitem><para>fparse_qinq <linebreak/>
+ Enable detection of multiple back-2-back VLAN tags (Q-in-Q and beyond) <linebreak/>
+</para></listitem>
+</itemizedlist>
+</para>    </detaileddescription>
+    <location file="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_common_sec_defines.h" line="340" column="1" bodyfile="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_common_sec_defines.h" bodystart="340" bodyend="346"/>
+    <listofallmembers>
+      <member refid="structbcm__plp__cfye__vlan__parse__tag__t_1a7bbb30df208c4890e1d16f9cb5690936" prot="public" virt="non-virtual"><scope>bcm_plp_cfye_vlan_parse_tag_t</scope><name>fparse_qinq</name></member>
+      <member refid="structbcm__plp__cfye__vlan__parse__tag__t_1a42525d5b67798c19c349f64e7fc3d617" prot="public" virt="non-virtual"><scope>bcm_plp_cfye_vlan_parse_tag_t</scope><name>fparse_qtag</name></member>
+      <member refid="structbcm__plp__cfye__vlan__parse__tag__t_1a697cd23cd0bf336978c51b69dac58287" prot="public" virt="non-virtual"><scope>bcm_plp_cfye_vlan_parse_tag_t</scope><name>fparse_stag1</name></member>
+      <member refid="structbcm__plp__cfye__vlan__parse__tag__t_1ae4957acfefaf84828043163349fab8b3" prot="public" virt="non-virtual"><scope>bcm_plp_cfye_vlan_parse_tag_t</scope><name>fparse_stag2</name></member>
+      <member refid="structbcm__plp__cfye__vlan__parse__tag__t_1aec322991c21c812b1578cc25a6e71cc0" prot="public" virt="non-virtual"><scope>bcm_plp_cfye_vlan_parse_tag_t</scope><name>fparse_stag3</name></member>
+    </listofallmembers>
+  </compounddef>
+</doxygen>

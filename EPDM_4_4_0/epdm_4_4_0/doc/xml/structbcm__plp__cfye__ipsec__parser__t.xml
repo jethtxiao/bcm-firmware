@@ -1,0 +1,307 @@
+<?xml version='1.0' encoding='UTF-8' standalone='no'?>
+<doxygen xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="compound.xsd" version="1.8.5">
+  <compounddef id="structbcm__plp__cfye__ipsec__parser__t" kind="struct" prot="public">
+    <compoundname>bcm_plp_cfye_ipsec_parser_t</compoundname>
+    <includes local="no">epdm_bcm_common_sec_defines.h</includes>
+      <sectiondef kind="public-attrib">
+      <memberdef kind="variable" id="structbcm__plp__cfye__ipsec__parser__t_1abe3eca3b9dc583e127ee33a533cb7684" prot="public" static="no" mutable="no">
+        <type>unsigned char</type>
+        <definition>unsigned char bcm_plp_cfye_ipsec_parser_t::fparse_ip</definition>
+        <argsstring></argsstring>
+        <name>fparse_ip</name>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_common_sec_defines.h" line="502" column="1" bodyfile="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_common_sec_defines.h" bodystart="502" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="variable" id="structbcm__plp__cfye__ipsec__parser__t_1abfd5234c663ca08c979d3b2edee18c14" prot="public" static="no" mutable="no">
+        <type>unsigned char</type>
+        <definition>unsigned char bcm_plp_cfye_ipsec_parser_t::fparse_udp</definition>
+        <argsstring></argsstring>
+        <name>fparse_udp</name>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_common_sec_defines.h" line="503" column="1" bodyfile="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_common_sec_defines.h" bodystart="503" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="variable" id="structbcm__plp__cfye__ipsec__parser__t_1a8c75af68e4e6faaf5ded031c53b1543e" prot="public" static="no" mutable="no">
+        <type>unsigned char</type>
+        <definition>unsigned char bcm_plp_cfye_ipsec_parser_t::fparse_nat</definition>
+        <argsstring></argsstring>
+        <name>fparse_nat</name>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_common_sec_defines.h" line="504" column="1" bodyfile="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_common_sec_defines.h" bodystart="504" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="variable" id="structbcm__plp__cfye__ipsec__parser__t_1ae921652b29965dbeedfa42770e349573" prot="public" static="no" mutable="no">
+        <type>unsigned char</type>
+        <definition>unsigned char bcm_plp_cfye_ipsec_parser_t::fparse_esp</definition>
+        <argsstring></argsstring>
+        <name>fparse_esp</name>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_common_sec_defines.h" line="505" column="1" bodyfile="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_common_sec_defines.h" bodystart="505" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="variable" id="structbcm__plp__cfye__ipsec__parser__t_1a86d2827d609ec572b78d8c89c47b5be4" prot="public" static="no" mutable="no">
+        <type>unsigned char</type>
+        <definition>unsigned char bcm_plp_cfye_ipsec_parser_t::fparse_ike</definition>
+        <argsstring></argsstring>
+        <name>fparse_ike</name>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_common_sec_defines.h" line="506" column="1" bodyfile="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_common_sec_defines.h" bodystart="506" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="variable" id="structbcm__plp__cfye__ipsec__parser__t_1a079ede7de98c1b1e423c3420b1b96125" prot="public" static="no" mutable="no">
+        <type>unsigned char</type>
+        <definition>unsigned char bcm_plp_cfye_ipsec_parser_t::fparse_natike</definition>
+        <argsstring></argsstring>
+        <name>fparse_natike</name>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_common_sec_defines.h" line="507" column="1" bodyfile="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_common_sec_defines.h" bodystart="507" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="variable" id="structbcm__plp__cfye__ipsec__parser__t_1a2f95521519faf4928794c0795fd54d65" prot="public" static="no" mutable="no">
+        <type>unsigned char</type>
+        <definition>unsigned char bcm_plp_cfye_ipsec_parser_t::fparse_nat_keepalive</definition>
+        <argsstring></argsstring>
+        <name>fparse_nat_keepalive</name>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_common_sec_defines.h" line="508" column="1" bodyfile="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_common_sec_defines.h" bodystart="508" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="variable" id="structbcm__plp__cfye__ipsec__parser__t_1a96d7888dcf1092cb982a50c40931acca" prot="public" static="no" mutable="no">
+        <type>unsigned char</type>
+        <definition>unsigned char bcm_plp_cfye_ipsec_parser_t::fverify_udp_chksum</definition>
+        <argsstring></argsstring>
+        <name>fverify_udp_chksum</name>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_common_sec_defines.h" line="509" column="1" bodyfile="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_common_sec_defines.h" bodystart="509" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="variable" id="structbcm__plp__cfye__ipsec__parser__t_1af3c41d2940b2939ae57b52bd36363e0d" prot="public" static="no" mutable="no">
+        <type>unsigned char</type>
+        <definition>unsigned char bcm_plp_cfye_ipsec_parser_t::fmac_da_check</definition>
+        <argsstring></argsstring>
+        <name>fmac_da_check</name>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_common_sec_defines.h" line="510" column="1" bodyfile="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_common_sec_defines.h" bodystart="510" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="variable" id="structbcm__plp__cfye__ipsec__parser__t_1ad642624ec481139eadefd4133675b824" prot="public" static="no" mutable="no">
+        <type>unsigned char</type>
+        <definition>unsigned char bcm_plp_cfye_ipsec_parser_t::fallow_fragments</definition>
+        <argsstring></argsstring>
+        <name>fallow_fragments</name>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_common_sec_defines.h" line="511" column="1" bodyfile="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_common_sec_defines.h" bodystart="511" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="variable" id="structbcm__plp__cfye__ipsec__parser__t_1ab977643b60ae7cd6b2faed918467f3fa" prot="public" static="no" mutable="no">
+        <type>unsigned char</type>
+        <definition>unsigned char bcm_plp_cfye_ipsec_parser_t::fignore_ipv4_chksum</definition>
+        <argsstring></argsstring>
+        <name>fignore_ipv4_chksum</name>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_common_sec_defines.h" line="512" column="1" bodyfile="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_common_sec_defines.h" bodystart="512" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="variable" id="structbcm__plp__cfye__ipsec__parser__t_1a205b720a3381b89d8b0f033c60f65441" prot="public" static="no" mutable="no">
+        <type>unsigned char</type>
+        <definition>unsigned char bcm_plp_cfye_ipsec_parser_t::fsub_parse_ike</definition>
+        <argsstring></argsstring>
+        <name>fsub_parse_ike</name>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_common_sec_defines.h" line="513" column="1" bodyfile="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_common_sec_defines.h" bodystart="513" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="variable" id="structbcm__plp__cfye__ipsec__parser__t_1a13e87af8b7e36f677d7769970c1d313d" prot="public" static="no" mutable="no">
+        <type>unsigned char</type>
+        <definition>unsigned char bcm_plp_cfye_ipsec_parser_t::fsub_parse_natike</definition>
+        <argsstring></argsstring>
+        <name>fsub_parse_natike</name>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_common_sec_defines.h" line="514" column="1" bodyfile="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_common_sec_defines.h" bodystart="514" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="variable" id="structbcm__plp__cfye__ipsec__parser__t_1ad4e7d644bded71c8a8259effc90719df" prot="public" static="no" mutable="no">
+        <type>unsigned char</type>
+        <definition>unsigned char bcm_plp_cfye_ipsec_parser_t::fsub_parse_nat_keepalive</definition>
+        <argsstring></argsstring>
+        <name>fsub_parse_nat_keepalive</name>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_common_sec_defines.h" line="515" column="1" bodyfile="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_common_sec_defines.h" bodystart="515" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="variable" id="structbcm__plp__cfye__ipsec__parser__t_1aa9268e5f186d0367338ba363d1391b2a" prot="public" static="no" mutable="no">
+        <type>unsigned short</type>
+        <definition>unsigned short bcm_plp_cfye_ipsec_parser_t::ike_port</definition>
+        <argsstring></argsstring>
+        <name>ike_port</name>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+<para>Global Controls </para>        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_common_sec_defines.h" line="517" column="1" bodyfile="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_common_sec_defines.h" bodystart="517" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="variable" id="structbcm__plp__cfye__ipsec__parser__t_1ad01d7a5625c9da2b007e5605f298ce25" prot="public" static="no" mutable="no">
+        <type>unsigned short</type>
+        <definition>unsigned short bcm_plp_cfye_ipsec_parser_t::nat_port</definition>
+        <argsstring></argsstring>
+        <name>nat_port</name>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_common_sec_defines.h" line="518" column="1" bodyfile="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_common_sec_defines.h" bodystart="518" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="variable" id="structbcm__plp__cfye__ipsec__parser__t_1aa0f1006875c2052832e5f7308251c8cc" prot="public" static="no" mutable="no">
+        <type>unsigned char</type>
+        <definition>unsigned char bcm_plp_cfye_ipsec_parser_t::mac_da[6]</definition>
+        <argsstring>[6]</argsstring>
+        <name>mac_da</name>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_common_sec_defines.h" line="519" column="1" bodyfile="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_common_sec_defines.h" bodystart="519" bodyend="-1"/>
+      </memberdef>
+      </sectiondef>
+    <briefdescription>
+    </briefdescription>
+    <detaileddescription>
+<para>IPsec specific parser configuration</para><para><itemizedlist>
+<listitem><para>fparse_ip <linebreak/>
+ Enable outer IP header parsing <linebreak/>
+ </para></listitem>
+<listitem><para>fparse_udp <linebreak/>
+ Enable UDP parsing after outer IP header <linebreak/>
+ </para></listitem>
+<listitem><para>fparse_nat <linebreak/>
+ Enable parsing of UDP encapsulated packets <linebreak/>
+ </para></listitem>
+<listitem><para>fparse_esp <linebreak/>
+ Enable detection of ESP header <linebreak/>
+ </para></listitem>
+<listitem><para>fparse_ike <linebreak/>
+ Enable detection and bypassing of IKE v1/v2 header <linebreak/>
+ </para></listitem>
+<listitem><para>fparse_natike <linebreak/>
+ Enable detection and bypassing of NAT-T IKE <linebreak/>
+ </para></listitem>
+<listitem><para>fparse_nat_keepalive <linebreak/>
+ Enable detection and bypassing of NAT Keepalive <linebreak/>
+ </para></listitem>
+<listitem><para>fverify_udp_chksum <linebreak/>
+ Ingress-only field: Enable detection and bypassing of UDP headers that have non-zero checksum <linebreak/>
+ </para></listitem>
+<listitem><para>fmac_da_check <linebreak/>
+ Ingress-only field: Enable MAC DA check for IPsec processing <linebreak/>
+ </para></listitem>
+<listitem><para>fallow_fragments <linebreak/>
+ Ingress-only field: allow fragments <linebreak/>
+ </para></listitem>
+<listitem><para>fignore_ipv4_chksum <linebreak/>
+ Ingress-only field: ignore IPv5 Checksum <linebreak/>
+ </para></listitem>
+<listitem><para>fsub_parse_ike <linebreak/>
+ Ingress-only field: mark IKE packets as sub-control packets <linebreak/>
+ </para></listitem>
+<listitem><para>fsub_parse_natike <linebreak/>
+ Ingress-only field: mark NAT-T IKE packets as sub-control packets <linebreak/>
+ </para></listitem>
+<listitem><para>fsub_parse_nat_keepalive <linebreak/>
+ Ingress-only field: mark NAT-T Keep Alive packets as sub-control packets <linebreak/>
+ </para></listitem>
+<listitem><para>ike_port <linebreak/>
+ Default IKE port <linebreak/>
+ </para></listitem>
+<listitem><para>nat_port <linebreak/>
+ Default NAT port <linebreak/>
+ </para></listitem>
+<listitem><para>mac_da <linebreak/>
+ MAC destination address, 6 bytes <linebreak/>
+</para></listitem>
+</itemizedlist>
+</para>    </detaileddescription>
+    <location file="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_common_sec_defines.h" line="501" column="1" bodyfile="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_common_sec_defines.h" bodystart="500" bodyend="520"/>
+    <listofallmembers>
+      <member refid="structbcm__plp__cfye__ipsec__parser__t_1ad642624ec481139eadefd4133675b824" prot="public" virt="non-virtual"><scope>bcm_plp_cfye_ipsec_parser_t</scope><name>fallow_fragments</name></member>
+      <member refid="structbcm__plp__cfye__ipsec__parser__t_1ab977643b60ae7cd6b2faed918467f3fa" prot="public" virt="non-virtual"><scope>bcm_plp_cfye_ipsec_parser_t</scope><name>fignore_ipv4_chksum</name></member>
+      <member refid="structbcm__plp__cfye__ipsec__parser__t_1af3c41d2940b2939ae57b52bd36363e0d" prot="public" virt="non-virtual"><scope>bcm_plp_cfye_ipsec_parser_t</scope><name>fmac_da_check</name></member>
+      <member refid="structbcm__plp__cfye__ipsec__parser__t_1ae921652b29965dbeedfa42770e349573" prot="public" virt="non-virtual"><scope>bcm_plp_cfye_ipsec_parser_t</scope><name>fparse_esp</name></member>
+      <member refid="structbcm__plp__cfye__ipsec__parser__t_1a86d2827d609ec572b78d8c89c47b5be4" prot="public" virt="non-virtual"><scope>bcm_plp_cfye_ipsec_parser_t</scope><name>fparse_ike</name></member>
+      <member refid="structbcm__plp__cfye__ipsec__parser__t_1abe3eca3b9dc583e127ee33a533cb7684" prot="public" virt="non-virtual"><scope>bcm_plp_cfye_ipsec_parser_t</scope><name>fparse_ip</name></member>
+      <member refid="structbcm__plp__cfye__ipsec__parser__t_1a8c75af68e4e6faaf5ded031c53b1543e" prot="public" virt="non-virtual"><scope>bcm_plp_cfye_ipsec_parser_t</scope><name>fparse_nat</name></member>
+      <member refid="structbcm__plp__cfye__ipsec__parser__t_1a2f95521519faf4928794c0795fd54d65" prot="public" virt="non-virtual"><scope>bcm_plp_cfye_ipsec_parser_t</scope><name>fparse_nat_keepalive</name></member>
+      <member refid="structbcm__plp__cfye__ipsec__parser__t_1a079ede7de98c1b1e423c3420b1b96125" prot="public" virt="non-virtual"><scope>bcm_plp_cfye_ipsec_parser_t</scope><name>fparse_natike</name></member>
+      <member refid="structbcm__plp__cfye__ipsec__parser__t_1abfd5234c663ca08c979d3b2edee18c14" prot="public" virt="non-virtual"><scope>bcm_plp_cfye_ipsec_parser_t</scope><name>fparse_udp</name></member>
+      <member refid="structbcm__plp__cfye__ipsec__parser__t_1a205b720a3381b89d8b0f033c60f65441" prot="public" virt="non-virtual"><scope>bcm_plp_cfye_ipsec_parser_t</scope><name>fsub_parse_ike</name></member>
+      <member refid="structbcm__plp__cfye__ipsec__parser__t_1ad4e7d644bded71c8a8259effc90719df" prot="public" virt="non-virtual"><scope>bcm_plp_cfye_ipsec_parser_t</scope><name>fsub_parse_nat_keepalive</name></member>
+      <member refid="structbcm__plp__cfye__ipsec__parser__t_1a13e87af8b7e36f677d7769970c1d313d" prot="public" virt="non-virtual"><scope>bcm_plp_cfye_ipsec_parser_t</scope><name>fsub_parse_natike</name></member>
+      <member refid="structbcm__plp__cfye__ipsec__parser__t_1a96d7888dcf1092cb982a50c40931acca" prot="public" virt="non-virtual"><scope>bcm_plp_cfye_ipsec_parser_t</scope><name>fverify_udp_chksum</name></member>
+      <member refid="structbcm__plp__cfye__ipsec__parser__t_1aa9268e5f186d0367338ba363d1391b2a" prot="public" virt="non-virtual"><scope>bcm_plp_cfye_ipsec_parser_t</scope><name>ike_port</name></member>
+      <member refid="structbcm__plp__cfye__ipsec__parser__t_1aa0f1006875c2052832e5f7308251c8cc" prot="public" virt="non-virtual"><scope>bcm_plp_cfye_ipsec_parser_t</scope><name>mac_da</name></member>
+      <member refid="structbcm__plp__cfye__ipsec__parser__t_1ad01d7a5625c9da2b007e5605f298ce25" prot="public" virt="non-virtual"><scope>bcm_plp_cfye_ipsec_parser_t</scope><name>nat_port</name></member>
+    </listofallmembers>
+  </compounddef>
+</doxygen>

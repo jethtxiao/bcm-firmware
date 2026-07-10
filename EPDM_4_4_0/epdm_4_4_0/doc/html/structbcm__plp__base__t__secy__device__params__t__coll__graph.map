@@ -1,0 +1,28 @@
+<map id="bcm_plp_base_t_secy_device_params_t" name="bcm_plp_base_t_secy_device_params_t">
+<area shape="rect" id="node2" href="$structbcm__plp__base__t__secy__device__control__t.html" title="bcm_plp_base_t_secy\l_device_control_t" alt="" coords="744,209,908,250"/>
+<area shape="rect" id="node3" href="$structbcm__plp__base__t__secy__header__parser__t.html" title="bcm_plp_base_t_secy\l_header_parser_t" alt="" coords="744,274,908,315"/>
+<area shape="rect" id="node4" href="$structbcm__plp__base__t__secy__sectag__parser__t.html" title="bcm_plp_base_t_secy\l_sectag_parser_t" alt="" coords="342,13,506,54"/>
+<area shape="rect" id="node5" href="$structbcm__plp__base__t__secy__st__vlan__parser__t.html" title="bcm_plp_base_t_secy\l_st_vlan_parser_t" alt="" coords="342,78,506,119"/>
+<area shape="rect" id="node6" href="$structbcm__plp__base__t__secy__snap__llc__parser__t.html" title="bcm_plp_base_t_secy\l_snap_llc_parser_t" alt="" coords="342,143,506,185"/>
+<area shape="rect" id="node7" href="$structbcm__plp__base__t__secy__snap__parser__t.html" title="bcm_plp_base_t_secy\l_snap_parser_t" alt="" coords="16,13,180,54"/>
+<area shape="rect" id="node8" href="$structbcm__plp__base__t__secy__llc__parser__t.html" title="bcm_plp_base_t_secy\l_llc_parser_t" alt="" coords="16,78,180,119"/>
+<area shape="rect" id="node9" href="$structbcm__plp__base__t__secy__snap__llc__parse__jumbo__t.html" title="bcm_plp_base_t_secy\l_snap_llc_parse_jumbo_t" alt="" coords="5,143,191,185"/>
+<area shape="rect" id="node10" href="$structbcm__plp__base__t__secy__pbb__parser__t.html" title="bcm_plp_base_t_secy\l_pbb_parser_t" alt="" coords="342,209,506,250"/>
+<area shape="rect" id="node11" href="$structbcm__plp__base__t__secy__pbb__etype__t.html" title="bcm_plp_base_t_secy\l_pbb_etype_t" alt="" coords="16,209,180,250"/>
+<area shape="rect" id="node12" href="$structbcm__plp__base__t__secy__mpls__parser__t.html" title="bcm_plp_base_t_secy\l_mpls_parser_t" alt="" coords="342,274,506,315"/>
+<area shape="rect" id="node13" href="$structbcm__plp__base__t__secy__mpls__etype__t.html" title="bcm_plp_base_t_secy\l_mpls_etype_t" alt="" coords="16,274,180,315"/>
+<area shape="rect" id="node14" href="$structbcm__plp__base__t__secy__egress__header__t.html" title="bcm_plp_base_t_secy\l_egress_header_t" alt="" coords="342,339,506,381"/>
+<area shape="rect" id="node15" href="$structbcm__plp__base__t__secy__vlan__parser__t.html" title="bcm_plp_base_t_secy\l_vlan_parser_t" alt="" coords="342,405,506,446"/>
+<area shape="rect" id="node16" href="$structbcm__plp__base__t__secy__vlan__parse__tag__t.html" title="bcm_plp_base_t_secy\l_vlan_parse_tag_t" alt="" coords="16,405,180,446"/>
+<area shape="rect" id="node17" href="$structbcm__plp__base__t__secy__control__packet__t.html" title="bcm_plp_base_t_secy\l_control_packet_t" alt="" coords="744,541,908,582"/>
+<area shape="rect" id="node18" href="$structbcm__plp__base__t__secy__mac__da__et__range__match__rule__t.html" title="bcm_plp_base_t_secy\l_mac_da_et_range_match\l_rule_t" alt="" coords="328,533,520,589"/>
+<area shape="rect" id="node19" href="$structbcm__plp__base__t__secy__mac__da__range__match__rule__t.html" title="bcm_plp_base_t_secy\l_mac_da_range_match\l_rule_t" alt="" coords="12,492,184,548"/>
+<area shape="rect" id="node20" href="$structbcm__plp__base__t__secy__mac__da__et__match__rule__t.html" title="bcm_plp_base_t_secy\l_mac_da_et_match_rule_t" alt="" coords="328,614,520,655"/>
+<area shape="rect" id="node21" href="$structbcm__plp__base__t__secy__non__matching__control__t.html" title="bcm_plp_base_t_secy\l_non_matching_control_t" alt="" coords="733,606,919,647"/>
+<area shape="rect" id="node22" href="$structbcm__plp__base__t__secy__rules__sa__non__match__t.html" title="bcm_plp_base_t_secy\l_rules_sa_non_match_t" alt="" coords="337,679,511,721"/>
+<area shape="rect" id="node23" href="$structbcm__plp__base__t__secy__rules__non__sa__t.html" title="bcm_plp_base_t_secy\l_rules_non_sa_t" alt="" coords="16,679,180,721"/>
+<area shape="rect" id="node24" href="$structbcm__plp__base__t__secy__ctx__update__ctrl__t.html" title="bcm_plp_base_t_secy\l_ctx_update_ctrl_t" alt="" coords="744,671,908,713"/>
+<area shape="rect" id="node25" href="$structbcm__plp__base__t__secy__saf__ctrl__t.html" title="bcm_plp_base_t_secy\l_saf_ctrl_t" alt="" coords="744,737,908,778"/>
+<area shape="rect" id="node26" href="$structbcm__plp__base__t__secy__statistics__control__t.html" title="bcm_plp_base_t_secy\l_statistics_control_t" alt="" coords="744,805,908,846"/>
+<area shape="rect" id="node27" href="$structbcm__plp__base__t__secy__stat__counter__t.html" title="bcm_plp_base_t_secy\l_stat_counter_t" alt="" coords="342,806,506,847"/>
+</map>

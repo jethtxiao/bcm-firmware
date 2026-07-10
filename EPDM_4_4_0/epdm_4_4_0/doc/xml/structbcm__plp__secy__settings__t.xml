@@ -1,0 +1,624 @@
+<?xml version='1.0' encoding='UTF-8' standalone='no'?>
+<doxygen xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="compound.xsd" version="1.8.5">
+  <compounddef id="structbcm__plp__secy__settings__t" kind="struct" prot="public">
+    <compoundname>bcm_plp_secy_settings_t</compoundname>
+    <includes local="no">epdm_bcm_common_sec_defines.h</includes>
+      <sectiondef kind="public-attrib">
+      <memberdef kind="variable" id="structbcm__plp__secy__settings__t_1a53aeea36b2260b89f690accc7498cf34" prot="public" static="no" mutable="no">
+        <type>unsigned int</type>
+        <definition>unsigned int bcm_plp_secy_settings_t::seqnr_threshold</definition>
+        <argsstring></argsstring>
+        <name>seqnr_threshold</name>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_common_sec_defines.h" line="2295" column="1" bodyfile="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_common_sec_defines.h" bodystart="2295" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="variable" id="structbcm__plp__secy__settings__t_1ad8b3d17de5f0258568f2107b7a3b1771" prot="public" static="no" mutable="no">
+        <type>unsigned int</type>
+        <definition>unsigned int bcm_plp_secy_settings_t::seqnr_threshold_64_lo</definition>
+        <argsstring></argsstring>
+        <name>seqnr_threshold_64_lo</name>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_common_sec_defines.h" line="2296" column="1" bodyfile="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_common_sec_defines.h" bodystart="2296" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="variable" id="structbcm__plp__secy__settings__t_1a7e971a87f370ca856528c5097a9164ac" prot="public" static="no" mutable="no">
+        <type>unsigned int</type>
+        <definition>unsigned int bcm_plp_secy_settings_t::seqnr_threshold_64_hi</definition>
+        <argsstring></argsstring>
+        <name>seqnr_threshold_64_hi</name>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_common_sec_defines.h" line="2297" column="1" bodyfile="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_common_sec_defines.h" bodystart="2297" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="variable" id="structbcm__plp__secy__settings__t_1a396478f3a50b7bd40cc4d1e94c591126" prot="public" static="no" mutable="no">
+        <type>unsigned int</type>
+        <definition>unsigned int bcm_plp_secy_settings_t::sa_count_frame_thr_lo</definition>
+        <argsstring></argsstring>
+        <name>sa_count_frame_thr_lo</name>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_common_sec_defines.h" line="2298" column="1" bodyfile="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_common_sec_defines.h" bodystart="2298" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="variable" id="structbcm__plp__secy__settings__t_1aef319cb19f95c69f28b583f0f486eb8a" prot="public" static="no" mutable="no">
+        <type>unsigned int</type>
+        <definition>unsigned int bcm_plp_secy_settings_t::sa_count_frame_thr_hi</definition>
+        <argsstring></argsstring>
+        <name>sa_count_frame_thr_hi</name>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_common_sec_defines.h" line="2299" column="1" bodyfile="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_common_sec_defines.h" bodystart="2299" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="variable" id="structbcm__plp__secy__settings__t_1a19874c76add7d6ee08e9b9c68aaff066" prot="public" static="no" mutable="no">
+        <type>unsigned int</type>
+        <definition>unsigned int bcm_plp_secy_settings_t::secy_count_frame_thr_lo</definition>
+        <argsstring></argsstring>
+        <name>secy_count_frame_thr_lo</name>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_common_sec_defines.h" line="2300" column="1" bodyfile="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_common_sec_defines.h" bodystart="2300" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="variable" id="structbcm__plp__secy__settings__t_1a58e3ce801e1922936aa994e2f4997fd7" prot="public" static="no" mutable="no">
+        <type>unsigned int</type>
+        <definition>unsigned int bcm_plp_secy_settings_t::secy_count_frame_thr_hi</definition>
+        <argsstring></argsstring>
+        <name>secy_count_frame_thr_hi</name>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_common_sec_defines.h" line="2301" column="1" bodyfile="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_common_sec_defines.h" bodystart="2301" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="variable" id="structbcm__plp__secy__settings__t_1af907f8636bea31f1877aae6cf305a165" prot="public" static="no" mutable="no">
+        <type>unsigned int</type>
+        <definition>unsigned int bcm_plp_secy_settings_t::ifc_count_frame_thr_lo</definition>
+        <argsstring></argsstring>
+        <name>ifc_count_frame_thr_lo</name>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_common_sec_defines.h" line="2302" column="1" bodyfile="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_common_sec_defines.h" bodystart="2302" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="variable" id="structbcm__plp__secy__settings__t_1ae281db90d0dc730d83454cff8dba1f52" prot="public" static="no" mutable="no">
+        <type>unsigned int</type>
+        <definition>unsigned int bcm_plp_secy_settings_t::ifc_count_frame_thr_hi</definition>
+        <argsstring></argsstring>
+        <name>ifc_count_frame_thr_hi</name>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_common_sec_defines.h" line="2303" column="1" bodyfile="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_common_sec_defines.h" bodystart="2303" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="variable" id="structbcm__plp__secy__settings__t_1a458208a06ffb0359f1bbb8eebacd9293" prot="public" static="no" mutable="no">
+        <type>unsigned int</type>
+        <definition>unsigned int bcm_plp_secy_settings_t::ifc1_count_frame_thr_lo</definition>
+        <argsstring></argsstring>
+        <name>ifc1_count_frame_thr_lo</name>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_common_sec_defines.h" line="2304" column="1" bodyfile="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_common_sec_defines.h" bodystart="2304" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="variable" id="structbcm__plp__secy__settings__t_1a772647c6eb0122fffeb65f8db05a3fc6" prot="public" static="no" mutable="no">
+        <type>unsigned int</type>
+        <definition>unsigned int bcm_plp_secy_settings_t::ifc1_count_frame_thr_hi</definition>
+        <argsstring></argsstring>
+        <name>ifc1_count_frame_thr_hi</name>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_common_sec_defines.h" line="2305" column="1" bodyfile="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_common_sec_defines.h" bodystart="2305" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="variable" id="structbcm__plp__secy__settings__t_1a82d36bf771c19f2df1c8a9cfbb36ef52" prot="public" static="no" mutable="no">
+        <type>unsigned int</type>
+        <definition>unsigned int bcm_plp_secy_settings_t::rxcam_count_frame_thr_lo</definition>
+        <argsstring></argsstring>
+        <name>rxcam_count_frame_thr_lo</name>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_common_sec_defines.h" line="2306" column="1" bodyfile="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_common_sec_defines.h" bodystart="2306" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="variable" id="structbcm__plp__secy__settings__t_1a3328583ff2ddcc08b807e61437d2f8cf" prot="public" static="no" mutable="no">
+        <type>unsigned int</type>
+        <definition>unsigned int bcm_plp_secy_settings_t::rxcam_count_frame_thr_hi</definition>
+        <argsstring></argsstring>
+        <name>rxcam_count_frame_thr_hi</name>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_common_sec_defines.h" line="2307" column="1" bodyfile="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_common_sec_defines.h" bodystart="2307" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="variable" id="structbcm__plp__secy__settings__t_1a4c85ffd4f454410a8bb78f68881d64c1" prot="public" static="no" mutable="no">
+        <type>unsigned int</type>
+        <definition>unsigned int bcm_plp_secy_settings_t::sa_count_octet_thr_lo</definition>
+        <argsstring></argsstring>
+        <name>sa_count_octet_thr_lo</name>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_common_sec_defines.h" line="2308" column="1" bodyfile="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_common_sec_defines.h" bodystart="2308" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="variable" id="structbcm__plp__secy__settings__t_1aa030b30c2283de8c7daaea409babcb7a" prot="public" static="no" mutable="no">
+        <type>unsigned int</type>
+        <definition>unsigned int bcm_plp_secy_settings_t::sa_count_octet_thr_hi</definition>
+        <argsstring></argsstring>
+        <name>sa_count_octet_thr_hi</name>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_common_sec_defines.h" line="2309" column="1" bodyfile="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_common_sec_defines.h" bodystart="2309" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="variable" id="structbcm__plp__secy__settings__t_1a43bc6012debdb82f305fbf5b86e8d004" prot="public" static="no" mutable="no">
+        <type>unsigned int</type>
+        <definition>unsigned int bcm_plp_secy_settings_t::ifc_count_octet_thr_lo</definition>
+        <argsstring></argsstring>
+        <name>ifc_count_octet_thr_lo</name>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_common_sec_defines.h" line="2310" column="1" bodyfile="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_common_sec_defines.h" bodystart="2310" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="variable" id="structbcm__plp__secy__settings__t_1a35621f5bfcbbd31b4dfd7d38183d5325" prot="public" static="no" mutable="no">
+        <type>unsigned int</type>
+        <definition>unsigned int bcm_plp_secy_settings_t::ifc_count_octet_thr_hi</definition>
+        <argsstring></argsstring>
+        <name>ifc_count_octet_thr_hi</name>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_common_sec_defines.h" line="2311" column="1" bodyfile="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_common_sec_defines.h" bodystart="2311" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="variable" id="structbcm__plp__secy__settings__t_1a7ded3792101acba54a1e3a703d48b074" prot="public" static="no" mutable="no">
+        <type>unsigned int</type>
+        <definition>unsigned int bcm_plp_secy_settings_t::ifc1_count_octet_thr_lo</definition>
+        <argsstring></argsstring>
+        <name>ifc1_count_octet_thr_lo</name>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_common_sec_defines.h" line="2312" column="1" bodyfile="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_common_sec_defines.h" bodystart="2312" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="variable" id="structbcm__plp__secy__settings__t_1ad8d9777cdb86d3c49bd9acea756263b2" prot="public" static="no" mutable="no">
+        <type>unsigned int</type>
+        <definition>unsigned int bcm_plp_secy_settings_t::ifc1_count_octet_thr_hi</definition>
+        <argsstring></argsstring>
+        <name>ifc1_count_octet_thr_hi</name>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_common_sec_defines.h" line="2313" column="1" bodyfile="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_common_sec_defines.h" bodystart="2313" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="variable" id="structbcm__plp__secy__settings__t_1afba6582350b01e92743c92b47e9df561" prot="public" static="no" mutable="no">
+        <type>unsigned char</type>
+        <definition>unsigned char bcm_plp_secy_settings_t::count_inc_dis_ctrl</definition>
+        <argsstring></argsstring>
+        <name>count_inc_dis_ctrl</name>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_common_sec_defines.h" line="2314" column="1" bodyfile="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_common_sec_defines.h" bodystart="2314" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="variable" id="structbcm__plp__secy__settings__t_1a56195b52b93be539b8bc189811e0b772" prot="public" static="no" mutable="no">
+        <type>unsigned char</type>
+        <definition>unsigned char bcm_plp_secy_settings_t::fflow_cypt_auth</definition>
+        <argsstring></argsstring>
+        <name>fflow_cypt_auth</name>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_common_sec_defines.h" line="2315" column="1" bodyfile="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_common_sec_defines.h" bodystart="2315" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="variable" id="structbcm__plp__secy__settings__t_1af72d5d9321e80835adcb9c10173faf41" prot="public" static="no" mutable="no">
+        <type><ref refid="structbcm__plp__secy__rules__non__sa__t" kindref="compound">bcm_plp_secy_rules_non_sa_t</ref></type>
+        <definition>bcm_plp_secy_rules_non_sa_t bcm_plp_secy_settings_t::drop_bypass</definition>
+        <argsstring></argsstring>
+        <name>drop_bypass</name>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_common_sec_defines.h" line="2316" column="1" bodyfile="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_common_sec_defines.h" bodystart="2316" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="variable" id="structbcm__plp__secy__settings__t_1af949d2844da3b76bd9a5ac575c4ea91d" prot="public" static="no" mutable="no">
+        <type>unsigned int</type>
+        <definition>unsigned int bcm_plp_secy_settings_t::max_channel_count</definition>
+        <argsstring></argsstring>
+        <name>max_channel_count</name>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_common_sec_defines.h" line="2317" column="1" bodyfile="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_common_sec_defines.h" bodystart="2317" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="variable" id="structbcm__plp__secy__settings__t_1a06956e3bb41da91dcf4ef8f7fe7ccd10" prot="public" static="no" mutable="no">
+        <type>unsigned int</type>
+        <definition>unsigned int bcm_plp_secy_settings_t::max_vport_count</definition>
+        <argsstring></argsstring>
+        <name>max_vport_count</name>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_common_sec_defines.h" line="2318" column="1" bodyfile="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_common_sec_defines.h" bodystart="2318" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="variable" id="structbcm__plp__secy__settings__t_1ab8983af01be64bb6a4562ea13adfa537" prot="public" static="no" mutable="no">
+        <type>unsigned int</type>
+        <definition>unsigned int bcm_plp_secy_settings_t::max_sa_count</definition>
+        <argsstring></argsstring>
+        <name>max_sa_count</name>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_common_sec_defines.h" line="2319" column="1" bodyfile="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_common_sec_defines.h" bodystart="2319" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="variable" id="structbcm__plp__secy__settings__t_1a02280f2257decc39098a5e094527a7b6" prot="public" static="no" mutable="no">
+        <type>unsigned int</type>
+        <definition>unsigned int bcm_plp_secy_settings_t::max_sc_count</definition>
+        <argsstring></argsstring>
+        <name>max_sc_count</name>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_common_sec_defines.h" line="2320" column="1" bodyfile="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_common_sec_defines.h" bodystart="2320" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="variable" id="structbcm__plp__secy__settings__t_1ad850b71c006dbb64bade99ed915b23de" prot="public" static="no" mutable="no">
+        <type>unsigned int</type>
+        <definition>unsigned int bcm_plp_secy_settings_t::eop_timeout_val</definition>
+        <argsstring></argsstring>
+        <name>eop_timeout_val</name>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_common_sec_defines.h" line="2321" column="1" bodyfile="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_common_sec_defines.h" bodystart="2321" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="variable" id="structbcm__plp__secy__settings__t_1ac4869f8dbc17d4413bcf5f446ab64c45" prot="public" static="no" mutable="no">
+        <type>unsigned int</type>
+        <definition>unsigned int bcm_plp_secy_settings_t::eop_timeout_ctrl</definition>
+        <argsstring></argsstring>
+        <name>eop_timeout_ctrl</name>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_common_sec_defines.h" line="2322" column="1" bodyfile="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_common_sec_defines.h" bodystart="2322" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="variable" id="structbcm__plp__secy__settings__t_1a933adfff2259aa980a44ae134947baeb" prot="public" static="no" mutable="no">
+        <type>unsigned int</type>
+        <definition>unsigned int bcm_plp_secy_settings_t::ecc_correctable_thr</definition>
+        <argsstring></argsstring>
+        <name>ecc_correctable_thr</name>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_common_sec_defines.h" line="2323" column="1" bodyfile="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_common_sec_defines.h" bodystart="2323" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="variable" id="structbcm__plp__secy__settings__t_1ac036abff4f9fbfbc354c5c864a80c1c9" prot="public" static="no" mutable="no">
+        <type>unsigned int</type>
+        <definition>unsigned int bcm_plp_secy_settings_t::ecc_uncorrectable_thr</definition>
+        <argsstring></argsstring>
+        <name>ecc_uncorrectable_thr</name>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_common_sec_defines.h" line="2324" column="1" bodyfile="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_common_sec_defines.h" bodystart="2324" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="variable" id="structbcm__plp__secy__settings__t_1a51100dd26809fd9d5f3e1beb1fa586ce" prot="public" static="no" mutable="no">
+        <type>unsigned int</type>
+        <definition>unsigned int bcm_plp_secy_settings_t::eop_timeout_ctrl_ext</definition>
+        <argsstring></argsstring>
+        <name>eop_timeout_ctrl_ext</name>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_common_sec_defines.h" line="2325" column="1" bodyfile="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_common_sec_defines.h" bodystart="2325" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="variable" id="structbcm__plp__secy__settings__t_1aad031c99120dc3715ab7be18cef5ae74" prot="public" static="no" mutable="no">
+        <type>unsigned char</type>
+        <definition>unsigned char bcm_plp_secy_settings_t::fdrop_control_pkts</definition>
+        <argsstring></argsstring>
+        <name>fdrop_control_pkts</name>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_common_sec_defines.h" line="2326" column="1" bodyfile="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_common_sec_defines.h" bodystart="2326" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="variable" id="structbcm__plp__secy__settings__t_1a965d6fdfec394c5aea2d32185f7abde2" prot="public" static="no" mutable="no">
+        <type>unsigned int</type>
+        <definition>unsigned int bcm_plp_secy_settings_t::sa_retire_timer_prescale</definition>
+        <argsstring></argsstring>
+        <name>sa_retire_timer_prescale</name>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_common_sec_defines.h" line="2327" column="1" bodyfile="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_common_sec_defines.h" bodystart="2327" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="variable" id="structbcm__plp__secy__settings__t_1a2b7a5f4a62274d38b86a1d8c78dbcb92" prot="public" static="no" mutable="no">
+        <type>unsigned int</type>
+        <definition>unsigned int bcm_plp_secy_settings_t::sa_retire_timeout</definition>
+        <argsstring></argsstring>
+        <name>sa_retire_timeout</name>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_common_sec_defines.h" line="2328" column="1" bodyfile="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_common_sec_defines.h" bodystart="2328" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="variable" id="structbcm__plp__secy__settings__t_1a36f2fb9a473cd809b2ecbc3bb0259436" prot="public" static="no" mutable="no">
+        <type>unsigned short</type>
+        <definition>unsigned short bcm_plp_secy_settings_t::ingress_hdr_etype</definition>
+        <argsstring></argsstring>
+        <name>ingress_hdr_etype</name>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_common_sec_defines.h" line="2329" column="1" bodyfile="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_common_sec_defines.h" bodystart="2329" bodyend="-1"/>
+      </memberdef>
+      </sectiondef>
+    <briefdescription>
+    </briefdescription>
+    <detaileddescription>
+<para>SecY settings</para><para><itemizedlist>
+<listitem><para>seqnr_threshold <linebreak/>
+ Outbound sequence number threshold value (one global for all SA&apos;s) <linebreak/>
+ When non-0 the SecY device will generate a notification to indicate <linebreak/>
+ the threshold event which can be used to start the re-keying procedure. <linebreak/>
+ The notification will be generated only if it is requested <linebreak/>
+ by means of the bcm_plp_secy_Notify_Request() function. <linebreak/>
+ If set to zero then only the sequence number roll-over notification <linebreak/>
+ will be generated. <linebreak/>
+ Note: This is a global parameter for all the SA&apos;s added to one SecY device. <linebreak/>
+ </para></listitem>
+<listitem><para>seqnr_threshold_64_lo <linebreak/>
+</para></listitem>
+<listitem><para>seqnr_threshold_64_hi <linebreak/>
+ Outbound sequence number threshold value for 64-bit packet numbering <linebreak/>
+ </para></listitem>
+<listitem><para>sa_count_frame_thr_lo <linebreak/>
+</para></listitem>
+<listitem><para>sa_count_frame_thr_hi <linebreak/>
+</para></listitem>
+<listitem><para>secy_count_frame_thr_lo <linebreak/>
+</para></listitem>
+<listitem><para>secy_count_frame_thr_hi <linebreak/>
+</para></listitem>
+<listitem><para>ifc_count_frame_thr_lo <linebreak/>
+</para></listitem>
+<listitem><para>ifc_count_frame_thr_hi <linebreak/>
+</para></listitem>
+<listitem><para>ifc1_count_frame_thr_lo <linebreak/>
+</para></listitem>
+<listitem><para>ifc1_count_frame_thr_hi <linebreak/>
+</para></listitem>
+<listitem><para>rxcam_count_frame_thr_lo <linebreak/>
+</para></listitem>
+<listitem><para>rxcam_count_frame_thr_hi <linebreak/>
+ Threshold for the frame counters <linebreak/>
+ </para></listitem>
+<listitem><para>sa_count_octet_thr_lo <linebreak/>
+</para></listitem>
+<listitem><para>sa_count_octet_thr_hi <linebreak/>
+</para></listitem>
+<listitem><para>ifc_count_octet_thr_lo <linebreak/>
+</para></listitem>
+<listitem><para>ifc_count_octet_thr_hi <linebreak/>
+</para></listitem>
+<listitem><para>ifc1_count_octet_thr_lo <linebreak/>
+</para></listitem>
+<listitem><para>ifc1_count_octet_thr_hi <linebreak/>
+ Threshold for the octet counters <linebreak/>
+ </para></listitem>
+<listitem><para>count_inc_dis_ctrl <linebreak/>
+ Counter to increment enable control</para></listitem>
+</itemizedlist>
+<itemizedlist>
+<listitem><para>fflow_cypt_auth <linebreak/>
+ Enable the Crypt-authenticate operation (all vports) <linebreak/>
+ </para></listitem>
+<listitem><para>drop_bypass <linebreak/>
+ Non-match flows (drop, bypass) control (all vports) <linebreak/>
+ </para></listitem>
+<listitem><para>max_channel_count <linebreak/>
+ Specify the maximum number of channels to be used by the driver. If set to zero, use the maximum supported by the hardware</para></listitem>
+</itemizedlist>
+<itemizedlist>
+<listitem><para>max_vport_count <linebreak/>
+ Specify the maximum number of vPorts to be used by the driver. If set to zero, use the maximum supported by the hardware</para></listitem>
+</itemizedlist>
+<itemizedlist>
+<listitem><para>max_sa_count <linebreak/>
+ Specify the maximum number of SAs to be used by the driver. If set to zero, use the maximum supported by the hardware *</para></listitem>
+</itemizedlist>
+<itemizedlist>
+<listitem><para>max_sc_count Specify the maximum number of SCs to be used by the driver. If set to zero, use the maximum supported by the hardware</para></listitem>
+</itemizedlist>
+<itemizedlist>
+<listitem><para>eop_timeout_val <linebreak/>
+ Control of automatic EOP insertion, timeout value. This field is only valid for applicable PHYs. <linebreak/>
+ </para></listitem>
+<listitem><para>eop_timeout_ctrl <linebreak/>
+ Control of automatic EOP insertion, bit mask to specify channels (0 to 31). This field is only valid for applicable PHYs. <linebreak/>
+ </para></listitem>
+<listitem><para>ecc_correctable_thr <linebreak/>
+ Threshold for the correctable ECC error counters. This field is only valid for applicable PHYs. <linebreak/>
+ </para></listitem>
+<listitem><para>ecc_uncorrectable_thr <linebreak/>
+ Threshold for the uncorrectable ECC error counters. This field is only valid for applicable PHYs. <linebreak/>
+ </para></listitem>
+<listitem><para>eop_timeout_ctrl_ext <linebreak/>
+ Control of automatic EOP insertion, bit mask to specify channels (32 to 63). This field is only valid for applicable PHYs. <linebreak/>
+<itemizedlist>
+<listitem></listitem></itemizedlist>
+</para></listitem>
+<listitem><para>fdrop_control_pkts <linebreak/>
+ Drop control packets when no valid vPort exists.<linebreak/>
+ </para></listitem>
+<listitem><para>sa_retire_timer_prescale <linebreak/>
+ Prescale for SA retire timer, set to 0 to disable the feature <linebreak/>
+ </para></listitem>
+<listitem><para>sa_retire_timeout <linebreak/>
+ Timeout value for SA retire timer <linebreak/>
+ </para></listitem>
+<listitem><para>ingress_hdr_etype <linebreak/>
+ Ingress Header type - Global for device - Applicable only for IPsec <linebreak/>
+</para></listitem>
+</itemizedlist>
+</para>    </detaileddescription>
+    <collaborationgraph>
+      <node id="1511">
+        <label>bcm_plp_secy_rules_non_sa_t</label>
+        <link refid="structbcm__plp__secy__rules__non__sa__t"/>
+      </node>
+      <node id="1510">
+        <label>bcm_plp_secy_settings_t</label>
+        <link refid="structbcm__plp__secy__settings__t"/>
+        <childnode refid="1511" relation="usage">
+          <edgelabel>drop_bypass</edgelabel>
+        </childnode>
+      </node>
+    </collaborationgraph>
+    <location file="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_common_sec_defines.h" line="2294" column="1" bodyfile="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_common_sec_defines.h" bodystart="2294" bodyend="2330"/>
+    <listofallmembers>
+      <member refid="structbcm__plp__secy__settings__t_1afba6582350b01e92743c92b47e9df561" prot="public" virt="non-virtual"><scope>bcm_plp_secy_settings_t</scope><name>count_inc_dis_ctrl</name></member>
+      <member refid="structbcm__plp__secy__settings__t_1af72d5d9321e80835adcb9c10173faf41" prot="public" virt="non-virtual"><scope>bcm_plp_secy_settings_t</scope><name>drop_bypass</name></member>
+      <member refid="structbcm__plp__secy__settings__t_1a933adfff2259aa980a44ae134947baeb" prot="public" virt="non-virtual"><scope>bcm_plp_secy_settings_t</scope><name>ecc_correctable_thr</name></member>
+      <member refid="structbcm__plp__secy__settings__t_1ac036abff4f9fbfbc354c5c864a80c1c9" prot="public" virt="non-virtual"><scope>bcm_plp_secy_settings_t</scope><name>ecc_uncorrectable_thr</name></member>
+      <member refid="structbcm__plp__secy__settings__t_1ac4869f8dbc17d4413bcf5f446ab64c45" prot="public" virt="non-virtual"><scope>bcm_plp_secy_settings_t</scope><name>eop_timeout_ctrl</name></member>
+      <member refid="structbcm__plp__secy__settings__t_1a51100dd26809fd9d5f3e1beb1fa586ce" prot="public" virt="non-virtual"><scope>bcm_plp_secy_settings_t</scope><name>eop_timeout_ctrl_ext</name></member>
+      <member refid="structbcm__plp__secy__settings__t_1ad850b71c006dbb64bade99ed915b23de" prot="public" virt="non-virtual"><scope>bcm_plp_secy_settings_t</scope><name>eop_timeout_val</name></member>
+      <member refid="structbcm__plp__secy__settings__t_1aad031c99120dc3715ab7be18cef5ae74" prot="public" virt="non-virtual"><scope>bcm_plp_secy_settings_t</scope><name>fdrop_control_pkts</name></member>
+      <member refid="structbcm__plp__secy__settings__t_1a56195b52b93be539b8bc189811e0b772" prot="public" virt="non-virtual"><scope>bcm_plp_secy_settings_t</scope><name>fflow_cypt_auth</name></member>
+      <member refid="structbcm__plp__secy__settings__t_1a772647c6eb0122fffeb65f8db05a3fc6" prot="public" virt="non-virtual"><scope>bcm_plp_secy_settings_t</scope><name>ifc1_count_frame_thr_hi</name></member>
+      <member refid="structbcm__plp__secy__settings__t_1a458208a06ffb0359f1bbb8eebacd9293" prot="public" virt="non-virtual"><scope>bcm_plp_secy_settings_t</scope><name>ifc1_count_frame_thr_lo</name></member>
+      <member refid="structbcm__plp__secy__settings__t_1ad8d9777cdb86d3c49bd9acea756263b2" prot="public" virt="non-virtual"><scope>bcm_plp_secy_settings_t</scope><name>ifc1_count_octet_thr_hi</name></member>
+      <member refid="structbcm__plp__secy__settings__t_1a7ded3792101acba54a1e3a703d48b074" prot="public" virt="non-virtual"><scope>bcm_plp_secy_settings_t</scope><name>ifc1_count_octet_thr_lo</name></member>
+      <member refid="structbcm__plp__secy__settings__t_1ae281db90d0dc730d83454cff8dba1f52" prot="public" virt="non-virtual"><scope>bcm_plp_secy_settings_t</scope><name>ifc_count_frame_thr_hi</name></member>
+      <member refid="structbcm__plp__secy__settings__t_1af907f8636bea31f1877aae6cf305a165" prot="public" virt="non-virtual"><scope>bcm_plp_secy_settings_t</scope><name>ifc_count_frame_thr_lo</name></member>
+      <member refid="structbcm__plp__secy__settings__t_1a35621f5bfcbbd31b4dfd7d38183d5325" prot="public" virt="non-virtual"><scope>bcm_plp_secy_settings_t</scope><name>ifc_count_octet_thr_hi</name></member>
+      <member refid="structbcm__plp__secy__settings__t_1a43bc6012debdb82f305fbf5b86e8d004" prot="public" virt="non-virtual"><scope>bcm_plp_secy_settings_t</scope><name>ifc_count_octet_thr_lo</name></member>
+      <member refid="structbcm__plp__secy__settings__t_1a36f2fb9a473cd809b2ecbc3bb0259436" prot="public" virt="non-virtual"><scope>bcm_plp_secy_settings_t</scope><name>ingress_hdr_etype</name></member>
+      <member refid="structbcm__plp__secy__settings__t_1af949d2844da3b76bd9a5ac575c4ea91d" prot="public" virt="non-virtual"><scope>bcm_plp_secy_settings_t</scope><name>max_channel_count</name></member>
+      <member refid="structbcm__plp__secy__settings__t_1ab8983af01be64bb6a4562ea13adfa537" prot="public" virt="non-virtual"><scope>bcm_plp_secy_settings_t</scope><name>max_sa_count</name></member>
+      <member refid="structbcm__plp__secy__settings__t_1a02280f2257decc39098a5e094527a7b6" prot="public" virt="non-virtual"><scope>bcm_plp_secy_settings_t</scope><name>max_sc_count</name></member>
+      <member refid="structbcm__plp__secy__settings__t_1a06956e3bb41da91dcf4ef8f7fe7ccd10" prot="public" virt="non-virtual"><scope>bcm_plp_secy_settings_t</scope><name>max_vport_count</name></member>
+      <member refid="structbcm__plp__secy__settings__t_1a3328583ff2ddcc08b807e61437d2f8cf" prot="public" virt="non-virtual"><scope>bcm_plp_secy_settings_t</scope><name>rxcam_count_frame_thr_hi</name></member>
+      <member refid="structbcm__plp__secy__settings__t_1a82d36bf771c19f2df1c8a9cfbb36ef52" prot="public" virt="non-virtual"><scope>bcm_plp_secy_settings_t</scope><name>rxcam_count_frame_thr_lo</name></member>
+      <member refid="structbcm__plp__secy__settings__t_1aef319cb19f95c69f28b583f0f486eb8a" prot="public" virt="non-virtual"><scope>bcm_plp_secy_settings_t</scope><name>sa_count_frame_thr_hi</name></member>
+      <member refid="structbcm__plp__secy__settings__t_1a396478f3a50b7bd40cc4d1e94c591126" prot="public" virt="non-virtual"><scope>bcm_plp_secy_settings_t</scope><name>sa_count_frame_thr_lo</name></member>
+      <member refid="structbcm__plp__secy__settings__t_1aa030b30c2283de8c7daaea409babcb7a" prot="public" virt="non-virtual"><scope>bcm_plp_secy_settings_t</scope><name>sa_count_octet_thr_hi</name></member>
+      <member refid="structbcm__plp__secy__settings__t_1a4c85ffd4f454410a8bb78f68881d64c1" prot="public" virt="non-virtual"><scope>bcm_plp_secy_settings_t</scope><name>sa_count_octet_thr_lo</name></member>
+      <member refid="structbcm__plp__secy__settings__t_1a2b7a5f4a62274d38b86a1d8c78dbcb92" prot="public" virt="non-virtual"><scope>bcm_plp_secy_settings_t</scope><name>sa_retire_timeout</name></member>
+      <member refid="structbcm__plp__secy__settings__t_1a965d6fdfec394c5aea2d32185f7abde2" prot="public" virt="non-virtual"><scope>bcm_plp_secy_settings_t</scope><name>sa_retire_timer_prescale</name></member>
+      <member refid="structbcm__plp__secy__settings__t_1a58e3ce801e1922936aa994e2f4997fd7" prot="public" virt="non-virtual"><scope>bcm_plp_secy_settings_t</scope><name>secy_count_frame_thr_hi</name></member>
+      <member refid="structbcm__plp__secy__settings__t_1a19874c76add7d6ee08e9b9c68aaff066" prot="public" virt="non-virtual"><scope>bcm_plp_secy_settings_t</scope><name>secy_count_frame_thr_lo</name></member>
+      <member refid="structbcm__plp__secy__settings__t_1a53aeea36b2260b89f690accc7498cf34" prot="public" virt="non-virtual"><scope>bcm_plp_secy_settings_t</scope><name>seqnr_threshold</name></member>
+      <member refid="structbcm__plp__secy__settings__t_1a7e971a87f370ca856528c5097a9164ac" prot="public" virt="non-virtual"><scope>bcm_plp_secy_settings_t</scope><name>seqnr_threshold_64_hi</name></member>
+      <member refid="structbcm__plp__secy__settings__t_1ad8b3d17de5f0258568f2107b7a3b1771" prot="public" virt="non-virtual"><scope>bcm_plp_secy_settings_t</scope><name>seqnr_threshold_64_lo</name></member>
+    </listofallmembers>
+  </compounddef>
+</doxygen>

@@ -1,0 +1,215 @@
+<?xml version='1.0' encoding='UTF-8' standalone='no'?>
+<doxygen xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="compound.xsd" version="1.8.5">
+  <compounddef id="structbcm__plp__cfye__header__parser__t" kind="struct" prot="public">
+    <compoundname>bcm_plp_cfye_header_parser_t</compoundname>
+    <includes local="no">epdm_bcm_common_sec_defines.h</includes>
+      <sectiondef kind="public-attrib">
+      <memberdef kind="variable" id="structbcm__plp__cfye__header__parser__t_1a095497a9a85d96d40e664238bd23aa4a" prot="public" static="no" mutable="no">
+        <type><ref refid="structbcm__plp__cfye__egress__header__t" kindref="compound">bcm_plp_cfye_egress_header_t</ref> *</type>
+        <definition>bcm_plp_cfye_egress_header_t* bcm_plp_cfye_header_parser_t::egress_header_p</definition>
+        <argsstring></argsstring>
+        <name>egress_header_p</name>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_common_sec_defines.h" line="547" column="1" bodyfile="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_common_sec_defines.h" bodystart="547" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="variable" id="structbcm__plp__cfye__header__parser__t_1afebb08897cf0ba4c163c71bff0231536" prot="public" static="no" mutable="no">
+        <type><ref refid="structbcm__plp__cfye__sectag__parser__t" kindref="compound">bcm_plp_cfye_sectag_parser_t</ref> *</type>
+        <definition>bcm_plp_cfye_sectag_parser_t* bcm_plp_cfye_header_parser_t::sectag_parser_p</definition>
+        <argsstring></argsstring>
+        <name>sectag_parser_p</name>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_common_sec_defines.h" line="548" column="1" bodyfile="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_common_sec_defines.h" bodystart="548" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="variable" id="structbcm__plp__cfye__header__parser__t_1a11837aaecd4847fcaf6d041d7ff2dc62" prot="public" static="no" mutable="no">
+        <type><ref refid="structbcm__plp__cfye__mpls__parser__t" kindref="compound">bcm_plp_cfye_mpls_parser_t</ref> *</type>
+        <definition>bcm_plp_cfye_mpls_parser_t* bcm_plp_cfye_header_parser_t::mpls_parser_p</definition>
+        <argsstring></argsstring>
+        <name>mpls_parser_p</name>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_common_sec_defines.h" line="549" column="1" bodyfile="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_common_sec_defines.h" bodystart="549" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="variable" id="structbcm__plp__cfye__header__parser__t_1ad7391b2ee07c1bea867319e7d481ee39" prot="public" static="no" mutable="no">
+        <type><ref refid="structbcm__plp__cfye__pbb__parser__t" kindref="compound">bcm_plp_cfye_pbb_parser_t</ref> *</type>
+        <definition>bcm_plp_cfye_pbb_parser_t* bcm_plp_cfye_header_parser_t::pbb_parser_p</definition>
+        <argsstring></argsstring>
+        <name>pbb_parser_p</name>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_common_sec_defines.h" line="550" column="1" bodyfile="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_common_sec_defines.h" bodystart="550" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="variable" id="structbcm__plp__cfye__header__parser__t_1a8820a8f4316186c114f2fb859c77b214" prot="public" static="no" mutable="no">
+        <type><ref refid="structbcm__plp__cfye__vlan__parser__t" kindref="compound">bcm_plp_cfye_vlan_parser_t</ref> *</type>
+        <definition>bcm_plp_cfye_vlan_parser_t* bcm_plp_cfye_header_parser_t::vlan_parser_p</definition>
+        <argsstring></argsstring>
+        <name>vlan_parser_p</name>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_common_sec_defines.h" line="551" column="1" bodyfile="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_common_sec_defines.h" bodystart="551" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="variable" id="structbcm__plp__cfye__header__parser__t_1a4b8fbdd70e750391385112cfdac71d98" prot="public" static="no" mutable="no">
+        <type><ref refid="structbcm__plp__cfye__l4__ports__t" kindref="compound">bcm_plp_cfye_l4_ports_t</ref> *</type>
+        <definition>bcm_plp_cfye_l4_ports_t* bcm_plp_cfye_header_parser_t::l4_ports_p</definition>
+        <argsstring></argsstring>
+        <name>l4_ports_p</name>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_common_sec_defines.h" line="552" column="1" bodyfile="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_common_sec_defines.h" bodystart="552" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="variable" id="structbcm__plp__cfye__header__parser__t_1ad581c2e23dcd97570a50ee5d6432361f" prot="public" static="no" mutable="no">
+        <type><ref refid="structbcm__plp__cfye__ipsec__parser__t" kindref="compound">bcm_plp_cfye_ipsec_parser_t</ref> *</type>
+        <definition>bcm_plp_cfye_ipsec_parser_t* bcm_plp_cfye_header_parser_t::ipsec_parser_p</definition>
+        <argsstring></argsstring>
+        <name>ipsec_parser_p</name>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_common_sec_defines.h" line="553" column="1" bodyfile="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_common_sec_defines.h" bodystart="553" bodyend="-1"/>
+      </memberdef>
+      </sectiondef>
+    <briefdescription>
+    </briefdescription>
+    <detaileddescription>
+<para>Header Parser control</para><para><itemizedlist>
+<listitem><para>egress_header_p <linebreak/>
+ Egress header settings. Set to NULL if no update is required <linebreak/>
+ </para></listitem>
+<listitem><para>sectag_parser_p <linebreak/>
+ SecTAG parser settings. Set to NULL if no update is required <linebreak/>
+ <linebreak/>
+</para></listitem>
+<listitem><para>mpls_parser_p <linebreak/>
+ MPSL parser settings. Set to NULL if no update is required <linebreak/>
+ </para></listitem>
+<listitem><para>pbb_parser_p <linebreak/>
+ PBB parser settings. Set to NULL if no update is required <linebreak/>
+ </para></listitem>
+<listitem><para>vlan_parser_p <linebreak/>
+ VLAN parser settings. Set to NULL if no update is required <linebreak/>
+ </para></listitem>
+<listitem><para>l4_ports_p <linebreak/>
+ L4 port settings, set to NULL if no update is required. <linebreak/>
+ </para></listitem>
+<listitem><para>ipsec_parser_p <linebreak/>
+ IPSec parser settings, set to NULL if no update is required. <linebreak/>
+</para></listitem>
+</itemizedlist>
+</para>    </detaileddescription>
+    <collaborationgraph>
+      <node id="1146">
+        <label>bcm_plp_cfye_mpls_parser_t</label>
+        <link refid="structbcm__plp__cfye__mpls__parser__t"/>
+        <childnode refid="1147" relation="usage">
+          <edgelabel>mpls_etype</edgelabel>
+        </childnode>
+      </node>
+      <node id="1142">
+        <label>bcm_plp_cfye_vlan_parse_tag_t</label>
+        <link refid="structbcm__plp__cfye__vlan__parse__tag__t"/>
+      </node>
+      <node id="1149">
+        <label>bcm_plp_cfye_sectag_parser_t</label>
+        <link refid="structbcm__plp__cfye__sectag__parser__t"/>
+      </node>
+      <node id="1145">
+        <label>bcm_plp_cfye_l4_ports_t</label>
+        <link refid="structbcm__plp__cfye__l4__ports__t"/>
+      </node>
+      <node id="1148">
+        <label>bcm_plp_cfye_egress_header_t</label>
+        <link refid="structbcm__plp__cfye__egress__header__t"/>
+      </node>
+      <node id="1139">
+        <label>bcm_plp_cfye_header_parser_t</label>
+        <link refid="structbcm__plp__cfye__header__parser__t"/>
+        <childnode refid="1140" relation="usage">
+          <edgelabel>ipsec_parser_p</edgelabel>
+        </childnode>
+        <childnode refid="1141" relation="usage">
+          <edgelabel>vlan_parser_p</edgelabel>
+        </childnode>
+        <childnode refid="1143" relation="usage">
+          <edgelabel>pbb_parser_p</edgelabel>
+        </childnode>
+        <childnode refid="1145" relation="usage">
+          <edgelabel>l4_ports_p</edgelabel>
+        </childnode>
+        <childnode refid="1146" relation="usage">
+          <edgelabel>mpls_parser_p</edgelabel>
+        </childnode>
+        <childnode refid="1148" relation="usage">
+          <edgelabel>egress_header_p</edgelabel>
+        </childnode>
+        <childnode refid="1149" relation="usage">
+          <edgelabel>sectag_parser_p</edgelabel>
+        </childnode>
+      </node>
+      <node id="1144">
+        <label>bcm_plp_cfye_pbb_etype_t</label>
+        <link refid="structbcm__plp__cfye__pbb__etype__t"/>
+      </node>
+      <node id="1147">
+        <label>bcm_plp_cfye_mpls_etype_t</label>
+        <link refid="structbcm__plp__cfye__mpls__etype__t"/>
+      </node>
+      <node id="1143">
+        <label>bcm_plp_cfye_pbb_parser_t</label>
+        <link refid="structbcm__plp__cfye__pbb__parser__t"/>
+        <childnode refid="1144" relation="usage">
+          <edgelabel>pbb_etype</edgelabel>
+        </childnode>
+      </node>
+      <node id="1140">
+        <label>bcm_plp_cfye_ipsec_parser_t</label>
+        <link refid="structbcm__plp__cfye__ipsec__parser__t"/>
+      </node>
+      <node id="1141">
+        <label>bcm_plp_cfye_vlan_parser_t</label>
+        <link refid="structbcm__plp__cfye__vlan__parser__t"/>
+        <childnode refid="1142" relation="usage">
+          <edgelabel>scp</edgelabel>
+          <edgelabel>cp</edgelabel>
+        </childnode>
+      </node>
+    </collaborationgraph>
+    <location file="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_common_sec_defines.h" line="546" column="1" bodyfile="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_common_sec_defines.h" bodystart="546" bodyend="554"/>
+    <listofallmembers>
+      <member refid="structbcm__plp__cfye__header__parser__t_1a095497a9a85d96d40e664238bd23aa4a" prot="public" virt="non-virtual"><scope>bcm_plp_cfye_header_parser_t</scope><name>egress_header_p</name></member>
+      <member refid="structbcm__plp__cfye__header__parser__t_1ad581c2e23dcd97570a50ee5d6432361f" prot="public" virt="non-virtual"><scope>bcm_plp_cfye_header_parser_t</scope><name>ipsec_parser_p</name></member>
+      <member refid="structbcm__plp__cfye__header__parser__t_1a4b8fbdd70e750391385112cfdac71d98" prot="public" virt="non-virtual"><scope>bcm_plp_cfye_header_parser_t</scope><name>l4_ports_p</name></member>
+      <member refid="structbcm__plp__cfye__header__parser__t_1a11837aaecd4847fcaf6d041d7ff2dc62" prot="public" virt="non-virtual"><scope>bcm_plp_cfye_header_parser_t</scope><name>mpls_parser_p</name></member>
+      <member refid="structbcm__plp__cfye__header__parser__t_1ad7391b2ee07c1bea867319e7d481ee39" prot="public" virt="non-virtual"><scope>bcm_plp_cfye_header_parser_t</scope><name>pbb_parser_p</name></member>
+      <member refid="structbcm__plp__cfye__header__parser__t_1afebb08897cf0ba4c163c71bff0231536" prot="public" virt="non-virtual"><scope>bcm_plp_cfye_header_parser_t</scope><name>sectag_parser_p</name></member>
+      <member refid="structbcm__plp__cfye__header__parser__t_1a8820a8f4316186c114f2fb859c77b214" prot="public" virt="non-virtual"><scope>bcm_plp_cfye_header_parser_t</scope><name>vlan_parser_p</name></member>
+    </listofallmembers>
+  </compounddef>
+</doxygen>

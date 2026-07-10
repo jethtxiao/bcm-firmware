@@ -1,0 +1,296 @@
+<?xml version='1.0' encoding='UTF-8' standalone='no'?>
+<doxygen xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="compound.xsd" version="1.8.5">
+  <compounddef id="structbcm__plp__timesync__inband__property__s" kind="struct" prot="public">
+    <compoundname>bcm_plp_timesync_inband_property_s</compoundname>
+    <includes local="no">epdm_bcm_common_defines.h</includes>
+      <sectiondef kind="public-attrib">
+      <memberdef kind="variable" id="structbcm__plp__timesync__inband__property__s_1aeb64a93aaf8df141c912f0150d835e55" prot="public" static="no" mutable="no">
+        <type><ref refid="epdm__bcm__common__defines_8h_1a3215b92eaabe4468e7b2a78fd591b691" kindref="member">timesync_property_t</ref></type>
+        <definition>timesync_property_t bcm_plp_timesync_inband_property_s::spare</definition>
+        <argsstring></argsstring>
+        <name>spare</name>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+<para>Spare </para>        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_common_defines.h" line="3401" column="1" bodyfile="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_common_defines.h" bodystart="3401" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="variable" id="structbcm__plp__timesync__inband__property__s_1a8a7e54352048b565a1c4867508220b98" prot="public" static="no" mutable="no">
+        <type><ref refid="epdm__bcm__common__defines_8h_1a3215b92eaabe4468e7b2a78fd591b691" kindref="member">timesync_property_t</ref></type>
+        <definition>timesync_property_t bcm_plp_timesync_inband_property_s::clear_rsv012</definition>
+        <argsstring></argsstring>
+        <name>clear_rsv012</name>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+<para>clear all reserved fields </para>        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_common_defines.h" line="3402" column="1" bodyfile="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_common_defines.h" bodystart="3402" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="variable" id="structbcm__plp__timesync__inband__property__s_1acd2e538341414cd5fa9e6edd366cd279" prot="public" static="no" mutable="no">
+        <type><ref refid="epdm__bcm__common__defines_8h_1a3215b92eaabe4468e7b2a78fd591b691" kindref="member">timesync_property_t</ref></type>
+        <definition>timesync_property_t bcm_plp_timesync_inband_property_s::ins_4bytes</definition>
+        <argsstring></argsstring>
+        <name>ins_4bytes</name>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+<para>insert (2-bit sec, 30-bit ns) after 1588 header </para>        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_common_defines.h" line="3403" column="1" bodyfile="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_common_defines.h" bodystart="3403" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="variable" id="structbcm__plp__timesync__inband__property__s_1a2a39b00c3806a3bfdc90aee2a065ccc2" prot="public" static="no" mutable="no">
+        <type><ref refid="epdm__bcm__common__defines_8h_1a3215b92eaabe4468e7b2a78fd591b691" kindref="member">timesync_property_t</ref></type>
+        <definition>timesync_property_t bcm_plp_timesync_inband_property_s::ts32_format</definition>
+        <argsstring></argsstring>
+        <name>ts32_format</name>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+<para>inband using 32 bit format (2-bit sec, 30-bit ns) </para>        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_common_defines.h" line="3404" column="1" bodyfile="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_common_defines.h" bodystart="3404" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="variable" id="structbcm__plp__timesync__inband__property__s_1a9bd47bb840f9c22b7928278ee6238152" prot="public" static="no" mutable="no">
+        <type><ref refid="epdm__bcm__common__defines_8h_1a3215b92eaabe4468e7b2a78fd591b691" kindref="member">timesync_property_t</ref></type>
+        <definition>timesync_property_t bcm_plp_timesync_inband_property_s::strict</definition>
+        <argsstring></argsstring>
+        <name>strict</name>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+<para>strict mode </para>        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_common_defines.h" line="3405" column="1" bodyfile="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_common_defines.h" bodystart="3405" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="variable" id="structbcm__plp__timesync__inband__property__s_1a9062c8a9955bc7906ae34f5d5497a20b" prot="public" static="no" mutable="no">
+        <type><ref refid="epdm__bcm__common__defines_8h_1a3215b92eaabe4468e7b2a78fd591b691" kindref="member">timesync_property_t</ref></type>
+        <definition>timesync_property_t bcm_plp_timesync_inband_property_s::mdio_sopmem</definition>
+        <argsstring></argsstring>
+        <name>mdio_sopmem</name>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+<para>revert back to Gen1 mode </para>        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_common_defines.h" line="3406" column="1" bodyfile="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_common_defines.h" bodystart="3406" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="variable" id="structbcm__plp__timesync__inband__property__s_1ac33aa0fd3047fe35752c7b443dff8549" prot="public" static="no" mutable="no">
+        <type><ref refid="epdm__bcm__common__defines_8h_1a3215b92eaabe4468e7b2a78fd591b691" kindref="member">timesync_property_t</ref></type>
+        <definition>timesync_property_t bcm_plp_timesync_inband_property_s::ts_80bits</definition>
+        <argsstring></argsstring>
+        <name>ts_80bits</name>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+<para>support only 80-bit timestamp </para>        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_common_defines.h" line="3407" column="1" bodyfile="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_common_defines.h" bodystart="3407" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="variable" id="structbcm__plp__timesync__inband__property__s_1a0a734dbeb88b92174ac6feedcab0008c" prot="public" static="no" mutable="no">
+        <type><ref refid="epdm__bcm__common__defines_8h_1a3215b92eaabe4468e7b2a78fd591b691" kindref="member">timesync_property_t</ref></type>
+        <definition>timesync_property_t bcm_plp_timesync_inband_property_s::partial_tc_mode</definition>
+        <argsstring></argsstring>
+        <name>partial_tc_mode</name>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+<para>partial TC mode - compute CF with RXSOP from reserved field </para>        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_common_defines.h" line="3408" column="1" bodyfile="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_common_defines.h" bodystart="3408" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="variable" id="structbcm__plp__timesync__inband__property__s_1ac1ea71ca66cf4107005d0282f100748f" prot="public" static="no" mutable="no">
+        <type><ref refid="epdm__bcm__common__defines_8h_1a3215b92eaabe4468e7b2a78fd591b691" kindref="member">timesync_property_t</ref></type>
+        <definition>timesync_property_t bcm_plp_timesync_inband_property_s::tc_mode</definition>
+        <argsstring></argsstring>
+        <name>tc_mode</name>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+<para>TC mode </para>        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_common_defines.h" line="3409" column="1" bodyfile="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_common_defines.h" bodystart="3409" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="variable" id="structbcm__plp__timesync__inband__property__s_1ac5cb3d5f11e744001fa908a0ff761aaf" prot="public" static="no" mutable="no">
+        <type><ref refid="epdm__bcm__common__defines_8h_1a3215b92eaabe4468e7b2a78fd591b691" kindref="member">timesync_property_t</ref></type>
+        <definition>timesync_property_t bcm_plp_timesync_inband_property_s::update_resv0</definition>
+        <argsstring></argsstring>
+        <name>update_resv0</name>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+<para>update Resv0_ID into Resv0 field in PTP header </para>        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_common_defines.h" line="3410" column="1" bodyfile="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_common_defines.h" bodystart="3410" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="variable" id="structbcm__plp__timesync__inband__property__s_1aebe3169e28f3245259cf2f357d817be0" prot="public" static="no" mutable="no">
+        <type><ref refid="epdm__bcm__common__defines_8h_1a3215b92eaabe4468e7b2a78fd591b691" kindref="member">timesync_property_t</ref></type>
+        <definition>timesync_property_t bcm_plp_timesync_inband_property_s::check_resv0</definition>
+        <argsstring></argsstring>
+        <name>check_resv0</name>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+<para>check Resv0_ID with Resv0 field in PTP header </para>        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_common_defines.h" line="3411" column="1" bodyfile="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_common_defines.h" bodystart="3411" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="variable" id="structbcm__plp__timesync__inband__property__s_1a062c94a93eec86cc38059d7b77a2ba4a" prot="public" static="no" mutable="no">
+        <type><ref refid="epdm__bcm__common__defines_8h_1a3215b92eaabe4468e7b2a78fd591b691" kindref="member">timesync_property_t</ref></type>
+        <definition>timesync_property_t bcm_plp_timesync_inband_property_s::inband_on</definition>
+        <argsstring></argsstring>
+        <name>inband_on</name>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+<para>enable Inband operation </para>        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_common_defines.h" line="3412" column="1" bodyfile="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_common_defines.h" bodystart="3412" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="variable" id="structbcm__plp__timesync__inband__property__s_1aec71f431b53d69bd2466dbe56e8623a1" prot="public" static="no" mutable="no">
+        <type><ref refid="epdm__bcm__common__defines_8h_1a3215b92eaabe4468e7b2a78fd591b691" kindref="member">timesync_property_t</ref></type>
+        <definition>timesync_property_t bcm_plp_timesync_inband_property_s::resv0_id</definition>
+        <argsstring></argsstring>
+        <name>resv0_id</name>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+<para>Resv0_ID </para>        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_common_defines.h" line="3413" column="1" bodyfile="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_common_defines.h" bodystart="3413" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="variable" id="structbcm__plp__timesync__inband__property__s_1a09e1017c7cd8e834e926e45fbbbb7103" prot="public" static="no" mutable="no">
+        <type><ref refid="epdm__bcm__common__defines_8h_1a34c695cae7661f0be8e78aae7e7583cf" kindref="member">bcm_plp_timesync_inband_parse_t</ref></type>
+        <definition>bcm_plp_timesync_inband_parse_t bcm_plp_timesync_inband_property_s::write_sopmem</definition>
+        <argsstring></argsstring>
+        <name>write_sopmem</name>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+<para>select field to write to SOPmem for classification </para>        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_common_defines.h" line="3414" column="1" bodyfile="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_common_defines.h" bodystart="3414" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="variable" id="structbcm__plp__timesync__inband__property__s_1a3bb3782679adfa7fa3a35c8894819031" prot="public" static="no" mutable="no">
+        <type><ref refid="epdm__bcm__common__defines_8h_1a34c695cae7661f0be8e78aae7e7583cf" kindref="member">bcm_plp_timesync_inband_parse_t</ref></type>
+        <definition>bcm_plp_timesync_inband_parse_t bcm_plp_timesync_inband_property_s::compare_sopmem</definition>
+        <argsstring></argsstring>
+        <name>compare_sopmem</name>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+<para>select which field to compare when read SOPmem </para>        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_common_defines.h" line="3415" column="1" bodyfile="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_common_defines.h" bodystart="3415" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="variable" id="structbcm__plp__timesync__inband__property__s_1ad4b65b8fe7185329de3a16113010d1f4" prot="public" static="no" mutable="no">
+        <type><ref refid="epdm__bcm__common__defines_8h_1a3215b92eaabe4468e7b2a78fd591b691" kindref="member">timesync_property_t</ref></type>
+        <definition>timesync_property_t bcm_plp_timesync_inband_property_s::cmp_domain_num</definition>
+        <argsstring></argsstring>
+        <name>cmp_domain_num</name>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+<para>enable compare domain_num </para>        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_common_defines.h" line="3416" column="1" bodyfile="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_common_defines.h" bodystart="3416" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="variable" id="structbcm__plp__timesync__inband__property__s_1af0c3f8bd3b3f3db4808db995fbfa4bd4" prot="public" static="no" mutable="no">
+        <type><ref refid="epdm__bcm__common__defines_8h_1a3215b92eaabe4468e7b2a78fd591b691" kindref="member">timesync_property_t</ref></type>
+        <definition>timesync_property_t bcm_plp_timesync_inband_property_s::cmp_seq_num</definition>
+        <argsstring></argsstring>
+        <name>cmp_seq_num</name>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+<para>enable compare seq_num </para>        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_common_defines.h" line="3417" column="1" bodyfile="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_common_defines.h" bodystart="3417" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="variable" id="structbcm__plp__timesync__inband__property__s_1a78dfd874712977b8812fa25538c9857b" prot="public" static="no" mutable="no">
+        <type><ref refid="epdm__bcm__common__defines_8h_1a3215b92eaabe4468e7b2a78fd591b691" kindref="member">timesync_property_t</ref></type>
+        <definition>timesync_property_t bcm_plp_timesync_inband_property_s::cmp_src_port</definition>
+        <argsstring></argsstring>
+        <name>cmp_src_port</name>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+<para>enable compare source port </para>        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_common_defines.h" line="3418" column="1" bodyfile="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_common_defines.h" bodystart="3418" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="variable" id="structbcm__plp__timesync__inband__property__s_1ae6da1aa100fcc9d927cd653470f1f0a9" prot="public" static="no" mutable="no">
+        <type><ref refid="epdm__bcm__common__defines_8h_1a3215b92eaabe4468e7b2a78fd591b691" kindref="member">timesync_property_t</ref></type>
+        <definition>timesync_property_t bcm_plp_timesync_inband_property_s::cmp_field_sel</definition>
+        <argsstring></argsstring>
+        <name>cmp_field_sel</name>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+<para>enable compare fields selected </para>        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_common_defines.h" line="3419" column="1" bodyfile="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_common_defines.h" bodystart="3419" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="variable" id="structbcm__plp__timesync__inband__property__s_1a8958ac19730a906bed2e91b19cd97a4d" prot="public" static="no" mutable="no">
+        <type><ref refid="epdm__bcm__common__defines_8h_1a3215b92eaabe4468e7b2a78fd591b691" kindref="member">timesync_property_t</ref></type>
+        <definition>timesync_property_t bcm_plp_timesync_inband_property_s::cmp_vlan_id</definition>
+        <argsstring></argsstring>
+        <name>cmp_vlan_id</name>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+<para>enable compare VLAN ID </para>        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_common_defines.h" line="3420" column="1" bodyfile="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_common_defines.h" bodystart="3420" bodyend="-1"/>
+      </memberdef>
+      </sectiondef>
+    <briefdescription>
+    </briefdescription>
+    <detaileddescription>
+<para>TimeSync 1588 inband properties </para>    </detaileddescription>
+    <location file="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_common_defines.h" line="3400" column="1" bodyfile="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_common_defines.h" bodystart="3400" bodyend="3421"/>
+    <listofallmembers>
+      <member refid="structbcm__plp__timesync__inband__property__s_1aebe3169e28f3245259cf2f357d817be0" prot="public" virt="non-virtual"><scope>bcm_plp_timesync_inband_property_s</scope><name>check_resv0</name></member>
+      <member refid="structbcm__plp__timesync__inband__property__s_1a8a7e54352048b565a1c4867508220b98" prot="public" virt="non-virtual"><scope>bcm_plp_timesync_inband_property_s</scope><name>clear_rsv012</name></member>
+      <member refid="structbcm__plp__timesync__inband__property__s_1ad4b65b8fe7185329de3a16113010d1f4" prot="public" virt="non-virtual"><scope>bcm_plp_timesync_inband_property_s</scope><name>cmp_domain_num</name></member>
+      <member refid="structbcm__plp__timesync__inband__property__s_1ae6da1aa100fcc9d927cd653470f1f0a9" prot="public" virt="non-virtual"><scope>bcm_plp_timesync_inband_property_s</scope><name>cmp_field_sel</name></member>
+      <member refid="structbcm__plp__timesync__inband__property__s_1af0c3f8bd3b3f3db4808db995fbfa4bd4" prot="public" virt="non-virtual"><scope>bcm_plp_timesync_inband_property_s</scope><name>cmp_seq_num</name></member>
+      <member refid="structbcm__plp__timesync__inband__property__s_1a78dfd874712977b8812fa25538c9857b" prot="public" virt="non-virtual"><scope>bcm_plp_timesync_inband_property_s</scope><name>cmp_src_port</name></member>
+      <member refid="structbcm__plp__timesync__inband__property__s_1a8958ac19730a906bed2e91b19cd97a4d" prot="public" virt="non-virtual"><scope>bcm_plp_timesync_inband_property_s</scope><name>cmp_vlan_id</name></member>
+      <member refid="structbcm__plp__timesync__inband__property__s_1a3bb3782679adfa7fa3a35c8894819031" prot="public" virt="non-virtual"><scope>bcm_plp_timesync_inband_property_s</scope><name>compare_sopmem</name></member>
+      <member refid="structbcm__plp__timesync__inband__property__s_1a062c94a93eec86cc38059d7b77a2ba4a" prot="public" virt="non-virtual"><scope>bcm_plp_timesync_inband_property_s</scope><name>inband_on</name></member>
+      <member refid="structbcm__plp__timesync__inband__property__s_1acd2e538341414cd5fa9e6edd366cd279" prot="public" virt="non-virtual"><scope>bcm_plp_timesync_inband_property_s</scope><name>ins_4bytes</name></member>
+      <member refid="structbcm__plp__timesync__inband__property__s_1a9062c8a9955bc7906ae34f5d5497a20b" prot="public" virt="non-virtual"><scope>bcm_plp_timesync_inband_property_s</scope><name>mdio_sopmem</name></member>
+      <member refid="structbcm__plp__timesync__inband__property__s_1a0a734dbeb88b92174ac6feedcab0008c" prot="public" virt="non-virtual"><scope>bcm_plp_timesync_inband_property_s</scope><name>partial_tc_mode</name></member>
+      <member refid="structbcm__plp__timesync__inband__property__s_1aec71f431b53d69bd2466dbe56e8623a1" prot="public" virt="non-virtual"><scope>bcm_plp_timesync_inband_property_s</scope><name>resv0_id</name></member>
+      <member refid="structbcm__plp__timesync__inband__property__s_1aeb64a93aaf8df141c912f0150d835e55" prot="public" virt="non-virtual"><scope>bcm_plp_timesync_inband_property_s</scope><name>spare</name></member>
+      <member refid="structbcm__plp__timesync__inband__property__s_1a9bd47bb840f9c22b7928278ee6238152" prot="public" virt="non-virtual"><scope>bcm_plp_timesync_inband_property_s</scope><name>strict</name></member>
+      <member refid="structbcm__plp__timesync__inband__property__s_1ac1ea71ca66cf4107005d0282f100748f" prot="public" virt="non-virtual"><scope>bcm_plp_timesync_inband_property_s</scope><name>tc_mode</name></member>
+      <member refid="structbcm__plp__timesync__inband__property__s_1a2a39b00c3806a3bfdc90aee2a065ccc2" prot="public" virt="non-virtual"><scope>bcm_plp_timesync_inband_property_s</scope><name>ts32_format</name></member>
+      <member refid="structbcm__plp__timesync__inband__property__s_1ac33aa0fd3047fe35752c7b443dff8549" prot="public" virt="non-virtual"><scope>bcm_plp_timesync_inband_property_s</scope><name>ts_80bits</name></member>
+      <member refid="structbcm__plp__timesync__inband__property__s_1ac5cb3d5f11e744001fa908a0ff761aaf" prot="public" virt="non-virtual"><scope>bcm_plp_timesync_inband_property_s</scope><name>update_resv0</name></member>
+      <member refid="structbcm__plp__timesync__inband__property__s_1a09e1017c7cd8e834e926e45fbbbb7103" prot="public" virt="non-virtual"><scope>bcm_plp_timesync_inband_property_s</scope><name>write_sopmem</name></member>
+    </listofallmembers>
+  </compounddef>
+</doxygen>

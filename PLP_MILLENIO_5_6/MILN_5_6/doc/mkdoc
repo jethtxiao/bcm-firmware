@@ -1,0 +1,65 @@
+#!/bin/sh
+# $Copyright: (c) 2020 Broadcom.
+# Broadcom Proprietary and Confidential. All rights reserved.$
+# $Id$
+
+export DOXYGENVER=1.8.2
+export BCM_PLP_MAC_SUPPORT=1
+# Save start directory
+CURDIR=`pwd`
+
+# Allow overrides for PHYMOD_EPIL and build directories
+if [ "$PHYMOD_EPIL" = "" ]; then
+	PHYMOD_EPIL=$CURDIR/..
+fi
+if [ "$BLDDIR" = "" ]; then
+    BLDDIR=$PHYMOD_EPIL/doc
+fi
+
+# Create Doxygen source directory
+DOXYDIR=$BLDDIR/dox
+rm -rf $DOXYDIR
+mkdir -p $DOXYDIR
+
+# Populate Doxygen source directory
+cd $DOXYDIR
+cp $PHYMOD_EPIL/bcm_pm_if/bcm_pm_if_doc.h .
+#cp $PHYMOD_EPIL/phymod/include/phymod/phymod_doc.h .
+#cp $PHYMOD_EPIL/phymod/include/phymod/phymod.h .
+#cp $PHYMOD_EPIL/phymod/include/phymod/phymod_diagnostics.h .
+cp $PHYMOD_EPIL/bcm_pm_if/all_doc.h .
+cp $PHYMOD_EPIL/bcm_pm_if/bcm_pm_if_api.c .
+cp $PHYMOD_EPIL/bcm_pm_if/bcm_pm_if_api.h .
+cp $PHYMOD_EPIL/bcm_pm_if/bcm_common_defines.h .
+#cp $PHYMOD_EPIL/bcm_pm_if/bcm_plp_mac_api.c .
+#echo '#define BCM_PLP_MAC_SUPPORT 1' | cat - bcm_plp_mac_api.c > temp && mv temp bcm_plp_mac_api.c
+#cp $PHYMOD_EPIL/bcm_pm_if/bcm_plp_mac_api.h .
+#echo '#define BCM_PLP_MAC_SUPPORT 1' | cat - bcm_plp_mac_api.h > temp && mv temp bcm_plp_mac_api.h
+#cp $PHYMOD_EPIL/bcm_pm_if/bcm_mac_doc.h .
+#cp $PHYMOD_EPIL/bcm_plp_sec/bcm_plp_cfye_api.c .
+#cp $PHYMOD_EPIL/bcm_plp_sec/bcm_plp_cfye_api.h .
+#cp $PHYMOD_EPIL/bcm_plp_sec/bcm_plp_secy_api.c .
+#cp $PHYMOD_EPIL/bcm_plp_sec/bcm_plp_secy_api.h .
+#cp $PHYMOD_EPIL/bcm_plp_sec/bcm_plp_sec_common.h .
+#cp $PHYMOD_EPIL/bcm_plp_sec/bcm_plp_sec_common.c .
+#cp $PHYMOD_EPIL/bcm_plp_sec/bcm_common_sec_defines.h .
+#cp $PHYMOD_EPIL/bcm_plp_sec/bcm_plp_sec_doc.h .
+#IMACSEC files to copy
+#cp $PHYMOD_EPIL/bcm_plp_base_t_sec/bcm_base_t_common_sec_defines.h .
+#cp $PHYMOD_EPIL/bcm_plp_base_t_sec/bcm_plp_base_t_sec_common.c .
+#cp $PHYMOD_EPIL/bcm_plp_base_t_sec/bcm_plp_base_t_sec_common.h .
+#cp $PHYMOD_EPIL/bcm_plp_base_t_sec/bcm_plp_base_t_sec_doc.h .
+#cp $PHYMOD_EPIL/bcm_plp_base_t_sec/bcm_plp_base_t_secy_api.c .
+#cp $PHYMOD_EPIL/bcm_plp_base_t_sec/bcm_plp_base_t_secy_api.h .
+
+
+cd $BLDDIR
+
+# Do the magic
+doxygen
+
+# Remove Doxygen source directory
+rm -rf $DOXYDIR
+
+# Return to start
+cd $CURDIR

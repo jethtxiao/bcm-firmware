@@ -1,0 +1,44 @@
+<?xml version='1.0' encoding='UTF-8' standalone='no'?>
+<doxygen xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="compound.xsd" version="1.8.5">
+  <compounddef id="structbcm__plp__base__t__secy__snap__llc__parse__jumbo__t" kind="struct" prot="public">
+    <compoundname>bcm_plp_base_t_secy_snap_llc_parse_jumbo_t</compoundname>
+    <includes local="no">epdm_bcm_base_t_common_sec_defines.h</includes>
+      <sectiondef kind="public-attrib">
+      <memberdef kind="variable" id="structbcm__plp__base__t__secy__snap__llc__parse__jumbo__t_1adb3ff46dbe2f49e5e5c13f305aefa564" prot="public" static="no" mutable="no">
+        <type>unsigned char</type>
+        <definition>unsigned char bcm_plp_base_t_secy_snap_llc_parse_jumbo_t::fenable</definition>
+        <argsstring></argsstring>
+        <name>fenable</name>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+<para>true is enabled </para>        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_base_t_common_sec_defines.h" line="1539" column="1" bodyfile="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_base_t_common_sec_defines.h" bodystart="1539" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="variable" id="structbcm__plp__base__t__secy__snap__llc__parse__jumbo__t_1ad77fdc42a20394c375db4458f4cd1cab" prot="public" static="no" mutable="no">
+        <type>unsigned short int</type>
+        <definition>unsigned short int bcm_plp_base_t_secy_snap_llc_parse_jumbo_t::jumbo_etype</definition>
+        <argsstring></argsstring>
+        <name>jumbo_etype</name>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+<para>ether_type for a Jumbo frame </para>        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_base_t_common_sec_defines.h" line="1542" column="1" bodyfile="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_base_t_common_sec_defines.h" bodystart="1542" bodyend="-1"/>
+      </memberdef>
+      </sectiondef>
+    <briefdescription>
+    </briefdescription>
+    <detaileddescription>
+<para>SNAP/LLC Jumbo parsing control </para>    </detaileddescription>
+    <location file="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_base_t_common_sec_defines.h" line="1537" column="1" bodyfile="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_base_t_common_sec_defines.h" bodystart="1536" bodyend="1543"/>
+    <listofallmembers>
+      <member refid="structbcm__plp__base__t__secy__snap__llc__parse__jumbo__t_1adb3ff46dbe2f49e5e5c13f305aefa564" prot="public" virt="non-virtual"><scope>bcm_plp_base_t_secy_snap_llc_parse_jumbo_t</scope><name>fenable</name></member>
+      <member refid="structbcm__plp__base__t__secy__snap__llc__parse__jumbo__t_1ad77fdc42a20394c375db4458f4cd1cab" prot="public" virt="non-virtual"><scope>bcm_plp_base_t_secy_snap_llc_parse_jumbo_t</scope><name>jumbo_etype</name></member>
+    </listofallmembers>
+  </compounddef>
+</doxygen>

@@ -1,0 +1,72 @@
+<?xml version='1.0' encoding='UTF-8' standalone='no'?>
+<doxygen xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="compound.xsd" version="1.8.5">
+  <compounddef id="structbcm__plp__pm__ts__tx__info__s" kind="struct" prot="public">
+    <compoundname>bcm_plp_pm_ts_tx_info_s</compoundname>
+    <includes local="no">epdm_bcm_common_defines.h</includes>
+      <sectiondef kind="public-attrib">
+      <memberdef kind="variable" id="structbcm__plp__pm__ts__tx__info__s_1aa7dbfb6c5d381a114ceeb2d4e5b90e4f" prot="public" static="no" mutable="no">
+        <type>unsigned int</type>
+        <definition>unsigned int bcm_plp_pm_ts_tx_info_s::ts_in_fifo_lo</definition>
+        <argsstring></argsstring>
+        <name>ts_in_fifo_lo</name>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+<para>low 32bit of Timestamp in Fifo </para>        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_common_defines.h" line="2146" column="1" bodyfile="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_common_defines.h" bodystart="2146" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="variable" id="structbcm__plp__pm__ts__tx__info__s_1abfedc0a99db799c2d150ff0e12f65f20" prot="public" static="no" mutable="no">
+        <type>unsigned int</type>
+        <definition>unsigned int bcm_plp_pm_ts_tx_info_s::ts_in_fifo_hi</definition>
+        <argsstring></argsstring>
+        <name>ts_in_fifo_hi</name>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+<para>high 32bit of Timestamp in Fifo </para>        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_common_defines.h" line="2147" column="1" bodyfile="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_common_defines.h" bodystart="2147" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="variable" id="structbcm__plp__pm__ts__tx__info__s_1a62d4ce449959b796a131ae952327fb9d" prot="public" static="no" mutable="no">
+        <type>unsigned int</type>
+        <definition>unsigned int bcm_plp_pm_ts_tx_info_s::ts_seq_id</definition>
+        <argsstring></argsstring>
+        <name>ts_seq_id</name>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+<para>sequence id of tx 1588 packet </para>        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_common_defines.h" line="2148" column="1" bodyfile="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_common_defines.h" bodystart="2148" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="variable" id="structbcm__plp__pm__ts__tx__info__s_1a9349173d305c09b3bee1dfe88974b579" prot="public" static="no" mutable="no">
+        <type>unsigned int</type>
+        <definition>unsigned int bcm_plp_pm_ts_tx_info_s::ts_sub_nanosec</definition>
+        <argsstring></argsstring>
+        <name>ts_sub_nanosec</name>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+<para>sub nanoseconds of tx 1588 packet </para>        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_common_defines.h" line="2149" column="1" bodyfile="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_common_defines.h" bodystart="2149" bodyend="-1"/>
+      </memberdef>
+      </sectiondef>
+    <briefdescription>
+    </briefdescription>
+    <detaileddescription>
+<para>struct for 1588 tx info </para>    </detaileddescription>
+    <location file="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_common_defines.h" line="2145" column="1" bodyfile="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_common_defines.h" bodystart="2145" bodyend="2150"/>
+    <listofallmembers>
+      <member refid="structbcm__plp__pm__ts__tx__info__s_1abfedc0a99db799c2d150ff0e12f65f20" prot="public" virt="non-virtual"><scope>bcm_plp_pm_ts_tx_info_s</scope><name>ts_in_fifo_hi</name></member>
+      <member refid="structbcm__plp__pm__ts__tx__info__s_1aa7dbfb6c5d381a114ceeb2d4e5b90e4f" prot="public" virt="non-virtual"><scope>bcm_plp_pm_ts_tx_info_s</scope><name>ts_in_fifo_lo</name></member>
+      <member refid="structbcm__plp__pm__ts__tx__info__s_1a62d4ce449959b796a131ae952327fb9d" prot="public" virt="non-virtual"><scope>bcm_plp_pm_ts_tx_info_s</scope><name>ts_seq_id</name></member>
+      <member refid="structbcm__plp__pm__ts__tx__info__s_1a9349173d305c09b3bee1dfe88974b579" prot="public" virt="non-virtual"><scope>bcm_plp_pm_ts_tx_info_s</scope><name>ts_sub_nanosec</name></member>
+    </listofallmembers>
+  </compounddef>
+</doxygen>

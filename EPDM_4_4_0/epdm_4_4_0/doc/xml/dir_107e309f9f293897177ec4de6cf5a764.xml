@@ -1,0 +1,18 @@
+<?xml version='1.0' encoding='UTF-8' standalone='no'?>
+<doxygen xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="compound.xsd" version="1.8.5">
+  <compounddef id="dir_107e309f9f293897177ec4de6cf5a764" kind="dir">
+    <compoundname>dox</compoundname>
+    <innerfile refid="all__doc_8h">all_doc.h</innerfile>
+    <innerfile refid="epdm__bcm__base__t__common__sec__defines_8h">epdm_bcm_base_t_common_sec_defines.h</innerfile>
+    <innerfile refid="epdm__bcm__common__defines_8h">epdm_bcm_common_defines.h</innerfile>
+    <innerfile refid="epdm__bcm__common__sec__defines_8h">epdm_bcm_common_sec_defines.h</innerfile>
+    <innerfile refid="epdm__doc_8h">epdm_doc.h</innerfile>
+    <innerfile refid="epdm__documentation_8h">epdm_documentation.h</innerfile>
+    <innerfile refid="epdm__sec__documentation_8h">epdm_sec_documentation.h</innerfile>
+    <briefdescription>
+    </briefdescription>
+    <detaileddescription>
+    </detaileddescription>
+    <location file="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/"/>
+  </compounddef>
+</doxygen>

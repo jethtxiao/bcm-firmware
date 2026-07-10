@@ -1,0 +1,205 @@
+<?xml version='1.0' encoding='UTF-8' standalone='no'?>
+<doxygen xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="compound.xsd" version="1.8.5">
+  <compounddef id="structbcm__plp__rx__s" kind="struct" prot="public">
+    <compoundname>bcm_plp_rx_s</compoundname>
+    <includes local="no">epdm_bcm_common_defines.h</includes>
+      <sectiondef kind="public-attrib">
+      <memberdef kind="variable" id="structbcm__plp__rx__s_1a5560dc478c66c695d4be6e4407fdc6d5" prot="public" static="no" mutable="no">
+        <type><ref refid="epdm__bcm__common__defines_8h_1ae8ab4243528f214b3c7a6f589fd02547" kindref="member">bcm_plp_value_override_t</ref></type>
+        <definition>bcm_plp_value_override_t bcm_plp_rx_s::vga</definition>
+        <argsstring></argsstring>
+        <name>vga</name>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_common_defines.h" line="517" column="1" bodyfile="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_common_defines.h" bodystart="517" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="variable" id="structbcm__plp__rx__s_1a4ef2db8e6b2a6f3d12934217b6a3e2ad" prot="public" static="no" mutable="no">
+        <type>unsigned int</type>
+        <definition>unsigned int bcm_plp_rx_s::num_of_dfe_taps</definition>
+        <argsstring></argsstring>
+        <name>num_of_dfe_taps</name>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+<para>number of elements in DFE array </para>        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_common_defines.h" line="518" column="1" bodyfile="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_common_defines.h" bodystart="518" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="variable" id="structbcm__plp__rx__s_1a3e7cc265ed19965b9656e12adb062009" prot="public" static="no" mutable="no">
+        <type><ref refid="epdm__bcm__common__defines_8h_1ae8ab4243528f214b3c7a6f589fd02547" kindref="member">bcm_plp_value_override_t</ref></type>
+        <definition>bcm_plp_value_override_t bcm_plp_rx_s::dfe[BCM_NUM_DFE_TAPS]</definition>
+        <argsstring>[BCM_NUM_DFE_TAPS]</argsstring>
+        <name>dfe</name>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_common_defines.h" line="519" column="1" bodyfile="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_common_defines.h" bodystart="519" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="variable" id="structbcm__plp__rx__s_1a8c7fc596dc88ee08a5b6bf5de39c414f" prot="public" static="no" mutable="no">
+        <type><ref refid="epdm__bcm__common__defines_8h_1ae8ab4243528f214b3c7a6f589fd02547" kindref="member">bcm_plp_value_override_t</ref></type>
+        <definition>bcm_plp_value_override_t bcm_plp_rx_s::peaking_filter</definition>
+        <argsstring></argsstring>
+        <name>peaking_filter</name>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_common_defines.h" line="520" column="1" bodyfile="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_common_defines.h" bodystart="520" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="variable" id="structbcm__plp__rx__s_1ad7f605f142639cb1a6ac7daff46cfc0b" prot="public" static="no" mutable="no">
+        <type><ref refid="epdm__bcm__common__defines_8h_1ae8ab4243528f214b3c7a6f589fd02547" kindref="member">bcm_plp_value_override_t</ref></type>
+        <definition>bcm_plp_value_override_t bcm_plp_rx_s::low_freq_peaking_filter</definition>
+        <argsstring></argsstring>
+        <name>low_freq_peaking_filter</name>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_common_defines.h" line="521" column="1" bodyfile="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_common_defines.h" bodystart="521" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="variable" id="structbcm__plp__rx__s_1ad4ecb926c97ac791d2ad6664994859cb" prot="public" static="no" mutable="no">
+        <type><ref refid="epdm__bcm__common__defines_8h_1ae8ab4243528f214b3c7a6f589fd02547" kindref="member">bcm_plp_value_override_t</ref></type>
+        <definition>bcm_plp_value_override_t bcm_plp_rx_s::high_freq_peaking_filter</definition>
+        <argsstring></argsstring>
+        <name>high_freq_peaking_filter</name>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_common_defines.h" line="522" column="1" bodyfile="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_common_defines.h" bodystart="522" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="variable" id="structbcm__plp__rx__s_1ae886ef38c9cf452020026cfb6d78d77d" prot="public" static="no" mutable="no">
+        <type><ref refid="epdm__bcm__common__defines_8h_1ae8ab4243528f214b3c7a6f589fd02547" kindref="member">bcm_plp_value_override_t</ref></type>
+        <definition>bcm_plp_value_override_t bcm_plp_rx_s::ffe1</definition>
+        <argsstring></argsstring>
+        <name>ffe1</name>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+<para>Feed Forward Equalization </para>        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_common_defines.h" line="523" column="1" bodyfile="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_common_defines.h" bodystart="523" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="variable" id="structbcm__plp__rx__s_1a25e86454659209771f50671fdec84027" prot="public" static="no" mutable="no">
+        <type><ref refid="epdm__bcm__common__defines_8h_1ae8ab4243528f214b3c7a6f589fd02547" kindref="member">bcm_plp_value_override_t</ref></type>
+        <definition>bcm_plp_value_override_t bcm_plp_rx_s::ffe2</definition>
+        <argsstring></argsstring>
+        <name>ffe2</name>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+<para>Feed Forward Equalization </para>        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_common_defines.h" line="524" column="1" bodyfile="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_common_defines.h" bodystart="524" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="variable" id="structbcm__plp__rx__s_1a9f1cd9b17a3b5f09e3f406e562808328" prot="public" static="no" mutable="no">
+        <type><ref refid="epdm__bcm__common__defines_8h_1ae8ab4243528f214b3c7a6f589fd02547" kindref="member">bcm_plp_value_override_t</ref></type>
+        <definition>bcm_plp_value_override_t bcm_plp_rx_s::kp_sweep</definition>
+        <argsstring></argsstring>
+        <name>kp_sweep</name>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+<para>PAM4 KP sweep for Copper and PAM4 mode </para>        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_common_defines.h" line="525" column="1" bodyfile="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_common_defines.h" bodystart="525" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="variable" id="structbcm__plp__rx__s_1a257ea7ab8958034143954096275db7d0" prot="public" static="no" mutable="no">
+        <type><ref refid="epdm__bcm__common__defines_8h_1ae8ab4243528f214b3c7a6f589fd02547" kindref="member">bcm_plp_value_override_t</ref></type>
+        <definition>bcm_plp_value_override_t bcm_plp_rx_s::fga</definition>
+        <argsstring></argsstring>
+        <name>fga</name>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_common_defines.h" line="526" column="1" bodyfile="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_common_defines.h" bodystart="526" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="variable" id="structbcm__plp__rx__s_1ab11c5e4adf333005a194268f5e1be1ed" prot="public" static="no" mutable="no">
+        <type>int</type>
+        <definition>int bcm_plp_rx_s::rx_symbol_swap</definition>
+        <argsstring></argsstring>
+        <name>rx_symbol_swap</name>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+<para>Rx symbol_swap for PAM4 mode: 0- No swap 1- Swap </para>        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_common_defines.h" line="527" column="1" bodyfile="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_common_defines.h" bodystart="527" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="variable" id="structbcm__plp__rx__s_1ab2b4e4c1c002a42769dc448731a3492c" prot="public" static="no" mutable="no">
+        <type>int</type>
+        <definition>int bcm_plp_rx_s::rx_graycode</definition>
+        <argsstring></argsstring>
+        <name>rx_graycode</name>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+<para>Rx gray code enable for PAM4 mode: 0- Disable; 1- Enable </para>        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_common_defines.h" line="528" column="1" bodyfile="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_common_defines.h" bodystart="528" bodyend="-1"/>
+      </memberdef>
+      </sectiondef>
+    <briefdescription>
+    </briefdescription>
+    <detaileddescription>
+    </detaileddescription>
+    <collaborationgraph>
+      <node id="1377">
+        <label>bcm_plp_rx_s</label>
+        <link refid="structbcm__plp__rx__s"/>
+        <childnode refid="1378" relation="usage">
+          <edgelabel>ffe2</edgelabel>
+          <edgelabel>peaking_filter</edgelabel>
+          <edgelabel>vga</edgelabel>
+          <edgelabel>fga</edgelabel>
+          <edgelabel>kp_sweep</edgelabel>
+          <edgelabel>high_freq_peaking_filter</edgelabel>
+          <edgelabel>low_freq_peaking_filter</edgelabel>
+          <edgelabel>dfe</edgelabel>
+          <edgelabel>ffe1</edgelabel>
+        </childnode>
+      </node>
+      <node id="1378">
+        <label>bcm_plp_value_override_s</label>
+        <link refid="structbcm__plp__value__override__s"/>
+      </node>
+    </collaborationgraph>
+    <location file="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_common_defines.h" line="516" column="1" bodyfile="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_common_defines.h" bodystart="516" bodyend="529"/>
+    <listofallmembers>
+      <member refid="structbcm__plp__rx__s_1a3e7cc265ed19965b9656e12adb062009" prot="public" virt="non-virtual"><scope>bcm_plp_rx_s</scope><name>dfe</name></member>
+      <member refid="structbcm__plp__rx__s_1ae886ef38c9cf452020026cfb6d78d77d" prot="public" virt="non-virtual"><scope>bcm_plp_rx_s</scope><name>ffe1</name></member>
+      <member refid="structbcm__plp__rx__s_1a25e86454659209771f50671fdec84027" prot="public" virt="non-virtual"><scope>bcm_plp_rx_s</scope><name>ffe2</name></member>
+      <member refid="structbcm__plp__rx__s_1a257ea7ab8958034143954096275db7d0" prot="public" virt="non-virtual"><scope>bcm_plp_rx_s</scope><name>fga</name></member>
+      <member refid="structbcm__plp__rx__s_1ad4ecb926c97ac791d2ad6664994859cb" prot="public" virt="non-virtual"><scope>bcm_plp_rx_s</scope><name>high_freq_peaking_filter</name></member>
+      <member refid="structbcm__plp__rx__s_1a9f1cd9b17a3b5f09e3f406e562808328" prot="public" virt="non-virtual"><scope>bcm_plp_rx_s</scope><name>kp_sweep</name></member>
+      <member refid="structbcm__plp__rx__s_1ad7f605f142639cb1a6ac7daff46cfc0b" prot="public" virt="non-virtual"><scope>bcm_plp_rx_s</scope><name>low_freq_peaking_filter</name></member>
+      <member refid="structbcm__plp__rx__s_1a4ef2db8e6b2a6f3d12934217b6a3e2ad" prot="public" virt="non-virtual"><scope>bcm_plp_rx_s</scope><name>num_of_dfe_taps</name></member>
+      <member refid="structbcm__plp__rx__s_1a8c7fc596dc88ee08a5b6bf5de39c414f" prot="public" virt="non-virtual"><scope>bcm_plp_rx_s</scope><name>peaking_filter</name></member>
+      <member refid="structbcm__plp__rx__s_1ab2b4e4c1c002a42769dc448731a3492c" prot="public" virt="non-virtual"><scope>bcm_plp_rx_s</scope><name>rx_graycode</name></member>
+      <member refid="structbcm__plp__rx__s_1ab11c5e4adf333005a194268f5e1be1ed" prot="public" virt="non-virtual"><scope>bcm_plp_rx_s</scope><name>rx_symbol_swap</name></member>
+      <member refid="structbcm__plp__rx__s_1a5560dc478c66c695d4be6e4407fdc6d5" prot="public" virt="non-virtual"><scope>bcm_plp_rx_s</scope><name>vga</name></member>
+    </listofallmembers>
+  </compounddef>
+</doxygen>

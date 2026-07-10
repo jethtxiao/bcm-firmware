@@ -1,0 +1,128 @@
+<?xml version='1.0' encoding='UTF-8' standalone='no'?>
+<doxygen xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="compound.xsd" version="1.8.5">
+  <compounddef id="structbcm__plp__tx__s" kind="struct" prot="public">
+    <compoundname>bcm_plp_tx_s</compoundname>
+    <includes local="no">epdm_bcm_common_defines.h</includes>
+      <sectiondef kind="public-attrib">
+      <memberdef kind="variable" id="structbcm__plp__tx__s_1afd17f06be6011a2657b75647ed4f2999" prot="public" static="no" mutable="no">
+        <type>char</type>
+        <definition>char bcm_plp_tx_s::pre</definition>
+        <argsstring></argsstring>
+        <name>pre</name>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_common_defines.h" line="1560" column="1" bodyfile="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_common_defines.h" bodystart="1560" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="variable" id="structbcm__plp__tx__s_1a0a70350842411513bfe70426e687b11b" prot="public" static="no" mutable="no">
+        <type>char</type>
+        <definition>char bcm_plp_tx_s::main</definition>
+        <argsstring></argsstring>
+        <name>main</name>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_common_defines.h" line="1561" column="1" bodyfile="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_common_defines.h" bodystart="1561" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="variable" id="structbcm__plp__tx__s_1a15cfb1fb534a502eed4a5adad78ae64b" prot="public" static="no" mutable="no">
+        <type>char</type>
+        <definition>char bcm_plp_tx_s::post</definition>
+        <argsstring></argsstring>
+        <name>post</name>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_common_defines.h" line="1562" column="1" bodyfile="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_common_defines.h" bodystart="1562" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="variable" id="structbcm__plp__tx__s_1afad4a22d8d5b0fd77d93f64be1ebefc5" prot="public" static="no" mutable="no">
+        <type>char</type>
+        <definition>char bcm_plp_tx_s::post2</definition>
+        <argsstring></argsstring>
+        <name>post2</name>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_common_defines.h" line="1563" column="1" bodyfile="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_common_defines.h" bodystart="1563" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="variable" id="structbcm__plp__tx__s_1a04d4a680dc11b39c89d108d1e341896a" prot="public" static="no" mutable="no">
+        <type>char</type>
+        <definition>char bcm_plp_tx_s::post3</definition>
+        <argsstring></argsstring>
+        <name>post3</name>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_common_defines.h" line="1564" column="1" bodyfile="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_common_defines.h" bodystart="1564" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="variable" id="structbcm__plp__tx__s_1a64ae27e515446d1d1a1040db33edb5a2" prot="public" static="no" mutable="no">
+        <type>char</type>
+        <definition>char bcm_plp_tx_s::amp</definition>
+        <argsstring></argsstring>
+        <name>amp</name>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_common_defines.h" line="1565" column="1" bodyfile="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_common_defines.h" bodystart="1565" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="variable" id="structbcm__plp__tx__s_1a8bd0558e37ad4e741d099c1cb3532f3b" prot="public" static="no" mutable="no">
+        <type>short</type>
+        <definition>short bcm_plp_tx_s::tx_hpf</definition>
+        <argsstring></argsstring>
+        <name>tx_hpf</name>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_common_defines.h" line="1566" column="1" bodyfile="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_common_defines.h" bodystart="1566" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="variable" id="structbcm__plp__tx__s_1aa23558843c108083de5a447d084d7b79" prot="public" static="no" mutable="no">
+        <type>short</type>
+        <definition>short bcm_plp_tx_s::serdes_speed</definition>
+        <argsstring></argsstring>
+        <name>serdes_speed</name>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_common_defines.h" line="1567" column="1" bodyfile="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_common_defines.h" bodystart="1567" bodyend="-1"/>
+      </memberdef>
+      </sectiondef>
+    <briefdescription>
+    </briefdescription>
+    <detaileddescription>
+    </detaileddescription>
+    <location file="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_common_defines.h" line="1559" column="1" bodyfile="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_common_defines.h" bodystart="1559" bodyend="1568"/>
+    <listofallmembers>
+      <member refid="structbcm__plp__tx__s_1a64ae27e515446d1d1a1040db33edb5a2" prot="public" virt="non-virtual"><scope>bcm_plp_tx_s</scope><name>amp</name></member>
+      <member refid="structbcm__plp__tx__s_1a0a70350842411513bfe70426e687b11b" prot="public" virt="non-virtual"><scope>bcm_plp_tx_s</scope><name>main</name></member>
+      <member refid="structbcm__plp__tx__s_1a15cfb1fb534a502eed4a5adad78ae64b" prot="public" virt="non-virtual"><scope>bcm_plp_tx_s</scope><name>post</name></member>
+      <member refid="structbcm__plp__tx__s_1afad4a22d8d5b0fd77d93f64be1ebefc5" prot="public" virt="non-virtual"><scope>bcm_plp_tx_s</scope><name>post2</name></member>
+      <member refid="structbcm__plp__tx__s_1a04d4a680dc11b39c89d108d1e341896a" prot="public" virt="non-virtual"><scope>bcm_plp_tx_s</scope><name>post3</name></member>
+      <member refid="structbcm__plp__tx__s_1afd17f06be6011a2657b75647ed4f2999" prot="public" virt="non-virtual"><scope>bcm_plp_tx_s</scope><name>pre</name></member>
+      <member refid="structbcm__plp__tx__s_1aa23558843c108083de5a447d084d7b79" prot="public" virt="non-virtual"><scope>bcm_plp_tx_s</scope><name>serdes_speed</name></member>
+      <member refid="structbcm__plp__tx__s_1a8bd0558e37ad4e741d099c1cb3532f3b" prot="public" virt="non-virtual"><scope>bcm_plp_tx_s</scope><name>tx_hpf</name></member>
+    </listofallmembers>
+  </compounddef>
+</doxygen>

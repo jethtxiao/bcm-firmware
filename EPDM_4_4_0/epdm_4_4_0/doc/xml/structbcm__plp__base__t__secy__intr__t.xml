@@ -1,0 +1,33 @@
+<?xml version='1.0' encoding='UTF-8' standalone='no'?>
+<doxygen xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="compound.xsd" version="1.8.5">
+  <compounddef id="structbcm__plp__base__t__secy__intr__t" kind="struct" prot="public">
+    <compoundname>bcm_plp_base_t_secy_intr_t</compoundname>
+    <includes local="no">epdm_bcm_base_t_common_sec_defines.h</includes>
+      <sectiondef kind="public-attrib">
+      <memberdef kind="variable" id="structbcm__plp__base__t__secy__intr__t_1a19afeec1de902353ab7e80b0a0f82037" prot="public" static="no" mutable="no">
+        <type>unsigned int</type>
+        <definition>unsigned int bcm_plp_base_t_secy_intr_t::event_mask</definition>
+        <argsstring></argsstring>
+        <name>event_mask</name>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_base_t_common_sec_defines.h" line="253" column="1" bodyfile="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_base_t_common_sec_defines.h" bodystart="253" bodyend="-1"/>
+      </memberdef>
+      </sectiondef>
+    <briefdescription>
+    </briefdescription>
+    <detaileddescription>
+<para>secy device interrupt</para><para><itemizedlist>
+<listitem><para>event_mask The requested events, bitwise OR of BCM_PLP_BASE_T_SECY_EVENT_* events </para></listitem>
+</itemizedlist>
+</para>    </detaileddescription>
+    <location file="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_base_t_common_sec_defines.h" line="252" column="1" bodyfile="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_base_t_common_sec_defines.h" bodystart="252" bodyend="254"/>
+    <listofallmembers>
+      <member refid="structbcm__plp__base__t__secy__intr__t_1a19afeec1de902353ab7e80b0a0f82037" prot="public" virt="non-virtual"><scope>bcm_plp_base_t_secy_intr_t</scope><name>event_mask</name></member>
+    </listofallmembers>
+  </compounddef>
+</doxygen>

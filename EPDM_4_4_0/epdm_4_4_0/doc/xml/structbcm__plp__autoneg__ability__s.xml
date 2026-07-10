@@ -1,0 +1,101 @@
+<?xml version='1.0' encoding='UTF-8' standalone='no'?>
+<doxygen xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="compound.xsd" version="1.8.5">
+  <compounddef id="structbcm__plp__autoneg__ability__s" kind="struct" prot="public">
+    <compoundname>bcm_plp_autoneg_ability_s</compoundname>
+    <includes local="no">epdm_bcm_common_defines.h</includes>
+      <sectiondef kind="public-attrib">
+      <memberdef kind="variable" id="structbcm__plp__autoneg__ability__s_1a6dfd86e99b32e745189c3701eec6ec8b" prot="public" static="no" mutable="no">
+        <type><ref refid="epdm__bcm__common__defines_8h_1a313d92d6547ee03fe1ec46bab82ef43d" kindref="member">bcm_plp_tech_ability_t</ref></type>
+        <definition>bcm_plp_tech_ability_t bcm_plp_autoneg_ability_s::tech_ability</definition>
+        <argsstring></argsstring>
+        <name>tech_ability</name>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+<para>This indicates the CL73 tech ability. For instance, CL73 40G KR4 </para>        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_common_defines.h" line="632" column="1" bodyfile="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_common_defines.h" bodystart="632" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="variable" id="structbcm__plp__autoneg__ability__s_1a6229574de4d0215396acaa05c7fd73a7" prot="public" static="no" mutable="no">
+        <type><ref refid="epdm__bcm__common__defines_8h_1a663c2c716b977983b1dac7678b5be6a4" kindref="member">bcm_plp_fec_ability_t</ref></type>
+        <definition>bcm_plp_fec_ability_t bcm_plp_autoneg_ability_s::fec_ability</definition>
+        <argsstring></argsstring>
+        <name>fec_ability</name>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+<para>Represent FEC ability: Whether to enable FEC or not </para>        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_common_defines.h" line="633" column="1" bodyfile="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_common_defines.h" bodystart="633" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="variable" id="structbcm__plp__autoneg__ability__s_1ac656d97ec59f5d88db377607a33f75eb" prot="public" static="no" mutable="no">
+        <type><ref refid="epdm__bcm__common__defines_8h_1ad94240ff51ce76c264329080c7676881" kindref="member">bcm_plp_pause_ability_t</ref></type>
+        <definition>bcm_plp_pause_ability_t bcm_plp_autoneg_ability_s::pause_ability</definition>
+        <argsstring></argsstring>
+        <name>pause_ability</name>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+<para>Pause ability </para>        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_common_defines.h" line="634" column="1" bodyfile="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_common_defines.h" bodystart="634" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="variable" id="structbcm__plp__autoneg__ability__s_1a6ff921d263f41e30bfc55f81c7c1ddbc" prot="public" static="no" mutable="no">
+        <type>unsigned int</type>
+        <definition>unsigned int bcm_plp_autoneg_ability_s::an_training</definition>
+        <argsstring></argsstring>
+        <name>an_training</name>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+<para>Whether CL72/CL93/802.3.CD should be turned on when system is in AN mode. 1 - enable, 0 - disable <linebreak/>
+User needs to construct &quot;enable&quot; as follows<linebreak/>
+bit 3:0 represents enable(1)/disable(0) training<linebreak/>
+bit 7:4 represents training frame size, used only in case of PAM4<linebreak/>
+ 0 : 4K Frame<linebreak/>
+ 1 : 16K Frame <linebreak/>
+bit 11:8 represents training init condition applicable for both NRZ and PAM4,<linebreak/>
+ 0 : No link training init condition <linebreak/>
+ 1 : Link training init condition enable<linebreak/>
+bit 15:12 represents preset type for NRZ mode,<linebreak/>
+ 0: No link training Preset Normal: normal operation<linebreak/>
+ 1: Link training Preset Enable: Preset coefficients <linebreak/>
+bit 19:16 represents restart,<linebreak/>
+ 0: No restart<linebreak/>
+ 1: restart training<linebreak/>
+bit 31:20 : Reserved for future use </para>        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_common_defines.h" line="635" column="1" bodyfile="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_common_defines.h" bodystart="635" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="variable" id="structbcm__plp__autoneg__ability__s_1a2e2e14fe14ca1e4b5f69f07c7c2a6b4e" prot="public" static="no" mutable="no">
+        <type>unsigned int</type>
+        <definition>unsigned int bcm_plp_autoneg_ability_s::an_master_lane</definition>
+        <argsstring></argsstring>
+        <name>an_master_lane</name>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+<para>Master lane belongs to port. for 4 lane port [0-3], for 2 lane port [0-1]. This paramter is ignored for single lane port </para>        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_common_defines.h" line="652" column="1" bodyfile="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_common_defines.h" bodystart="652" bodyend="-1"/>
+      </memberdef>
+      </sectiondef>
+    <briefdescription>
+    </briefdescription>
+    <detaileddescription>
+    </detaileddescription>
+    <location file="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_common_defines.h" line="631" column="1" bodyfile="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_common_defines.h" bodystart="631" bodyend="653"/>
+    <listofallmembers>
+      <member refid="structbcm__plp__autoneg__ability__s_1a2e2e14fe14ca1e4b5f69f07c7c2a6b4e" prot="public" virt="non-virtual"><scope>bcm_plp_autoneg_ability_s</scope><name>an_master_lane</name></member>
+      <member refid="structbcm__plp__autoneg__ability__s_1a6ff921d263f41e30bfc55f81c7c1ddbc" prot="public" virt="non-virtual"><scope>bcm_plp_autoneg_ability_s</scope><name>an_training</name></member>
+      <member refid="structbcm__plp__autoneg__ability__s_1a6229574de4d0215396acaa05c7fd73a7" prot="public" virt="non-virtual"><scope>bcm_plp_autoneg_ability_s</scope><name>fec_ability</name></member>
+      <member refid="structbcm__plp__autoneg__ability__s_1ac656d97ec59f5d88db377607a33f75eb" prot="public" virt="non-virtual"><scope>bcm_plp_autoneg_ability_s</scope><name>pause_ability</name></member>
+      <member refid="structbcm__plp__autoneg__ability__s_1a6dfd86e99b32e745189c3701eec6ec8b" prot="public" virt="non-virtual"><scope>bcm_plp_autoneg_ability_s</scope><name>tech_ability</name></member>
+    </listofallmembers>
+  </compounddef>
+</doxygen>

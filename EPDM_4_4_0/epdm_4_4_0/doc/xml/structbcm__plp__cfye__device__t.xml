@@ -1,0 +1,286 @@
+<?xml version='1.0' encoding='UTF-8' standalone='no'?>
+<doxygen xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="compound.xsd" version="1.8.5">
+  <compounddef id="structbcm__plp__cfye__device__t" kind="struct" prot="public">
+    <compoundname>bcm_plp_cfye_device_t</compoundname>
+    <includes local="no">epdm_bcm_common_sec_defines.h</includes>
+      <sectiondef kind="public-attrib">
+      <memberdef kind="variable" id="structbcm__plp__cfye__device__t_1ae0a6d6e8936e1a0a1f688cc38c3cd06d" prot="public" static="no" mutable="no">
+        <type><ref refid="structbcm__plp__cfye__device__control__t" kindref="compound">bcm_plp_cfye_device_control_t</ref> *</type>
+        <definition>bcm_plp_cfye_device_control_t* bcm_plp_cfye_device_t::control_p</definition>
+        <argsstring></argsstring>
+        <name>control_p</name>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_common_sec_defines.h" line="838" column="1" bodyfile="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_common_sec_defines.h" bodystart="838" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="variable" id="structbcm__plp__cfye__device__t_1a43d81434162941b51b716943293f0484" prot="public" static="no" mutable="no">
+        <type><ref refid="structbcm__plp__cfye__control__packet__t" kindref="compound">bcm_plp_cfye_control_packet_t</ref> *</type>
+        <definition>bcm_plp_cfye_control_packet_t* bcm_plp_cfye_device_t::cp_p</definition>
+        <argsstring></argsstring>
+        <name>cp_p</name>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_common_sec_defines.h" line="839" column="1" bodyfile="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_common_sec_defines.h" bodystart="839" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="variable" id="structbcm__plp__cfye__device__t_1ad994ebf05c91c82e13a85ed547541597" prot="public" static="no" mutable="no">
+        <type><ref refid="structbcm__plp__cfye__header__parser__t" kindref="compound">bcm_plp_cfye_header_parser_t</ref> *</type>
+        <definition>bcm_plp_cfye_header_parser_t* bcm_plp_cfye_device_t::header_parser_p</definition>
+        <argsstring></argsstring>
+        <name>header_parser_p</name>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_common_sec_defines.h" line="840" column="1" bodyfile="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_common_sec_defines.h" bodystart="840" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="variable" id="structbcm__plp__cfye__device__t_1af3c8447cec45937f9f1482277f7db8b0" prot="public" static="no" mutable="no">
+        <type><ref refid="structbcm__plp__cfye__statistics__control__t" kindref="compound">bcm_plp_cfye_statistics_control_t</ref> *</type>
+        <definition>bcm_plp_cfye_statistics_control_t* bcm_plp_cfye_device_t::stat_control_p</definition>
+        <argsstring></argsstring>
+        <name>stat_control_p</name>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_common_sec_defines.h" line="841" column="1" bodyfile="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_common_sec_defines.h" bodystart="841" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="variable" id="structbcm__plp__cfye__device__t_1a43a3d7d17d3d12563c581484481214d8" prot="public" static="no" mutable="no">
+        <type><ref refid="structbcm__plp__cfye__eop__conf__t" kindref="compound">bcm_plp_cfye_eop_conf_t</ref> *</type>
+        <definition>bcm_plp_cfye_eop_conf_t* bcm_plp_cfye_device_t::eop_conf_p</definition>
+        <argsstring></argsstring>
+        <name>eop_conf_p</name>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_common_sec_defines.h" line="842" column="1" bodyfile="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_common_sec_defines.h" bodystart="842" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="variable" id="structbcm__plp__cfye__device__t_1af5b103deeee9331aed37595f71f17db1" prot="public" static="no" mutable="no">
+        <type><ref refid="structbcm__plp__cfye__ecc__conf__t" kindref="compound">bcm_plp_cfye_ecc_conf_t</ref> *</type>
+        <definition>bcm_plp_cfye_ecc_conf_t* bcm_plp_cfye_device_t::ecc_conf_p</definition>
+        <argsstring></argsstring>
+        <name>ecc_conf_p</name>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_common_sec_defines.h" line="843" column="1" bodyfile="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_common_sec_defines.h" bodystart="843" bodyend="-1"/>
+      </memberdef>
+      </sectiondef>
+    <briefdescription>
+    </briefdescription>
+    <detaileddescription>
+<para>Device control</para><para><itemizedlist>
+<listitem><para>control_p <linebreak/>
+ Bypass settings. Set to NULL if no update is required <linebreak/>
+</para></listitem>
+<listitem><para>cp_p <linebreak/>
+ Control packet detection settings. Set to NULL if no update is required <linebreak/>
+</para></listitem>
+<listitem><para>header_parser_p <linebreak/>
+ Header parser settings. Set to NULL if no update is required <linebreak/>
+</para></listitem>
+<listitem><para>stat_control_p <linebreak/>
+ Statistics settings. Set to NULL if no update is required <linebreak/>
+</para></listitem>
+<listitem><para>eop_conf_p <linebreak/>
+ Control of automatic EOP insertion. <linebreak/>
+</para></listitem>
+<listitem><para>ecc_conf_p <linebreak/>
+ ECC configuration settings <linebreak/>
+</para></listitem>
+</itemizedlist>
+</para>    </detaileddescription>
+    <collaborationgraph>
+      <node id="1110">
+        <label>bcm_plp_cfye_control_packet_t</label>
+        <link refid="structbcm__plp__cfye__control__packet__t"/>
+        <childnode refid="1111" relation="usage">
+          <edgelabel>mac_da_et_range</edgelabel>
+        </childnode>
+        <childnode refid="1113" relation="usage">
+          <edgelabel>mac_da_et_rules</edgelabel>
+        </childnode>
+        <childnode refid="1112" relation="usage">
+          <edgelabel>mac_da_range</edgelabel>
+        </childnode>
+      </node>
+      <node id="1122">
+        <label>bcm_plp_cfye_mpls_parser_t</label>
+        <link refid="structbcm__plp__cfye__mpls__parser__t"/>
+        <childnode refid="1123" relation="usage">
+          <edgelabel>mpls_etype</edgelabel>
+        </childnode>
+      </node>
+      <node id="1118">
+        <label>bcm_plp_cfye_vlan_parse_tag_t</label>
+        <link refid="structbcm__plp__cfye__vlan__parse__tag__t"/>
+      </node>
+      <node id="1113">
+        <label>bcm_plp_cfye_mac_da_et_match_rule_t</label>
+        <link refid="structbcm__plp__cfye__mac__da__et__match__rule__t"/>
+      </node>
+      <node id="1125">
+        <label>bcm_plp_cfye_sectag_parser_t</label>
+        <link refid="structbcm__plp__cfye__sectag__parser__t"/>
+      </node>
+      <node id="1121">
+        <label>bcm_plp_cfye_l4_ports_t</label>
+        <link refid="structbcm__plp__cfye__l4__ports__t"/>
+      </node>
+      <node id="1124">
+        <label>bcm_plp_cfye_egress_header_t</label>
+        <link refid="structbcm__plp__cfye__egress__header__t"/>
+      </node>
+      <node id="1126">
+        <label>bcm_plp_cfye_device_control_t</label>
+        <link refid="structbcm__plp__cfye__device__control__t"/>
+        <childnode refid="1127" relation="usage">
+          <edgelabel>exceptions_p</edgelabel>
+        </childnode>
+        <childnode refid="1128" relation="usage">
+          <edgelabel>l3l4_p</edgelabel>
+        </childnode>
+      </node>
+      <node id="1114">
+        <label>bcm_plp_cfye_eop_conf_t</label>
+        <link refid="structbcm__plp__cfye__eop__conf__t"/>
+      </node>
+      <node id="1127">
+        <label>bcm_plp_cfye_device_exceptions_t</label>
+        <link refid="structbcm__plp__cfye__device__exceptions__t"/>
+      </node>
+      <node id="1115">
+        <label>bcm_plp_cfye_header_parser_t</label>
+        <link refid="structbcm__plp__cfye__header__parser__t"/>
+        <childnode refid="1116" relation="usage">
+          <edgelabel>ipsec_parser_p</edgelabel>
+        </childnode>
+        <childnode refid="1117" relation="usage">
+          <edgelabel>vlan_parser_p</edgelabel>
+        </childnode>
+        <childnode refid="1119" relation="usage">
+          <edgelabel>pbb_parser_p</edgelabel>
+        </childnode>
+        <childnode refid="1121" relation="usage">
+          <edgelabel>l4_ports_p</edgelabel>
+        </childnode>
+        <childnode refid="1122" relation="usage">
+          <edgelabel>mpls_parser_p</edgelabel>
+        </childnode>
+        <childnode refid="1124" relation="usage">
+          <edgelabel>egress_header_p</edgelabel>
+        </childnode>
+        <childnode refid="1125" relation="usage">
+          <edgelabel>sectag_parser_p</edgelabel>
+        </childnode>
+      </node>
+      <node id="1129">
+        <label>bcm_plp_cfye_ecc_conf_t</label>
+        <link refid="structbcm__plp__cfye__ecc__conf__t"/>
+      </node>
+      <node id="1108">
+        <label>bcm_plp_cfye_statistics_control_t</label>
+        <link refid="structbcm__plp__cfye__statistics__control__t"/>
+        <childnode refid="1109" relation="usage">
+          <edgelabel>chan_count_frame_thr</edgelabel>
+          <edgelabel>mtt_count_frame_thr</edgelabel>
+          <edgelabel>count_frame_thr</edgelabel>
+        </childnode>
+      </node>
+      <node id="1120">
+        <label>bcm_plp_cfye_pbb_etype_t</label>
+        <link refid="structbcm__plp__cfye__pbb__etype__t"/>
+      </node>
+      <node id="1123">
+        <label>bcm_plp_cfye_mpls_etype_t</label>
+        <link refid="structbcm__plp__cfye__mpls__etype__t"/>
+      </node>
+      <node id="1109">
+        <label>bcm_plp_cfye_stat_counter_t</label>
+        <link refid="structbcm__plp__cfye__stat__counter__t"/>
+      </node>
+      <node id="1107">
+        <label>bcm_plp_cfye_device_t</label>
+        <link refid="structbcm__plp__cfye__device__t"/>
+        <childnode refid="1108" relation="usage">
+          <edgelabel>stat_control_p</edgelabel>
+        </childnode>
+        <childnode refid="1110" relation="usage">
+          <edgelabel>cp_p</edgelabel>
+        </childnode>
+        <childnode refid="1114" relation="usage">
+          <edgelabel>eop_conf_p</edgelabel>
+        </childnode>
+        <childnode refid="1115" relation="usage">
+          <edgelabel>header_parser_p</edgelabel>
+        </childnode>
+        <childnode refid="1126" relation="usage">
+          <edgelabel>control_p</edgelabel>
+        </childnode>
+        <childnode refid="1129" relation="usage">
+          <edgelabel>ecc_conf_p</edgelabel>
+        </childnode>
+      </node>
+      <node id="1112">
+        <label>bcm_plp_cfye_mac_da_range_match_rule_t</label>
+        <link refid="structbcm__plp__cfye__mac__da__range__match__rule__t"/>
+      </node>
+      <node id="1119">
+        <label>bcm_plp_cfye_pbb_parser_t</label>
+        <link refid="structbcm__plp__cfye__pbb__parser__t"/>
+        <childnode refid="1120" relation="usage">
+          <edgelabel>pbb_etype</edgelabel>
+        </childnode>
+      </node>
+      <node id="1128">
+        <label>bcm_plp_cfye_channel_l3l4_t</label>
+        <link refid="structbcm__plp__cfye__channel__l3l4__t"/>
+      </node>
+      <node id="1116">
+        <label>bcm_plp_cfye_ipsec_parser_t</label>
+        <link refid="structbcm__plp__cfye__ipsec__parser__t"/>
+      </node>
+      <node id="1117">
+        <label>bcm_plp_cfye_vlan_parser_t</label>
+        <link refid="structbcm__plp__cfye__vlan__parser__t"/>
+        <childnode refid="1118" relation="usage">
+          <edgelabel>scp</edgelabel>
+          <edgelabel>cp</edgelabel>
+        </childnode>
+      </node>
+      <node id="1111">
+        <label>bcm_plp_cfye_mac_da_et_range_match_rule_t</label>
+        <link refid="structbcm__plp__cfye__mac__da__et__range__match__rule__t"/>
+        <childnode refid="1112" relation="usage">
+          <edgelabel>range</edgelabel>
+        </childnode>
+      </node>
+    </collaborationgraph>
+    <location file="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_common_sec_defines.h" line="837" column="1" bodyfile="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_common_sec_defines.h" bodystart="837" bodyend="844"/>
+    <listofallmembers>
+      <member refid="structbcm__plp__cfye__device__t_1ae0a6d6e8936e1a0a1f688cc38c3cd06d" prot="public" virt="non-virtual"><scope>bcm_plp_cfye_device_t</scope><name>control_p</name></member>
+      <member refid="structbcm__plp__cfye__device__t_1a43d81434162941b51b716943293f0484" prot="public" virt="non-virtual"><scope>bcm_plp_cfye_device_t</scope><name>cp_p</name></member>
+      <member refid="structbcm__plp__cfye__device__t_1af5b103deeee9331aed37595f71f17db1" prot="public" virt="non-virtual"><scope>bcm_plp_cfye_device_t</scope><name>ecc_conf_p</name></member>
+      <member refid="structbcm__plp__cfye__device__t_1a43a3d7d17d3d12563c581484481214d8" prot="public" virt="non-virtual"><scope>bcm_plp_cfye_device_t</scope><name>eop_conf_p</name></member>
+      <member refid="structbcm__plp__cfye__device__t_1ad994ebf05c91c82e13a85ed547541597" prot="public" virt="non-virtual"><scope>bcm_plp_cfye_device_t</scope><name>header_parser_p</name></member>
+      <member refid="structbcm__plp__cfye__device__t_1af3c8447cec45937f9f1482277f7db8b0" prot="public" virt="non-virtual"><scope>bcm_plp_cfye_device_t</scope><name>stat_control_p</name></member>
+    </listofallmembers>
+  </compounddef>
+</doxygen>

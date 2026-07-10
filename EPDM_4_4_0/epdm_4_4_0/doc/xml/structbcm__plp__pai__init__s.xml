@@ -1,0 +1,64 @@
+<?xml version='1.0' encoding='UTF-8' standalone='no'?>
+<doxygen xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="compound.xsd" version="1.8.5">
+  <compounddef id="structbcm__plp__pai__init__s" kind="struct" prot="public">
+    <compoundname>bcm_plp_pai_init_s</compoundname>
+    <includes local="no">epdm_bcm_common_defines.h</includes>
+      <sectiondef kind="public-attrib">
+      <memberdef kind="variable" id="structbcm__plp__pai__init__s_1a80f9d2dba1d0047eddab7a35d324986d" prot="public" static="no" mutable="no">
+        <type><ref refid="epdm__bcm__common__defines_8h_1a0631c4dc0738d7a0f33094e94690da31" kindref="member">bcm_plp_firmware_load_type_t</ref> *</type>
+        <definition>bcm_plp_firmware_load_type_t* bcm_plp_pai_init_s::firmware_load_type</definition>
+        <argsstring></argsstring>
+        <name>firmware_load_type</name>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_common_defines.h" line="4100" column="1" bodyfile="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_common_defines.h" bodystart="4100" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="variable" id="structbcm__plp__pai__init__s_1a898c8d0c96c99b46cd1fa342a47d2435" prot="public" static="no" mutable="no">
+        <type><ref refid="epdm__bcm__common__defines_8h_1a9c7b7f89fbd795a6ff3990914ecd9e70" kindref="member">bcm_pm_firmware_broadcast_method_t</ref></type>
+        <definition>bcm_pm_firmware_broadcast_method_t bcm_plp_pai_init_s::broadcast_method</definition>
+        <argsstring></argsstring>
+        <name>broadcast_method</name>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_common_defines.h" line="4101" column="1" bodyfile="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_common_defines.h" bodystart="4101" bodyend="-1"/>
+      </memberdef>
+      </sectiondef>
+    <briefdescription>
+    </briefdescription>
+    <detaileddescription>
+    </detaileddescription>
+    <collaborationgraph>
+      <node id="1326">
+        <label>bcm_plp_firmware_load_type_s</label>
+        <link refid="structbcm__plp__firmware__load__type__s"/>
+        <childnode refid="1327" relation="usage">
+          <edgelabel>firmware_loader</edgelabel>
+        </childnode>
+      </node>
+      <node id="1327">
+        <label>bcm_plp_ext_fw_params_s</label>
+        <link refid="structbcm__plp__ext__fw__params__s"/>
+      </node>
+      <node id="1325">
+        <label>bcm_plp_pai_init_s</label>
+        <link refid="structbcm__plp__pai__init__s"/>
+        <childnode refid="1326" relation="usage">
+          <edgelabel>firmware_load_type</edgelabel>
+        </childnode>
+      </node>
+    </collaborationgraph>
+    <location file="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_common_defines.h" line="4099" column="1" bodyfile="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_common_defines.h" bodystart="4099" bodyend="4102"/>
+    <listofallmembers>
+      <member refid="structbcm__plp__pai__init__s_1a898c8d0c96c99b46cd1fa342a47d2435" prot="public" virt="non-virtual"><scope>bcm_plp_pai_init_s</scope><name>broadcast_method</name></member>
+      <member refid="structbcm__plp__pai__init__s_1a80f9d2dba1d0047eddab7a35d324986d" prot="public" virt="non-virtual"><scope>bcm_plp_pai_init_s</scope><name>firmware_load_type</name></member>
+    </listofallmembers>
+  </compounddef>
+</doxygen>

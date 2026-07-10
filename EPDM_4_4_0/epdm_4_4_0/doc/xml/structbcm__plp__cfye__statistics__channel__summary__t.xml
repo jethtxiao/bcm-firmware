@@ -1,0 +1,67 @@
+<?xml version='1.0' encoding='UTF-8' standalone='no'?>
+<doxygen xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="compound.xsd" version="1.8.5">
+  <compounddef id="structbcm__plp__cfye__statistics__channel__summary__t" kind="struct" prot="public">
+    <compoundname>bcm_plp_cfye_statistics_channel_summary_t</compoundname>
+    <includes local="no">epdm_bcm_common_sec_defines.h</includes>
+      <sectiondef kind="public-attrib">
+      <memberdef kind="variable" id="structbcm__plp__cfye__statistics__channel__summary__t_1a34e7b48d0e68ae10706fe1c931b6540f" prot="public" static="no" mutable="no">
+        <type>unsigned char</type>
+        <definition>unsigned char bcm_plp_cfye_statistics_channel_summary_t::Counter[BCM_PLP_CFYE_STAT_CHAN_SUMMARY_MAX_COUNTERS]</definition>
+        <argsstring>[BCM_PLP_CFYE_STAT_CHAN_SUMMARY_MAX_COUNTERS]</argsstring>
+        <name>Counter</name>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_common_sec_defines.h" line="1104" column="1" bodyfile="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_common_sec_defines.h" bodystart="1104" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="variable" id="structbcm__plp__cfye__statistics__channel__summary__t_1a116d7b9a5672cc458ab7a13ae9696b20" prot="public" static="no" mutable="no">
+        <type>unsigned int</type>
+        <definition>unsigned int bcm_plp_cfye_statistics_channel_summary_t::ChSummary</definition>
+        <argsstring></argsstring>
+        <name>ChSummary</name>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_common_sec_defines.h" line="1105" column="1" bodyfile="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_common_sec_defines.h" bodystart="1105" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="variable" id="structbcm__plp__cfye__statistics__channel__summary__t_1a17af325453a7ffcd19fa59890ba227a0" prot="public" static="no" mutable="no">
+        <type>unsigned int</type>
+        <definition>unsigned int bcm_plp_cfye_statistics_channel_summary_t::ChSummary_ext</definition>
+        <argsstring></argsstring>
+        <name>ChSummary_ext</name>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_common_sec_defines.h" line="1106" column="1" bodyfile="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_common_sec_defines.h" bodystart="1106" bodyend="-1"/>
+      </memberdef>
+      </sectiondef>
+    <briefdescription>
+    </briefdescription>
+    <detaileddescription>
+<para>cfye statistics channel summary</para><para><itemizedlist>
+<listitem><para>Counter Pointer to a memory location where the content of the channel counter summary will be stored. This field is supported only on applicable PHYs.</para></listitem>
+</itemizedlist>
+<itemizedlist>
+<listitem><para>ChSummary Pointer to a memory location where the content of the channel counter summary will be stored (one bit per channel), e.g. bit 0 for channel 0, bit 1 for channel 1. This field is supported only on applicable PHYs.</para></listitem>
+</itemizedlist>
+<itemizedlist>
+<listitem><para>ChSummary_ext Pointer to a memory location where the content of the channel counter summary will be stored (one bit per channel), e.g. bit 0 for channel 32, bit 1 for channel 33. This field is supported only on applicable PHYs. </para></listitem>
+</itemizedlist>
+</para>    </detaileddescription>
+    <location file="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_common_sec_defines.h" line="1103" column="1" bodyfile="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_common_sec_defines.h" bodystart="1103" bodyend="1107"/>
+    <listofallmembers>
+      <member refid="structbcm__plp__cfye__statistics__channel__summary__t_1a116d7b9a5672cc458ab7a13ae9696b20" prot="public" virt="non-virtual"><scope>bcm_plp_cfye_statistics_channel_summary_t</scope><name>ChSummary</name></member>
+      <member refid="structbcm__plp__cfye__statistics__channel__summary__t_1a17af325453a7ffcd19fa59890ba227a0" prot="public" virt="non-virtual"><scope>bcm_plp_cfye_statistics_channel_summary_t</scope><name>ChSummary_ext</name></member>
+      <member refid="structbcm__plp__cfye__statistics__channel__summary__t_1a34e7b48d0e68ae10706fe1c931b6540f" prot="public" virt="non-virtual"><scope>bcm_plp_cfye_statistics_channel_summary_t</scope><name>Counter</name></member>
+    </listofallmembers>
+  </compounddef>
+</doxygen>

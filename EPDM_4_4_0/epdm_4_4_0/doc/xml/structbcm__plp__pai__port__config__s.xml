@@ -1,0 +1,128 @@
+<?xml version='1.0' encoding='UTF-8' standalone='no'?>
+<doxygen xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="compound.xsd" version="1.8.5">
+  <compounddef id="structbcm__plp__pai__port__config__s" kind="struct" prot="public">
+    <compoundname>bcm_plp_pai_port_config_s</compoundname>
+    <includes local="no">epdm_bcm_common_defines.h</includes>
+      <sectiondef kind="public-attrib">
+      <memberdef kind="variable" id="structbcm__plp__pai__port__config__s_1adc4391bb38d580e9256331a73b012b4c" prot="public" static="no" mutable="no">
+        <type>unsigned int</type>
+        <definition>unsigned int bcm_plp_pai_port_config_s::speed</definition>
+        <argsstring></argsstring>
+        <name>speed</name>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_common_defines.h" line="4085" column="1" bodyfile="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_common_defines.h" bodystart="4085" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="variable" id="structbcm__plp__pai__port__config__s_1a539fb8e0fe180dfe1a8192a7db8ea0f2" prot="public" static="no" mutable="no">
+        <type><ref refid="epdm__bcm__common__defines_8h_1a05c9da4e1d573686f473f1bf31651c4d" kindref="member">bcm_pm_interface_t</ref></type>
+        <definition>bcm_pm_interface_t bcm_plp_pai_port_config_s::interface_type</definition>
+        <argsstring></argsstring>
+        <name>interface_type</name>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_common_defines.h" line="4086" column="1" bodyfile="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_common_defines.h" bodystart="4086" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="variable" id="structbcm__plp__pai__port__config__s_1a8d28551c267b426c18ee7969af752a74" prot="public" static="no" mutable="no">
+        <type>unsigned int</type>
+        <definition>unsigned int bcm_plp_pai_port_config_s::fec_mode</definition>
+        <argsstring></argsstring>
+        <name>fec_mode</name>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_common_defines.h" line="4087" column="1" bodyfile="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_common_defines.h" bodystart="4087" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="variable" id="structbcm__plp__pai__port__config__s_1a1feb32f983657891a845d590416f7108" prot="public" static="no" mutable="no">
+        <type>unsigned int</type>
+        <definition>unsigned int bcm_plp_pai_port_config_s::low_latency_variation</definition>
+        <argsstring></argsstring>
+        <name>low_latency_variation</name>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_common_defines.h" line="4088" column="1" bodyfile="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_common_defines.h" bodystart="4088" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="variable" id="structbcm__plp__pai__port__config__s_1a6a00d28cc3b809dcd36672b26ad09f3e" prot="public" static="no" mutable="no">
+        <type>unsigned int</type>
+        <definition>unsigned int bcm_plp_pai_port_config_s::hitless_mux_mode</definition>
+        <argsstring></argsstring>
+        <name>hitless_mux_mode</name>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_common_defines.h" line="4089" column="1" bodyfile="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_common_defines.h" bodystart="4089" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="variable" id="structbcm__plp__pai__port__config__s_1a6a55ed38557a2ab68e3e617a8850e34f" prot="public" static="no" mutable="no">
+        <type>unsigned int</type>
+        <definition>unsigned int bcm_plp_pai_port_config_s::failover_lane_map</definition>
+        <argsstring></argsstring>
+        <name>failover_lane_map</name>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_common_defines.h" line="4090" column="1" bodyfile="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_common_defines.h" bodystart="4090" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="variable" id="structbcm__plp__pai__port__config__s_1a1100d780a91d135a93dd4dd6181a0844" prot="public" static="no" mutable="no">
+        <type>unsigned int</type>
+        <definition>unsigned int bcm_plp_pai_port_config_s::tx_drv_supply</definition>
+        <argsstring></argsstring>
+        <name>tx_drv_supply</name>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_common_defines.h" line="4091" column="1" bodyfile="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_common_defines.h" bodystart="4091" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="variable" id="structbcm__plp__pai__port__config__s_1a84c2512b580c403472263e2318c989bd" prot="public" static="no" mutable="no">
+        <type>unsigned int</type>
+        <definition>unsigned int bcm_plp_pai_port_config_s::octal_crossing</definition>
+        <argsstring></argsstring>
+        <name>octal_crossing</name>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_common_defines.h" line="4092" column="1" bodyfile="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_common_defines.h" bodystart="4092" bodyend="-1"/>
+      </memberdef>
+      </sectiondef>
+    <briefdescription>
+    </briefdescription>
+    <detaileddescription>
+    </detaileddescription>
+    <location file="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_common_defines.h" line="4084" column="1" bodyfile="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_common_defines.h" bodystart="4084" bodyend="4093"/>
+    <listofallmembers>
+      <member refid="structbcm__plp__pai__port__config__s_1a6a55ed38557a2ab68e3e617a8850e34f" prot="public" virt="non-virtual"><scope>bcm_plp_pai_port_config_s</scope><name>failover_lane_map</name></member>
+      <member refid="structbcm__plp__pai__port__config__s_1a8d28551c267b426c18ee7969af752a74" prot="public" virt="non-virtual"><scope>bcm_plp_pai_port_config_s</scope><name>fec_mode</name></member>
+      <member refid="structbcm__plp__pai__port__config__s_1a6a00d28cc3b809dcd36672b26ad09f3e" prot="public" virt="non-virtual"><scope>bcm_plp_pai_port_config_s</scope><name>hitless_mux_mode</name></member>
+      <member refid="structbcm__plp__pai__port__config__s_1a539fb8e0fe180dfe1a8192a7db8ea0f2" prot="public" virt="non-virtual"><scope>bcm_plp_pai_port_config_s</scope><name>interface_type</name></member>
+      <member refid="structbcm__plp__pai__port__config__s_1a1feb32f983657891a845d590416f7108" prot="public" virt="non-virtual"><scope>bcm_plp_pai_port_config_s</scope><name>low_latency_variation</name></member>
+      <member refid="structbcm__plp__pai__port__config__s_1a84c2512b580c403472263e2318c989bd" prot="public" virt="non-virtual"><scope>bcm_plp_pai_port_config_s</scope><name>octal_crossing</name></member>
+      <member refid="structbcm__plp__pai__port__config__s_1adc4391bb38d580e9256331a73b012b4c" prot="public" virt="non-virtual"><scope>bcm_plp_pai_port_config_s</scope><name>speed</name></member>
+      <member refid="structbcm__plp__pai__port__config__s_1a1100d780a91d135a93dd4dd6181a0844" prot="public" virt="non-virtual"><scope>bcm_plp_pai_port_config_s</scope><name>tx_drv_supply</name></member>
+    </listofallmembers>
+  </compounddef>
+</doxygen>

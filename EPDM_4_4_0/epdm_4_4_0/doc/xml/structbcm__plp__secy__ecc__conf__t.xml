@@ -1,0 +1,52 @@
+<?xml version='1.0' encoding='UTF-8' standalone='no'?>
+<doxygen xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="compound.xsd" version="1.8.5">
+  <compounddef id="structbcm__plp__secy__ecc__conf__t" kind="struct" prot="public">
+    <compoundname>bcm_plp_secy_ecc_conf_t</compoundname>
+    <includes local="no">epdm_bcm_common_sec_defines.h</includes>
+      <sectiondef kind="public-attrib">
+      <memberdef kind="variable" id="structbcm__plp__secy__ecc__conf__t_1a7eedcca51742adb51c39fab03c137c4b" prot="public" static="no" mutable="no">
+        <type>unsigned int</type>
+        <definition>unsigned int bcm_plp_secy_ecc_conf_t::ecc_correctable_thr</definition>
+        <argsstring></argsstring>
+        <name>ecc_correctable_thr</name>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_common_sec_defines.h" line="2953" column="1" bodyfile="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_common_sec_defines.h" bodystart="2953" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="variable" id="structbcm__plp__secy__ecc__conf__t_1a25da1fc1050dd7ff54d463da34f45c4e" prot="public" static="no" mutable="no">
+        <type>unsigned int</type>
+        <definition>unsigned int bcm_plp_secy_ecc_conf_t::ecc_uncorrectable_thr</definition>
+        <argsstring></argsstring>
+        <name>ecc_uncorrectable_thr</name>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_common_sec_defines.h" line="2954" column="1" bodyfile="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_common_sec_defines.h" bodystart="2954" bodyend="-1"/>
+      </memberdef>
+      </sectiondef>
+    <briefdescription>
+    </briefdescription>
+    <detaileddescription>
+<para>ECC configuration parameters</para><para><itemizedlist>
+<listitem><para>ecc_correctable_thr <linebreak/>
+ Correctable error threshold. <linebreak/>
+ </para></listitem>
+<listitem><para>ecc_uncorrectable_thr <linebreak/>
+ Uncorrectable error threshold. <linebreak/>
+</para></listitem>
+</itemizedlist>
+</para>    </detaileddescription>
+    <location file="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_common_sec_defines.h" line="2952" column="1" bodyfile="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_common_sec_defines.h" bodystart="2951" bodyend="2955"/>
+    <listofallmembers>
+      <member refid="structbcm__plp__secy__ecc__conf__t_1a7eedcca51742adb51c39fab03c137c4b" prot="public" virt="non-virtual"><scope>bcm_plp_secy_ecc_conf_t</scope><name>ecc_correctable_thr</name></member>
+      <member refid="structbcm__plp__secy__ecc__conf__t_1a25da1fc1050dd7ff54d463da34f45c4e" prot="public" virt="non-virtual"><scope>bcm_plp_secy_ecc_conf_t</scope><name>ecc_uncorrectable_thr</name></member>
+    </listofallmembers>
+  </compounddef>
+</doxygen>

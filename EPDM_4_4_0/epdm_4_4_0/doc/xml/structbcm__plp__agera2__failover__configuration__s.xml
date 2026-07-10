@@ -1,0 +1,34 @@
+<?xml version='1.0' encoding='UTF-8' standalone='no'?>
+<doxygen xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="compound.xsd" version="1.8.5">
+  <compounddef id="structbcm__plp__agera2__failover__configuration__s" kind="struct" prot="public">
+    <compoundname>bcm_plp_agera2_failover_configuration_s</compoundname>
+    <includes local="no">epdm_bcm_common_defines.h</includes>
+      <sectiondef kind="public-attrib">
+      <memberdef kind="variable" id="structbcm__plp__agera2__failover__configuration__s_1ae14f59a9af710cf4c3be4d6b4b3191c0" prot="public" static="no" mutable="no">
+        <type>unsigned int</type>
+        <definition>unsigned int bcm_plp_agera2_failover_configuration_s::lane_map</definition>
+        <argsstring></argsstring>
+        <name>lane_map</name>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_common_defines.h" line="1354" column="1" bodyfile="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_common_defines.h" bodystart="1354" bodyend="-1"/>
+      </memberdef>
+      </sectiondef>
+    <briefdescription>
+    </briefdescription>
+    <detaileddescription>
+<para>Agera2 Failover configuration</para><para><itemizedlist>
+<listitem><para>lane_map <linebreak/>
+ Lane map of the failover port </para></listitem>
+</itemizedlist>
+</para>    </detaileddescription>
+    <location file="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_common_defines.h" line="1353" column="1" bodyfile="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_common_defines.h" bodystart="1353" bodyend="1355"/>
+    <listofallmembers>
+      <member refid="structbcm__plp__agera2__failover__configuration__s_1ae14f59a9af710cf4c3be4d6b4b3191c0" prot="public" virt="non-virtual"><scope>bcm_plp_agera2_failover_configuration_s</scope><name>lane_map</name></member>
+    </listofallmembers>
+  </compounddef>
+</doxygen>

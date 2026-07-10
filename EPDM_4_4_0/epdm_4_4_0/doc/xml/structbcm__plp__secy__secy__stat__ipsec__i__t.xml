@@ -1,0 +1,103 @@
+<?xml version='1.0' encoding='UTF-8' standalone='no'?>
+<doxygen xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="compound.xsd" version="1.8.5">
+  <compounddef id="structbcm__plp__secy__secy__stat__ipsec__i__t" kind="struct" prot="public">
+    <compoundname>bcm_plp_secy_secy_stat_ipsec_i_t</compoundname>
+    <includes local="no">epdm_bcm_common_sec_defines.h</includes>
+      <sectiondef kind="public-attrib">
+      <memberdef kind="variable" id="structbcm__plp__secy__secy__stat__ipsec__i__t_1ad674ebae7f9df1b7b938e7dadc6148c3" prot="public" static="no" mutable="no">
+        <type><ref refid="structbcm__plp__secy__stat__counter__t" kindref="compound">bcm_plp_secy_stat_counter_t</ref></type>
+        <definition>bcm_plp_secy_stat_counter_t bcm_plp_secy_secy_stat_ipsec_i_t::in_pkts_transform_error</definition>
+        <argsstring></argsstring>
+        <name>in_pkts_transform_error</name>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_common_sec_defines.h" line="2550" column="1" bodyfile="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_common_sec_defines.h" bodystart="2550" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="variable" id="structbcm__plp__secy__secy__stat__ipsec__i__t_1ab8031efa9835959b40dd1abfbb8b8b5b" prot="public" static="no" mutable="no">
+        <type><ref refid="structbcm__plp__secy__stat__counter__t" kindref="compound">bcm_plp_secy_stat_counter_t</ref></type>
+        <definition>bcm_plp_secy_stat_counter_t bcm_plp_secy_secy_stat_ipsec_i_t::in_pkts_late_hdr</definition>
+        <argsstring></argsstring>
+        <name>in_pkts_late_hdr</name>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_common_sec_defines.h" line="2551" column="1" bodyfile="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_common_sec_defines.h" bodystart="2551" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="variable" id="structbcm__plp__secy__secy__stat__ipsec__i__t_1ac70009cd9681b4cd67cc9a33d36cc5f5" prot="public" static="no" mutable="no">
+        <type><ref refid="structbcm__plp__secy__stat__counter__t" kindref="compound">bcm_plp_secy_stat_counter_t</ref></type>
+        <definition>bcm_plp_secy_stat_counter_t bcm_plp_secy_secy_stat_ipsec_i_t::in_pkts_ip_mismatch</definition>
+        <argsstring></argsstring>
+        <name>in_pkts_ip_mismatch</name>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_common_sec_defines.h" line="2552" column="1" bodyfile="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_common_sec_defines.h" bodystart="2552" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="variable" id="structbcm__plp__secy__secy__stat__ipsec__i__t_1a5426059a3f982992677e43286dfe0fa5" prot="public" static="no" mutable="no">
+        <type><ref refid="structbcm__plp__secy__stat__counter__t" kindref="compound">bcm_plp_secy_stat_counter_t</ref></type>
+        <definition>bcm_plp_secy_stat_counter_t bcm_plp_secy_secy_stat_ipsec_i_t::in_pkts_sa_not_in_use</definition>
+        <argsstring></argsstring>
+        <name>in_pkts_sa_not_in_use</name>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_common_sec_defines.h" line="2553" column="1" bodyfile="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_common_sec_defines.h" bodystart="2553" bodyend="-1"/>
+      </memberdef>
+      </sectiondef>
+    <briefdescription>
+    </briefdescription>
+    <detaileddescription>
+<para>SecY IPsec Ingress counters</para><para><itemizedlist>
+<listitem><para>in_pkts_transform_error <linebreak/>
+ Packet counters - Transform Error <linebreak/>
+ </para></listitem>
+<listitem><para>in_pkts_late_hdr <linebreak/>
+ Packet counters - Counts packets that are late at SOP <linebreak/>
+ </para></listitem>
+<listitem><para>in_pkts_ip_mismatch <linebreak/>
+ Packet counters - Counts packet that have mismatch of outer IP <linebreak/>
+ header and inner IP header type. <linebreak/>
+ </para></listitem>
+<listitem><para>in_pkts_sa_not_in_use <linebreak/>
+ Packet counters - Not Using SA <linebreak/>
+</para></listitem>
+</itemizedlist>
+</para>    </detaileddescription>
+    <collaborationgraph>
+      <node id="1501">
+        <label>bcm_plp_secy_stat_counter_t</label>
+        <link refid="structbcm__plp__secy__stat__counter__t"/>
+      </node>
+      <node id="1500">
+        <label>bcm_plp_secy_secy_stat_ipsec_i_t</label>
+        <link refid="structbcm__plp__secy__secy__stat__ipsec__i__t"/>
+        <childnode refid="1501" relation="usage">
+          <edgelabel>in_pkts_late_hdr</edgelabel>
+          <edgelabel>in_pkts_transform_error</edgelabel>
+          <edgelabel>in_pkts_ip_mismatch</edgelabel>
+          <edgelabel>in_pkts_sa_not_in_use</edgelabel>
+        </childnode>
+      </node>
+    </collaborationgraph>
+    <location file="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_common_sec_defines.h" line="2549" column="1" bodyfile="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_common_sec_defines.h" bodystart="2548" bodyend="2554"/>
+    <listofallmembers>
+      <member refid="structbcm__plp__secy__secy__stat__ipsec__i__t_1ac70009cd9681b4cd67cc9a33d36cc5f5" prot="public" virt="non-virtual"><scope>bcm_plp_secy_secy_stat_ipsec_i_t</scope><name>in_pkts_ip_mismatch</name></member>
+      <member refid="structbcm__plp__secy__secy__stat__ipsec__i__t_1ab8031efa9835959b40dd1abfbb8b8b5b" prot="public" virt="non-virtual"><scope>bcm_plp_secy_secy_stat_ipsec_i_t</scope><name>in_pkts_late_hdr</name></member>
+      <member refid="structbcm__plp__secy__secy__stat__ipsec__i__t_1a5426059a3f982992677e43286dfe0fa5" prot="public" virt="non-virtual"><scope>bcm_plp_secy_secy_stat_ipsec_i_t</scope><name>in_pkts_sa_not_in_use</name></member>
+      <member refid="structbcm__plp__secy__secy__stat__ipsec__i__t_1ad674ebae7f9df1b7b938e7dadc6148c3" prot="public" virt="non-virtual"><scope>bcm_plp_secy_secy_stat_ipsec_i_t</scope><name>in_pkts_transform_error</name></member>
+    </listofallmembers>
+  </compounddef>
+</doxygen>

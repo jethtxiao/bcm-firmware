@@ -1,0 +1,156 @@
+<?xml version='1.0' encoding='UTF-8' standalone='no'?>
+<doxygen xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="compound.xsd" version="1.8.5">
+  <compounddef id="structbcm__plp__pcs__rx__status__phylane__s" kind="struct" prot="public">
+    <compoundname>bcm_plp_pcs_rx_status_phylane_s</compoundname>
+    <includes local="no">epdm_bcm_common_defines.h</includes>
+      <sectiondef kind="public-attrib">
+      <memberdef kind="variable" id="structbcm__plp__pcs__rx__status__phylane__s_1acc04a0afdb3e0fad62d9380503a03acd" prot="public" static="no" mutable="no">
+        <type>unsigned char</type>
+        <definition>unsigned char bcm_plp_pcs_rx_status_phylane_s::pcs_block_lock_stat</definition>
+        <argsstring></argsstring>
+        <name>pcs_block_lock_stat</name>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+<para>per pcs lane for each phy lane - read followed by clear; Applicable to all modes 10GE, 40GE, 25GE, 50GE and 100GE </para>        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_common_defines.h" line="3950" column="1" bodyfile="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_common_defines.h" bodystart="3950" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="variable" id="structbcm__plp__pcs__rx__status__phylane__s_1aa30db93ecbf4f27dca4b032d5bdc4c1a" prot="public" static="no" mutable="no">
+        <type>unsigned char</type>
+        <definition>unsigned char bcm_plp_pcs_rx_status_phylane_s::pcs_block_lolock_sticky</definition>
+        <argsstring></argsstring>
+        <name>pcs_block_lolock_sticky</name>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+<para>per pcs lane for each phy lane - read followed by clear; Applicable to all modes 10GE, 40GE, 25GE, 50GE and 100GE </para>        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_common_defines.h" line="3952" column="1" bodyfile="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_common_defines.h" bodystart="3952" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="variable" id="structbcm__plp__pcs__rx__status__phylane__s_1a51ad5bf8127f35695aad10f15b1d5679" prot="public" static="no" mutable="no">
+        <type>unsigned char</type>
+        <definition>unsigned char bcm_plp_pcs_rx_status_phylane_s::pcs_am_lock_stat</definition>
+        <argsstring></argsstring>
+        <name>pcs_am_lock_stat</name>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+<para>per pcs lane for each phy lane - read followed by clear; Not applicable to single lane speeds of 10GE and 25GE </para>        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_common_defines.h" line="3954" column="1" bodyfile="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_common_defines.h" bodystart="3954" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="variable" id="structbcm__plp__pcs__rx__status__phylane__s_1a7629b1cf344d43a700edfbb1695d0213" prot="public" static="no" mutable="no">
+        <type>unsigned char</type>
+        <definition>unsigned char bcm_plp_pcs_rx_status_phylane_s::pcs_am_lolock_sticky</definition>
+        <argsstring></argsstring>
+        <name>pcs_am_lolock_sticky</name>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+<para>per pcs lane for each phy lane - read followed by clear; Not applicable to single lane speeds of 10GE and 25GE </para>        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_common_defines.h" line="3956" column="1" bodyfile="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_common_defines.h" bodystart="3956" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="variable" id="structbcm__plp__pcs__rx__status__phylane__s_1a92cc49fe19acf5887e07855ee6d50cac" prot="public" static="no" mutable="no">
+        <type>unsigned char</type>
+        <definition>unsigned char bcm_plp_pcs_rx_status_phylane_s::pcs_dskw_error_sticky</definition>
+        <argsstring></argsstring>
+        <name>pcs_dskw_error_sticky</name>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+<para>per pcs lane for each phy lane - read followed by clear; Not applicable to single lane speeds of 10GE and 25GE </para>        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_common_defines.h" line="3958" column="1" bodyfile="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_common_defines.h" bodystart="3958" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="variable" id="structbcm__plp__pcs__rx__status__phylane__s_1a7a8485d8c2714df9665cabb58144f7de" prot="public" static="no" mutable="no">
+        <type>unsigned char</type>
+        <definition>unsigned char bcm_plp_pcs_rx_status_phylane_s::pcs_lane_mapping[BCM_PLP_PCS_LOGICAL_LANES]</definition>
+        <argsstring>[BCM_PLP_PCS_LOGICAL_LANES]</argsstring>
+        <name>pcs_lane_mapping</name>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+<para>per pcs lane for each phy lane - valid only if corresponding am_lolock=0; Not applicable to single lane speeds of 10GE and 25GE </para>        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_common_defines.h" line="3960" column="1" bodyfile="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_common_defines.h" bodystart="3960" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="variable" id="structbcm__plp__pcs__rx__status__phylane__s_1a45c5255d5d81f012f03e6c620e7df93a" prot="public" static="no" mutable="no">
+        <type>unsigned short</type>
+        <definition>unsigned short bcm_plp_pcs_rx_status_phylane_s::pcs_bip_err_cnt[BCM_PLP_PCS_LOGICAL_LANES]</definition>
+        <argsstring>[BCM_PLP_PCS_LOGICAL_LANES]</argsstring>
+        <name>pcs_bip_err_cnt</name>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+<para>per pcs lane for each phy lane - valid only if corresponding am_lolock=0; Not applicable to single lane speeds of 10GE and 25GE </para>        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_common_defines.h" line="3963" column="1" bodyfile="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_common_defines.h" bodystart="3963" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="variable" id="structbcm__plp__pcs__rx__status__phylane__s_1ae454e70a240cf54376562f609d5aa804" prot="public" static="no" mutable="no">
+        <type>unsigned char</type>
+        <definition>unsigned char bcm_plp_pcs_rx_status_phylane_s::pcs_skew_stat[BCM_PLP_PCS_LOGICAL_LANES]</definition>
+        <argsstring>[BCM_PLP_PCS_LOGICAL_LANES]</argsstring>
+        <name>pcs_skew_stat</name>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+<para>per pcs lane for each phy lane - valid only if corresponding am_lolock=0; Not applicable to single lane speeds of 10GE and 25GE </para>        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_common_defines.h" line="3966" column="1" bodyfile="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_common_defines.h" bodystart="3966" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="variable" id="structbcm__plp__pcs__rx__status__phylane__s_1a0893bd25fd0e0a9a0be03e206a09cd8b" prot="public" static="no" mutable="no">
+        <type>unsigned int</type>
+        <definition>unsigned int bcm_plp_pcs_rx_status_phylane_s::fcfec_corrected_block_cnt[BCM_PLP_PCS_LOGICAL_LANES]</definition>
+        <argsstring>[BCM_PLP_PCS_LOGICAL_LANES]</argsstring>
+        <name>fcfec_corrected_block_cnt</name>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+<para>per pcs lane for each phy lane - valid only if corresponding am_lolock=0; Applicable for 25GE and 50GE </para>        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_common_defines.h" line="3969" column="1" bodyfile="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_common_defines.h" bodystart="3969" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="variable" id="structbcm__plp__pcs__rx__status__phylane__s_1a84bebbf29d7b82381f042d419acc8835" prot="public" static="no" mutable="no">
+        <type>unsigned int</type>
+        <definition>unsigned int bcm_plp_pcs_rx_status_phylane_s::fcfec_uncorrected_block_cnt[BCM_PLP_PCS_LOGICAL_LANES]</definition>
+        <argsstring>[BCM_PLP_PCS_LOGICAL_LANES]</argsstring>
+        <name>fcfec_uncorrected_block_cnt</name>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+<para>per pcs lane for each phy lane - valid only if corresponding am_lolock=0; Applicable for 25GE and 50GE </para>        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_common_defines.h" line="3972" column="1" bodyfile="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_common_defines.h" bodystart="3972" bodyend="-1"/>
+      </memberdef>
+      </sectiondef>
+    <briefdescription>
+    </briefdescription>
+    <detaileddescription>
+    </detaileddescription>
+    <location file="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_common_defines.h" line="3949" column="1" bodyfile="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_common_defines.h" bodystart="3949" bodyend="3975"/>
+    <listofallmembers>
+      <member refid="structbcm__plp__pcs__rx__status__phylane__s_1a0893bd25fd0e0a9a0be03e206a09cd8b" prot="public" virt="non-virtual"><scope>bcm_plp_pcs_rx_status_phylane_s</scope><name>fcfec_corrected_block_cnt</name></member>
+      <member refid="structbcm__plp__pcs__rx__status__phylane__s_1a84bebbf29d7b82381f042d419acc8835" prot="public" virt="non-virtual"><scope>bcm_plp_pcs_rx_status_phylane_s</scope><name>fcfec_uncorrected_block_cnt</name></member>
+      <member refid="structbcm__plp__pcs__rx__status__phylane__s_1a51ad5bf8127f35695aad10f15b1d5679" prot="public" virt="non-virtual"><scope>bcm_plp_pcs_rx_status_phylane_s</scope><name>pcs_am_lock_stat</name></member>
+      <member refid="structbcm__plp__pcs__rx__status__phylane__s_1a7629b1cf344d43a700edfbb1695d0213" prot="public" virt="non-virtual"><scope>bcm_plp_pcs_rx_status_phylane_s</scope><name>pcs_am_lolock_sticky</name></member>
+      <member refid="structbcm__plp__pcs__rx__status__phylane__s_1a45c5255d5d81f012f03e6c620e7df93a" prot="public" virt="non-virtual"><scope>bcm_plp_pcs_rx_status_phylane_s</scope><name>pcs_bip_err_cnt</name></member>
+      <member refid="structbcm__plp__pcs__rx__status__phylane__s_1acc04a0afdb3e0fad62d9380503a03acd" prot="public" virt="non-virtual"><scope>bcm_plp_pcs_rx_status_phylane_s</scope><name>pcs_block_lock_stat</name></member>
+      <member refid="structbcm__plp__pcs__rx__status__phylane__s_1aa30db93ecbf4f27dca4b032d5bdc4c1a" prot="public" virt="non-virtual"><scope>bcm_plp_pcs_rx_status_phylane_s</scope><name>pcs_block_lolock_sticky</name></member>
+      <member refid="structbcm__plp__pcs__rx__status__phylane__s_1a92cc49fe19acf5887e07855ee6d50cac" prot="public" virt="non-virtual"><scope>bcm_plp_pcs_rx_status_phylane_s</scope><name>pcs_dskw_error_sticky</name></member>
+      <member refid="structbcm__plp__pcs__rx__status__phylane__s_1a7a8485d8c2714df9665cabb58144f7de" prot="public" virt="non-virtual"><scope>bcm_plp_pcs_rx_status_phylane_s</scope><name>pcs_lane_mapping</name></member>
+      <member refid="structbcm__plp__pcs__rx__status__phylane__s_1ae454e70a240cf54376562f609d5aa804" prot="public" virt="non-virtual"><scope>bcm_plp_pcs_rx_status_phylane_s</scope><name>pcs_skew_stat</name></member>
+    </listofallmembers>
+  </compounddef>
+</doxygen>

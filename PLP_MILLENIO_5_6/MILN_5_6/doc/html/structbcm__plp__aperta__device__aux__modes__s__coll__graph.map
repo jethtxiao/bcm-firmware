@@ -1,0 +1,4 @@
+<map id="bcm_plp_aperta_device_aux_modes_s" name="bcm_plp_aperta_device_aux_modes_s">
+<area shape="rect" id="node2" href="$structbcm__plp__aperta__fixed__latency__config__s.html" title="bcm_plp_aperta_fixed\l_latency_config_s" alt="" coords="5,5,155,47"/>
+<area shape="rect" id="node3" href="$structbcm__plp__aperta__failover__config__s.html" title="bcm_plp_aperta_failover\l_config_s" alt="" coords="179,5,341,47"/>
+</map>

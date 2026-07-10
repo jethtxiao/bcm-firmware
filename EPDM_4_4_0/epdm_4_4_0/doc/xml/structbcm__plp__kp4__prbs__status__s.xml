@@ -1,0 +1,58 @@
+<?xml version='1.0' encoding='UTF-8' standalone='no'?>
+<doxygen xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="compound.xsd" version="1.8.5">
+  <compounddef id="structbcm__plp__kp4__prbs__status__s" kind="struct" prot="public">
+    <compoundname>bcm_plp_kp4_prbs_status_s</compoundname>
+    <includes local="no">epdm_bcm_common_defines.h</includes>
+      <sectiondef kind="public-attrib">
+      <memberdef kind="variable" id="structbcm__plp__kp4__prbs__status__s_1a48aa3c0b62101366d5c625ca731f05ea" prot="public" static="no" mutable="no">
+        <type>unsigned int</type>
+        <definition>unsigned int bcm_plp_kp4_prbs_status_s::prbs_lock</definition>
+        <argsstring></argsstring>
+        <name>prbs_lock</name>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+<para>Whether PRBS is currently locked </para>        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_common_defines.h" line="2280" column="1" bodyfile="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_common_defines.h" bodystart="2280" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="variable" id="structbcm__plp__kp4__prbs__status__s_1afe92f9c6f31dad42d6dc6acd7f995fb6" prot="public" static="no" mutable="no">
+        <type>unsigned int</type>
+        <definition>unsigned int bcm_plp_kp4_prbs_status_s::prbs_lock_loss</definition>
+        <argsstring></argsstring>
+        <name>prbs_lock_loss</name>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+<para>Whether PRBS was unlocked since last call </para>        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_common_defines.h" line="2281" column="1" bodyfile="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_common_defines.h" bodystart="2281" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="variable" id="structbcm__plp__kp4__prbs__status__s_1af1a4bd121df159d67c6d0fe14011d86e" prot="public" static="no" mutable="no">
+        <type>unsigned int</type>
+        <definition>unsigned int bcm_plp_kp4_prbs_status_s::error_count</definition>
+        <argsstring></argsstring>
+        <name>error_count</name>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+<para>PRBS errors count </para>        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_common_defines.h" line="2282" column="1" bodyfile="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_common_defines.h" bodystart="2282" bodyend="-1"/>
+      </memberdef>
+      </sectiondef>
+    <briefdescription>
+    </briefdescription>
+    <detaileddescription>
+    </detaileddescription>
+    <location file="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_common_defines.h" line="2279" column="1" bodyfile="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_common_defines.h" bodystart="2279" bodyend="2283"/>
+    <listofallmembers>
+      <member refid="structbcm__plp__kp4__prbs__status__s_1af1a4bd121df159d67c6d0fe14011d86e" prot="public" virt="non-virtual"><scope>bcm_plp_kp4_prbs_status_s</scope><name>error_count</name></member>
+      <member refid="structbcm__plp__kp4__prbs__status__s_1a48aa3c0b62101366d5c625ca731f05ea" prot="public" virt="non-virtual"><scope>bcm_plp_kp4_prbs_status_s</scope><name>prbs_lock</name></member>
+      <member refid="structbcm__plp__kp4__prbs__status__s_1afe92f9c6f31dad42d6dc6acd7f995fb6" prot="public" virt="non-virtual"><scope>bcm_plp_kp4_prbs_status_s</scope><name>prbs_lock_loss</name></member>
+    </listofallmembers>
+  </compounddef>
+</doxygen>

@@ -1,0 +1,43 @@
+<?xml version='1.0' encoding='UTF-8' standalone='no'?>
+<doxygen xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="compound.xsd" version="1.8.5">
+  <compounddef id="structbcm__plp__mac__access__s" kind="struct" prot="public">
+    <compoundname>bcm_plp_mac_access_s</compoundname>
+    <includes local="no">epdm_bcm_common_defines.h</includes>
+      <sectiondef kind="public-attrib">
+      <memberdef kind="variable" id="structbcm__plp__mac__access__s_1a65c61c2b4388f24279b5808a9964c953" prot="public" static="no" mutable="no">
+        <type><ref refid="epdm__bcm__common__defines_8h_1a6043ac6e440045487c5e112e1e2e1824" kindref="member">bcm_plp_access_t</ref></type>
+        <definition>bcm_plp_access_t bcm_plp_mac_access_s::phy_info</definition>
+        <argsstring></argsstring>
+        <name>phy_info</name>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_common_defines.h" line="2126" column="1" bodyfile="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_common_defines.h" bodystart="2126" bodyend="-1"/>
+      </memberdef>
+      </sectiondef>
+    <briefdescription>
+    </briefdescription>
+    <detaileddescription>
+    </detaileddescription>
+    <collaborationgraph>
+      <node id="1299">
+        <label>bcm_plp_access_s</label>
+        <link refid="structbcm__plp__access__s"/>
+      </node>
+      <node id="1298">
+        <label>bcm_plp_mac_access_s</label>
+        <link refid="structbcm__plp__mac__access__s"/>
+        <childnode refid="1299" relation="usage">
+          <edgelabel>phy_info</edgelabel>
+        </childnode>
+      </node>
+    </collaborationgraph>
+    <location file="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_common_defines.h" line="2125" column="1" bodyfile="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_common_defines.h" bodystart="2125" bodyend="2127"/>
+    <listofallmembers>
+      <member refid="structbcm__plp__mac__access__s_1a65c61c2b4388f24279b5808a9964c953" prot="public" virt="non-virtual"><scope>bcm_plp_mac_access_s</scope><name>phy_info</name></member>
+    </listofallmembers>
+  </compounddef>
+</doxygen>

@@ -1,0 +1,204 @@
+<?xml version='1.0' encoding='UTF-8' standalone='no'?>
+<doxygen xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="compound.xsd" version="1.8.5">
+  <compounddef id="structbcm__plp__base__t__secy__vlan__parser__t" kind="struct" prot="public">
+    <compoundname>bcm_plp_base_t_secy_vlan_parser_t</compoundname>
+    <includes local="no">epdm_bcm_base_t_common_sec_defines.h</includes>
+      <sectiondef kind="public-attrib">
+      <memberdef kind="variable" id="structbcm__plp__base__t__secy__vlan__parser__t_1a19d2e922b94732698b7a81e5e58a87d6" prot="public" static="no" mutable="no">
+        <type><ref refid="structbcm__plp__base__t__secy__vlan__parse__tag__t" kindref="compound">bcm_plp_base_t_secy_vlan_parse_tag_t</ref></type>
+        <definition>bcm_plp_base_t_secy_vlan_parse_tag_t bcm_plp_base_t_secy_vlan_parser_t::cp</definition>
+        <argsstring></argsstring>
+        <name>cp</name>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+<para><orderedlist>
+<listitem><para>VLAN parsing settings Input header parser VLAN tags parsing settings </para></listitem></orderedlist>
+</para>        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_base_t_common_sec_defines.h" line="1486" column="1" bodyfile="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_base_t_common_sec_defines.h" bodystart="1486" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="variable" id="structbcm__plp__base__t__secy__vlan__parser__t_1a0f9816b976b7cf6e26c62a39acf3324c" prot="public" static="no" mutable="no">
+        <type>unsigned char</type>
+        <definition>unsigned char bcm_plp_base_t_secy_vlan_parser_t::fscp</definition>
+        <argsstring></argsstring>
+        <name>fscp</name>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+<para>true - update the secondary header parser VLAN tags parsing settings with values from the SCP data structure member<linebreak/>
+ false - no update is required </para>        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_base_t_common_sec_defines.h" line="1490" column="1" bodyfile="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_base_t_common_sec_defines.h" bodystart="1490" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="variable" id="structbcm__plp__base__t__secy__vlan__parser__t_1a08f79e262141fdcbb88af76f16a8e603" prot="public" static="no" mutable="no">
+        <type><ref refid="structbcm__plp__base__t__secy__vlan__parse__tag__t" kindref="compound">bcm_plp_base_t_secy_vlan_parse_tag_t</ref></type>
+        <definition>bcm_plp_base_t_secy_vlan_parse_tag_t bcm_plp_base_t_secy_vlan_parser_t::scp</definition>
+        <argsstring></argsstring>
+        <name>scp</name>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+<para>Secondary header parser VLAN tags parsing settings </para>        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_base_t_common_sec_defines.h" line="1493" column="1" bodyfile="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_base_t_common_sec_defines.h" bodystart="1493" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="variable" id="structbcm__plp__base__t__secy__vlan__parser__t_1a1847b71891df511bb085b336473c793d" prot="public" static="no" mutable="no">
+        <type>unsigned char</type>
+        <definition>unsigned char bcm_plp_base_t_secy_vlan_parser_t::fstag_up_enable</definition>
+        <argsstring></argsstring>
+        <name>fstag_up_enable</name>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+<para><orderedlist>
+<listitem><para>Global VLAN parsing settings Enable user priority processing for &apos;802.1s&apos; packets. If set, when a &apos;802.1s&apos; tag is found, take the user priority directly from the PCP field, otherwise take the default user priority. </para></listitem></orderedlist>
+</para>        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_base_t_common_sec_defines.h" line="1499" column="1" bodyfile="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_base_t_common_sec_defines.h" bodystart="1499" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="variable" id="structbcm__plp__base__t__secy__vlan__parser__t_1a992c3de1cfc88f3904af79000b1f6ea0" prot="public" static="no" mutable="no">
+        <type>unsigned char</type>
+        <definition>unsigned char bcm_plp_base_t_secy_vlan_parser_t::fqtag_up_enable</definition>
+        <argsstring></argsstring>
+        <name>fqtag_up_enable</name>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+<para>Enable user priority processing for &apos;802.1Q&apos; packets. If set, when a &apos;802.1Q&apos; tag is found, translate the PCP field using UpTable1, otherwise take the default user priority. </para>        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_base_t_common_sec_defines.h" line="1504" column="1" bodyfile="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_base_t_common_sec_defines.h" bodystart="1504" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="variable" id="structbcm__plp__base__t__secy__vlan__parser__t_1a49e9d114223efba2766d42ace86a0fae" prot="public" static="no" mutable="no">
+        <type>unsigned char</type>
+        <definition>unsigned char bcm_plp_base_t_secy_vlan_parser_t::default_up</definition>
+        <argsstring></argsstring>
+        <name>default_up</name>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+<para>Default user priority, assigned to non-VLAN packets and to VLAN packets for which the VLAN user priority processing is disabled </para>        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_base_t_common_sec_defines.h" line="1509" column="1" bodyfile="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_base_t_common_sec_defines.h" bodystart="1509" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="variable" id="structbcm__plp__base__t__secy__vlan__parser__t_1aaef3066a796ce7323d4739dd082d7856" prot="public" static="no" mutable="no">
+        <type>unsigned char</type>
+        <definition>unsigned char bcm_plp_base_t_secy_vlan_parser_t::up_table1[BCM_PLP_BASE_T_SECY_VLAN_UP_MAX_COUNT]</definition>
+        <argsstring>[BCM_PLP_BASE_T_SECY_VLAN_UP_MAX_COUNT]</argsstring>
+        <name>up_table1</name>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+<para>Allowed values in range 0 .. 7! Translation tables to derive the user priority from the PCP field in &apos;802.1Q&apos; tags. If the PCP field is 0 then take UpTable[0] as the user priority, if PCP=1 then take UpTable[1], etc. Translation table for 1st &apos;802.1Q&apos; tag, allowed values in range 0 .. 7! </para>        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_base_t_common_sec_defines.h" line="1517" column="1" bodyfile="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_base_t_common_sec_defines.h" bodystart="1517" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="variable" id="structbcm__plp__base__t__secy__vlan__parser__t_1ac248aac5bb0542b9775ff0b1e8a15af7" prot="public" static="no" mutable="no">
+        <type>unsigned char</type>
+        <definition>unsigned char bcm_plp_base_t_secy_vlan_parser_t::up_table2[BCM_PLP_BASE_T_SECY_VLAN_UP_MAX_COUNT]</definition>
+        <argsstring>[BCM_PLP_BASE_T_SECY_VLAN_UP_MAX_COUNT]</argsstring>
+        <name>up_table2</name>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+<para>Translation table for 2nd &apos;802.1Q&apos; tag, allowed values in range 0 .. 7! </para>        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_base_t_common_sec_defines.h" line="1521" column="1" bodyfile="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_base_t_common_sec_defines.h" bodystart="1521" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="variable" id="structbcm__plp__base__t__secy__vlan__parser__t_1a18dadc03b94d3683003c06da1b015165" prot="public" static="no" mutable="no">
+        <type>unsigned short int</type>
+        <definition>unsigned short int bcm_plp_base_t_secy_vlan_parser_t::qtag</definition>
+        <argsstring></argsstring>
+        <name>qtag</name>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+<para>Ethertype value used for &apos;802.1Q&apos; tag type comparison </para>        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_base_t_common_sec_defines.h" line="1524" column="1" bodyfile="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_base_t_common_sec_defines.h" bodystart="1524" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="variable" id="structbcm__plp__base__t__secy__vlan__parser__t_1ac34cfad629b1313cbe61374e81a7923f" prot="public" static="no" mutable="no">
+        <type>unsigned short int</type>
+        <definition>unsigned short int bcm_plp_base_t_secy_vlan_parser_t::stag1</definition>
+        <argsstring></argsstring>
+        <name>stag1</name>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+<para>Ethertype value used for first &apos;802.1s&apos; tag type comparison </para>        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_base_t_common_sec_defines.h" line="1527" column="1" bodyfile="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_base_t_common_sec_defines.h" bodystart="1527" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="variable" id="structbcm__plp__base__t__secy__vlan__parser__t_1aecf3c44579cdb7d3237a75ab469eddaf" prot="public" static="no" mutable="no">
+        <type>unsigned short int</type>
+        <definition>unsigned short int bcm_plp_base_t_secy_vlan_parser_t::stag2</definition>
+        <argsstring></argsstring>
+        <name>stag2</name>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+<para>Ethertype value used for second &apos;802.1s&apos; tag type comparison </para>        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_base_t_common_sec_defines.h" line="1529" column="1" bodyfile="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_base_t_common_sec_defines.h" bodystart="1529" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="variable" id="structbcm__plp__base__t__secy__vlan__parser__t_1a9e1586ce8fb962104db5b921967b8813" prot="public" static="no" mutable="no">
+        <type>unsigned short int</type>
+        <definition>unsigned short int bcm_plp_base_t_secy_vlan_parser_t::stag3</definition>
+        <argsstring></argsstring>
+        <name>stag3</name>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+<para>Ethertype value used for third &apos;802.1s&apos; tag type comparison </para>        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_base_t_common_sec_defines.h" line="1531" column="1" bodyfile="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_base_t_common_sec_defines.h" bodystart="1531" bodyend="-1"/>
+      </memberdef>
+      </sectiondef>
+    <briefdescription>
+    </briefdescription>
+    <detaileddescription>
+<para>VLAN parsing control<linebreak/>
+The classification engine is able to detect up to five VLAN tags following the outer MAC_SA and parse the first two for packet classification </para>    </detaileddescription>
+    <collaborationgraph>
+      <node id="1082">
+        <label>bcm_plp_base_t_secy_vlan_parse_tag_t</label>
+        <link refid="structbcm__plp__base__t__secy__vlan__parse__tag__t"/>
+      </node>
+      <node id="1081">
+        <label>bcm_plp_base_t_secy_vlan_parser_t</label>
+        <link refid="structbcm__plp__base__t__secy__vlan__parser__t"/>
+        <childnode refid="1082" relation="usage">
+          <edgelabel>scp</edgelabel>
+          <edgelabel>cp</edgelabel>
+        </childnode>
+      </node>
+    </collaborationgraph>
+    <location file="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_base_t_common_sec_defines.h" line="1483" column="1" bodyfile="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_base_t_common_sec_defines.h" bodystart="1482" bodyend="1533"/>
+    <listofallmembers>
+      <member refid="structbcm__plp__base__t__secy__vlan__parser__t_1a19d2e922b94732698b7a81e5e58a87d6" prot="public" virt="non-virtual"><scope>bcm_plp_base_t_secy_vlan_parser_t</scope><name>cp</name></member>
+      <member refid="structbcm__plp__base__t__secy__vlan__parser__t_1a49e9d114223efba2766d42ace86a0fae" prot="public" virt="non-virtual"><scope>bcm_plp_base_t_secy_vlan_parser_t</scope><name>default_up</name></member>
+      <member refid="structbcm__plp__base__t__secy__vlan__parser__t_1a992c3de1cfc88f3904af79000b1f6ea0" prot="public" virt="non-virtual"><scope>bcm_plp_base_t_secy_vlan_parser_t</scope><name>fqtag_up_enable</name></member>
+      <member refid="structbcm__plp__base__t__secy__vlan__parser__t_1a0f9816b976b7cf6e26c62a39acf3324c" prot="public" virt="non-virtual"><scope>bcm_plp_base_t_secy_vlan_parser_t</scope><name>fscp</name></member>
+      <member refid="structbcm__plp__base__t__secy__vlan__parser__t_1a1847b71891df511bb085b336473c793d" prot="public" virt="non-virtual"><scope>bcm_plp_base_t_secy_vlan_parser_t</scope><name>fstag_up_enable</name></member>
+      <member refid="structbcm__plp__base__t__secy__vlan__parser__t_1a18dadc03b94d3683003c06da1b015165" prot="public" virt="non-virtual"><scope>bcm_plp_base_t_secy_vlan_parser_t</scope><name>qtag</name></member>
+      <member refid="structbcm__plp__base__t__secy__vlan__parser__t_1a08f79e262141fdcbb88af76f16a8e603" prot="public" virt="non-virtual"><scope>bcm_plp_base_t_secy_vlan_parser_t</scope><name>scp</name></member>
+      <member refid="structbcm__plp__base__t__secy__vlan__parser__t_1ac34cfad629b1313cbe61374e81a7923f" prot="public" virt="non-virtual"><scope>bcm_plp_base_t_secy_vlan_parser_t</scope><name>stag1</name></member>
+      <member refid="structbcm__plp__base__t__secy__vlan__parser__t_1aecf3c44579cdb7d3237a75ab469eddaf" prot="public" virt="non-virtual"><scope>bcm_plp_base_t_secy_vlan_parser_t</scope><name>stag2</name></member>
+      <member refid="structbcm__plp__base__t__secy__vlan__parser__t_1a9e1586ce8fb962104db5b921967b8813" prot="public" virt="non-virtual"><scope>bcm_plp_base_t_secy_vlan_parser_t</scope><name>stag3</name></member>
+      <member refid="structbcm__plp__base__t__secy__vlan__parser__t_1aaef3066a796ce7323d4739dd082d7856" prot="public" virt="non-virtual"><scope>bcm_plp_base_t_secy_vlan_parser_t</scope><name>up_table1</name></member>
+      <member refid="structbcm__plp__base__t__secy__vlan__parser__t_1ac248aac5bb0542b9775ff0b1e8a15af7" prot="public" virt="non-virtual"><scope>bcm_plp_base_t_secy_vlan_parser_t</scope><name>up_table2</name></member>
+    </listofallmembers>
+  </compounddef>
+</doxygen>

@@ -1,0 +1,299 @@
+<?xml version='1.0' encoding='UTF-8' standalone='no'?>
+<doxygen xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="compound.xsd" version="1.8.5">
+  <compounddef id="structbcm__plp__base__t__secy__sa__e__t" kind="struct" prot="public">
+    <compoundname>bcm_plp_base_t_secy_sa_e_t</compoundname>
+    <includes local="no">epdm_bcm_base_t_common_sec_defines.h</includes>
+      <sectiondef kind="public-attrib">
+      <memberdef kind="variable" id="structbcm__plp__base__t__secy__sa__e__t_1a3d42115d692af16fb236a354139edf5b" prot="public" static="no" mutable="no">
+        <type>unsigned char</type>
+        <definition>unsigned char bcm_plp_base_t_secy_sa_e_t::fsa_inuse</definition>
+        <argsstring></argsstring>
+        <name>fsa_inuse</name>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+<para>true - SA is in use, packets classified for it can be transformed<linebreak/>
+false - SA not in use, packets classified for it can not be transformed </para>        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_base_t_common_sec_defines.h" line="399" column="1" bodyfile="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_base_t_common_sec_defines.h" bodystart="399" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="variable" id="structbcm__plp__base__t__secy__sa__e__t_1a6f78468eb0dbc6aea2888df9544b9bc7" prot="public" static="no" mutable="no">
+        <type>unsigned char</type>
+        <definition>unsigned char bcm_plp_base_t_secy_sa_e_t::confidentiality_offset</definition>
+        <argsstring></argsstring>
+        <name>confidentiality_offset</name>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+<para>The number of bytes (in the range of 0-127) that are authenticated<linebreak/>
+but not encrypted following the SecTAG in the encrypted packet.<linebreak/>
+Values 65-127 are reserved in HW &lt; 4.0 and should not be used there. </para>        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_base_t_common_sec_defines.h" line="404" column="1" bodyfile="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_base_t_common_sec_defines.h" bodystart="404" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="variable" id="structbcm__plp__base__t__secy__sa__e__t_1a92f9d2df9314dddc32501f6de40ba4ec" prot="public" static="no" mutable="no">
+        <type>unsigned char</type>
+        <definition>unsigned char bcm_plp_base_t_secy_sa_e_t::fprotect_frames</definition>
+        <argsstring></argsstring>
+        <name>fprotect_frames</name>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+<para>true - enable frame protection,<linebreak/>
+false - bypass frame through device </para>        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_base_t_common_sec_defines.h" line="408" column="1" bodyfile="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_base_t_common_sec_defines.h" bodystart="408" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="variable" id="structbcm__plp__base__t__secy__sa__e__t_1a6b5cc88f0088a16f7f800ae435e82062" prot="public" static="no" mutable="no">
+        <type>unsigned char</type>
+        <definition>unsigned char bcm_plp_base_t_secy_sa_e_t::finclude_sci</definition>
+        <argsstring></argsstring>
+        <name>finclude_sci</name>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+<para>true - inserts explicit SCI in the packet,<linebreak/>
+false - use implicit SCI (not transferred) </para>        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_base_t_common_sec_defines.h" line="412" column="1" bodyfile="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_base_t_common_sec_defines.h" bodystart="412" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="variable" id="structbcm__plp__base__t__secy__sa__e__t_1acce1f7c9eb57a430ac364def4dffd9c7" prot="public" static="no" mutable="no">
+        <type>unsigned char</type>
+        <definition>unsigned char bcm_plp_base_t_secy_sa_e_t::fuse_es</definition>
+        <argsstring></argsstring>
+        <name>fuse_es</name>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+<para>true - enable ES bit in the generated SecTAG<linebreak/>
+false - disable ES bit in the generated SecTAG </para>        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_base_t_common_sec_defines.h" line="416" column="1" bodyfile="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_base_t_common_sec_defines.h" bodystart="416" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="variable" id="structbcm__plp__base__t__secy__sa__e__t_1aee0b7d03d71b6f802d997bb7b40cb949" prot="public" static="no" mutable="no">
+        <type>unsigned char</type>
+        <definition>unsigned char bcm_plp_base_t_secy_sa_e_t::fuse_scb</definition>
+        <argsstring></argsstring>
+        <name>fuse_scb</name>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+<para>true - enable SCB bit in the generated SecTAG<linebreak/>
+false - disable SCB bit in the generated SecTAG </para>        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_base_t_common_sec_defines.h" line="420" column="1" bodyfile="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_base_t_common_sec_defines.h" bodystart="420" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="variable" id="structbcm__plp__base__t__secy__sa__e__t_1af2359e13b27abe5683f6f1bfe2e91d32" prot="public" static="no" mutable="no">
+        <type>unsigned char</type>
+        <definition>unsigned char bcm_plp_base_t_secy_sa_e_t::fconf_protect</definition>
+        <argsstring></argsstring>
+        <name>fconf_protect</name>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+<para>true - enable confidentiality protection<linebreak/>
+false - disable confidentiality protection </para>        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_base_t_common_sec_defines.h" line="424" column="1" bodyfile="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_base_t_common_sec_defines.h" bodystart="424" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="variable" id="structbcm__plp__base__t__secy__sa__e__t_1a48c756722ce87677b2fef9978ac48b16" prot="public" static="no" mutable="no">
+        <type>unsigned char</type>
+        <definition>unsigned char bcm_plp_base_t_secy_sa_e_t::fallow_data_pkts</definition>
+        <argsstring></argsstring>
+        <name>fallow_data_pkts</name>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+<para>true - allow data (non-control) packets.<linebreak/>
+false - drop data packets. </para>        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_base_t_common_sec_defines.h" line="428" column="1" bodyfile="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_base_t_common_sec_defines.h" bodystart="428" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="variable" id="structbcm__plp__base__t__secy__sa__e__t_1abd6b91e458fae7fd9e5cd581950ea5b1" prot="public" static="no" mutable="no">
+        <type>unsigned char</type>
+        <definition>unsigned char bcm_plp_base_t_secy_sa_e_t::feompls_ctrl_word</definition>
+        <argsstring></argsstring>
+        <name>feompls_ctrl_word</name>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+<para>true - EoMPLS packet contains a 4-byte control word.<linebreak/>
+false - EoMPLS packet does not contain a 4-byte control word. </para>        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_base_t_common_sec_defines.h" line="432" column="1" bodyfile="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_base_t_common_sec_defines.h" bodystart="432" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="variable" id="structbcm__plp__base__t__secy__sa__e__t_1af7d6e48d87dfcfef428abf494723f39a" prot="public" static="no" mutable="no">
+        <type>unsigned char</type>
+        <definition>unsigned char bcm_plp_base_t_secy_sa_e_t::feompls_subport</definition>
+        <argsstring></argsstring>
+        <name>feompls_subport</name>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+<para>true - (Eo)MPLS packets are assumed to be EoMPLS packets.<linebreak/>
+false - (Eo)MPLS packets are assumed to be MPLS packets. </para>        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_base_t_common_sec_defines.h" line="436" column="1" bodyfile="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_base_t_common_sec_defines.h" bodystart="436" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="variable" id="structbcm__plp__base__t__secy__sa__e__t_1abefa153bd55b760814d2a16d0b2c9a2f" prot="public" static="no" mutable="no">
+        <type>unsigned char</type>
+        <definition>unsigned char bcm_plp_base_t_secy_sa_e_t::feg_sectag_enb</definition>
+        <argsstring></argsstring>
+        <name>feg_sectag_enb</name>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+<para>true - enable input sectag processing.<linebreak/>
+false - disable input sectag processing. </para>        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_base_t_common_sec_defines.h" line="440" column="1" bodyfile="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_base_t_common_sec_defines.h" bodystart="440" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="variable" id="structbcm__plp__base__t__secy__sa__e__t_1a94d4012a60b7c7948373ae10e13bbcec" prot="public" static="no" mutable="no">
+        <type>unsigned char</type>
+        <definition>unsigned char bcm_plp_base_t_secy_sa_e_t::fec_from_sectag</definition>
+        <argsstring></argsstring>
+        <name>fec_from_sectag</name>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+<para>true - take e &amp; c bits from input sectag.<linebreak/>
+false - e &amp; c bits are calculated. </para>        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_base_t_common_sec_defines.h" line="444" column="1" bodyfile="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_base_t_common_sec_defines.h" bodystart="444" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="variable" id="structbcm__plp__base__t__secy__sa__e__t_1afd36b66ea046b93cfc2b8411ee25e6f3" prot="public" static="no" mutable="no">
+        <type>unsigned char</type>
+        <definition>unsigned char bcm_plp_base_t_secy_sa_e_t::fes_scb_from_sectag</definition>
+        <argsstring></argsstring>
+        <name>fes_scb_from_sectag</name>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+<para>true - take ES &amp; SCB bits from input sectag.<linebreak/>
+false - ES &amp; SCB bits are calculated. </para>        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_base_t_common_sec_defines.h" line="448" column="1" bodyfile="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_base_t_common_sec_defines.h" bodystart="448" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="variable" id="structbcm__plp__base__t__secy__sa__e__t_1ad6169b94b260c40a942b44d9e8ad52db" prot="public" static="no" mutable="no">
+        <type>unsigned char</type>
+        <definition>unsigned char bcm_plp_base_t_secy_sa_e_t::fsc_sci_from_sectag</definition>
+        <argsstring></argsstring>
+        <name>fsc_sci_from_sectag</name>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+<para>true - take SC &amp; SCI bits from input sectag.<linebreak/>
+false - SC &amp; SCI bits are calculated. </para>        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_base_t_common_sec_defines.h" line="452" column="1" bodyfile="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_base_t_common_sec_defines.h" bodystart="452" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="variable" id="structbcm__plp__base__t__secy__sa__e__t_1aa66c8179eae977250c1c72cbb6b714e5" prot="public" static="no" mutable="no">
+        <type>unsigned char</type>
+        <definition>unsigned char bcm_plp_base_t_secy_sa_e_t::fsl_pad_strip_enb</definition>
+        <argsstring></argsstring>
+        <name>fsl_pad_strip_enb</name>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+<para>true - Use value of SL field to strip Ethernet padding.<linebreak/>
+false - Do not use value of SL field to strip Ethernet padding. </para>        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_base_t_common_sec_defines.h" line="456" column="1" bodyfile="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_base_t_common_sec_defines.h" bodystart="456" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="variable" id="structbcm__plp__base__t__secy__sa__e__t_1a09ec708eb2d77eea8d64214ae29e3a35" prot="public" static="no" mutable="no">
+        <type>unsigned char</type>
+        <definition>unsigned char bcm_plp_base_t_secy_sa_e_t::fec_from_st_vlan</definition>
+        <argsstring></argsstring>
+        <name>fec_from_st_vlan</name>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+<para>true - take e &amp; c bits from ST-VLAN tag.<linebreak/>
+false - e &amp; c bits are calculated. </para>        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_base_t_common_sec_defines.h" line="460" column="1" bodyfile="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_base_t_common_sec_defines.h" bodystart="460" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="variable" id="structbcm__plp__base__t__secy__sa__e__t_1a0c87db076f0fd39fdf7f261affd11670" prot="public" static="no" mutable="no">
+        <type>unsigned char</type>
+        <definition>unsigned char bcm_plp_base_t_secy_sa_e_t::pre_sectag_auth_start</definition>
+        <argsstring></argsstring>
+        <name>pre_sectag_auth_start</name>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+<para>Specifies number of bytes from the start of the frame to be bypassed without MACsec protection </para>        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_base_t_common_sec_defines.h" line="464" column="1" bodyfile="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_base_t_common_sec_defines.h" bodystart="464" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="variable" id="structbcm__plp__base__t__secy__sa__e__t_1a6dedd904f6b67f6fdac75210287776c5" prot="public" static="no" mutable="no">
+        <type>unsigned char</type>
+        <definition>unsigned char bcm_plp_base_t_secy_sa_e_t::pre_sectag_auth_length</definition>
+        <argsstring></argsstring>
+        <name>pre_sectag_auth_length</name>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+<para>Specifies number of bytes to be authenticated in the pre-SecTAG area. </para>        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_base_t_common_sec_defines.h" line="467" column="1" bodyfile="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_base_t_common_sec_defines.h" bodystart="467" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="variable" id="structbcm__plp__base__t__secy__sa__e__t_1a583049ba524524d861f0050f996b8569" prot="public" static="no" mutable="no">
+        <type>unsigned char</type>
+        <definition>unsigned char bcm_plp_base_t_secy_sa_e_t::sectag_offset</definition>
+        <argsstring></argsstring>
+        <name>sectag_offset</name>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+<para>Offset of the SecTag </para>        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_base_t_common_sec_defines.h" line="470" column="1" bodyfile="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_base_t_common_sec_defines.h" bodystart="470" bodyend="-1"/>
+      </memberdef>
+      </sectiondef>
+    <briefdescription>
+    </briefdescription>
+    <detaileddescription>
+<para>SA parameters for Egress action type </para>    </detaileddescription>
+    <location file="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_base_t_common_sec_defines.h" line="395" column="1" bodyfile="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_base_t_common_sec_defines.h" bodystart="394" bodyend="471"/>
+    <listofallmembers>
+      <member refid="structbcm__plp__base__t__secy__sa__e__t_1a6f78468eb0dbc6aea2888df9544b9bc7" prot="public" virt="non-virtual"><scope>bcm_plp_base_t_secy_sa_e_t</scope><name>confidentiality_offset</name></member>
+      <member refid="structbcm__plp__base__t__secy__sa__e__t_1a48c756722ce87677b2fef9978ac48b16" prot="public" virt="non-virtual"><scope>bcm_plp_base_t_secy_sa_e_t</scope><name>fallow_data_pkts</name></member>
+      <member refid="structbcm__plp__base__t__secy__sa__e__t_1af2359e13b27abe5683f6f1bfe2e91d32" prot="public" virt="non-virtual"><scope>bcm_plp_base_t_secy_sa_e_t</scope><name>fconf_protect</name></member>
+      <member refid="structbcm__plp__base__t__secy__sa__e__t_1a94d4012a60b7c7948373ae10e13bbcec" prot="public" virt="non-virtual"><scope>bcm_plp_base_t_secy_sa_e_t</scope><name>fec_from_sectag</name></member>
+      <member refid="structbcm__plp__base__t__secy__sa__e__t_1a09ec708eb2d77eea8d64214ae29e3a35" prot="public" virt="non-virtual"><scope>bcm_plp_base_t_secy_sa_e_t</scope><name>fec_from_st_vlan</name></member>
+      <member refid="structbcm__plp__base__t__secy__sa__e__t_1abefa153bd55b760814d2a16d0b2c9a2f" prot="public" virt="non-virtual"><scope>bcm_plp_base_t_secy_sa_e_t</scope><name>feg_sectag_enb</name></member>
+      <member refid="structbcm__plp__base__t__secy__sa__e__t_1abd6b91e458fae7fd9e5cd581950ea5b1" prot="public" virt="non-virtual"><scope>bcm_plp_base_t_secy_sa_e_t</scope><name>feompls_ctrl_word</name></member>
+      <member refid="structbcm__plp__base__t__secy__sa__e__t_1af7d6e48d87dfcfef428abf494723f39a" prot="public" virt="non-virtual"><scope>bcm_plp_base_t_secy_sa_e_t</scope><name>feompls_subport</name></member>
+      <member refid="structbcm__plp__base__t__secy__sa__e__t_1afd36b66ea046b93cfc2b8411ee25e6f3" prot="public" virt="non-virtual"><scope>bcm_plp_base_t_secy_sa_e_t</scope><name>fes_scb_from_sectag</name></member>
+      <member refid="structbcm__plp__base__t__secy__sa__e__t_1a6b5cc88f0088a16f7f800ae435e82062" prot="public" virt="non-virtual"><scope>bcm_plp_base_t_secy_sa_e_t</scope><name>finclude_sci</name></member>
+      <member refid="structbcm__plp__base__t__secy__sa__e__t_1a92f9d2df9314dddc32501f6de40ba4ec" prot="public" virt="non-virtual"><scope>bcm_plp_base_t_secy_sa_e_t</scope><name>fprotect_frames</name></member>
+      <member refid="structbcm__plp__base__t__secy__sa__e__t_1a3d42115d692af16fb236a354139edf5b" prot="public" virt="non-virtual"><scope>bcm_plp_base_t_secy_sa_e_t</scope><name>fsa_inuse</name></member>
+      <member refid="structbcm__plp__base__t__secy__sa__e__t_1ad6169b94b260c40a942b44d9e8ad52db" prot="public" virt="non-virtual"><scope>bcm_plp_base_t_secy_sa_e_t</scope><name>fsc_sci_from_sectag</name></member>
+      <member refid="structbcm__plp__base__t__secy__sa__e__t_1aa66c8179eae977250c1c72cbb6b714e5" prot="public" virt="non-virtual"><scope>bcm_plp_base_t_secy_sa_e_t</scope><name>fsl_pad_strip_enb</name></member>
+      <member refid="structbcm__plp__base__t__secy__sa__e__t_1acce1f7c9eb57a430ac364def4dffd9c7" prot="public" virt="non-virtual"><scope>bcm_plp_base_t_secy_sa_e_t</scope><name>fuse_es</name></member>
+      <member refid="structbcm__plp__base__t__secy__sa__e__t_1aee0b7d03d71b6f802d997bb7b40cb949" prot="public" virt="non-virtual"><scope>bcm_plp_base_t_secy_sa_e_t</scope><name>fuse_scb</name></member>
+      <member refid="structbcm__plp__base__t__secy__sa__e__t_1a6dedd904f6b67f6fdac75210287776c5" prot="public" virt="non-virtual"><scope>bcm_plp_base_t_secy_sa_e_t</scope><name>pre_sectag_auth_length</name></member>
+      <member refid="structbcm__plp__base__t__secy__sa__e__t_1a0c87db076f0fd39fdf7f261affd11670" prot="public" virt="non-virtual"><scope>bcm_plp_base_t_secy_sa_e_t</scope><name>pre_sectag_auth_start</name></member>
+      <member refid="structbcm__plp__base__t__secy__sa__e__t_1a583049ba524524d861f0050f996b8569" prot="public" virt="non-virtual"><scope>bcm_plp_base_t_secy_sa_e_t</scope><name>sectag_offset</name></member>
+    </listofallmembers>
+  </compounddef>
+</doxygen>

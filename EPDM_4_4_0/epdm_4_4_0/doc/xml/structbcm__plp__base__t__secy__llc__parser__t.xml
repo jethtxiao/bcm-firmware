@@ -1,0 +1,44 @@
+<?xml version='1.0' encoding='UTF-8' standalone='no'?>
+<doxygen xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="compound.xsd" version="1.8.5">
+  <compounddef id="structbcm__plp__base__t__secy__llc__parser__t" kind="struct" prot="public">
+    <compoundname>bcm_plp_base_t_secy_llc_parser_t</compoundname>
+    <includes local="no">epdm_bcm_base_t_common_sec_defines.h</includes>
+      <sectiondef kind="public-attrib">
+      <memberdef kind="variable" id="structbcm__plp__base__t__secy__llc__parser__t_1ab1457671f4cf6249ae15da751a3edacc" prot="public" static="no" mutable="no">
+        <type>unsigned char</type>
+        <definition>unsigned char bcm_plp_base_t_secy_llc_parser_t::fenable</definition>
+        <argsstring></argsstring>
+        <name>fenable</name>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+<para>true is enabled </para>        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_base_t_common_sec_defines.h" line="1549" column="1" bodyfile="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_base_t_common_sec_defines.h" bodystart="1549" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="variable" id="structbcm__plp__base__t__secy__llc__parser__t_1af4393459a7c37300ca5a1f09e4596662" prot="public" static="no" mutable="no">
+        <type>unsigned short int</type>
+        <definition>unsigned short int bcm_plp_base_t_secy_llc_parser_t::llc_max_len</definition>
+        <argsstring></argsstring>
+        <name>llc_max_len</name>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+<para>Max length of the LLC </para>        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_base_t_common_sec_defines.h" line="1551" column="1" bodyfile="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_base_t_common_sec_defines.h" bodystart="1551" bodyend="-1"/>
+      </memberdef>
+      </sectiondef>
+    <briefdescription>
+    </briefdescription>
+    <detaileddescription>
+<para>LLC parsing control </para>    </detaileddescription>
+    <location file="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_base_t_common_sec_defines.h" line="1547" column="1" bodyfile="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_base_t_common_sec_defines.h" bodystart="1546" bodyend="1552"/>
+    <listofallmembers>
+      <member refid="structbcm__plp__base__t__secy__llc__parser__t_1ab1457671f4cf6249ae15da751a3edacc" prot="public" virt="non-virtual"><scope>bcm_plp_base_t_secy_llc_parser_t</scope><name>fenable</name></member>
+      <member refid="structbcm__plp__base__t__secy__llc__parser__t_1af4393459a7c37300ca5a1f09e4596662" prot="public" virt="non-virtual"><scope>bcm_plp_base_t_secy_llc_parser_t</scope><name>llc_max_len</name></member>
+    </listofallmembers>
+  </compounddef>
+</doxygen>

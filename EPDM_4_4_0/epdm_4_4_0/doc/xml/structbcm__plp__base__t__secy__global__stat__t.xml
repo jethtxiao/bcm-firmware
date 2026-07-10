@@ -1,0 +1,73 @@
+<?xml version='1.0' encoding='UTF-8' standalone='no'?>
+<doxygen xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="compound.xsd" version="1.8.5">
+  <compounddef id="structbcm__plp__base__t__secy__global__stat__t" kind="struct" prot="public">
+    <compoundname>bcm_plp_base_t_secy_global_stat_t</compoundname>
+    <includes local="no">epdm_bcm_base_t_common_sec_defines.h</includes>
+      <sectiondef kind="public-attrib">
+      <memberdef kind="variable" id="structbcm__plp__base__t__secy__global__stat__t_1a16e10a362b56e89f93550ad9c897366b" prot="public" static="no" mutable="no">
+        <type><ref refid="structbcm__plp__base__t__secy__stat__counter__t" kindref="compound">bcm_plp_base_t_secy_stat_counter_t</ref></type>
+        <definition>bcm_plp_base_t_secy_stat_counter_t bcm_plp_base_t_secy_global_stat_t::tcam_miss</definition>
+        <argsstring></argsstring>
+        <name>tcam_miss</name>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+<para>Number of frames that missed the TCAM </para>        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_base_t_common_sec_defines.h" line="1301" column="1" bodyfile="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_base_t_common_sec_defines.h" bodystart="1301" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="variable" id="structbcm__plp__base__t__secy__global__stat__t_1a852795f90a7df01528d792a682131ddc" prot="public" static="no" mutable="no">
+        <type><ref refid="structbcm__plp__base__t__secy__stat__counter__t" kindref="compound">bcm_plp_base_t_secy_stat_counter_t</ref></type>
+        <definition>bcm_plp_base_t_secy_stat_counter_t bcm_plp_base_t_secy_global_stat_t::tcam_hit_multiple</definition>
+        <argsstring></argsstring>
+        <name>tcam_hit_multiple</name>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+<para>Number of frames that hit multiple TCAM entries simultaneously </para>        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_base_t_common_sec_defines.h" line="1304" column="1" bodyfile="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_base_t_common_sec_defines.h" bodystart="1304" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="variable" id="structbcm__plp__base__t__secy__global__stat__t_1a49c72db84085cdd8c2ccf97d04f8a504" prot="public" static="no" mutable="no">
+        <type><ref refid="structbcm__plp__base__t__secy__stat__counter__t" kindref="compound">bcm_plp_base_t_secy_stat_counter_t</ref></type>
+        <definition>bcm_plp_base_t_secy_stat_counter_t bcm_plp_base_t_secy_global_stat_t::header_parser_dropped_kts</definition>
+        <argsstring></argsstring>
+        <name>header_parser_dropped_kts</name>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+<para>Frames dropped by header parser as invalid </para>        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_base_t_common_sec_defines.h" line="1307" column="1" bodyfile="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_base_t_common_sec_defines.h" bodystart="1307" bodyend="-1"/>
+      </memberdef>
+      </sectiondef>
+    <briefdescription>
+    </briefdescription>
+    <detaileddescription>
+<para>Global statistics </para>    </detaileddescription>
+    <collaborationgraph>
+      <node id="925">
+        <label>bcm_plp_base_t_secy_global_stat_t</label>
+        <link refid="structbcm__plp__base__t__secy__global__stat__t"/>
+        <childnode refid="926" relation="usage">
+          <edgelabel>header_parser_dropped_kts</edgelabel>
+          <edgelabel>tcam_hit_multiple</edgelabel>
+          <edgelabel>tcam_miss</edgelabel>
+        </childnode>
+      </node>
+      <node id="926">
+        <label>bcm_plp_base_t_secy_stat_counter_t</label>
+        <link refid="structbcm__plp__base__t__secy__stat__counter__t"/>
+      </node>
+    </collaborationgraph>
+    <location file="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_base_t_common_sec_defines.h" line="1299" column="1" bodyfile="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_base_t_common_sec_defines.h" bodystart="1298" bodyend="1309"/>
+    <listofallmembers>
+      <member refid="structbcm__plp__base__t__secy__global__stat__t_1a49c72db84085cdd8c2ccf97d04f8a504" prot="public" virt="non-virtual"><scope>bcm_plp_base_t_secy_global_stat_t</scope><name>header_parser_dropped_kts</name></member>
+      <member refid="structbcm__plp__base__t__secy__global__stat__t_1a852795f90a7df01528d792a682131ddc" prot="public" virt="non-virtual"><scope>bcm_plp_base_t_secy_global_stat_t</scope><name>tcam_hit_multiple</name></member>
+      <member refid="structbcm__plp__base__t__secy__global__stat__t_1a16e10a362b56e89f93550ad9c897366b" prot="public" virt="non-virtual"><scope>bcm_plp_base_t_secy_global_stat_t</scope><name>tcam_miss</name></member>
+    </listofallmembers>
+  </compounddef>
+</doxygen>

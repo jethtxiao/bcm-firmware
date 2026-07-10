@@ -1,0 +1,62 @@
+<?xml version='1.0' encoding='UTF-8' standalone='no'?>
+<doxygen xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="compound.xsd" version="1.8.5">
+  <compounddef id="structbcm__plp__cfye__rule__key__mask__t" kind="struct" prot="public">
+    <compoundname>bcm_plp_cfye_rule_key_mask_t</compoundname>
+    <includes local="no">epdm_bcm_common_sec_defines.h</includes>
+      <sectiondef kind="public-attrib">
+      <memberdef kind="variable" id="structbcm__plp__cfye__rule__key__mask__t_1af046e30265b384f6b069e90f05528065" prot="public" static="no" mutable="no">
+        <type><ref refid="epdm__bcm__common__sec__defines_8h_1ab71a8add19fd67ca53f2838a7eb6b727" kindref="member">bcm_plp_cfye_rule_packet_type_t</ref></type>
+        <definition>bcm_plp_cfye_rule_packet_type_t bcm_plp_cfye_rule_key_mask_t::packet_type</definition>
+        <argsstring></argsstring>
+        <name>packet_type</name>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_common_sec_defines.h" line="1011" column="1" bodyfile="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_common_sec_defines.h" bodystart="1011" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="variable" id="structbcm__plp__cfye__rule__key__mask__t_1a7497a8b0b927473440228a1896822730" prot="public" static="no" mutable="no">
+        <type>unsigned char</type>
+        <definition>unsigned char bcm_plp_cfye_rule_key_mask_t::num_tags</definition>
+        <argsstring></argsstring>
+        <name>num_tags</name>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_common_sec_defines.h" line="1012" column="1" bodyfile="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_common_sec_defines.h" bodystart="1012" bodyend="-1"/>
+      </memberdef>
+      </sectiondef>
+    <briefdescription>
+    </briefdescription>
+    <detaileddescription>
+<para>vPort matching rule key/Mask data structure</para><para><itemizedlist>
+<listitem><para>packet_type <linebreak/>
+ If packet_type = BCM_PLP_CFYE_RULE_PKT_TYPE_MACSEC then <linebreak/>
+ Bits [5:0] = SecTAG TCI (if supported by configuration) <linebreak/>
+ If packet_type = BCM_PLP_CFYE_RULE_PKT_TYPE_MPLS or <linebreak/>
+ packet_type = BCM_PLP_CFYE_RULE_PKT_TYPE_OTHER then <linebreak/>
+ Bit 0 = 1 : No VLAN tags and no MPLS labels <linebreak/>
+ Bit 1 = 1 : 1 VLAN tag or 1 MPLS label <linebreak/>
+ Bit 2 = 1 : 2 VLAN tags or 2 MPLS labels <linebreak/>
+ Bit 3 = 1 : 3 VLAN tags or 3 MPLS labels <linebreak/>
+ Bit 4 = 1 : 4 VLAN tags or 4 MPLS labels <linebreak/>
+ Bit 5 = 1 : VxLAN packet or 5 MPLS labels <linebreak/>
+ Bit 6 = 1 : &gt;4 VLAN tags or &gt;5 MPLS labels <linebreak/>
+ </para></listitem>
+<listitem><para>num_tags <linebreak/>
+ bit mask, only 7 bits [6:0] are used, see above how <linebreak/>
+</para></listitem>
+</itemizedlist>
+</para>    </detaileddescription>
+    <location file="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_common_sec_defines.h" line="1010" column="1" bodyfile="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_common_sec_defines.h" bodystart="1010" bodyend="1013"/>
+    <listofallmembers>
+      <member refid="structbcm__plp__cfye__rule__key__mask__t_1a7497a8b0b927473440228a1896822730" prot="public" virt="non-virtual"><scope>bcm_plp_cfye_rule_key_mask_t</scope><name>num_tags</name></member>
+      <member refid="structbcm__plp__cfye__rule__key__mask__t_1af046e30265b384f6b069e90f05528065" prot="public" virt="non-virtual"><scope>bcm_plp_cfye_rule_key_mask_t</scope><name>packet_type</name></member>
+    </listofallmembers>
+  </compounddef>
+</doxygen>

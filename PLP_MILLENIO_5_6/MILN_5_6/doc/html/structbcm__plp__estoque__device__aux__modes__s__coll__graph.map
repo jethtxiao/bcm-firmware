@@ -1,0 +1,5 @@
+<map id="bcm_plp_estoque_device_aux_modes_s" name="bcm_plp_estoque_device_aux_modes_s">
+<area shape="rect" id="node2" href="$structbcm__plp__autoneg__control__s.html" title="bcm_plp_autoneg_control_s" alt="" coords="5,5,189,32"/>
+<area shape="rect" id="node3" href="$structbcm__plp__autoneg__status__s.html" title="bcm_plp_autoneg_status_s" alt="" coords="213,5,395,32"/>
+<area shape="rect" id="node4" href="$structbcm__plp__autoneg__ability__s.html" title="bcm_plp_autoneg_ability_s" alt="" coords="419,5,597,32"/>
+</map>

@@ -1,0 +1,6 @@
+<map id="bcm_plp_secy_channel_params_t" name="bcm_plp_secy_channel_params_t">
+<area shape="rect" id="node2" href="$structbcm__plp__secy__channel__t.html" title="bcm_plp_secy_channel_t" alt="" coords="72,199,256,225"/>
+<area shape="rect" id="node3" href="$structbcm__plp__secy__rule__sectag__t.html" title="bcm_plp_secy_rule_sectag_t" alt="" coords="5,102,213,129"/>
+<area shape="rect" id="node4" href="$structbcm__plp__secy__channel__stat__control__t.html" title="bcm_plp_secy_channel\l_stat_control_t" alt="" coords="238,95,410,136"/>
+<area shape="rect" id="node5" href="$structbcm__plp__secy__stat__counter__t.html" title="bcm_plp_secy_stat_counter_t" alt="" coords="217,5,431,32"/>
+</map>

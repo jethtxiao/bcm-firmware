@@ -1,0 +1,15 @@
+<map id="bcm_plp_base_t_secy_header_parser_t" name="bcm_plp_base_t_secy_header_parser_t">
+<area shape="rect" id="node2" href="$structbcm__plp__base__t__secy__sectag__parser__t.html" title="bcm_plp_base_t_secy\l_sectag_parser_t" alt="" coords="328,5,492,47"/>
+<area shape="rect" id="node3" href="$structbcm__plp__base__t__secy__st__vlan__parser__t.html" title="bcm_plp_base_t_secy\l_st_vlan_parser_t" alt="" coords="328,71,492,112"/>
+<area shape="rect" id="node4" href="$structbcm__plp__base__t__secy__snap__llc__parser__t.html" title="bcm_plp_base_t_secy\l_snap_llc_parser_t" alt="" coords="328,136,492,177"/>
+<area shape="rect" id="node5" href="$structbcm__plp__base__t__secy__snap__parser__t.html" title="bcm_plp_base_t_secy\l_snap_parser_t" alt="" coords="16,5,180,47"/>
+<area shape="rect" id="node6" href="$structbcm__plp__base__t__secy__llc__parser__t.html" title="bcm_plp_base_t_secy\l_llc_parser_t" alt="" coords="16,71,180,112"/>
+<area shape="rect" id="node7" href="$structbcm__plp__base__t__secy__snap__llc__parse__jumbo__t.html" title="bcm_plp_base_t_secy\l_snap_llc_parse_jumbo_t" alt="" coords="5,136,191,177"/>
+<area shape="rect" id="node8" href="$structbcm__plp__base__t__secy__pbb__parser__t.html" title="bcm_plp_base_t_secy\l_pbb_parser_t" alt="" coords="328,201,492,243"/>
+<area shape="rect" id="node9" href="$structbcm__plp__base__t__secy__pbb__etype__t.html" title="bcm_plp_base_t_secy\l_pbb_etype_t" alt="" coords="16,201,180,243"/>
+<area shape="rect" id="node10" href="$structbcm__plp__base__t__secy__mpls__parser__t.html" title="bcm_plp_base_t_secy\l_mpls_parser_t" alt="" coords="328,267,492,308"/>
+<area shape="rect" id="node11" href="$structbcm__plp__base__t__secy__mpls__etype__t.html" title="bcm_plp_base_t_secy\l_mpls_etype_t" alt="" coords="16,267,180,308"/>
+<area shape="rect" id="node12" href="$structbcm__plp__base__t__secy__egress__header__t.html" title="bcm_plp_base_t_secy\l_egress_header_t" alt="" coords="328,332,492,373"/>
+<area shape="rect" id="node13" href="$structbcm__plp__base__t__secy__vlan__parser__t.html" title="bcm_plp_base_t_secy\l_vlan_parser_t" alt="" coords="328,397,492,439"/>
+<area shape="rect" id="node14" href="$structbcm__plp__base__t__secy__vlan__parse__tag__t.html" title="bcm_plp_base_t_secy\l_vlan_parse_tag_t" alt="" coords="16,397,180,439"/>
+</map>

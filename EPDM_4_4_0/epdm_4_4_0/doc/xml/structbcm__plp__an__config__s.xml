@@ -1,0 +1,72 @@
+<?xml version='1.0' encoding='UTF-8' standalone='no'?>
+<doxygen xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="compound.xsd" version="1.8.5">
+  <compounddef id="structbcm__plp__an__config__s" kind="struct" prot="public">
+    <compoundname>bcm_plp_an_config_s</compoundname>
+    <includes local="no">epdm_bcm_common_defines.h</includes>
+      <sectiondef kind="public-attrib">
+      <memberdef kind="variable" id="structbcm__plp__an__config__s_1a23fadfdf08467f861d89d7455f355568" prot="public" static="no" mutable="no">
+        <type>unsigned int</type>
+        <definition>unsigned int bcm_plp_an_config_s::master_lane</definition>
+        <argsstring></argsstring>
+        <name>master_lane</name>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_common_defines.h" line="2062" column="1" bodyfile="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_common_defines.h" bodystart="2062" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="variable" id="structbcm__plp__an__config__s_1a5d658b3a67473b969eb040eb450eb9c7" prot="public" static="no" mutable="no">
+        <type>unsigned int</type>
+        <definition>unsigned int bcm_plp_an_config_s::cl72_en</definition>
+        <argsstring></argsstring>
+        <name>cl72_en</name>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_common_defines.h" line="2063" column="1" bodyfile="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_common_defines.h" bodystart="2063" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="variable" id="structbcm__plp__an__config__s_1a76cda23fbbd9afc561b5e685d86b9a31" prot="public" static="no" mutable="no">
+        <type>unsigned int</type>
+        <definition>unsigned int bcm_plp_an_config_s::tech_ability</definition>
+        <argsstring></argsstring>
+        <name>tech_ability</name>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_common_defines.h" line="2064" column="1" bodyfile="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_common_defines.h" bodystart="2064" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="variable" id="structbcm__plp__an__config__s_1aaaef8aa24b3a6fe5f3d810e29e919df9" prot="public" static="no" mutable="no">
+        <type>unsigned int</type>
+        <definition>unsigned int bcm_plp_an_config_s::tech_ability_ext</definition>
+        <argsstring></argsstring>
+        <name>tech_ability_ext</name>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_common_defines.h" line="2065" column="1" bodyfile="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_common_defines.h" bodystart="2065" bodyend="-1"/>
+      </memberdef>
+      </sectiondef>
+    <briefdescription>
+    </briefdescription>
+    <detaileddescription>
+    </detaileddescription>
+    <location file="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_common_defines.h" line="2061" column="1" bodyfile="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_common_defines.h" bodystart="2061" bodyend="2066"/>
+    <listofallmembers>
+      <member refid="structbcm__plp__an__config__s_1a5d658b3a67473b969eb040eb450eb9c7" prot="public" virt="non-virtual"><scope>bcm_plp_an_config_s</scope><name>cl72_en</name></member>
+      <member refid="structbcm__plp__an__config__s_1a23fadfdf08467f861d89d7455f355568" prot="public" virt="non-virtual"><scope>bcm_plp_an_config_s</scope><name>master_lane</name></member>
+      <member refid="structbcm__plp__an__config__s_1a76cda23fbbd9afc561b5e685d86b9a31" prot="public" virt="non-virtual"><scope>bcm_plp_an_config_s</scope><name>tech_ability</name></member>
+      <member refid="structbcm__plp__an__config__s_1aaaef8aa24b3a6fe5f3d810e29e919df9" prot="public" virt="non-virtual"><scope>bcm_plp_an_config_s</scope><name>tech_ability_ext</name></member>
+    </listofallmembers>
+  </compounddef>
+</doxygen>

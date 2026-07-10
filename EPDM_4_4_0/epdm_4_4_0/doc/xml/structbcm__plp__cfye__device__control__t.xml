@@ -1,0 +1,123 @@
+<?xml version='1.0' encoding='UTF-8' standalone='no'?>
+<doxygen xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="compound.xsd" version="1.8.5">
+  <compounddef id="structbcm__plp__cfye__device__control__t" kind="struct" prot="public">
+    <compoundname>bcm_plp_cfye_device_control_t</compoundname>
+    <includes local="no">epdm_bcm_common_sec_defines.h</includes>
+      <sectiondef kind="public-attrib">
+      <memberdef kind="variable" id="structbcm__plp__cfye__device__control__t_1a631726b94bcacc1f89581fe5d925cb28" prot="public" static="no" mutable="no">
+        <type>unsigned char</type>
+        <definition>unsigned char bcm_plp_cfye_device_control_t::flow_latency_bypass</definition>
+        <argsstring></argsstring>
+        <name>flow_latency_bypass</name>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_common_sec_defines.h" line="756" column="1" bodyfile="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_common_sec_defines.h" bodystart="756" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="variable" id="structbcm__plp__cfye__device__control__t_1a8aaf9d6ddea4bb028cc9a16748796133" prot="public" static="no" mutable="no">
+        <type><ref refid="structbcm__plp__cfye__device__exceptions__t" kindref="compound">bcm_plp_cfye_device_exceptions_t</ref> *</type>
+        <definition>bcm_plp_cfye_device_exceptions_t* bcm_plp_cfye_device_control_t::exceptions_p</definition>
+        <argsstring></argsstring>
+        <name>exceptions_p</name>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_common_sec_defines.h" line="757" column="1" bodyfile="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_common_sec_defines.h" bodystart="757" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="variable" id="structbcm__plp__cfye__device__control__t_1a33366883d5e8163dc90b8c451eef2b8f" prot="public" static="no" mutable="no">
+        <type><ref refid="structbcm__plp__cfye__channel__l3l4__t" kindref="compound">bcm_plp_cfye_channel_l3l4_t</ref> *</type>
+        <definition>bcm_plp_cfye_channel_l3l4_t* bcm_plp_cfye_device_control_t::l3l4_p</definition>
+        <argsstring></argsstring>
+        <name>l3l4_p</name>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_common_sec_defines.h" line="758" column="1" bodyfile="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_common_sec_defines.h" bodystart="758" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="variable" id="structbcm__plp__cfye__device__control__t_1a5c1bb1de05f7ff8bfc2e020c43de5166" prot="public" static="no" mutable="no">
+        <type>unsigned char</type>
+        <definition>unsigned char bcm_plp_cfye_device_control_t::fipsec</definition>
+        <argsstring></argsstring>
+        <name>fipsec</name>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_common_sec_defines.h" line="759" column="1" bodyfile="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_common_sec_defines.h" bodystart="759" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="variable" id="structbcm__plp__cfye__device__control__t_1af3488c59ddeeea3a911d8ae563ca1b3e" prot="public" static="no" mutable="no">
+        <type>unsigned char</type>
+        <definition>unsigned char bcm_plp_cfye_device_control_t::fsparse_reg</definition>
+        <argsstring></argsstring>
+        <name>fsparse_reg</name>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_common_sec_defines.h" line="760" column="1" bodyfile="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_common_sec_defines.h" bodystart="760" bodyend="-1"/>
+      </memberdef>
+      </sectiondef>
+    <briefdescription>
+    </briefdescription>
+    <detaileddescription>
+<para>Device bypass control</para><para><itemizedlist>
+<listitem><para>flow_latency_bypass <linebreak/>
+ Indication if the low latency bypass must be enabled (true) or the MACsec mode (false). <linebreak/>
+ </para></listitem>
+<listitem><para>exceptions_p <linebreak/>
+ Exception cases settings. Set to NULL if no update is required <linebreak/>
+ </para></listitem>
+<listitem><para>l3l4_p <linebreak/>
+ Per-channel L3/L4 header parsing, set to NULL if no update is required <linebreak/>
+ </para></listitem>
+<listitem><para>fipsec <linebreak/>
+ true - if IPsec mode is supported. <linebreak/>
+ </para></listitem>
+<listitem><para>fsparse_reg <linebreak/>
+ true - Spare register and interrupt controller are present <linebreak/>
+</para></listitem>
+</itemizedlist>
+</para>    </detaileddescription>
+    <collaborationgraph>
+      <node id="1095">
+        <label>bcm_plp_cfye_device_control_t</label>
+        <link refid="structbcm__plp__cfye__device__control__t"/>
+        <childnode refid="1096" relation="usage">
+          <edgelabel>exceptions_p</edgelabel>
+        </childnode>
+        <childnode refid="1097" relation="usage">
+          <edgelabel>l3l4_p</edgelabel>
+        </childnode>
+      </node>
+      <node id="1096">
+        <label>bcm_plp_cfye_device_exceptions_t</label>
+        <link refid="structbcm__plp__cfye__device__exceptions__t"/>
+      </node>
+      <node id="1097">
+        <label>bcm_plp_cfye_channel_l3l4_t</label>
+        <link refid="structbcm__plp__cfye__channel__l3l4__t"/>
+      </node>
+    </collaborationgraph>
+    <location file="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_common_sec_defines.h" line="755" column="1" bodyfile="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_common_sec_defines.h" bodystart="755" bodyend="761"/>
+    <listofallmembers>
+      <member refid="structbcm__plp__cfye__device__control__t_1a8aaf9d6ddea4bb028cc9a16748796133" prot="public" virt="non-virtual"><scope>bcm_plp_cfye_device_control_t</scope><name>exceptions_p</name></member>
+      <member refid="structbcm__plp__cfye__device__control__t_1a5c1bb1de05f7ff8bfc2e020c43de5166" prot="public" virt="non-virtual"><scope>bcm_plp_cfye_device_control_t</scope><name>fipsec</name></member>
+      <member refid="structbcm__plp__cfye__device__control__t_1a631726b94bcacc1f89581fe5d925cb28" prot="public" virt="non-virtual"><scope>bcm_plp_cfye_device_control_t</scope><name>flow_latency_bypass</name></member>
+      <member refid="structbcm__plp__cfye__device__control__t_1af3488c59ddeeea3a911d8ae563ca1b3e" prot="public" virt="non-virtual"><scope>bcm_plp_cfye_device_control_t</scope><name>fsparse_reg</name></member>
+      <member refid="structbcm__plp__cfye__device__control__t_1a33366883d5e8163dc90b8c451eef2b8f" prot="public" virt="non-virtual"><scope>bcm_plp_cfye_device_control_t</scope><name>l3l4_p</name></member>
+    </listofallmembers>
+  </compounddef>
+</doxygen>

@@ -1,0 +1,192 @@
+<?xml version='1.0' encoding='UTF-8' standalone='no'?>
+<doxygen xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="compound.xsd" version="1.8.5">
+  <compounddef id="structbcm__plp__pai__fw__init__config__s" kind="struct" prot="public">
+    <compoundname>bcm_plp_pai_fw_init_config_s</compoundname>
+    <includes local="no">epdm_bcm_common_defines.h</includes>
+      <sectiondef kind="public-attrib">
+      <memberdef kind="variable" id="structbcm__plp__pai__fw__init__config__s_1a86c1bae8313de35ab891f9e072871827" prot="public" static="no" mutable="no">
+        <type>int</type>
+        <definition>int bcm_plp_pai_fw_init_config_s::phy_reverse_mode</definition>
+        <argsstring></argsstring>
+        <name>phy_reverse_mode</name>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+<para>Configure normal or reverse mode to select line wrapper or serdes side </para>        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_common_defines.h" line="4069" column="1" bodyfile="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_common_defines.h" bodystart="4069" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="variable" id="structbcm__plp__pai__fw__init__config__s_1af4f7eb27f76e888dabb8a5a1d1bc046d" prot="public" static="no" mutable="no">
+        <type>int</type>
+        <definition>int bcm_plp_pai_fw_init_config_s::macsec_static_bypass</definition>
+        <argsstring></argsstring>
+        <name>macsec_static_bypass</name>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+<para>Configure MACSEC enable or bypass mode </para>        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_common_defines.h" line="4070" column="1" bodyfile="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_common_defines.h" bodystart="4070" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="variable" id="structbcm__plp__pai__fw__init__config__s_1ae3e37a5016d52e95c7b457e4a130f04b" prot="public" static="no" mutable="no">
+        <type>int</type>
+        <definition>int bcm_plp_pai_fw_init_config_s::pll1_vco</definition>
+        <argsstring></argsstring>
+        <name>pll1_vco</name>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+<para>Configure maximum VCO rate for PLL1 </para>        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_common_defines.h" line="4071" column="1" bodyfile="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_common_defines.h" bodystart="4071" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="variable" id="structbcm__plp__pai__fw__init__config__s_1abb274e3517b924d7a71e7c8d011ed555" prot="public" static="no" mutable="no">
+        <type>int</type>
+        <definition>int bcm_plp_pai_fw_init_config_s::tx_drv_supply</definition>
+        <argsstring></argsstring>
+        <name>tx_drv_supply</name>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+<para>Configure TX driver support voltage </para>        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_common_defines.h" line="4072" column="1" bodyfile="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_common_defines.h" bodystart="4072" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="variable" id="structbcm__plp__pai__fw__init__config__s_1a6ecea942013045ae2e62ddb0a0552b41" prot="public" static="no" mutable="no">
+        <type><ref refid="epdm__bcm__common__defines_8h_1a3b617b82a40af0013bac341b1cf34b6c" kindref="member">bcm_plp_pm_ref_clk_t</ref></type>
+        <definition>bcm_plp_pm_ref_clk_t bcm_plp_pai_fw_init_config_s::ref_clk</definition>
+        <argsstring></argsstring>
+        <name>ref_clk</name>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+<para>Configure reference clock during firmware initialization </para>        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_common_defines.h" line="4073" column="1" bodyfile="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_common_defines.h" bodystart="4073" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="variable" id="structbcm__plp__pai__fw__init__config__s_1a8f8fa4836ffa3f9e49b88ae98e2b10d4" prot="public" static="no" mutable="no">
+        <type>unsigned int</type>
+        <definition>unsigned int bcm_plp_pai_fw_init_config_s::phy_mode</definition>
+        <argsstring></argsstring>
+        <name>phy_mode</name>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+<para>Select chip specific phy mode operation. See bcm_plp_phy_mode_sel_t for examples </para>        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_common_defines.h" line="4074" column="1" bodyfile="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_common_defines.h" bodystart="4074" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="variable" id="structbcm__plp__pai__fw__init__config__s_1a503c1cbd3c8516e5b836856deeef3d1c" prot="public" static="no" mutable="no">
+        <type>unsigned int</type>
+        <definition>unsigned int bcm_plp_pai_fw_init_config_s::ptp_option</definition>
+        <argsstring></argsstring>
+        <name>ptp_option</name>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+<para>Configure timesync operation </para>        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_common_defines.h" line="4076" column="1" bodyfile="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_common_defines.h" bodystart="4076" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="variable" id="structbcm__plp__pai__fw__init__config__s_1afb40855210d0fb0eaaabb3385c2dfd6a" prot="public" static="no" mutable="no">
+        <type><ref refid="epdm__bcm__common__defines_8h_1a433c4d294073f2e7a130182d163392ca" kindref="member">bcm_plp_laneswap_map_t</ref></type>
+        <definition>bcm_plp_laneswap_map_t bcm_plp_pai_fw_init_config_s::sys_laneswap_map</definition>
+        <argsstring></argsstring>
+        <name>sys_laneswap_map</name>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+<para>System side logical lane map </para>        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_common_defines.h" line="4077" column="1" bodyfile="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_common_defines.h" bodystart="4077" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="variable" id="structbcm__plp__pai__fw__init__config__s_1af9db062a2ed963960f3eb44327675a06" prot="public" static="no" mutable="no">
+        <type><ref refid="epdm__bcm__common__defines_8h_1a433c4d294073f2e7a130182d163392ca" kindref="member">bcm_plp_laneswap_map_t</ref></type>
+        <definition>bcm_plp_laneswap_map_t bcm_plp_pai_fw_init_config_s::line_laneswap_map</definition>
+        <argsstring></argsstring>
+        <name>line_laneswap_map</name>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+<para>Line side logical lane map </para>        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_common_defines.h" line="4078" column="1" bodyfile="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_common_defines.h" bodystart="4078" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="variable" id="structbcm__plp__pai__fw__init__config__s_1a413ce663f4a8bf0b7dff877324b09269" prot="public" static="no" mutable="no">
+        <type><ref refid="epdm__bcm__common__defines_8h_1af5a87857ffe12b2da19c5fb0af0db124" kindref="member">bcm_plp_pai_pll_vco_config_t</ref></type>
+        <definition>bcm_plp_pai_pll_vco_config_t bcm_plp_pai_fw_init_config_s::octal0</definition>
+        <argsstring></argsstring>
+        <name>octal0</name>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+<para>Octal 0 VCO config </para>        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_common_defines.h" line="4079" column="1" bodyfile="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_common_defines.h" bodystart="4079" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="variable" id="structbcm__plp__pai__fw__init__config__s_1aec38a2f96bf00ce5d7540328350c2c7e" prot="public" static="no" mutable="no">
+        <type><ref refid="epdm__bcm__common__defines_8h_1af5a87857ffe12b2da19c5fb0af0db124" kindref="member">bcm_plp_pai_pll_vco_config_t</ref></type>
+        <definition>bcm_plp_pai_pll_vco_config_t bcm_plp_pai_fw_init_config_s::octal1</definition>
+        <argsstring></argsstring>
+        <name>octal1</name>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+<para>Octal 1 VCO config </para>        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_common_defines.h" line="4080" column="1" bodyfile="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_common_defines.h" bodystart="4080" bodyend="-1"/>
+      </memberdef>
+      </sectiondef>
+    <briefdescription>
+    </briefdescription>
+    <detaileddescription>
+    </detaileddescription>
+    <collaborationgraph>
+      <node id="1319">
+        <label>bcm_plp_pai_pll_vco_config_s</label>
+        <link refid="structbcm__plp__pai__pll__vco__config__s"/>
+      </node>
+      <node id="1318">
+        <label>bcm_plp_pai_fw_init_config_s</label>
+        <link refid="structbcm__plp__pai__fw__init__config__s"/>
+        <childnode refid="1319" relation="usage">
+          <edgelabel>octal0</edgelabel>
+          <edgelabel>octal1</edgelabel>
+        </childnode>
+        <childnode refid="1320" relation="usage">
+          <edgelabel>line_laneswap_map</edgelabel>
+          <edgelabel>sys_laneswap_map</edgelabel>
+        </childnode>
+      </node>
+      <node id="1320">
+        <label>bcm_plp_laneswap_map_s</label>
+        <link refid="structbcm__plp__laneswap__map__s"/>
+      </node>
+    </collaborationgraph>
+    <location file="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_common_defines.h" line="4068" column="1" bodyfile="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_common_defines.h" bodystart="4068" bodyend="4082"/>
+    <listofallmembers>
+      <member refid="structbcm__plp__pai__fw__init__config__s_1af9db062a2ed963960f3eb44327675a06" prot="public" virt="non-virtual"><scope>bcm_plp_pai_fw_init_config_s</scope><name>line_laneswap_map</name></member>
+      <member refid="structbcm__plp__pai__fw__init__config__s_1af4f7eb27f76e888dabb8a5a1d1bc046d" prot="public" virt="non-virtual"><scope>bcm_plp_pai_fw_init_config_s</scope><name>macsec_static_bypass</name></member>
+      <member refid="structbcm__plp__pai__fw__init__config__s_1a413ce663f4a8bf0b7dff877324b09269" prot="public" virt="non-virtual"><scope>bcm_plp_pai_fw_init_config_s</scope><name>octal0</name></member>
+      <member refid="structbcm__plp__pai__fw__init__config__s_1aec38a2f96bf00ce5d7540328350c2c7e" prot="public" virt="non-virtual"><scope>bcm_plp_pai_fw_init_config_s</scope><name>octal1</name></member>
+      <member refid="structbcm__plp__pai__fw__init__config__s_1a8f8fa4836ffa3f9e49b88ae98e2b10d4" prot="public" virt="non-virtual"><scope>bcm_plp_pai_fw_init_config_s</scope><name>phy_mode</name></member>
+      <member refid="structbcm__plp__pai__fw__init__config__s_1a86c1bae8313de35ab891f9e072871827" prot="public" virt="non-virtual"><scope>bcm_plp_pai_fw_init_config_s</scope><name>phy_reverse_mode</name></member>
+      <member refid="structbcm__plp__pai__fw__init__config__s_1ae3e37a5016d52e95c7b457e4a130f04b" prot="public" virt="non-virtual"><scope>bcm_plp_pai_fw_init_config_s</scope><name>pll1_vco</name></member>
+      <member refid="structbcm__plp__pai__fw__init__config__s_1a503c1cbd3c8516e5b836856deeef3d1c" prot="public" virt="non-virtual"><scope>bcm_plp_pai_fw_init_config_s</scope><name>ptp_option</name></member>
+      <member refid="structbcm__plp__pai__fw__init__config__s_1a6ecea942013045ae2e62ddb0a0552b41" prot="public" virt="non-virtual"><scope>bcm_plp_pai_fw_init_config_s</scope><name>ref_clk</name></member>
+      <member refid="structbcm__plp__pai__fw__init__config__s_1afb40855210d0fb0eaaabb3385c2dfd6a" prot="public" virt="non-virtual"><scope>bcm_plp_pai_fw_init_config_s</scope><name>sys_laneswap_map</name></member>
+      <member refid="structbcm__plp__pai__fw__init__config__s_1abb274e3517b924d7a71e7c8d011ed555" prot="public" virt="non-virtual"><scope>bcm_plp_pai_fw_init_config_s</scope><name>tx_drv_supply</name></member>
+    </listofallmembers>
+  </compounddef>
+</doxygen>

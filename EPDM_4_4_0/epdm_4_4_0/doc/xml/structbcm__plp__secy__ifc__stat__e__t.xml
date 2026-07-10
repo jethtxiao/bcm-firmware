@@ -1,0 +1,221 @@
+<?xml version='1.0' encoding='UTF-8' standalone='no'?>
+<doxygen xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="compound.xsd" version="1.8.5">
+  <compounddef id="structbcm__plp__secy__ifc__stat__e__t" kind="struct" prot="public">
+    <compoundname>bcm_plp_secy_ifc_stat_e_t</compoundname>
+    <includes local="no">epdm_bcm_common_sec_defines.h</includes>
+      <sectiondef kind="public-attrib">
+      <memberdef kind="variable" id="structbcm__plp__secy__ifc__stat__e__t_1a3db94835a0aebf0d52f06a6838f3c06a" prot="public" static="no" mutable="no">
+        <type><ref refid="structbcm__plp__secy__stat__counter__t" kindref="compound">bcm_plp_secy_stat_counter_t</ref></type>
+        <definition>bcm_plp_secy_stat_counter_t bcm_plp_secy_ifc_stat_e_t::out_pkts_unicast_uncontrolled</definition>
+        <argsstring></argsstring>
+        <name>out_pkts_unicast_uncontrolled</name>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_common_sec_defines.h" line="2565" column="1" bodyfile="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_common_sec_defines.h" bodystart="2565" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="variable" id="structbcm__plp__secy__ifc__stat__e__t_1ae4375bff8bc2c82f7af87903301e0228" prot="public" static="no" mutable="no">
+        <type><ref refid="structbcm__plp__secy__stat__counter__t" kindref="compound">bcm_plp_secy_stat_counter_t</ref></type>
+        <definition>bcm_plp_secy_stat_counter_t bcm_plp_secy_ifc_stat_e_t::out_pkts_multicast_uncontrolled</definition>
+        <argsstring></argsstring>
+        <name>out_pkts_multicast_uncontrolled</name>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_common_sec_defines.h" line="2566" column="1" bodyfile="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_common_sec_defines.h" bodystart="2566" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="variable" id="structbcm__plp__secy__ifc__stat__e__t_1a2a23b945fb371770f3cb4173d4fbb50c" prot="public" static="no" mutable="no">
+        <type><ref refid="structbcm__plp__secy__stat__counter__t" kindref="compound">bcm_plp_secy_stat_counter_t</ref></type>
+        <definition>bcm_plp_secy_stat_counter_t bcm_plp_secy_ifc_stat_e_t::out_pkts_broadcast_uncontrolled</definition>
+        <argsstring></argsstring>
+        <name>out_pkts_broadcast_uncontrolled</name>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_common_sec_defines.h" line="2567" column="1" bodyfile="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_common_sec_defines.h" bodystart="2567" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="variable" id="structbcm__plp__secy__ifc__stat__e__t_1a6bfdcfe1360e712e5adb909bc4de6807" prot="public" static="no" mutable="no">
+        <type><ref refid="structbcm__plp__secy__stat__counter__t" kindref="compound">bcm_plp_secy_stat_counter_t</ref></type>
+        <definition>bcm_plp_secy_stat_counter_t bcm_plp_secy_ifc_stat_e_t::out_rx_drop_pkts_uncontrolled</definition>
+        <argsstring></argsstring>
+        <name>out_rx_drop_pkts_uncontrolled</name>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_common_sec_defines.h" line="2568" column="1" bodyfile="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_common_sec_defines.h" bodystart="2568" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="variable" id="structbcm__plp__secy__ifc__stat__e__t_1acdf856b1aadf13e4611e7892fe2a6769" prot="public" static="no" mutable="no">
+        <type><ref refid="structbcm__plp__secy__stat__counter__t" kindref="compound">bcm_plp_secy_stat_counter_t</ref></type>
+        <definition>bcm_plp_secy_stat_counter_t bcm_plp_secy_ifc_stat_e_t::out_rx_err_pkts_uncontrolled</definition>
+        <argsstring></argsstring>
+        <name>out_rx_err_pkts_uncontrolled</name>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_common_sec_defines.h" line="2569" column="1" bodyfile="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_common_sec_defines.h" bodystart="2569" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="variable" id="structbcm__plp__secy__ifc__stat__e__t_1adf31a69097b0eccaf859d69b14e88164" prot="public" static="no" mutable="no">
+        <type><ref refid="structbcm__plp__secy__stat__counter__t" kindref="compound">bcm_plp_secy_stat_counter_t</ref></type>
+        <definition>bcm_plp_secy_stat_counter_t bcm_plp_secy_ifc_stat_e_t::out_pkts_unicast_controlled</definition>
+        <argsstring></argsstring>
+        <name>out_pkts_unicast_controlled</name>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_common_sec_defines.h" line="2570" column="1" bodyfile="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_common_sec_defines.h" bodystart="2570" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="variable" id="structbcm__plp__secy__ifc__stat__e__t_1a6fe7442331bf6effdcc454d266a21802" prot="public" static="no" mutable="no">
+        <type><ref refid="structbcm__plp__secy__stat__counter__t" kindref="compound">bcm_plp_secy_stat_counter_t</ref></type>
+        <definition>bcm_plp_secy_stat_counter_t bcm_plp_secy_ifc_stat_e_t::out_pkts_multicast_controlled</definition>
+        <argsstring></argsstring>
+        <name>out_pkts_multicast_controlled</name>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_common_sec_defines.h" line="2571" column="1" bodyfile="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_common_sec_defines.h" bodystart="2571" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="variable" id="structbcm__plp__secy__ifc__stat__e__t_1a62743efd3b637800585e64478ed79b95" prot="public" static="no" mutable="no">
+        <type><ref refid="structbcm__plp__secy__stat__counter__t" kindref="compound">bcm_plp_secy_stat_counter_t</ref></type>
+        <definition>bcm_plp_secy_stat_counter_t bcm_plp_secy_ifc_stat_e_t::out_pkts_broadcast_controlled</definition>
+        <argsstring></argsstring>
+        <name>out_pkts_broadcast_controlled</name>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_common_sec_defines.h" line="2572" column="1" bodyfile="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_common_sec_defines.h" bodystart="2572" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="variable" id="structbcm__plp__secy__ifc__stat__e__t_1a24e647c7a29bea0aabfafdddc78b36a6" prot="public" static="no" mutable="no">
+        <type><ref refid="structbcm__plp__secy__stat__counter__t" kindref="compound">bcm_plp_secy_stat_counter_t</ref></type>
+        <definition>bcm_plp_secy_stat_counter_t bcm_plp_secy_ifc_stat_e_t::out_rx_drop_pkts_controlled</definition>
+        <argsstring></argsstring>
+        <name>out_rx_drop_pkts_controlled</name>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_common_sec_defines.h" line="2573" column="1" bodyfile="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_common_sec_defines.h" bodystart="2573" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="variable" id="structbcm__plp__secy__ifc__stat__e__t_1ae16f2156fdac92f30b394cc1d70fdc03" prot="public" static="no" mutable="no">
+        <type><ref refid="structbcm__plp__secy__stat__counter__t" kindref="compound">bcm_plp_secy_stat_counter_t</ref></type>
+        <definition>bcm_plp_secy_stat_counter_t bcm_plp_secy_ifc_stat_e_t::out_rx_err_pkts_controlled</definition>
+        <argsstring></argsstring>
+        <name>out_rx_err_pkts_controlled</name>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_common_sec_defines.h" line="2574" column="1" bodyfile="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_common_sec_defines.h" bodystart="2574" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="variable" id="structbcm__plp__secy__ifc__stat__e__t_1a1f9d0b63318e5ea06c5c03e5dfd4f6ef" prot="public" static="no" mutable="no">
+        <type><ref refid="structbcm__plp__secy__stat__counter__t" kindref="compound">bcm_plp_secy_stat_counter_t</ref></type>
+        <definition>bcm_plp_secy_stat_counter_t bcm_plp_secy_ifc_stat_e_t::out_octets_uncontrolled</definition>
+        <argsstring></argsstring>
+        <name>out_octets_uncontrolled</name>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_common_sec_defines.h" line="2575" column="1" bodyfile="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_common_sec_defines.h" bodystart="2575" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="variable" id="structbcm__plp__secy__ifc__stat__e__t_1a35519235b45665b5155d362b1000f0e5" prot="public" static="no" mutable="no">
+        <type><ref refid="structbcm__plp__secy__stat__counter__t" kindref="compound">bcm_plp_secy_stat_counter_t</ref></type>
+        <definition>bcm_plp_secy_stat_counter_t bcm_plp_secy_ifc_stat_e_t::out_octets_controlled</definition>
+        <argsstring></argsstring>
+        <name>out_octets_controlled</name>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_common_sec_defines.h" line="2576" column="1" bodyfile="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_common_sec_defines.h" bodystart="2576" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="variable" id="structbcm__plp__secy__ifc__stat__e__t_1abc0836285c54cbc93d51be5f73bbcd81" prot="public" static="no" mutable="no">
+        <type><ref refid="structbcm__plp__secy__stat__counter__t" kindref="compound">bcm_plp_secy_stat_counter_t</ref></type>
+        <definition>bcm_plp_secy_stat_counter_t bcm_plp_secy_ifc_stat_e_t::out_octets_common</definition>
+        <argsstring></argsstring>
+        <name>out_octets_common</name>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_common_sec_defines.h" line="2577" column="1" bodyfile="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_common_sec_defines.h" bodystart="2577" bodyend="-1"/>
+      </memberdef>
+      </sectiondef>
+    <briefdescription>
+    </briefdescription>
+    <detaileddescription>
+<para>IFC (interface) statistics </para>    </detaileddescription>
+    <collaborationgraph>
+      <node id="1429">
+        <label>bcm_plp_secy_stat_counter_t</label>
+        <link refid="structbcm__plp__secy__stat__counter__t"/>
+      </node>
+      <node id="1428">
+        <label>bcm_plp_secy_ifc_stat_e_t</label>
+        <link refid="structbcm__plp__secy__ifc__stat__e__t"/>
+        <childnode refid="1429" relation="usage">
+          <edgelabel>out_pkts_broadcast_controlled</edgelabel>
+          <edgelabel>out_rx_drop_pkts_uncontrolled</edgelabel>
+          <edgelabel>out_pkts_multicast_uncontrolled</edgelabel>
+          <edgelabel>out_rx_err_pkts_uncontrolled</edgelabel>
+          <edgelabel>out_pkts_unicast_uncontrolled</edgelabel>
+          <edgelabel>out_rx_drop_pkts_controlled</edgelabel>
+          <edgelabel>out_octets_uncontrolled</edgelabel>
+          <edgelabel>out_octets_common</edgelabel>
+          <edgelabel>out_pkts_unicast_controlled</edgelabel>
+          <edgelabel>out_rx_err_pkts_controlled</edgelabel>
+          <edgelabel>...</edgelabel>
+        </childnode>
+      </node>
+    </collaborationgraph>
+    <location file="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_common_sec_defines.h" line="2564" column="1" bodyfile="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_common_sec_defines.h" bodystart="2564" bodyend="2578"/>
+    <listofallmembers>
+      <member refid="structbcm__plp__secy__ifc__stat__e__t_1abc0836285c54cbc93d51be5f73bbcd81" prot="public" virt="non-virtual"><scope>bcm_plp_secy_ifc_stat_e_t</scope><name>out_octets_common</name></member>
+      <member refid="structbcm__plp__secy__ifc__stat__e__t_1a35519235b45665b5155d362b1000f0e5" prot="public" virt="non-virtual"><scope>bcm_plp_secy_ifc_stat_e_t</scope><name>out_octets_controlled</name></member>
+      <member refid="structbcm__plp__secy__ifc__stat__e__t_1a1f9d0b63318e5ea06c5c03e5dfd4f6ef" prot="public" virt="non-virtual"><scope>bcm_plp_secy_ifc_stat_e_t</scope><name>out_octets_uncontrolled</name></member>
+      <member refid="structbcm__plp__secy__ifc__stat__e__t_1a62743efd3b637800585e64478ed79b95" prot="public" virt="non-virtual"><scope>bcm_plp_secy_ifc_stat_e_t</scope><name>out_pkts_broadcast_controlled</name></member>
+      <member refid="structbcm__plp__secy__ifc__stat__e__t_1a2a23b945fb371770f3cb4173d4fbb50c" prot="public" virt="non-virtual"><scope>bcm_plp_secy_ifc_stat_e_t</scope><name>out_pkts_broadcast_uncontrolled</name></member>
+      <member refid="structbcm__plp__secy__ifc__stat__e__t_1a6fe7442331bf6effdcc454d266a21802" prot="public" virt="non-virtual"><scope>bcm_plp_secy_ifc_stat_e_t</scope><name>out_pkts_multicast_controlled</name></member>
+      <member refid="structbcm__plp__secy__ifc__stat__e__t_1ae4375bff8bc2c82f7af87903301e0228" prot="public" virt="non-virtual"><scope>bcm_plp_secy_ifc_stat_e_t</scope><name>out_pkts_multicast_uncontrolled</name></member>
+      <member refid="structbcm__plp__secy__ifc__stat__e__t_1adf31a69097b0eccaf859d69b14e88164" prot="public" virt="non-virtual"><scope>bcm_plp_secy_ifc_stat_e_t</scope><name>out_pkts_unicast_controlled</name></member>
+      <member refid="structbcm__plp__secy__ifc__stat__e__t_1a3db94835a0aebf0d52f06a6838f3c06a" prot="public" virt="non-virtual"><scope>bcm_plp_secy_ifc_stat_e_t</scope><name>out_pkts_unicast_uncontrolled</name></member>
+      <member refid="structbcm__plp__secy__ifc__stat__e__t_1a24e647c7a29bea0aabfafdddc78b36a6" prot="public" virt="non-virtual"><scope>bcm_plp_secy_ifc_stat_e_t</scope><name>out_rx_drop_pkts_controlled</name></member>
+      <member refid="structbcm__plp__secy__ifc__stat__e__t_1a6bfdcfe1360e712e5adb909bc4de6807" prot="public" virt="non-virtual"><scope>bcm_plp_secy_ifc_stat_e_t</scope><name>out_rx_drop_pkts_uncontrolled</name></member>
+      <member refid="structbcm__plp__secy__ifc__stat__e__t_1ae16f2156fdac92f30b394cc1d70fdc03" prot="public" virt="non-virtual"><scope>bcm_plp_secy_ifc_stat_e_t</scope><name>out_rx_err_pkts_controlled</name></member>
+      <member refid="structbcm__plp__secy__ifc__stat__e__t_1acdf856b1aadf13e4611e7892fe2a6769" prot="public" virt="non-virtual"><scope>bcm_plp_secy_ifc_stat_e_t</scope><name>out_rx_err_pkts_uncontrolled</name></member>
+    </listofallmembers>
+  </compounddef>
+</doxygen>

@@ -1,0 +1,69 @@
+<?xml version='1.0' encoding='UTF-8' standalone='no'?>
+<doxygen xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="compound.xsd" version="1.8.5">
+  <compounddef id="structbcm__plp__secy__eop__conf__t" kind="struct" prot="public">
+    <compoundname>bcm_plp_secy_eop_conf_t</compoundname>
+    <includes local="no">epdm_bcm_common_sec_defines.h</includes>
+      <sectiondef kind="public-attrib">
+      <memberdef kind="variable" id="structbcm__plp__secy__eop__conf__t_1af9958d599f4d595de3333928105900f3" prot="public" static="no" mutable="no">
+        <type>unsigned int</type>
+        <definition>unsigned int bcm_plp_secy_eop_conf_t::eop_timeout_val</definition>
+        <argsstring></argsstring>
+        <name>eop_timeout_val</name>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_common_sec_defines.h" line="2938" column="1" bodyfile="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_common_sec_defines.h" bodystart="2938" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="variable" id="structbcm__plp__secy__eop__conf__t_1a784cd5821fa1756979eeefd3e1354b0a" prot="public" static="no" mutable="no">
+        <type>unsigned int</type>
+        <definition>unsigned int bcm_plp_secy_eop_conf_t::eop_timeout_ctrl</definition>
+        <argsstring></argsstring>
+        <name>eop_timeout_ctrl</name>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_common_sec_defines.h" line="2939" column="1" bodyfile="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_common_sec_defines.h" bodystart="2939" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="variable" id="structbcm__plp__secy__eop__conf__t_1afb56c0c92f41397875d11ae50a128d12" prot="public" static="no" mutable="no">
+        <type>unsigned int</type>
+        <definition>unsigned int bcm_plp_secy_eop_conf_t::eop_timeout_ctrl_ext</definition>
+        <argsstring></argsstring>
+        <name>eop_timeout_ctrl_ext</name>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_common_sec_defines.h" line="2940" column="1" bodyfile="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_common_sec_defines.h" bodystart="2940" bodyend="-1"/>
+      </memberdef>
+      </sectiondef>
+    <briefdescription>
+    </briefdescription>
+    <detaileddescription>
+<para>Control of automatic EOP insertion.</para><para><itemizedlist>
+<listitem><para>eop_timeout_val <linebreak/>
+ Timeout value. <linebreak/>
+ </para></listitem>
+<listitem><para>eop_timeout_ctrl <linebreak/>
+ bit mask to specify channels 0 to 31 <linebreak/>
+ </para></listitem>
+<listitem><para>eop_timeout_ctrl_ext <linebreak/>
+ bit mask to specify channels 32 to 63 <linebreak/>
+</para></listitem>
+</itemizedlist>
+</para>    </detaileddescription>
+    <location file="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_common_sec_defines.h" line="2937" column="1" bodyfile="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_common_sec_defines.h" bodystart="2936" bodyend="2941"/>
+    <listofallmembers>
+      <member refid="structbcm__plp__secy__eop__conf__t_1a784cd5821fa1756979eeefd3e1354b0a" prot="public" virt="non-virtual"><scope>bcm_plp_secy_eop_conf_t</scope><name>eop_timeout_ctrl</name></member>
+      <member refid="structbcm__plp__secy__eop__conf__t_1afb56c0c92f41397875d11ae50a128d12" prot="public" virt="non-virtual"><scope>bcm_plp_secy_eop_conf_t</scope><name>eop_timeout_ctrl_ext</name></member>
+      <member refid="structbcm__plp__secy__eop__conf__t_1af9958d599f4d595de3333928105900f3" prot="public" virt="non-virtual"><scope>bcm_plp_secy_eop_conf_t</scope><name>eop_timeout_val</name></member>
+    </listofallmembers>
+  </compounddef>
+</doxygen>

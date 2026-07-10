@@ -1,0 +1,202 @@
+<?xml version='1.0' encoding='UTF-8' standalone='no'?>
+<doxygen xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="compound.xsd" version="1.8.5">
+  <compounddef id="structbcm__plp__aperta2__device__aux__modes__s" kind="struct" prot="public">
+    <compoundname>bcm_plp_aperta2_device_aux_modes_s</compoundname>
+    <includes local="no">epdm_bcm_common_defines.h</includes>
+      <sectiondef kind="public-attrib">
+      <memberdef kind="variable" id="structbcm__plp__aperta2__device__aux__modes__s_1a0df33a3ea0d077da14ff846b38911954" prot="public" static="no" mutable="no">
+        <type><ref refid="epdm__bcm__common__defines_8h_1a09bb062e5f8a4b90d39daea816b05370" kindref="member">bcm_plp_lane_data_rate_t</ref></type>
+        <definition>bcm_plp_lane_data_rate_t bcm_plp_aperta2_device_aux_modes_s::lane_data_rate</definition>
+        <argsstring></argsstring>
+        <name>lane_data_rate</name>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_common_defines.h" line="1528" column="1" bodyfile="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_common_defines.h" bodystart="1528" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="variable" id="structbcm__plp__aperta2__device__aux__modes__s_1ad0cbbba139d7e9a9a2cf69ce467836f9" prot="public" static="no" mutable="no">
+        <type><ref refid="epdm__bcm__common__defines_8h_1a0821ba0d1bd19604fd78640af114e6d1" kindref="member">bcm_plp_modulation_mode_t</ref></type>
+        <definition>bcm_plp_modulation_mode_t bcm_plp_aperta2_device_aux_modes_s::modulation_mode</definition>
+        <argsstring></argsstring>
+        <name>modulation_mode</name>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_common_defines.h" line="1529" column="1" bodyfile="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_common_defines.h" bodystart="1529" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="variable" id="structbcm__plp__aperta2__device__aux__modes__s_1a04cbf3b63f7ad5dea25c5fe1b6979496" prot="public" static="no" mutable="no">
+        <type><ref refid="epdm__bcm__common__defines_8h_1ae0e954008ead6a633cc504f413ac6f34" kindref="member">bcm_plp_aperta2_fec_mode_sel_t</ref></type>
+        <definition>bcm_plp_aperta2_fec_mode_sel_t bcm_plp_aperta2_device_aux_modes_s::fec_mode_sel</definition>
+        <argsstring></argsstring>
+        <name>fec_mode_sel</name>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_common_defines.h" line="1530" column="1" bodyfile="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_common_defines.h" bodystart="1530" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="variable" id="structbcm__plp__aperta2__device__aux__modes__s_1aab409d2b16e6088b5aabc12230ea8762" prot="public" static="no" mutable="no">
+        <type><ref refid="epdm__bcm__common__defines_8h_1afa8503cddea58b6659bb219717add16d" kindref="member">bcm_plp_aperta2_failover_configuration_t</ref></type>
+        <definition>bcm_plp_aperta2_failover_configuration_t bcm_plp_aperta2_device_aux_modes_s::failover_config</definition>
+        <argsstring></argsstring>
+        <name>failover_config</name>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_common_defines.h" line="1531" column="1" bodyfile="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_common_defines.h" bodystart="1531" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="variable" id="structbcm__plp__aperta2__device__aux__modes__s_1ae697fffbfaf8a6b4f5e24b4349bc6ab2" prot="public" static="no" mutable="no">
+        <type><ref refid="epdm__bcm__common__defines_8h_1a4e4687ff5d24cb35e053f37199442884" kindref="member">bcm_plp_aperta2_ing_fixed_latency_config</ref></type>
+        <definition>bcm_plp_aperta2_ing_fixed_latency_config bcm_plp_aperta2_device_aux_modes_s::ing_fixed_latency</definition>
+        <argsstring></argsstring>
+        <name>ing_fixed_latency</name>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_common_defines.h" line="1532" column="1" bodyfile="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_common_defines.h" bodystart="1532" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="variable" id="structbcm__plp__aperta2__device__aux__modes__s_1ab4f3e63620c995b9a44e4a7adddfcef3" prot="public" static="no" mutable="no">
+        <type><ref refid="epdm__bcm__common__defines_8h_1a6510fcf67dc918a323840d29213dd816" kindref="member">bcm_plp_aperta2_egr_fixed_latency_config</ref></type>
+        <definition>bcm_plp_aperta2_egr_fixed_latency_config bcm_plp_aperta2_device_aux_modes_s::egr_fixed_latency</definition>
+        <argsstring></argsstring>
+        <name>egr_fixed_latency</name>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_common_defines.h" line="1533" column="1" bodyfile="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_common_defines.h" bodystart="1533" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="variable" id="structbcm__plp__aperta2__device__aux__modes__s_1a1c322a561b4bdb7012de76d38ae0ab3a" prot="public" static="no" mutable="no">
+        <type><ref refid="epdm__bcm__common__defines_8h_1af693de75e135481e23fe7cdd8dee9ba5" kindref="member">bcm_plp_1588_config_t</ref></type>
+        <definition>bcm_plp_1588_config_t bcm_plp_aperta2_device_aux_modes_s::ts_config</definition>
+        <argsstring></argsstring>
+        <name>ts_config</name>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_common_defines.h" line="1534" column="1" bodyfile="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_common_defines.h" bodystart="1534" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="variable" id="structbcm__plp__aperta2__device__aux__modes__s_1afe926d61e902122d2572e788073f9b3c" prot="public" static="no" mutable="no">
+        <type><ref refid="epdm__bcm__common__defines_8h_1aaaa7157b42ef6fa92678870ebf1a7b9c" kindref="member">bcm_plp_port_type_t</ref></type>
+        <definition>bcm_plp_port_type_t bcm_plp_aperta2_device_aux_modes_s::port_type</definition>
+        <argsstring></argsstring>
+        <name>port_type</name>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_common_defines.h" line="1535" column="1" bodyfile="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_common_defines.h" bodystart="1535" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="variable" id="structbcm__plp__aperta2__device__aux__modes__s_1a615afd993d6237cb93cbf2486ea92c52" prot="public" static="no" mutable="no">
+        <type><ref refid="epdm__bcm__common__defines_8h_1a45b1eff959ecbb64c80d0da03faa8bd4" kindref="member">bcm_plp_octal_crossing_t</ref></type>
+        <definition>bcm_plp_octal_crossing_t bcm_plp_aperta2_device_aux_modes_s::octal_crossing</definition>
+        <argsstring></argsstring>
+        <name>octal_crossing</name>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_common_defines.h" line="1536" column="1" bodyfile="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_common_defines.h" bodystart="1536" bodyend="-1"/>
+      </memberdef>
+      </sectiondef>
+    <briefdescription>
+    </briefdescription>
+    <detaileddescription>
+<para>Aperta2 device aux mode</para><para>This structure can be used to set up multiple modes that aperta supports. <linebreak/>
+ This structure is used in bcm_plp_mode_config_set/bcm_plp_mode_config_get APIs. <linebreak/>
+ Gearbox or Inverse or Passthrough modes are created based on lane_map combinations on respective sides using bcm_plp_mode_config_set API.</para><para><itemizedlist>
+<listitem><para>lane_data_rate <linebreak/>
+ Aperta2 supports multiple lane data rates on System and Line side based on FEC modes selected (bcm_plp_fec_mode_sel_t). <linebreak/>
+ Per lane data rate of the port. Ex: For 56.25G. lane_data_rate = bcmplpLaneDataRate_56P25G <linebreak/>
+ When port is created of more than one lane; port speed is same as PCS/MAC port speed and lane data rate will be different based on number of lanes and FEC operations. <linebreak/>
+ Please refer to the chip specific data sheet for supported modes <linebreak/>
+ </para></listitem>
+<listitem><para>modulation_mode <linebreak/>
+ Type of modulation used to configure the port. Modulation mode can be PAM4 or NRZ.<linebreak/>
+ bcm_plp_modulation_mode_t enum has supported modes. <linebreak/>
+ </para></listitem>
+<listitem><para>fec_mode_sel <linebreak/>
+ Fec mode used to configure the port. bcm_plp_aperta_fec_mode_select_t has supported modes. <linebreak/>
+ User can choose different types of FECs on System/Line side of Aperta based on the system requirements <linebreak/>
+ </para></listitem>
+<listitem><para>failover_config <linebreak/>
+ Lane map of the secondary port in case of fail over mode.<linebreak/>
+ </para></listitem>
+<listitem><para>ing_fixed_latency <linebreak/>
+ Ingress fixed latency configuration<linebreak/>
+ </para></listitem>
+<listitem><para>egr_fixed_latency <linebreak/>
+ Egress fixed latency configuration<linebreak/>
+</para></listitem>
+</itemizedlist>
+<itemizedlist>
+<listitem><para>ts_config <linebreak/>
+ Time Sync configuration<linebreak/>
+ </para></listitem>
+<listitem><para>port_type <linebreak/>
+ This defines the type of a port (Passthrough, Gearbox, Reverse Gearbox).</para></listitem>
+</itemizedlist>
+<itemizedlist>
+<listitem><para>octal_crossing <linebreak/>
+ This defines the type of a octal crossing.</para></listitem>
+</itemizedlist>
+Not all the combinations are supported. For supported combinations, please refer to product specific data sheet<linebreak/>
+</para>    </detaileddescription>
+    <collaborationgraph>
+      <node id="814">
+        <label>bcm_plp_fixed_latency_config_s</label>
+        <link refid="structbcm__plp__fixed__latency__config__s"/>
+      </node>
+      <node id="813">
+        <label>bcm_plp_aperta2_failover_configuration_s</label>
+        <link refid="structbcm__plp__aperta2__failover__configuration__s"/>
+      </node>
+      <node id="812">
+        <label>bcm_plp_aperta2_device_aux_modes_s</label>
+        <link refid="structbcm__plp__aperta2__device__aux__modes__s"/>
+        <childnode refid="813" relation="usage">
+          <edgelabel>failover_config</edgelabel>
+        </childnode>
+        <childnode refid="814" relation="usage">
+          <edgelabel>egr_fixed_latency</edgelabel>
+          <edgelabel>ing_fixed_latency</edgelabel>
+        </childnode>
+      </node>
+    </collaborationgraph>
+    <location file="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_common_defines.h" line="1527" column="1" bodyfile="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_common_defines.h" bodystart="1527" bodyend="1537"/>
+    <listofallmembers>
+      <member refid="structbcm__plp__aperta2__device__aux__modes__s_1ab4f3e63620c995b9a44e4a7adddfcef3" prot="public" virt="non-virtual"><scope>bcm_plp_aperta2_device_aux_modes_s</scope><name>egr_fixed_latency</name></member>
+      <member refid="structbcm__plp__aperta2__device__aux__modes__s_1aab409d2b16e6088b5aabc12230ea8762" prot="public" virt="non-virtual"><scope>bcm_plp_aperta2_device_aux_modes_s</scope><name>failover_config</name></member>
+      <member refid="structbcm__plp__aperta2__device__aux__modes__s_1a04cbf3b63f7ad5dea25c5fe1b6979496" prot="public" virt="non-virtual"><scope>bcm_plp_aperta2_device_aux_modes_s</scope><name>fec_mode_sel</name></member>
+      <member refid="structbcm__plp__aperta2__device__aux__modes__s_1ae697fffbfaf8a6b4f5e24b4349bc6ab2" prot="public" virt="non-virtual"><scope>bcm_plp_aperta2_device_aux_modes_s</scope><name>ing_fixed_latency</name></member>
+      <member refid="structbcm__plp__aperta2__device__aux__modes__s_1a0df33a3ea0d077da14ff846b38911954" prot="public" virt="non-virtual"><scope>bcm_plp_aperta2_device_aux_modes_s</scope><name>lane_data_rate</name></member>
+      <member refid="structbcm__plp__aperta2__device__aux__modes__s_1ad0cbbba139d7e9a9a2cf69ce467836f9" prot="public" virt="non-virtual"><scope>bcm_plp_aperta2_device_aux_modes_s</scope><name>modulation_mode</name></member>
+      <member refid="structbcm__plp__aperta2__device__aux__modes__s_1a615afd993d6237cb93cbf2486ea92c52" prot="public" virt="non-virtual"><scope>bcm_plp_aperta2_device_aux_modes_s</scope><name>octal_crossing</name></member>
+      <member refid="structbcm__plp__aperta2__device__aux__modes__s_1afe926d61e902122d2572e788073f9b3c" prot="public" virt="non-virtual"><scope>bcm_plp_aperta2_device_aux_modes_s</scope><name>port_type</name></member>
+      <member refid="structbcm__plp__aperta2__device__aux__modes__s_1a1c322a561b4bdb7012de76d38ae0ab3a" prot="public" virt="non-virtual"><scope>bcm_plp_aperta2_device_aux_modes_s</scope><name>ts_config</name></member>
+    </listofallmembers>
+  </compounddef>
+</doxygen>

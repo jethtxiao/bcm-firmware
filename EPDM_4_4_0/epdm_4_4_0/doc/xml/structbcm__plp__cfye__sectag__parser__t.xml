@@ -1,0 +1,105 @@
+<?xml version='1.0' encoding='UTF-8' standalone='no'?>
+<doxygen xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="compound.xsd" version="1.8.5">
+  <compounddef id="structbcm__plp__cfye__sectag__parser__t" kind="struct" prot="public">
+    <compoundname>bcm_plp_cfye_sectag_parser_t</compoundname>
+    <includes local="no">epdm_bcm_common_sec_defines.h</includes>
+      <sectiondef kind="public-attrib">
+      <memberdef kind="variable" id="structbcm__plp__cfye__sectag__parser__t_1a56bddb37810bd043e4d7912d691ef2f8" prot="public" static="no" mutable="no">
+        <type>unsigned char</type>
+        <definition>unsigned char bcm_plp_cfye_sectag_parser_t::fcomp_type</definition>
+        <argsstring></argsstring>
+        <name>fcomp_type</name>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_common_sec_defines.h" line="213" column="1" bodyfile="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_common_sec_defines.h" bodystart="213" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="variable" id="structbcm__plp__cfye__sectag__parser__t_1a2d08f5f6d916d5fb25467b58e1824960" prot="public" static="no" mutable="no">
+        <type>unsigned char</type>
+        <definition>unsigned char bcm_plp_cfye_sectag_parser_t::fcheck_version</definition>
+        <argsstring></argsstring>
+        <name>fcheck_version</name>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_common_sec_defines.h" line="214" column="1" bodyfile="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_common_sec_defines.h" bodystart="214" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="variable" id="structbcm__plp__cfye__sectag__parser__t_1a868e2a9d85bc811b440c8d29f5f3719c" prot="public" static="no" mutable="no">
+        <type>unsigned char</type>
+        <definition>unsigned char bcm_plp_cfye_sectag_parser_t::fcheck_kay</definition>
+        <argsstring></argsstring>
+        <name>fcheck_kay</name>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_common_sec_defines.h" line="215" column="1" bodyfile="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_common_sec_defines.h" bodystart="215" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="variable" id="structbcm__plp__cfye__sectag__parser__t_1aa8f15354295e1034b129c6fe8eec728e" prot="public" static="no" mutable="no">
+        <type>unsigned char</type>
+        <definition>unsigned char bcm_plp_cfye_sectag_parser_t::flookup_use_sci</definition>
+        <argsstring></argsstring>
+        <name>flookup_use_sci</name>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_common_sec_defines.h" line="216" column="1" bodyfile="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_common_sec_defines.h" bodystart="216" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="variable" id="structbcm__plp__cfye__sectag__parser__t_1a147ceb9efe8ea560e17c16a5bcb53d40" prot="public" static="no" mutable="no">
+        <type>unsigned short int</type>
+        <definition>unsigned short int bcm_plp_cfye_sectag_parser_t::mac_sec_tag_value</definition>
+        <argsstring></argsstring>
+        <name>mac_sec_tag_value</name>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_common_sec_defines.h" line="217" column="1" bodyfile="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_common_sec_defines.h" bodystart="217" bodyend="-1"/>
+      </memberdef>
+      </sectiondef>
+    <briefdescription>
+    </briefdescription>
+    <detaileddescription>
+<para>MACsec SecTAG parser control</para><para><itemizedlist>
+<listitem><para>fcomp_type <linebreak/>
+ true - compare Ether-type in packet against mac_sec_tag_value value <linebreak/>
+ </para></listitem>
+<listitem><para>fcheck_version <linebreak/>
+ true - check V (Version) bit to be 0 <linebreak/>
+ </para></listitem>
+<listitem><para>fcheck_kay <linebreak/>
+ true - check if packet is meant to be handled by KaY (C &amp; E bits) <linebreak/>
+ </para></listitem>
+<listitem><para>flookup_use_sci <linebreak/>
+ This flag controls key generation for packets with SecTAG after MAC SA. <linebreak/>
+ true - enable generation of rule key with packet type MACsec (TCI, SCI) <linebreak/>
+ false - always generate normal rule keys <linebreak/>
+ </para></listitem>
+<listitem><para>mac_sec_tag_value <linebreak/>
+ Ether-type value used for MACsec tag type comparison <linebreak/>
+</para></listitem>
+</itemizedlist>
+</para>    </detaileddescription>
+    <location file="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_common_sec_defines.h" line="212" column="1" bodyfile="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_common_sec_defines.h" bodystart="212" bodyend="218"/>
+    <listofallmembers>
+      <member refid="structbcm__plp__cfye__sectag__parser__t_1a868e2a9d85bc811b440c8d29f5f3719c" prot="public" virt="non-virtual"><scope>bcm_plp_cfye_sectag_parser_t</scope><name>fcheck_kay</name></member>
+      <member refid="structbcm__plp__cfye__sectag__parser__t_1a2d08f5f6d916d5fb25467b58e1824960" prot="public" virt="non-virtual"><scope>bcm_plp_cfye_sectag_parser_t</scope><name>fcheck_version</name></member>
+      <member refid="structbcm__plp__cfye__sectag__parser__t_1a56bddb37810bd043e4d7912d691ef2f8" prot="public" virt="non-virtual"><scope>bcm_plp_cfye_sectag_parser_t</scope><name>fcomp_type</name></member>
+      <member refid="structbcm__plp__cfye__sectag__parser__t_1aa8f15354295e1034b129c6fe8eec728e" prot="public" virt="non-virtual"><scope>bcm_plp_cfye_sectag_parser_t</scope><name>flookup_use_sci</name></member>
+      <member refid="structbcm__plp__cfye__sectag__parser__t_1a147ceb9efe8ea560e17c16a5bcb53d40" prot="public" virt="non-virtual"><scope>bcm_plp_cfye_sectag_parser_t</scope><name>mac_sec_tag_value</name></member>
+    </listofallmembers>
+  </compounddef>
+</doxygen>

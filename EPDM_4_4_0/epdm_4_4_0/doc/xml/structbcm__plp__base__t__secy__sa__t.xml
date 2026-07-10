@@ -1,0 +1,289 @@
+<?xml version='1.0' encoding='UTF-8' standalone='no'?>
+<doxygen xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="compound.xsd" version="1.8.5">
+  <compounddef id="structbcm__plp__base__t__secy__sa__t" kind="struct" prot="public">
+    <compoundname>bcm_plp_base_t_secy_sa_t</compoundname>
+    <includes local="no">epdm_bcm_base_t_common_sec_defines.h</includes>
+      <sectiondef kind="public-attrib">
+      <memberdef kind="variable" id="structbcm__plp__base__t__secy__sa__t_1abb768c8e08f0155343dbc84af60801ff" prot="public" static="no" mutable="no">
+        <type>unsigned int</type>
+        <definition>unsigned int bcm_plp_base_t_secy_sa_t::sa_word_count</definition>
+        <argsstring></argsstring>
+        <name>sa_word_count</name>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+<para>Size of the transform record (TransformRecord_p) associated with SA in 32-bit words </para>        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_base_t_common_sec_defines.h" line="820" column="1" bodyfile="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_base_t_common_sec_defines.h" bodystart="820" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="variable" id="structbcm__plp__base__t__secy__sa__t_1a94302703459caaec68211314fc914753" prot="public" static="no" mutable="no">
+        <type>unsigned int *</type>
+        <definition>unsigned int* bcm_plp_base_t_secy_sa_t::transform_record_p</definition>
+        <argsstring></argsstring>
+        <name>transform_record_p</name>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+<para>Pointer to the transform record data </para>        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_base_t_common_sec_defines.h" line="823" column="1" bodyfile="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_base_t_common_sec_defines.h" bodystart="823" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="variable" id="structbcm__plp__base__t__secy__sa__t_1aebb0cf694d2a34b6cc084afbe2f4654c" prot="public" static="no" mutable="no">
+        <type><ref refid="epdm__bcm__base__t__common__sec__defines_8h_1a027582547d33c55b84ce0464e8fb7ac1" kindref="member">bcm_plp_base_t_secy_sa_action_t</ref></type>
+        <definition>bcm_plp_base_t_secy_sa_action_t bcm_plp_base_t_secy_sa_t::params</definition>
+        <argsstring></argsstring>
+        <name>params</name>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+<para>SA parameters </para>        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_base_t_common_sec_defines.h" line="826" column="1" bodyfile="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_base_t_common_sec_defines.h" bodystart="826" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="variable" id="structbcm__plp__base__t__secy__sa__t_1ae8f2c6aaa6b7084ce4613e63c6bf67fb" prot="public" static="no" mutable="no">
+        <type><ref refid="epdm__bcm__base__t__common__sec__defines_8h_1a2102d8c9bafb40416e86d2c379da1ae9" kindref="member">bcm_plp_base_t_secy_sa_sction_type_t</ref></type>
+        <definition>bcm_plp_base_t_secy_sa_sction_type_t bcm_plp_base_t_secy_sa_t::action_type</definition>
+        <argsstring></argsstring>
+        <name>action_type</name>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+<para>SA action type, see bcm_plp_base_t_secy_sa_sction_type_t </para>        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_base_t_common_sec_defines.h" line="828" column="1" bodyfile="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_base_t_common_sec_defines.h" bodystart="828" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="variable" id="structbcm__plp__base__t__secy__sa__t_1a70a4cbd7fbde0265135263d83ff63d9b" prot="public" static="no" mutable="no">
+        <type><ref refid="epdm__bcm__base__t__common__sec__defines_8h_1aba5792b017ca50971dfd2a2ff8103f0f" kindref="member">bcm_plp_base_t_secy_drop_type_t</ref></type>
+        <definition>bcm_plp_base_t_secy_drop_type_t bcm_plp_base_t_secy_sa_t::drop_type</definition>
+        <argsstring></argsstring>
+        <name>drop_type</name>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+<para>SA drop type, see bcm_plp_base_t_secy_drop_type_t </para>        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_base_t_common_sec_defines.h" line="831" column="1" bodyfile="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_base_t_common_sec_defines.h" bodystart="831" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="variable" id="structbcm__plp__base__t__secy__sa__t_1a91b68dd5bd9772f621e1447f3331f001" prot="public" static="no" mutable="no">
+        <type><ref refid="epdm__bcm__base__t__common__sec__defines_8h_1a8d022c9b6703ba6cdda6e0afcabd22f1" kindref="member">bcm_plp_base_t_secy_port_type_t</ref></type>
+        <definition>bcm_plp_base_t_secy_port_type_t bcm_plp_base_t_secy_sa_t::dest_port</definition>
+        <argsstring></argsstring>
+        <name>dest_port</name>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+<para>Destination port </para>        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_base_t_common_sec_defines.h" line="834" column="1" bodyfile="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_base_t_common_sec_defines.h" bodystart="834" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="variable" id="structbcm__plp__base__t__secy__sa__t_1a040db735c39b5dbd36f92841edbc9c94" prot="public" static="no" mutable="no">
+        <type>unsigned char</type>
+        <definition>unsigned char bcm_plp_base_t_secy_sa_t::capture_reason</definition>
+        <argsstring></argsstring>
+        <name>capture_reason</name>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+<para>4-bit capture reason code </para>        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_base_t_common_sec_defines.h" line="837" column="1" bodyfile="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_base_t_common_sec_defines.h" bodystart="837" bodyend="-1"/>
+      </memberdef>
+      </sectiondef>
+    <briefdescription>
+    </briefdescription>
+    <detaileddescription>
+<para><ref refid="structbcm__plp__base__t__secy__sa__t" kindref="compound">bcm_plp_base_t_secy_sa_t</ref></para><para>SecY SA data structure that contains data required to add a new SA. <linebreak/>
+ <itemizedlist>
+<listitem><para>sa_word_count <linebreak/>
+ Size of the transform record (transform_record_p) associated with SA in 32-bit words <linebreak/>
+</para></listitem>
+<listitem><para>transform_record_p <linebreak/>
+ Pointer to the transform record data <linebreak/>
+ All fields of the transform record must be populated by the Host software before the corresponding SA flow can be enabled. For bypass and drop flows, the transform record is not used. For MACsec transformations, the hardware only updates the sequence number field; it will not modify the other fields during MACsec egress and ingress processing. Transform record has fixed layout for all supported MACsec use cases. <bold>Note: The unused bytes at the end of the record must be written with zeroes.</bold><linebreak/>
+ <bold> Transform record format 24 * 32 bits </bold> <linebreak/>
+ <image type="html" name="64bit_Transform.jpg"></image>
+ <image type="html" name="32bit_Transform.jpg"></image>
+ The following fields must be written with zeroes when not used: Key4 - Key7 fields, if cipher key is 128-bit long Seq1 and IS0-S2, if 32-bit packet numbering is used</para></listitem>
+</itemizedlist>
+<bold> Context ID word </bold> The following fields of the transform record store the parameters needed for cryptographic transformations:</para><para><image type="html" name="Control_Word.jpg"></image>
+ The context control word is the first 32-bit word in each transform record. It specifies the type of operation. Only those settings that are relevant for MACsec operations need to be defined.<linebreak/>
+The bit field diagram shows four rows of bit settings: two upper rows for egress operation and two lower rows for ingress operation: <linebreak/>
+1.The 1st row is for egress operations with 32-bit frame numbering (hex base value 0x924BE066, 0x924DE066 or 0x924FE066 for 128, 192 and 256-bit AES key respectively) <linebreak/>
+ with as variable part the 2-bit association number (AN), which should be shifted left over 26 bits and added to that base value. <linebreak/>
+<orderedlist>
+<listitem><para>The 2nd row is for egress operations with 64-bit frame numbering (hex base value 0xA24BE066, 0xA24DE066 or 0xA24FE066 for 128, 192 and 256-bit AES key respectively)<linebreak/>
+ with as variable part the 2-bit association number (AN), which should be shifted left over 26 bits and added to that base value.</para></listitem><listitem><para>The 3rd row is for ingress operations with 32-bit frame numbering (hex value 0xD24BE06F, 0xD24DE06F or 0xD24FE06F for 128, 192 and 256-bit AES key respectively) with no variable fields.<linebreak/>
+</para></listitem><listitem><para>The 4th row is for ingress operations with 64-bit frame numbering (hex value 0xE24BA0EF, 0xE24DA0EF or 0xE24FA0EF for 128, 192 and 256-bit AES key respectively) with no variable fields. <linebreak/>
+ <table rows="22" cols="3"><row>
+<entry thead="yes"><para>Bits </para></entry><entry thead="yes"><para>Name </para></entry><entry thead="yes"><para>Description  </para></entry></row>
+<row>
+<entry thead="no"><para>[3:0]  </para></entry><entry thead="no"><para>ToP  </para></entry><entry thead="no"><para>Type of packet: the only valid values are 0110b for egress and 1111b for ingress   </para></entry></row>
+<row>
+<entry thead="no"><para>[4]  </para></entry><entry thead="no"><para>Reserved  </para></entry><entry thead="no"><para>Write with zero and ignore on read   </para></entry></row>
+<row>
+<entry thead="no"><para>[5]  </para></entry><entry thead="no"><para>IV0  </para></entry><entry thead="no"><para>First word of IV present in context (is SCI for MACsec). Value depends on direction and presence of 64-bit packet numbering   </para></entry></row>
+<row>
+<entry thead="no"><para>[6]  </para></entry><entry thead="no"><para>IV1  </para></entry><entry thead="no"><para>Second word of IV present in context (is SCI for MACsec). Value depends on direction and presence of 64-bit packet numbering   </para></entry></row>
+<row>
+<entry thead="no"><para>[7]  </para></entry><entry thead="no"><para>IV2  </para></entry><entry thead="no"><para>Third word of IV present in context. Value depends on direction and presence of 64-bit packet numbering   </para></entry></row>
+<row>
+<entry thead="no"><para>[8]  </para></entry><entry thead="no"><para>keep_sectag  </para></entry><entry thead="no"><para>1b = SecTag is retained after macsec decryption, 0b = sectag is removed macsec decryption   </para></entry></row>
+<row>
+<entry thead="no"><para>[9]  </para></entry><entry thead="no"><para>keep_icv  </para></entry><entry thead="no"><para>1b = ICV is retained after macsec decryption provided Sectag is also retained, 0b = ICV removed after decryption   </para></entry></row>
+<row>
+<entry thead="no"><para>[10]  </para></entry><entry thead="no"><para>Rollover_mode  </para></entry><entry thead="no"><para>Egress:1b = When nextPN reaching all 1&apos;s, it rolls over to value &apos;1&apos; without sequence number error generated.<linebreak/>
+Ingress: 1b = When packet is received with PN equal to all 1&apos;s, Sequence number field in transform record becomes &apos;0&apos;. This allows receiving and accepting packets with PN starting with value &apos;1&apos;.Key4   </para></entry></row>
+<row>
+<entry thead="no"><para>[12-11]  </para></entry><entry thead="no"><para>Reserved  </para></entry><entry thead="no"><para>Write with zero and ignore on read   </para></entry></row>
+<row>
+<entry thead="no"><para>[13]  </para></entry><entry thead="no"><para>Update seq  </para></entry><entry thead="no"><para>Update sequence number. Must be set to 1b for MACsec.  </para></entry></row>
+<row>
+<entry thead="no"><para>[14]  </para></entry><entry thead="no"><para>IV Format  </para></entry><entry thead="no"><para>If set, use sequence number as part of IV. Value depends on direction and presence of 64-bit packet numbering.  </para></entry></row>
+<row>
+<entry thead="no"><para>[15]  </para></entry><entry thead="no"><para>Encrypt auth  </para></entry><entry thead="no"><para>If set, encrypt ICV. Must be set to 1b for MACsec.  </para></entry></row>
+<row>
+<entry thead="no"><para>[16]  </para></entry><entry thead="no"><para>Key  </para></entry><entry thead="no"><para>Load crypto key from context. Must be set to 1b for MACsec.  </para></entry></row>
+<row>
+<entry thead="no"><para>[19-17]  </para></entry><entry thead="no"><para>Crypto algorithm  </para></entry><entry thead="no"><para>Algorithm for data encryption. 101b - AES-CTR-128, 111b - AES-CTR-256. The other values are reserved   </para></entry></row>
+<row>
+<entry thead="no"><para>[20]  </para></entry><entry thead="no"><para>Reserved  </para></entry><entry thead="no"><para>Write with zero and ignore on read   </para></entry></row>
+<row>
+<entry thead="no"><para>[22-21]  </para></entry><entry thead="no"><para>Digest type  </para></entry><entry thead="no"><para>Type of digest key. Only single digest key is supported, setting 10b.   </para></entry></row>
+<row>
+<entry thead="no"><para>[25-23]  </para></entry><entry thead="no"><para>Auth algorithm  </para></entry><entry thead="no"><para>Algorithm for authentication. Only AES-GHASH is supported, setting 100b.  </para></entry></row>
+<row>
+<entry thead="no"><para>[27-26]  </para></entry><entry thead="no"><para>AN  </para></entry><entry thead="no"><para>The two-bit Association Number, which will be inserted into the SecTag for egress operations. Must be kept 00b for ingress   </para></entry></row>
+<row>
+<entry thead="no"><para>[29-28]  </para></entry><entry thead="no"><para>Seq type  </para></entry><entry thead="no"><para>Type of sequence number: 01b - for 32-bit sequence number, 10b - for 64-bit sequence numbeKey5   </para></entry></row>
+<row>
+<entry thead="no"><para>[30]  </para></entry><entry thead="no"><para>Seq mask  </para></entry><entry thead="no"><para>Sequence mask is present in context: set to 1b for ingress, set to 0b for egress.   </para></entry></row>
+<row>
+<entry thead="no"><para>[31]  </para></entry><entry thead="no"><para>Context ID  </para></entry><entry thead="no"><para>Context ID present: must be set to 1b.  </para></entry></row>
+<caption>Context control word 32 bit table</caption>
+</table>
+</para></listitem></orderedlist>
+</para><para><bold> Context ID word </bold> This is a unique identifier for each context. In the EIP-160 it is sufficient to give all transform records a different context ID, possibly assigning a number from 0 to maximum index</para><para><bold> Cryptographic parameters </bold> The following fields of the transform record store the parameters needed for cryptographic transformations:</para><para><bold> Key 0 - Key 7 </bold></para><para>This is the AES encryption key for the MACsec SA. Each word of the key is a 32-bit integer representing four bytes of the key in little-endian order. The number of words is fixed regardless of operation. The unused 32-bit words must be filled with zeroes. Example: if the AES key is 128-bit long: 00_11_22_33_44_55_66_77_88_99_AA_BB_CC_DD_EE_FF, <linebreak/>
+Key 0 = 0x33221100 <linebreak/>
+Key 1 = 0x77665544 <linebreak/>
+Key 2 = 0xBBAA9988 <linebreak/>
+Key 3 = 0xFFEEDDCC <linebreak/>
+ <bold> HKey 0 - HKey 3 </bold> This is a 128-bit key for the authentication operation. It is represented in the same byte order as Key 0...Key 7. It is derived from Key 0...Key 7 as follows: H_key=E(Key, 0^128). This means performing a 128-bit AES-ECB block encryption operation with Key 0...Key 7 as the key and a block of 128 zero bits as the plaintext input. The cipher-text result of the AES block encryption is the 128-bit H_Key. Usage of the following fields depends on the direction and selection of extended packet numbering. All egress transform records and ingress transform records, contain an SCI, placed at the IV0 and IV1 fields. For ingress with 64 bit packet numbering the SCI is not needed in the transform record because it is not part of any operation</para><para><bold> IV0 and IV1 (SCI 0 and SCI 1) </bold> This is the SCI that belongs to the specific MACsec SA. Even in modes that do not explicitly transmit or receive the SCI with each packet, an SCI is defined, which depends on the source MAC address and the ES and SCB bits. It is a 64-bit block, represented by two 32-bit integers in little-endian order. This is the same byte order in which SAM_SCI_MATCH_HI/SAM_SCI_MATCH_LO represent an SCI.</para><para>Example: the SCI is 00_01_02_03_04_05_06_07 (hexadecimal). Then: <linebreak/>
+SCI 0 = 0x03020100 <linebreak/>
+SCI 1 = 0x07060504 <linebreak/>
+ <bold> IS0, IS1 and IS2 (CtxSalt) </bold> The egress and ingress transform records with 64-bit packet numbering also contain a 96-bit CtxSalt. This is a 96-bit Salt as described in IEEE 802.1AEbw but with the most significant 32-bits are XOR-ed with the SSCI field. This makes the actual IV for the 32 MSB. For the 64 LSB, the EIP-62 only needs to perform an XOR of the lower 64-bits of the CtxSalt with the 64-bit packet number to get the IV. Example: <linebreak/>
+The Salt is E6_30_E8_1A_48_DE_86_A2_1C_66_FA_6D. <linebreak/>
+The SSCI is 7A_30_C1_18 <linebreak/>
+Then the CtxSalt is: 9C_00_29_02_48_DE_86_A2_1C_66_FA_6D <linebreak/>
+ The CtxSalt is placed at IS0-S2 as following: <linebreak/>
+IS0: 0x0229009C (Salt XOR-ed with SSCI) <linebreak/>
+IS1: 0xA286DE48 (Salt) <linebreak/>
+IS2: 0x6DFA661C (Salt) <linebreak/>
+ <bold> Packet numbering and replay check </bold> The following fields are used to control MACsec packet number processing: Sequence Number (Seq0 for 32-bit packet number, Seq0/1 for 64-bit packet number):<linebreak/>
+ For egress MACsec this is one less than the sequence number (PN) that is to be inserted into the MACsec frame. For a new SA to generate the first MACsec packet with PN=1 this must be initialized to 0. After each egress packet, this field is incremented by 1. If it rolls over from 0xFFFFFFFF to &apos;0&apos; (0xFFFFFFFF_FFFFFFFF to 0 for 64-bit packet numbering), a sequence number error will occur and the context will not be updated. This event is a trigger to update the flow control word pointing to the current SA. For ingress MACsec the Sequence Number should be initialized to 1.</para><para>Mask (replay window size): <linebreak/>
+This specifies the window size for ingress sequence number checking. Value 0 is enforced for strict ordering For inbound frames, the EIP-164 supports both 32-bit and 64-bit packet numbering. Replay checking for these modes is different When performing replay checking for 32-bit packet numbers, the PN is compared against the sequence number (PN) from the context, resulting in one of the following three cases.<orderedlist>
+<listitem><para>If the received number is greater or equal to the number in the context: <linebreak/>
+ received_PN &gt;= next_PN <linebreak/>
+In this case, the context sequence number (PN) is updated (if the Update seq bit is set to 1b). The updated value is the received number plus one.</para></listitem><listitem><para>If the received number is below the number from the context, but within the greplayWindow: <linebreak/>
+ received_PN &lt; next_PN <linebreak/>
+received_PN &gt;= (next_PN - replayWindow) <linebreak/>
+In this case, no context update is required.</para></listitem><listitem><para>If the received number is below the number from the context, and outside the greplayWindow:<linebreak/>
+received_PN &lt; (next_PN - replayWindow) <linebreak/>
+In this case, the sequence number check fails and error bit e10 is set in the result token. No context update is done</para></listitem></orderedlist>
+</para><para>When performing replay checking for 64-bit packet numbers, the lower 32-bits of the packet number are retrieved from the packet and the upper 32-bits are recovered (estimated) based on replay check window size and full 64-bit value (the highest packet number that was correctly recovered for the correctly processed packet, incremented with 1). This value is stored in the transform record (sequence number field).</para><para>Attention: <linebreak/>
+According to IEEE 802.1AEbw, if extended packet numbering is used, the value of the replay window should not exceed 230, even if network management software sets it to a higher value. Software must ensure that such a higher value is not programmed in the transform record.</para><para>Attention: <linebreak/>
+For 32-bit packet numbering, this value can be up to 23^32-1, in which case any nonzero sequence number is accepted.</para><para>Note: When the sequence number of an egress SA is about to roll over, it must be replaced by a new SA with different keys. It is not allowed to reset the Sequence Number of an egress SA to a lower value - doing so will (in general) lead to Sequence Number checking failures at the receiving end of the connection.</para><para><bold> SA update control word </bold> For automatic SA expiry (all directions) and switching (egress-only MACsec), the transform record contains an SA update control word that controls SA update when the packet number for the current SA is expired.</para><para><table rows="8" cols="3"><row>
+<entry thead="yes"><para>Bits </para></entry><entry thead="yes"><para>Name </para></entry><entry thead="yes"><para>Description  </para></entry></row>
+<row>
+<entry thead="no"><para>[12-0]  </para></entry><entry thead="no"><para>sa_index  </para></entry><entry thead="no"><para>Egress: Index of the next SA. This index is valid only if sa_index_valid is set to 1b. <linebreak/>
+ Ingress: Index of the current SA. This value is used to set bit in the SA_EXP_SUMMARY register.   </para></entry></row>
+<row>
+<entry thead="no"><para>[13]  </para></entry><entry thead="no"><para>update_time  </para></entry><entry thead="no"><para>When set to 1b, during SA switch the current time stamp is written to the new transform record.   </para></entry></row>
+<row>
+<entry thead="no"><para>[14]  </para></entry><entry thead="no"><para>sa_expired_irq  </para></entry><entry thead="no"><para>When set to 1b, allows annotation into the SA expired summary register and generates a subsequent interrupt when the SA expires. For the egress processing, this is performed regardless whether the next SA is available. When set to 0b, no annotation in the SA expired summary register is done.<linebreak/>
+Note: This field is valid only if update_en set to 1bWrite with zero and ignore on read   </para></entry></row>
+<row>
+<entry thead="no"><para>[15]  </para></entry><entry thead="no"><para>sa_index_valid  </para></entry><entry thead="no"><para>Egress: Next SA index valid. When set to 1b, indicates that the sa_index field contains a valid index pointing to the installed transform record. If the next SA is not installed yet, this field must be set to 0b. If the next SA was not installed in time and the current SA expired, the SA is invalidated and an SA expired interrupt is generated along with a flag set in the SA expired summary register. Ingress: Must be to zero becase on ingress processing only expiration can be performed   </para></entry></row>
+<row>
+<entry thead="no"><para>[28:16]  </para></entry><entry thead="no"><para>sc_index  </para></entry><entry thead="no"><para>Egress: Index of the TxSC for the current SA. If SA switching is successful, it gets the next SA index. Ingress: Index of the RxSC for the current SA   </para></entry></row>
+<row>
+<entry thead="no"><para>[30:29]  </para></entry><entry thead="no"><para>an  </para></entry><entry thead="no"><para>Egress: Must be to zero. Ingress: AN number of the SA which of the 4 attached SA&apos;s invalidated   </para></entry></row>
+<row>
+<entry thead="no"><para>[31]  </para></entry><entry thead="no"><para>update_en  </para></entry><entry thead="no"><para>Egress: SA index update enable. If set to 1b, enables the SA index update when the Packet Number for the current transform record has expired. The current SA index in the corresponding flow control register is updated with the sa_index if sa_index_valid is 1b. If sa_index_valid is 0b, the SA is invalidated by setting the value of the sa_in_use field to 0b in the flow control register. Ingress: SA expiration enable. If set to 1b, enables the automatic inUse flag clearing when the Packet Number for the current transform record has expired   </para></entry></row>
+<caption>SA update control word </caption>
+</table>
+</para><para><bold> Time Stamps </bold> Each transform record has space reserved for two time stamps: start time and stop time. When creating transform record, the host must initialize these values to 0.<linebreak/>
+After binding an SA to active secure channel, it must only read these values. the dedicated hardware module will update the time stamps.</para><para><itemizedlist>
+<listitem><para>params <linebreak/>
+ SA parameters <linebreak/>
+ </para></listitem>
+<listitem><para>action_type <linebreak/>
+ SA action type, see bcm_plp_base_t_secy_SA_action_type_t <linebreak/>
+ </para></listitem>
+<listitem><para>drop_type <linebreak/>
+ SA drop type, see bcm_plp_base_t_secy_drop_type_t <linebreak/>
+ </para></listitem>
+<listitem><para>dest_port <linebreak/>
+ Destination port <linebreak/>
+</para></listitem>
+</itemizedlist>
+</para>    </detaileddescription>
+    <collaborationgraph>
+      <node id="1033">
+        <label>bcm_plp_base_t_secy_sa_ca_t</label>
+        <link refid="structbcm__plp__base__t__secy__sa__ca__t"/>
+      </node>
+      <node id="1029">
+        <label>bcm_plp_base_t_secy_sa_action_u</label>
+        <link refid="unionbcm__plp__base__t__secy__sa__action__u"/>
+        <childnode refid="1030" relation="usage">
+          <edgelabel>egress</edgelabel>
+        </childnode>
+        <childnode refid="1031" relation="usage">
+          <edgelabel>ingress</edgelabel>
+        </childnode>
+        <childnode refid="1032" relation="usage">
+          <edgelabel>bypass_drop</edgelabel>
+        </childnode>
+        <childnode refid="1033" relation="usage">
+          <edgelabel>crypt_auth</edgelabel>
+        </childnode>
+      </node>
+      <node id="1030">
+        <label>bcm_plp_base_t_secy_sa_e_t</label>
+        <link refid="structbcm__plp__base__t__secy__sa__e__t"/>
+      </node>
+      <node id="1032">
+        <label>bcm_plp_base_t_secy_sa_bd_t</label>
+        <link refid="structbcm__plp__base__t__secy__sa__bd__t"/>
+      </node>
+      <node id="1031">
+        <label>bcm_plp_base_t_secy_sa_i_t</label>
+        <link refid="structbcm__plp__base__t__secy__sa__i__t"/>
+      </node>
+      <node id="1028">
+        <label>bcm_plp_base_t_secy_sa_t</label>
+        <link refid="structbcm__plp__base__t__secy__sa__t"/>
+        <childnode refid="1029" relation="usage">
+          <edgelabel>params</edgelabel>
+        </childnode>
+      </node>
+    </collaborationgraph>
+    <location file="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_base_t_common_sec_defines.h" line="817" column="1" bodyfile="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_base_t_common_sec_defines.h" bodystart="816" bodyend="839"/>
+    <listofallmembers>
+      <member refid="structbcm__plp__base__t__secy__sa__t_1ae8f2c6aaa6b7084ce4613e63c6bf67fb" prot="public" virt="non-virtual"><scope>bcm_plp_base_t_secy_sa_t</scope><name>action_type</name></member>
+      <member refid="structbcm__plp__base__t__secy__sa__t_1a040db735c39b5dbd36f92841edbc9c94" prot="public" virt="non-virtual"><scope>bcm_plp_base_t_secy_sa_t</scope><name>capture_reason</name></member>
+      <member refid="structbcm__plp__base__t__secy__sa__t_1a91b68dd5bd9772f621e1447f3331f001" prot="public" virt="non-virtual"><scope>bcm_plp_base_t_secy_sa_t</scope><name>dest_port</name></member>
+      <member refid="structbcm__plp__base__t__secy__sa__t_1a70a4cbd7fbde0265135263d83ff63d9b" prot="public" virt="non-virtual"><scope>bcm_plp_base_t_secy_sa_t</scope><name>drop_type</name></member>
+      <member refid="structbcm__plp__base__t__secy__sa__t_1aebb0cf694d2a34b6cc084afbe2f4654c" prot="public" virt="non-virtual"><scope>bcm_plp_base_t_secy_sa_t</scope><name>params</name></member>
+      <member refid="structbcm__plp__base__t__secy__sa__t_1abb768c8e08f0155343dbc84af60801ff" prot="public" virt="non-virtual"><scope>bcm_plp_base_t_secy_sa_t</scope><name>sa_word_count</name></member>
+      <member refid="structbcm__plp__base__t__secy__sa__t_1a94302703459caaec68211314fc914753" prot="public" virt="non-virtual"><scope>bcm_plp_base_t_secy_sa_t</scope><name>transform_record_p</name></member>
+    </listofallmembers>
+  </compounddef>
+</doxygen>

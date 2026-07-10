@@ -1,0 +1,148 @@
+<?xml version='1.0' encoding='UTF-8' standalone='no'?>
+<doxygen xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="compound.xsd" version="1.8.5">
+  <compounddef id="structbcm__plp__base__t__secy__ifc__stat__i__t" kind="struct" prot="public">
+    <compoundname>bcm_plp_base_t_secy_ifc_stat_i_t</compoundname>
+    <includes local="no">epdm_bcm_base_t_common_sec_defines.h</includes>
+      <sectiondef kind="public-attrib">
+      <memberdef kind="variable" id="structbcm__plp__base__t__secy__ifc__stat__i__t_1aaafa68af7c1ba76fa08a0527e6f3c5c5" prot="public" static="no" mutable="no">
+        <type><ref refid="structbcm__plp__base__t__secy__stat__counter__t" kindref="compound">bcm_plp_base_t_secy_stat_counter_t</ref></type>
+        <definition>bcm_plp_base_t_secy_stat_counter_t bcm_plp_base_t_secy_ifc_stat_i_t::in_pkts_unicast_uncontrolled</definition>
+        <argsstring></argsstring>
+        <name>in_pkts_unicast_uncontrolled</name>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+<para>Packet counters - Unicast uncontrolled </para>        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_base_t_common_sec_defines.h" line="1254" column="1" bodyfile="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_base_t_common_sec_defines.h" bodystart="1254" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="variable" id="structbcm__plp__base__t__secy__ifc__stat__i__t_1a6395463a9bfad0ece80edadf454d682e" prot="public" static="no" mutable="no">
+        <type><ref refid="structbcm__plp__base__t__secy__stat__counter__t" kindref="compound">bcm_plp_base_t_secy_stat_counter_t</ref></type>
+        <definition>bcm_plp_base_t_secy_stat_counter_t bcm_plp_base_t_secy_ifc_stat_i_t::in_pkts_multicast_uncontrolled</definition>
+        <argsstring></argsstring>
+        <name>in_pkts_multicast_uncontrolled</name>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+<para>Packet counters - Multicast Uncontrolled </para>        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_base_t_common_sec_defines.h" line="1256" column="1" bodyfile="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_base_t_common_sec_defines.h" bodystart="1256" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="variable" id="structbcm__plp__base__t__secy__ifc__stat__i__t_1aa115ac5204ea75e97e1a9e86f72b5336" prot="public" static="no" mutable="no">
+        <type><ref refid="structbcm__plp__base__t__secy__stat__counter__t" kindref="compound">bcm_plp_base_t_secy_stat_counter_t</ref></type>
+        <definition>bcm_plp_base_t_secy_stat_counter_t bcm_plp_base_t_secy_ifc_stat_i_t::in_pkts_broadcast_uncontrolled</definition>
+        <argsstring></argsstring>
+        <name>in_pkts_broadcast_uncontrolled</name>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+<para>Packet counters - Broadcast Uncontrolled </para>        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_base_t_common_sec_defines.h" line="1258" column="1" bodyfile="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_base_t_common_sec_defines.h" bodystart="1258" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="variable" id="structbcm__plp__base__t__secy__ifc__stat__i__t_1af36ec3f79c928de0d66b5ca7f5ce259a" prot="public" static="no" mutable="no">
+        <type><ref refid="structbcm__plp__base__t__secy__stat__counter__t" kindref="compound">bcm_plp_base_t_secy_stat_counter_t</ref></type>
+        <definition>bcm_plp_base_t_secy_stat_counter_t bcm_plp_base_t_secy_ifc_stat_i_t::in_pkts_unicast_controlled</definition>
+        <argsstring></argsstring>
+        <name>in_pkts_unicast_controlled</name>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+<para>Packet counters - Unicast Controlled </para>        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_base_t_common_sec_defines.h" line="1261" column="1" bodyfile="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_base_t_common_sec_defines.h" bodystart="1261" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="variable" id="structbcm__plp__base__t__secy__ifc__stat__i__t_1a77b4341ba993a25755ef928e3c2a1a7e" prot="public" static="no" mutable="no">
+        <type><ref refid="structbcm__plp__base__t__secy__stat__counter__t" kindref="compound">bcm_plp_base_t_secy_stat_counter_t</ref></type>
+        <definition>bcm_plp_base_t_secy_stat_counter_t bcm_plp_base_t_secy_ifc_stat_i_t::in_pkts_multicast_controlled</definition>
+        <argsstring></argsstring>
+        <name>in_pkts_multicast_controlled</name>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+<para>Packet counters - Multicast Controlled </para>        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_base_t_common_sec_defines.h" line="1263" column="1" bodyfile="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_base_t_common_sec_defines.h" bodystart="1263" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="variable" id="structbcm__plp__base__t__secy__ifc__stat__i__t_1aa80acad7f4b234a255be7a90408ff45f" prot="public" static="no" mutable="no">
+        <type><ref refid="structbcm__plp__base__t__secy__stat__counter__t" kindref="compound">bcm_plp_base_t_secy_stat_counter_t</ref></type>
+        <definition>bcm_plp_base_t_secy_stat_counter_t bcm_plp_base_t_secy_ifc_stat_i_t::in_pkts_broadcast_controlled</definition>
+        <argsstring></argsstring>
+        <name>in_pkts_broadcast_controlled</name>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+<para>Packet counters - Broadcast Controlled </para>        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_base_t_common_sec_defines.h" line="1265" column="1" bodyfile="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_base_t_common_sec_defines.h" bodystart="1265" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="variable" id="structbcm__plp__base__t__secy__ifc__stat__i__t_1a43735de1a33d4b64d55878913ef2eaf8" prot="public" static="no" mutable="no">
+        <type><ref refid="structbcm__plp__base__t__secy__stat__counter__t" kindref="compound">bcm_plp_base_t_secy_stat_counter_t</ref></type>
+        <definition>bcm_plp_base_t_secy_stat_counter_t bcm_plp_base_t_secy_ifc_stat_i_t::in_octets_uncontrolled</definition>
+        <argsstring></argsstring>
+        <name>in_octets_uncontrolled</name>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+<para>Octet counters - Uncontrolled </para>        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_base_t_common_sec_defines.h" line="1268" column="1" bodyfile="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_base_t_common_sec_defines.h" bodystart="1268" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="variable" id="structbcm__plp__base__t__secy__ifc__stat__i__t_1a0005794dfd3d5c4b3786cb001db8d26a" prot="public" static="no" mutable="no">
+        <type><ref refid="structbcm__plp__base__t__secy__stat__counter__t" kindref="compound">bcm_plp_base_t_secy_stat_counter_t</ref></type>
+        <definition>bcm_plp_base_t_secy_stat_counter_t bcm_plp_base_t_secy_ifc_stat_i_t::in_octets_controlled</definition>
+        <argsstring></argsstring>
+        <name>in_octets_controlled</name>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+<para>Octet counters - Controlled </para>        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_base_t_common_sec_defines.h" line="1270" column="1" bodyfile="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_base_t_common_sec_defines.h" bodystart="1270" bodyend="-1"/>
+      </memberdef>
+      </sectiondef>
+    <briefdescription>
+    </briefdescription>
+    <detaileddescription>
+<para>Statistics counters </para>    </detaileddescription>
+    <collaborationgraph>
+      <node id="946">
+        <label>bcm_plp_base_t_secy_ifc_stat_i_t</label>
+        <link refid="structbcm__plp__base__t__secy__ifc__stat__i__t"/>
+        <childnode refid="947" relation="usage">
+          <edgelabel>in_octets_uncontrolled</edgelabel>
+          <edgelabel>in_pkts_broadcast_uncontrolled</edgelabel>
+          <edgelabel>in_pkts_unicast_uncontrolled</edgelabel>
+          <edgelabel>in_pkts_multicast_controlled</edgelabel>
+          <edgelabel>in_pkts_broadcast_controlled</edgelabel>
+          <edgelabel>in_pkts_multicast_uncontrolled</edgelabel>
+          <edgelabel>in_pkts_unicast_controlled</edgelabel>
+          <edgelabel>in_octets_controlled</edgelabel>
+        </childnode>
+      </node>
+      <node id="947">
+        <label>bcm_plp_base_t_secy_stat_counter_t</label>
+        <link refid="structbcm__plp__base__t__secy__stat__counter__t"/>
+      </node>
+    </collaborationgraph>
+    <location file="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_base_t_common_sec_defines.h" line="1252" column="1" bodyfile="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_base_t_common_sec_defines.h" bodystart="1251" bodyend="1271"/>
+    <listofallmembers>
+      <member refid="structbcm__plp__base__t__secy__ifc__stat__i__t_1a0005794dfd3d5c4b3786cb001db8d26a" prot="public" virt="non-virtual"><scope>bcm_plp_base_t_secy_ifc_stat_i_t</scope><name>in_octets_controlled</name></member>
+      <member refid="structbcm__plp__base__t__secy__ifc__stat__i__t_1a43735de1a33d4b64d55878913ef2eaf8" prot="public" virt="non-virtual"><scope>bcm_plp_base_t_secy_ifc_stat_i_t</scope><name>in_octets_uncontrolled</name></member>
+      <member refid="structbcm__plp__base__t__secy__ifc__stat__i__t_1aa80acad7f4b234a255be7a90408ff45f" prot="public" virt="non-virtual"><scope>bcm_plp_base_t_secy_ifc_stat_i_t</scope><name>in_pkts_broadcast_controlled</name></member>
+      <member refid="structbcm__plp__base__t__secy__ifc__stat__i__t_1aa115ac5204ea75e97e1a9e86f72b5336" prot="public" virt="non-virtual"><scope>bcm_plp_base_t_secy_ifc_stat_i_t</scope><name>in_pkts_broadcast_uncontrolled</name></member>
+      <member refid="structbcm__plp__base__t__secy__ifc__stat__i__t_1a77b4341ba993a25755ef928e3c2a1a7e" prot="public" virt="non-virtual"><scope>bcm_plp_base_t_secy_ifc_stat_i_t</scope><name>in_pkts_multicast_controlled</name></member>
+      <member refid="structbcm__plp__base__t__secy__ifc__stat__i__t_1a6395463a9bfad0ece80edadf454d682e" prot="public" virt="non-virtual"><scope>bcm_plp_base_t_secy_ifc_stat_i_t</scope><name>in_pkts_multicast_uncontrolled</name></member>
+      <member refid="structbcm__plp__base__t__secy__ifc__stat__i__t_1af36ec3f79c928de0d66b5ca7f5ce259a" prot="public" virt="non-virtual"><scope>bcm_plp_base_t_secy_ifc_stat_i_t</scope><name>in_pkts_unicast_controlled</name></member>
+      <member refid="structbcm__plp__base__t__secy__ifc__stat__i__t_1aaafa68af7c1ba76fa08a0527e6f3c5c5" prot="public" virt="non-virtual"><scope>bcm_plp_base_t_secy_ifc_stat_i_t</scope><name>in_pkts_unicast_uncontrolled</name></member>
+    </listofallmembers>
+  </compounddef>
+</doxygen>

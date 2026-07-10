@@ -1,0 +1,57 @@
+<?xml version='1.0' encoding='UTF-8' standalone='no'?>
+<doxygen xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="compound.xsd" version="1.8.5">
+  <compounddef id="structbcm__plp__base__t__secy__mac__da__et__range__match__rule__t" kind="struct" prot="public">
+    <compoundname>bcm_plp_base_t_secy_mac_da_et_range_match_rule_t</compoundname>
+    <includes local="no">epdm_bcm_base_t_common_sec_defines.h</includes>
+      <sectiondef kind="public-attrib">
+      <memberdef kind="variable" id="structbcm__plp__base__t__secy__mac__da__et__range__match__rule__t_1aab99767a52e4ecd4eada8077d7a332b6" prot="public" static="no" mutable="no">
+        <type><ref refid="structbcm__plp__base__t__secy__mac__da__range__match__rule__t" kindref="compound">bcm_plp_base_t_secy_mac_da_range_match_rule_t</ref></type>
+        <definition>bcm_plp_base_t_secy_mac_da_range_match_rule_t bcm_plp_base_t_secy_mac_da_et_range_match_rule_t::range</definition>
+        <argsstring></argsstring>
+        <name>range</name>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+<para>Range of MAC destination addresses, start and end </para>        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_base_t_common_sec_defines.h" line="1641" column="1" bodyfile="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_base_t_common_sec_defines.h" bodystart="1641" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="variable" id="structbcm__plp__base__t__secy__mac__da__et__range__match__rule__t_1a31603a5422396dd7cb415c29c68e53b6" prot="public" static="no" mutable="no">
+        <type>unsigned short int</type>
+        <definition>unsigned short int bcm_plp_base_t_secy_mac_da_et_range_match_rule_t::ether_type</definition>
+        <argsstring></argsstring>
+        <name>ether_type</name>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+<para>ether_type </para>        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_base_t_common_sec_defines.h" line="1644" column="1" bodyfile="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_base_t_common_sec_defines.h" bodystart="1644" bodyend="-1"/>
+      </memberdef>
+      </sectiondef>
+    <briefdescription>
+    </briefdescription>
+    <detaileddescription>
+<para>Packet match rule using range of MAC destination addresses and ether_type </para>    </detaileddescription>
+    <collaborationgraph>
+      <node id="960">
+        <label>bcm_plp_base_t_secy_mac_da_et_range_match_rule_t</label>
+        <link refid="structbcm__plp__base__t__secy__mac__da__et__range__match__rule__t"/>
+        <childnode refid="961" relation="usage">
+          <edgelabel>range</edgelabel>
+        </childnode>
+      </node>
+      <node id="961">
+        <label>bcm_plp_base_t_secy_mac_da_range_match_rule_t</label>
+        <link refid="structbcm__plp__base__t__secy__mac__da__range__match__rule__t"/>
+      </node>
+    </collaborationgraph>
+    <location file="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_base_t_common_sec_defines.h" line="1639" column="1" bodyfile="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_base_t_common_sec_defines.h" bodystart="1638" bodyend="1646"/>
+    <listofallmembers>
+      <member refid="structbcm__plp__base__t__secy__mac__da__et__range__match__rule__t_1a31603a5422396dd7cb415c29c68e53b6" prot="public" virt="non-virtual"><scope>bcm_plp_base_t_secy_mac_da_et_range_match_rule_t</scope><name>ether_type</name></member>
+      <member refid="structbcm__plp__base__t__secy__mac__da__et__range__match__rule__t_1aab99767a52e4ecd4eada8077d7a332b6" prot="public" virt="non-virtual"><scope>bcm_plp_base_t_secy_mac_da_et_range_match_rule_t</scope><name>range</name></member>
+    </listofallmembers>
+  </compounddef>
+</doxygen>

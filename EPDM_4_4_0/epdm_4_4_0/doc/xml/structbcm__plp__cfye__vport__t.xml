@@ -1,0 +1,126 @@
+<?xml version='1.0' encoding='UTF-8' standalone='no'?>
+<doxygen xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="compound.xsd" version="1.8.5">
+  <compounddef id="structbcm__plp__cfye__vport__t" kind="struct" prot="public">
+    <compoundname>bcm_plp_cfye_vport_t</compoundname>
+    <includes local="no">epdm_bcm_common_sec_defines.h</includes>
+      <sectiondef kind="public-attrib">
+      <memberdef kind="variable" id="structbcm__plp__cfye__vport__t_1a4a3bf7c2160428313337089d28167d53" prot="public" static="no" mutable="no">
+        <type>unsigned char</type>
+        <definition>unsigned char bcm_plp_cfye_vport_t::sectag_offset</definition>
+        <argsstring></argsstring>
+        <name>sectag_offset</name>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_common_sec_defines.h" line="984" column="1" bodyfile="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_common_sec_defines.h" bodystart="984" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="variable" id="structbcm__plp__cfye__vport__t_1a851dd2bb788fa39e91aeb5ac7a012714" prot="public" static="no" mutable="no">
+        <type>unsigned char</type>
+        <definition>unsigned char bcm_plp_cfye_vport_t::feompls_support</definition>
+        <argsstring></argsstring>
+        <name>feompls_support</name>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_common_sec_defines.h" line="985" column="1" bodyfile="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_common_sec_defines.h" bodystart="985" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="variable" id="structbcm__plp__cfye__vport__t_1ade7df213c47cc6734acbe73c7a761fc5" prot="public" static="no" mutable="no">
+        <type>unsigned char</type>
+        <definition>unsigned char bcm_plp_cfye_vport_t::fmpls_ctrlword</definition>
+        <argsstring></argsstring>
+        <name>fmpls_ctrlword</name>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_common_sec_defines.h" line="986" column="1" bodyfile="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_common_sec_defines.h" bodystart="986" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="variable" id="structbcm__plp__cfye__vport__t_1a71130426a75d8021a9709d289e7f5a89" prot="public" static="no" mutable="no">
+        <type>unsigned char</type>
+        <definition>unsigned char bcm_plp_cfye_vport_t::pkt_extension</definition>
+        <argsstring></argsstring>
+        <name>pkt_extension</name>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_common_sec_defines.h" line="987" column="1" bodyfile="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_common_sec_defines.h" bodystart="987" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="variable" id="structbcm__plp__cfye__vport__t_1a83acdfb77aee76ea77edab06415444bb" prot="public" static="no" mutable="no">
+        <type>unsigned char</type>
+        <definition>unsigned char bcm_plp_cfye_vport_t::mpls_hdr</definition>
+        <argsstring></argsstring>
+        <name>mpls_hdr</name>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_common_sec_defines.h" line="988" column="1" bodyfile="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_common_sec_defines.h" bodystart="988" bodyend="-1"/>
+      </memberdef>
+      </sectiondef>
+    <briefdescription>
+    </briefdescription>
+    <detaileddescription>
+<para>vPort (vPort policy) data structure</para><para><itemizedlist>
+<listitem><para>sectag_offset <linebreak/>
+ Width and function of this field depends on direction: <linebreak/>
+<itemizedlist>
+<listitem><para>Egress, 6-bit wide: SecTAG location relative to the start of the frame. <linebreak/>
+</para></listitem><listitem><para>Ingress, 5-bit wide: SecTAG location relative to the last or <linebreak/>
+ 5th MPLS label. This field is applicable only for <linebreak/>
+ Bulk MPLS. For other protocols, the SecTAG <linebreak/>
+ location is determined by the parser. <linebreak/>
+ IPsec Mode: For ingress and egress write zeroes</para></listitem></itemizedlist>
+</para></listitem>
+</itemizedlist>
+<itemizedlist>
+<listitem><para>feompls_support <linebreak/>
+ true - vPort processes EoMPLS protocol. <linebreak/>
+ false - vPort processes Bulk MPLS or a non-MPLS protocol. <linebreak/>
+ </para></listitem>
+<listitem><para>fmpls_ctrlword <linebreak/>
+ true - MPLS control word is present in all packets for this vPort. <linebreak/>
+ Combination of this field and eompls_subport field provides a pointer <linebreak/>
+ to the start of the inner Ethernet frame for the EoMPLS protocol <linebreak/>
+ </para></listitem>
+<listitem><para>pkt_extension <linebreak/>
+ Packet expansion indication <linebreak/>
+ 00b - 0 bytes (no expansion) <linebreak/>
+ 01b - IPsec expansion <linebreak/>
+ 10b - 24 bytes <linebreak/>
+ 11b - 32 bytes <linebreak/>
+ If the packet is classified as a control packet, this field is ignored <linebreak/>
+ and no expansion is indicated on the output interface. <linebreak/>
+ Note: For egress only, not used for ingress configurations. <linebreak/>
+ </para></listitem>
+<listitem><para>mpls_hdr <linebreak/>
+ MPLS header options (ingress-only). <linebreak/>
+ 00b = Reserved <linebreak/>
+ 01b = Retain full header <linebreak/>
+ 10b = Remove full header <linebreak/>
+ 11b = Remove all labels except of last label. <linebreak/>
+</para></listitem>
+</itemizedlist>
+</para>    </detaileddescription>
+    <location file="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_common_sec_defines.h" line="983" column="1" bodyfile="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_common_sec_defines.h" bodystart="983" bodyend="989"/>
+    <listofallmembers>
+      <member refid="structbcm__plp__cfye__vport__t_1a851dd2bb788fa39e91aeb5ac7a012714" prot="public" virt="non-virtual"><scope>bcm_plp_cfye_vport_t</scope><name>feompls_support</name></member>
+      <member refid="structbcm__plp__cfye__vport__t_1ade7df213c47cc6734acbe73c7a761fc5" prot="public" virt="non-virtual"><scope>bcm_plp_cfye_vport_t</scope><name>fmpls_ctrlword</name></member>
+      <member refid="structbcm__plp__cfye__vport__t_1a83acdfb77aee76ea77edab06415444bb" prot="public" virt="non-virtual"><scope>bcm_plp_cfye_vport_t</scope><name>mpls_hdr</name></member>
+      <member refid="structbcm__plp__cfye__vport__t_1a71130426a75d8021a9709d289e7f5a89" prot="public" virt="non-virtual"><scope>bcm_plp_cfye_vport_t</scope><name>pkt_extension</name></member>
+      <member refid="structbcm__plp__cfye__vport__t_1a4a3bf7c2160428313337089d28167d53" prot="public" virt="non-virtual"><scope>bcm_plp_cfye_vport_t</scope><name>sectag_offset</name></member>
+    </listofallmembers>
+  </compounddef>
+</doxygen>

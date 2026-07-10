@@ -1,0 +1,58 @@
+<?xml version='1.0' encoding='UTF-8' standalone='no'?>
+<doxygen xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="compound.xsd" version="1.8.5">
+  <compounddef id="structbcm__plp__failover__config__s" kind="struct" prot="public">
+    <compoundname>bcm_plp_failover_config_s</compoundname>
+    <includes local="no">epdm_bcm_common_defines.h</includes>
+      <sectiondef kind="public-attrib">
+      <memberdef kind="variable" id="structbcm__plp__failover__config__s_1a33e4aed9c8420aab6d4b690a875ed621" prot="public" static="no" mutable="no">
+        <type><ref refid="epdm__bcm__common__defines_8h_1aaf42782e7a15f5ad5a99f7b18fb07376" kindref="member">bcm_plp_failover_config_mode_t</ref></type>
+        <definition>bcm_plp_failover_config_mode_t bcm_plp_failover_config_s::failover_config_mode</definition>
+        <argsstring></argsstring>
+        <name>failover_config_mode</name>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+<para>Failover hitless mux mode </para>        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_common_defines.h" line="4140" column="1" bodyfile="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_common_defines.h" bodystart="4140" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="variable" id="structbcm__plp__failover__config__s_1a34952d35569f6638ed01dc5d7145c76c" prot="public" static="no" mutable="no">
+        <type><ref refid="epdm__bcm__common__defines_8h_1ab66a0f7041422e2fa060c11db3a5d9ec" kindref="member">bcm_plp_failover_standby_mode_t</ref></type>
+        <definition>bcm_plp_failover_standby_mode_t bcm_plp_failover_config_s::standby_mode</definition>
+        <argsstring></argsstring>
+        <name>standby_mode</name>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+<para>Failover hitless mux standby mode </para>        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_common_defines.h" line="4141" column="1" bodyfile="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_common_defines.h" bodystart="4141" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="variable" id="structbcm__plp__failover__config__s_1a9aa015f7ef4463639e729e9a3f57e845" prot="public" static="no" mutable="no">
+        <type><ref refid="epdm__bcm__common__defines_8h_1a0ca27e62fa8f2a42f89a635f857026f8" kindref="member">bcm_plp_failover_switch_mode_t</ref></type>
+        <definition>bcm_plp_failover_switch_mode_t bcm_plp_failover_config_s::switch_mode</definition>
+        <argsstring></argsstring>
+        <name>switch_mode</name>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+<para>Failover hitless mux switch operation mode </para>        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_common_defines.h" line="4142" column="1" bodyfile="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_common_defines.h" bodystart="4142" bodyend="-1"/>
+      </memberdef>
+      </sectiondef>
+    <briefdescription>
+    </briefdescription>
+    <detaileddescription>
+    </detaileddescription>
+    <location file="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_common_defines.h" line="4139" column="1" bodyfile="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_common_defines.h" bodystart="4139" bodyend="4143"/>
+    <listofallmembers>
+      <member refid="structbcm__plp__failover__config__s_1a33e4aed9c8420aab6d4b690a875ed621" prot="public" virt="non-virtual"><scope>bcm_plp_failover_config_s</scope><name>failover_config_mode</name></member>
+      <member refid="structbcm__plp__failover__config__s_1a34952d35569f6638ed01dc5d7145c76c" prot="public" virt="non-virtual"><scope>bcm_plp_failover_config_s</scope><name>standby_mode</name></member>
+      <member refid="structbcm__plp__failover__config__s_1a9aa015f7ef4463639e729e9a3f57e845" prot="public" virt="non-virtual"><scope>bcm_plp_failover_config_s</scope><name>switch_mode</name></member>
+    </listofallmembers>
+  </compounddef>
+</doxygen>

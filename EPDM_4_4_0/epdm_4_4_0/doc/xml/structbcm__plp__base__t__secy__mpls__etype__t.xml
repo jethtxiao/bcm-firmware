@@ -1,0 +1,44 @@
+<?xml version='1.0' encoding='UTF-8' standalone='no'?>
+<doxygen xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="compound.xsd" version="1.8.5">
+  <compounddef id="structbcm__plp__base__t__secy__mpls__etype__t" kind="struct" prot="public">
+    <compoundname>bcm_plp_base_t_secy_mpls_etype_t</compoundname>
+    <includes local="no">epdm_bcm_base_t_common_sec_defines.h</includes>
+      <sectiondef kind="public-attrib">
+      <memberdef kind="variable" id="structbcm__plp__base__t__secy__mpls__etype__t_1a19291b74d6786be3515e85065c91cb5e" prot="public" static="no" mutable="no">
+        <type>unsigned char</type>
+        <definition>unsigned char bcm_plp_base_t_secy_mpls_etype_t::fcompare</definition>
+        <argsstring></argsstring>
+        <name>fcompare</name>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+<para>true - use MPLS_Etype value for comparison with ethertype filed in an MPLS packet </para>        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_base_t_common_sec_defines.h" line="1399" column="1" bodyfile="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_base_t_common_sec_defines.h" bodystart="1399" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="variable" id="structbcm__plp__base__t__secy__mpls__etype__t_1ac302ac70815040271ff3b84c07c637c8" prot="public" static="no" mutable="no">
+        <type>unsigned short int</type>
+        <definition>unsigned short int bcm_plp_base_t_secy_mpls_etype_t::mpls_etype</definition>
+        <argsstring></argsstring>
+        <name>mpls_etype</name>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+<para>Value of ethertype field to compare with ethertype in an MPLS packet </para>        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_base_t_common_sec_defines.h" line="1402" column="1" bodyfile="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_base_t_common_sec_defines.h" bodystart="1402" bodyend="-1"/>
+      </memberdef>
+      </sectiondef>
+    <briefdescription>
+    </briefdescription>
+    <detaileddescription>
+<para>MPLS ethertype compare value </para>    </detaileddescription>
+    <location file="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_base_t_common_sec_defines.h" line="1396" column="1" bodyfile="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_base_t_common_sec_defines.h" bodystart="1395" bodyend="1404"/>
+    <listofallmembers>
+      <member refid="structbcm__plp__base__t__secy__mpls__etype__t_1a19291b74d6786be3515e85065c91cb5e" prot="public" virt="non-virtual"><scope>bcm_plp_base_t_secy_mpls_etype_t</scope><name>fcompare</name></member>
+      <member refid="structbcm__plp__base__t__secy__mpls__etype__t_1ac302ac70815040271ff3b84c07c637c8" prot="public" virt="non-virtual"><scope>bcm_plp_base_t_secy_mpls_etype_t</scope><name>mpls_etype</name></member>
+    </listofallmembers>
+  </compounddef>
+</doxygen>

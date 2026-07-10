@@ -1,0 +1,89 @@
+<?xml version='1.0' encoding='UTF-8' standalone='no'?>
+<doxygen xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="compound.xsd" version="1.8.5">
+  <compounddef id="structbcm__plp__base__t__secy__rules__sa__non__match__t" kind="struct" prot="public">
+    <compoundname>bcm_plp_base_t_secy_rules_sa_non_match_t</compoundname>
+    <includes local="no">epdm_bcm_base_t_common_sec_defines.h</includes>
+      <sectiondef kind="public-attrib">
+      <memberdef kind="variable" id="structbcm__plp__base__t__secy__rules__sa__non__match__t_1af70df6284762c32da85fc885cb8d135b" prot="public" static="no" mutable="no">
+        <type><ref refid="structbcm__plp__base__t__secy__rules__non__sa__t" kindref="compound">bcm_plp_base_t_secy_rules_non_sa_t</ref></type>
+        <definition>bcm_plp_base_t_secy_rules_non_sa_t bcm_plp_base_t_secy_rules_sa_non_match_t::untagged</definition>
+        <argsstring></argsstring>
+        <name>untagged</name>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+<para>rules for Untagged </para>        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_base_t_common_sec_defines.h" line="884" column="1" bodyfile="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_base_t_common_sec_defines.h" bodystart="884" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="variable" id="structbcm__plp__base__t__secy__rules__sa__non__match__t_1aa829db9b2053e822c6d6b6a5faf702c1" prot="public" static="no" mutable="no">
+        <type><ref refid="structbcm__plp__base__t__secy__rules__non__sa__t" kindref="compound">bcm_plp_base_t_secy_rules_non_sa_t</ref></type>
+        <definition>bcm_plp_base_t_secy_rules_non_sa_t bcm_plp_base_t_secy_rules_sa_non_match_t::tagged</definition>
+        <argsstring></argsstring>
+        <name>tagged</name>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+<para>rules for Tagged </para>        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_base_t_common_sec_defines.h" line="887" column="1" bodyfile="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_base_t_common_sec_defines.h" bodystart="887" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="variable" id="structbcm__plp__base__t__secy__rules__sa__non__match__t_1a38ad4ee0a4c284796af38cc4f75a182a" prot="public" static="no" mutable="no">
+        <type><ref refid="structbcm__plp__base__t__secy__rules__non__sa__t" kindref="compound">bcm_plp_base_t_secy_rules_non_sa_t</ref></type>
+        <definition>bcm_plp_base_t_secy_rules_non_sa_t bcm_plp_base_t_secy_rules_sa_non_match_t::bad_tag</definition>
+        <argsstring></argsstring>
+        <name>bad_tag</name>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+<para>rules for Badtag </para>        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_base_t_common_sec_defines.h" line="890" column="1" bodyfile="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_base_t_common_sec_defines.h" bodystart="890" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="variable" id="structbcm__plp__base__t__secy__rules__sa__non__match__t_1ac37705359c0374672523dbe09fb3c05b" prot="public" static="no" mutable="no">
+        <type><ref refid="structbcm__plp__base__t__secy__rules__non__sa__t" kindref="compound">bcm_plp_base_t_secy_rules_non_sa_t</ref></type>
+        <definition>bcm_plp_base_t_secy_rules_non_sa_t bcm_plp_base_t_secy_rules_sa_non_match_t::kaY</definition>
+        <argsstring></argsstring>
+        <name>kaY</name>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+<para>rules for KaY </para>        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_base_t_common_sec_defines.h" line="893" column="1" bodyfile="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_base_t_common_sec_defines.h" bodystart="893" bodyend="-1"/>
+      </memberdef>
+      </sectiondef>
+    <briefdescription>
+    </briefdescription>
+    <detaileddescription>
+<para>Actions per packet type for packets which did not match any SA,<linebreak/>
+see bcm_plp_base_t_secy_SecTAG_Parser_t settings which is used to classify packets into these categories </para>    </detaileddescription>
+    <collaborationgraph>
+      <node id="996">
+        <label>bcm_plp_base_t_secy_rules_non_sa_t</label>
+        <link refid="structbcm__plp__base__t__secy__rules__non__sa__t"/>
+      </node>
+      <node id="995">
+        <label>bcm_plp_base_t_secy_rules_sa_non_match_t</label>
+        <link refid="structbcm__plp__base__t__secy__rules__sa__non__match__t"/>
+        <childnode refid="996" relation="usage">
+          <edgelabel>bad_tag</edgelabel>
+          <edgelabel>untagged</edgelabel>
+          <edgelabel>kaY</edgelabel>
+          <edgelabel>tagged</edgelabel>
+        </childnode>
+      </node>
+    </collaborationgraph>
+    <location file="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_base_t_common_sec_defines.h" line="882" column="1" bodyfile="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_base_t_common_sec_defines.h" bodystart="881" bodyend="895"/>
+    <listofallmembers>
+      <member refid="structbcm__plp__base__t__secy__rules__sa__non__match__t_1a38ad4ee0a4c284796af38cc4f75a182a" prot="public" virt="non-virtual"><scope>bcm_plp_base_t_secy_rules_sa_non_match_t</scope><name>bad_tag</name></member>
+      <member refid="structbcm__plp__base__t__secy__rules__sa__non__match__t_1ac37705359c0374672523dbe09fb3c05b" prot="public" virt="non-virtual"><scope>bcm_plp_base_t_secy_rules_sa_non_match_t</scope><name>kaY</name></member>
+      <member refid="structbcm__plp__base__t__secy__rules__sa__non__match__t_1aa829db9b2053e822c6d6b6a5faf702c1" prot="public" virt="non-virtual"><scope>bcm_plp_base_t_secy_rules_sa_non_match_t</scope><name>tagged</name></member>
+      <member refid="structbcm__plp__base__t__secy__rules__sa__non__match__t_1af70df6284762c32da85fc885cb8d135b" prot="public" virt="non-virtual"><scope>bcm_plp_base_t_secy_rules_sa_non_match_t</scope><name>untagged</name></member>
+    </listofallmembers>
+  </compounddef>
+</doxygen>

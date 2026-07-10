@@ -1,0 +1,110 @@
+<?xml version='1.0' encoding='UTF-8' standalone='no'?>
+<doxygen xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="compound.xsd" version="1.8.5">
+  <compounddef id="structbcm__plp__millenio__device__aux__modes__s" kind="struct" prot="public">
+    <compoundname>bcm_plp_millenio_device_aux_modes_s</compoundname>
+    <includes local="no">epdm_bcm_common_defines.h</includes>
+      <sectiondef kind="public-attrib">
+      <memberdef kind="variable" id="structbcm__plp__millenio__device__aux__modes__s_1a722c0b2c5713d6b7a098e048c30f38cb" prot="public" static="no" mutable="no">
+        <type><ref refid="epdm__bcm__common__defines_8h_1a09bb062e5f8a4b90d39daea816b05370" kindref="member">bcm_plp_lane_data_rate_t</ref></type>
+        <definition>bcm_plp_lane_data_rate_t bcm_plp_millenio_device_aux_modes_s::lane_data_rate</definition>
+        <argsstring></argsstring>
+        <name>lane_data_rate</name>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_common_defines.h" line="1010" column="1" bodyfile="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_common_defines.h" bodystart="1010" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="variable" id="structbcm__plp__millenio__device__aux__modes__s_1a8edae65dde92a53153489b7acaf6cc45" prot="public" static="no" mutable="no">
+        <type><ref refid="epdm__bcm__common__defines_8h_1a0821ba0d1bd19604fd78640af114e6d1" kindref="member">bcm_plp_modulation_mode_t</ref></type>
+        <definition>bcm_plp_modulation_mode_t bcm_plp_millenio_device_aux_modes_s::modulation_mode</definition>
+        <argsstring></argsstring>
+        <name>modulation_mode</name>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_common_defines.h" line="1011" column="1" bodyfile="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_common_defines.h" bodystart="1011" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="variable" id="structbcm__plp__millenio__device__aux__modes__s_1a1a46242579d6761829776e4d0d905d2d" prot="public" static="no" mutable="no">
+        <type><ref refid="epdm__bcm__common__defines_8h_1ab1925bcb62063472ae4908118db76cc5" kindref="member">bcm_plp_fec_mode_sel_t</ref></type>
+        <definition>bcm_plp_fec_mode_sel_t bcm_plp_millenio_device_aux_modes_s::fec_mode_sel</definition>
+        <argsstring></argsstring>
+        <name>fec_mode_sel</name>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_common_defines.h" line="1012" column="1" bodyfile="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_common_defines.h" bodystart="1012" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="variable" id="structbcm__plp__millenio__device__aux__modes__s_1a0bdf292e25ea5a379816747d8849aa22" prot="public" static="no" mutable="no">
+        <type>unsigned char</type>
+        <definition>unsigned char bcm_plp_millenio_device_aux_modes_s::hitless_mux_mode</definition>
+        <argsstring></argsstring>
+        <name>hitless_mux_mode</name>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_common_defines.h" line="1013" column="1" bodyfile="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_common_defines.h" bodystart="1013" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="variable" id="structbcm__plp__millenio__device__aux__modes__s_1ab77bd86caf9f336ab83610dfb9ddf1e0" prot="public" static="no" mutable="no">
+        <type>unsigned char</type>
+        <definition>unsigned char bcm_plp_millenio_device_aux_modes_s::hybrid_port_mode</definition>
+        <argsstring></argsstring>
+        <name>hybrid_port_mode</name>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_common_defines.h" line="1014" column="1" bodyfile="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_common_defines.h" bodystart="1014" bodyend="-1"/>
+      </memberdef>
+      </sectiondef>
+    <briefdescription>
+    </briefdescription>
+    <detaileddescription>
+<para>Millenio and Milleniob aux mode</para><para>This structure can be used to set up multiple modes that millenio supports. <linebreak/>
+ This structure is used in bcm_plp_mode_config_set/bcm_plp_mode_config_get APIs. <linebreak/>
+ Gearbox or Inverse or Passthrough modes are created based on lane_map combinations on respective sides using bcm_plp_mode_config_set API.</para><para><itemizedlist>
+<listitem><para>lane_data_rate <linebreak/>
+ Millenio supports multiple lane data rates on System and Line side based on FEC modes selected (bcm_plp_fec_mode_sel_t). <linebreak/>
+ When port is created of more than one lane; port speed is same as PCS/MAC port speed and lane data rate will be different based on number of lanes and FEC operations. <linebreak/>
+ Please refer the chip specific data sheet for supported modes <linebreak/>
+ </para></listitem>
+<listitem><para>modulation_mode <linebreak/>
+ Type of modulation used to configure the port. Modulation mode can be PAM4 or NRZ.<linebreak/>
+ This enum bcm_plp_modulation_mode_t has supported modes. <linebreak/>
+ </para></listitem>
+<listitem><para>fec_mode_sel <linebreak/>
+ Fec mode used to configure the port. This enum bcm_plp_fec_mode_sel_t has supported mode. <linebreak/>
+ User can choose different type of FECs on System/Line side of millenio based on the system requirements <linebreak/>
+ </para></listitem>
+<listitem><para>hitless_mux_mode <linebreak/>
+ To select the hitless mux mode feature on the chip 0: non-hitless mux mode, 1: Hitless mux mode,<linebreak/>
+ 2: Hybrid hitless mux mode, 3: PMD hitless mux mode <linebreak/>
+ </para></listitem>
+<listitem><para>hybrid_port_mode <linebreak/>
+ To select hybrid port mode for dual-die and non-contagious lanemap <linebreak/>
+</para></listitem>
+</itemizedlist>
+</para>    </detaileddescription>
+    <location file="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_common_defines.h" line="1009" column="1" bodyfile="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_common_defines.h" bodystart="1009" bodyend="1015"/>
+    <listofallmembers>
+      <member refid="structbcm__plp__millenio__device__aux__modes__s_1a1a46242579d6761829776e4d0d905d2d" prot="public" virt="non-virtual"><scope>bcm_plp_millenio_device_aux_modes_s</scope><name>fec_mode_sel</name></member>
+      <member refid="structbcm__plp__millenio__device__aux__modes__s_1a0bdf292e25ea5a379816747d8849aa22" prot="public" virt="non-virtual"><scope>bcm_plp_millenio_device_aux_modes_s</scope><name>hitless_mux_mode</name></member>
+      <member refid="structbcm__plp__millenio__device__aux__modes__s_1ab77bd86caf9f336ab83610dfb9ddf1e0" prot="public" virt="non-virtual"><scope>bcm_plp_millenio_device_aux_modes_s</scope><name>hybrid_port_mode</name></member>
+      <member refid="structbcm__plp__millenio__device__aux__modes__s_1a722c0b2c5713d6b7a098e048c30f38cb" prot="public" virt="non-virtual"><scope>bcm_plp_millenio_device_aux_modes_s</scope><name>lane_data_rate</name></member>
+      <member refid="structbcm__plp__millenio__device__aux__modes__s_1a8edae65dde92a53153489b7acaf6cc45" prot="public" virt="non-virtual"><scope>bcm_plp_millenio_device_aux_modes_s</scope><name>modulation_mode</name></member>
+    </listofallmembers>
+  </compounddef>
+</doxygen>

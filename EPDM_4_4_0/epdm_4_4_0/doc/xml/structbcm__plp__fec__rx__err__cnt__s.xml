@@ -1,0 +1,100 @@
+<?xml version='1.0' encoding='UTF-8' standalone='no'?>
+<doxygen xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="compound.xsd" version="1.8.5">
+  <compounddef id="structbcm__plp__fec__rx__err__cnt__s" kind="struct" prot="public">
+    <compoundname>bcm_plp_fec_rx_err_cnt_s</compoundname>
+    <includes local="no">epdm_bcm_common_defines.h</includes>
+      <sectiondef kind="public-attrib">
+      <memberdef kind="variable" id="structbcm__plp__fec__rx__err__cnt__s_1a7bf0bbd8f993a2457c1ee8c744cf0a1b" prot="public" static="no" mutable="no">
+        <type><ref refid="epdm__bcm__common__defines_8h_1a3ee1c25876a0e309dec7178685f73f14" kindref="member">plp_uint64_t</ref></type>
+        <definition>plp_uint64_t bcm_plp_fec_rx_err_cnt_s::tot_frame_rev_cnt</definition>
+        <argsstring></argsstring>
+        <name>tot_frame_rev_cnt</name>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+<para>Total frame count received </para>        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_common_defines.h" line="2387" column="1" bodyfile="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_common_defines.h" bodystart="2387" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="variable" id="structbcm__plp__fec__rx__err__cnt__s_1a43d03287683efd47a0492350fc3b8033" prot="public" static="no" mutable="no">
+        <type><ref refid="epdm__bcm__common__defines_8h_1a3ee1c25876a0e309dec7178685f73f14" kindref="member">plp_uint64_t</ref></type>
+        <definition>plp_uint64_t bcm_plp_fec_rx_err_cnt_s::tot_frame_corr_cnt</definition>
+        <argsstring></argsstring>
+        <name>tot_frame_corr_cnt</name>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+<para>Total frame corrected count </para>        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_common_defines.h" line="2388" column="1" bodyfile="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_common_defines.h" bodystart="2388" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="variable" id="structbcm__plp__fec__rx__err__cnt__s_1a0cbeb40996f58e560a6df542e867ddb2" prot="public" static="no" mutable="no">
+        <type><ref refid="epdm__bcm__common__defines_8h_1a3ee1c25876a0e309dec7178685f73f14" kindref="member">plp_uint64_t</ref></type>
+        <definition>plp_uint64_t bcm_plp_fec_rx_err_cnt_s::tot_frame_uncorr_cnt</definition>
+        <argsstring></argsstring>
+        <name>tot_frame_uncorr_cnt</name>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+<para>Total frame un-corrected count </para>        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_common_defines.h" line="2389" column="1" bodyfile="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_common_defines.h" bodystart="2389" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="variable" id="structbcm__plp__fec__rx__err__cnt__s_1a4b4d52c041cc7bf33458d69b4e2cdd36" prot="public" static="no" mutable="no">
+        <type><ref refid="epdm__bcm__common__defines_8h_1a3ee1c25876a0e309dec7178685f73f14" kindref="member">plp_uint64_t</ref></type>
+        <definition>plp_uint64_t bcm_plp_fec_rx_err_cnt_s::tot_symbols_corr_cnt</definition>
+        <argsstring></argsstring>
+        <name>tot_symbols_corr_cnt</name>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+<para>based on tot_frames_err_cnt[0..15] </para>        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_common_defines.h" line="2390" column="1" bodyfile="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_common_defines.h" bodystart="2390" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="variable" id="structbcm__plp__fec__rx__err__cnt__s_1aed854b678de821281eb616d417dd23f4" prot="public" static="no" mutable="no">
+        <type><ref refid="epdm__bcm__common__defines_8h_1a3ee1c25876a0e309dec7178685f73f14" kindref="member">plp_uint64_t</ref></type>
+        <definition>plp_uint64_t bcm_plp_fec_rx_err_cnt_s::tot_bits_corr_cnt[2]</definition>
+        <argsstring>[2]</argsstring>
+        <name>tot_bits_corr_cnt</name>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+<para>[0] for correctable 0&apos;s; [1] for correctable 1&apos;s </para>        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_common_defines.h" line="2391" column="1" bodyfile="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_common_defines.h" bodystart="2391" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="variable" id="structbcm__plp__fec__rx__err__cnt__s_1ac4fbd811cfc8f6987feb55c1467601cb" prot="public" static="no" mutable="no">
+        <type><ref refid="epdm__bcm__common__defines_8h_1a3ee1c25876a0e309dec7178685f73f14" kindref="member">plp_uint64_t</ref></type>
+        <definition>plp_uint64_t bcm_plp_fec_rx_err_cnt_s::tot_frames_err_cnt[16]</definition>
+        <argsstring>[16]</argsstring>
+        <name>tot_frames_err_cnt</name>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+<para>[n] for number of cw with correstable symbol error=n </para>        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_common_defines.h" line="2392" column="1" bodyfile="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_common_defines.h" bodystart="2392" bodyend="-1"/>
+      </memberdef>
+      </sectiondef>
+    <briefdescription>
+    </briefdescription>
+    <detaileddescription>
+    </detaileddescription>
+    <location file="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_common_defines.h" line="2386" column="1" bodyfile="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_common_defines.h" bodystart="2386" bodyend="2393"/>
+    <listofallmembers>
+      <member refid="structbcm__plp__fec__rx__err__cnt__s_1aed854b678de821281eb616d417dd23f4" prot="public" virt="non-virtual"><scope>bcm_plp_fec_rx_err_cnt_s</scope><name>tot_bits_corr_cnt</name></member>
+      <member refid="structbcm__plp__fec__rx__err__cnt__s_1a43d03287683efd47a0492350fc3b8033" prot="public" virt="non-virtual"><scope>bcm_plp_fec_rx_err_cnt_s</scope><name>tot_frame_corr_cnt</name></member>
+      <member refid="structbcm__plp__fec__rx__err__cnt__s_1a7bf0bbd8f993a2457c1ee8c744cf0a1b" prot="public" virt="non-virtual"><scope>bcm_plp_fec_rx_err_cnt_s</scope><name>tot_frame_rev_cnt</name></member>
+      <member refid="structbcm__plp__fec__rx__err__cnt__s_1a0cbeb40996f58e560a6df542e867ddb2" prot="public" virt="non-virtual"><scope>bcm_plp_fec_rx_err_cnt_s</scope><name>tot_frame_uncorr_cnt</name></member>
+      <member refid="structbcm__plp__fec__rx__err__cnt__s_1ac4fbd811cfc8f6987feb55c1467601cb" prot="public" virt="non-virtual"><scope>bcm_plp_fec_rx_err_cnt_s</scope><name>tot_frames_err_cnt</name></member>
+      <member refid="structbcm__plp__fec__rx__err__cnt__s_1a4b4d52c041cc7bf33458d69b4e2cdd36" prot="public" virt="non-virtual"><scope>bcm_plp_fec_rx_err_cnt_s</scope><name>tot_symbols_corr_cnt</name></member>
+    </listofallmembers>
+  </compounddef>
+</doxygen>

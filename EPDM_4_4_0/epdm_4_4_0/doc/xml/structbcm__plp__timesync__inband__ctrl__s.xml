@@ -1,0 +1,58 @@
+<?xml version='1.0' encoding='UTF-8' standalone='no'?>
+<doxygen xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="compound.xsd" version="1.8.5">
+  <compounddef id="structbcm__plp__timesync__inband__ctrl__s" kind="struct" prot="public">
+    <compoundname>bcm_plp_timesync_inband_ctrl_s</compoundname>
+    <includes local="no">epdm_bcm_common_defines.h</includes>
+      <sectiondef kind="public-attrib">
+      <memberdef kind="variable" id="structbcm__plp__timesync__inband__ctrl__s_1aec4f783dbef3a2d7741ee616c611f960" prot="public" static="no" mutable="no">
+        <type>unsigned int</type>
+        <definition>unsigned int bcm_plp_timesync_inband_ctrl_s::flags</definition>
+        <argsstring></argsstring>
+        <name>flags</name>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+<para>Flags </para>        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_common_defines.h" line="3425" column="1" bodyfile="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_common_defines.h" bodystart="3425" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="variable" id="structbcm__plp__timesync__inband__ctrl__s_1a9df183c55eb1b68376f6b52d85d4d4ef" prot="public" static="no" mutable="no">
+        <type>int</type>
+        <definition>int bcm_plp_timesync_inband_ctrl_s::resv0_id</definition>
+        <argsstring></argsstring>
+        <name>resv0_id</name>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+<para>Reserved ID </para>        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_common_defines.h" line="3426" column="1" bodyfile="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_common_defines.h" bodystart="3426" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="variable" id="structbcm__plp__timesync__inband__ctrl__s_1af21ddaacd9ed9e932db1b1bedbd3e960" prot="public" static="no" mutable="no">
+        <type><ref refid="epdm__bcm__common__defines_8h_1aeaf9cc5b8bb57c3a7e76a62a706c862f" kindref="member">bcm_plp_timesync_timer_mode_t</ref></type>
+        <definition>bcm_plp_timesync_timer_mode_t bcm_plp_timesync_inband_ctrl_s::timer_mode</definition>
+        <argsstring></argsstring>
+        <name>timer_mode</name>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+<para>Timer mode </para>        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_common_defines.h" line="3427" column="1" bodyfile="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_common_defines.h" bodystart="3427" bodyend="-1"/>
+      </memberdef>
+      </sectiondef>
+    <briefdescription>
+    </briefdescription>
+    <detaileddescription>
+<para>TimeSync 1588 inband control data structure </para>    </detaileddescription>
+    <location file="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_common_defines.h" line="3424" column="1" bodyfile="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_common_defines.h" bodystart="3424" bodyend="3428"/>
+    <listofallmembers>
+      <member refid="structbcm__plp__timesync__inband__ctrl__s_1aec4f783dbef3a2d7741ee616c611f960" prot="public" virt="non-virtual"><scope>bcm_plp_timesync_inband_ctrl_s</scope><name>flags</name></member>
+      <member refid="structbcm__plp__timesync__inband__ctrl__s_1a9df183c55eb1b68376f6b52d85d4d4ef" prot="public" virt="non-virtual"><scope>bcm_plp_timesync_inband_ctrl_s</scope><name>resv0_id</name></member>
+      <member refid="structbcm__plp__timesync__inband__ctrl__s_1af21ddaacd9ed9e932db1b1bedbd3e960" prot="public" virt="non-virtual"><scope>bcm_plp_timesync_inband_ctrl_s</scope><name>timer_mode</name></member>
+    </listofallmembers>
+  </compounddef>
+</doxygen>

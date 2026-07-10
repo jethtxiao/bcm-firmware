@@ -1,0 +1,5 @@
+<map id="bcm_plp_pcs_status_s" name="bcm_plp_pcs_status_s">
+<area shape="rect" id="node2" href="$structbcm__plp__ieee__pcs__rx__status__s.html" title="bcm_plp_ieee_pcs_rx\l_status_s" alt="" coords="5,109,167,151"/>
+<area shape="rect" id="node3" href="$structbcm__plp__pcs__rx__status__s.html" title="bcm_plp_pcs_rx_status_s" alt="" coords="191,117,378,143"/>
+<area shape="rect" id="node4" href="$structbcm__plp__pcs__rx__status__phylane__s.html" title="bcm_plp_pcs_rx_status\l_phylane_s" alt="" coords="198,5,371,47"/>
+</map>

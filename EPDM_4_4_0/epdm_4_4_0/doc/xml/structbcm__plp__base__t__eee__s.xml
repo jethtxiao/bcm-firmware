@@ -1,0 +1,99 @@
+<?xml version='1.0' encoding='UTF-8' standalone='no'?>
+<doxygen xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="compound.xsd" version="1.8.5">
+  <compounddef id="structbcm__plp__base__t__eee__s" kind="struct" prot="public">
+    <compoundname>bcm_plp_base_t_eee_s</compoundname>
+    <includes local="no">epdm_bcm_common_defines.h</includes>
+      <sectiondef kind="public-attrib">
+      <memberdef kind="variable" id="structbcm__plp__base__t__eee__s_1a309d34d40995e2e8711b5d947713def8" prot="public" static="no" mutable="no">
+        <type><ref refid="epdm__bcm__common__defines_8h_1ae196c289f42ee6c359970a8746e1e2e5" kindref="member">bcm_plp_base_t_eee_mode_t</ref></type>
+        <definition>bcm_plp_base_t_eee_mode_t bcm_plp_base_t_eee_s::mode</definition>
+        <argsstring></argsstring>
+        <name>mode</name>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+<para>EEE mode </para>        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_common_defines.h" line="2637" column="1" bodyfile="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_common_defines.h" bodystart="2637" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="variable" id="structbcm__plp__base__t__eee__s_1a3234b9aa5b5a9af15dc945a65e817ca1" prot="public" static="no" mutable="no">
+        <type><ref refid="epdm__bcm__common__defines_8h_1ab3dbf13b8a675b5233b8d565b4220569" kindref="member">bcm_plp_base_t_eee_latency_t</ref></type>
+        <definition>bcm_plp_base_t_eee_latency_t bcm_plp_base_t_eee_s::latency</definition>
+        <argsstring></argsstring>
+        <name>latency</name>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+<para>EEE latency </para>        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_common_defines.h" line="2638" column="1" bodyfile="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_common_defines.h" bodystart="2638" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="variable" id="structbcm__plp__base__t__eee__s_1ac80588b1f1f2b60b8a57fe4fd1490ed6" prot="public" static="no" mutable="no">
+        <type><ref refid="epdm__bcm__common__defines_8h_1aaaf7c47a31cb31ef3663106155754b66" kindref="member">bcm_plp_base_t_eee_stats_t</ref></type>
+        <definition>bcm_plp_base_t_eee_stats_t bcm_plp_base_t_eee_s::stats</definition>
+        <argsstring></argsstring>
+        <name>stats</name>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+<para>EEE statistic info </para>        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_common_defines.h" line="2639" column="1" bodyfile="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_common_defines.h" bodystart="2639" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="variable" id="structbcm__plp__base__t__eee__s_1a993f343e350cb098d3f84211df749979" prot="public" static="no" mutable="no">
+        <type>unsigned int</type>
+        <definition>unsigned int bcm_plp_base_t_eee_s::latency_value</definition>
+        <argsstring></argsstring>
+        <name>latency_value</name>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+<para>Constant latency value </para>        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_common_defines.h" line="2640" column="1" bodyfile="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_common_defines.h" bodystart="2640" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="variable" id="structbcm__plp__base__t__eee__s_1a79f7c25a0065258072d94026d30c75de" prot="public" static="no" mutable="no">
+        <type>unsigned int</type>
+        <definition>unsigned int bcm_plp_base_t_eee_s::idle_threshold</definition>
+        <argsstring></argsstring>
+        <name>idle_threshold</name>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+<para>Idle threshold </para>        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_common_defines.h" line="2641" column="1" bodyfile="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_common_defines.h" bodystart="2641" bodyend="-1"/>
+      </memberdef>
+      </sectiondef>
+    <briefdescription>
+    </briefdescription>
+    <detaileddescription>
+    </detaileddescription>
+    <collaborationgraph>
+      <node id="862">
+        <label>bcm_plp_base_t_eee_s</label>
+        <link refid="structbcm__plp__base__t__eee__s"/>
+        <childnode refid="863" relation="usage">
+          <edgelabel>stats</edgelabel>
+        </childnode>
+      </node>
+      <node id="863">
+        <label>bcm_plp_base_t_eee_stats_s</label>
+        <link refid="structbcm__plp__base__t__eee__stats__s"/>
+      </node>
+    </collaborationgraph>
+    <location file="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_common_defines.h" line="2636" column="1" bodyfile="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_common_defines.h" bodystart="2636" bodyend="2642"/>
+    <listofallmembers>
+      <member refid="structbcm__plp__base__t__eee__s_1a79f7c25a0065258072d94026d30c75de" prot="public" virt="non-virtual"><scope>bcm_plp_base_t_eee_s</scope><name>idle_threshold</name></member>
+      <member refid="structbcm__plp__base__t__eee__s_1a3234b9aa5b5a9af15dc945a65e817ca1" prot="public" virt="non-virtual"><scope>bcm_plp_base_t_eee_s</scope><name>latency</name></member>
+      <member refid="structbcm__plp__base__t__eee__s_1a993f343e350cb098d3f84211df749979" prot="public" virt="non-virtual"><scope>bcm_plp_base_t_eee_s</scope><name>latency_value</name></member>
+      <member refid="structbcm__plp__base__t__eee__s_1a309d34d40995e2e8711b5d947713def8" prot="public" virt="non-virtual"><scope>bcm_plp_base_t_eee_s</scope><name>mode</name></member>
+      <member refid="structbcm__plp__base__t__eee__s_1ac80588b1f1f2b60b8a57fe4fd1490ed6" prot="public" virt="non-virtual"><scope>bcm_plp_base_t_eee_s</scope><name>stats</name></member>
+    </listofallmembers>
+  </compounddef>
+</doxygen>

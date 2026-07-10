@@ -1,0 +1,316 @@
+<?xml version='1.0' encoding='UTF-8' standalone='no'?>
+<doxygen xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="compound.xsd" version="1.8.5">
+  <compounddef id="structbcm__plp__base__t__secy__device__params__t" kind="struct" prot="public">
+    <compoundname>bcm_plp_base_t_secy_device_params_t</compoundname>
+    <includes local="no">epdm_bcm_base_t_common_sec_defines.h</includes>
+      <sectiondef kind="public-attrib">
+      <memberdef kind="variable" id="structbcm__plp__base__t__secy__device__params__t_1a701a84a914aa7ee987741ea032a5b2b9" prot="public" static="no" mutable="no">
+        <type><ref refid="structbcm__plp__base__t__secy__device__control__t" kindref="compound">bcm_plp_base_t_secy_device_control_t</ref> *</type>
+        <definition>bcm_plp_base_t_secy_device_control_t* bcm_plp_base_t_secy_device_params_t::control_p</definition>
+        <argsstring></argsstring>
+        <name>control_p</name>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+<para>Bypass settings. Set to NULL if no update is required </para>        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_base_t_common_sec_defines.h" line="1788" column="1" bodyfile="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_base_t_common_sec_defines.h" bodystart="1788" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="variable" id="structbcm__plp__base__t__secy__device__params__t_1af1157864bd80110f31058946a137cf43" prot="public" static="no" mutable="no">
+        <type><ref refid="structbcm__plp__base__t__secy__control__packet__t" kindref="compound">bcm_plp_base_t_secy_control_packet_t</ref> *</type>
+        <definition>bcm_plp_base_t_secy_control_packet_t* bcm_plp_base_t_secy_device_params_t::cp_p</definition>
+        <argsstring></argsstring>
+        <name>cp_p</name>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+<para>Control packet detection settings. Set to NULL if no update is required </para>        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_base_t_common_sec_defines.h" line="1792" column="1" bodyfile="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_base_t_common_sec_defines.h" bodystart="1792" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="variable" id="structbcm__plp__base__t__secy__device__params__t_1a5f7b8888ec03994a7bee8ea97e328726" prot="public" static="no" mutable="no">
+        <type><ref refid="structbcm__plp__base__t__secy__header__parser__t" kindref="compound">bcm_plp_base_t_secy_header_parser_t</ref> *</type>
+        <definition>bcm_plp_base_t_secy_header_parser_t* bcm_plp_base_t_secy_device_params_t::header_parser_p</definition>
+        <argsstring></argsstring>
+        <name>header_parser_p</name>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+<para>Header parser settings. Set to NULL if no update is required </para>        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_base_t_common_sec_defines.h" line="1795" column="1" bodyfile="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_base_t_common_sec_defines.h" bodystart="1795" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="variable" id="structbcm__plp__base__t__secy__device__params__t_1ab8475e35e1f5b3e8900100979c0ca10a" prot="public" static="no" mutable="no">
+        <type><ref refid="structbcm__plp__base__t__secy__statistics__control__t" kindref="compound">bcm_plp_base_t_secy_statistics_control_t</ref> *</type>
+        <definition>bcm_plp_base_t_secy_statistics_control_t* bcm_plp_base_t_secy_device_params_t::stat_control_p</definition>
+        <argsstring></argsstring>
+        <name>stat_control_p</name>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+<para>Statistics settings. Set to NULL if no update is required </para>        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_base_t_common_sec_defines.h" line="1798" column="1" bodyfile="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_base_t_common_sec_defines.h" bodystart="1798" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="variable" id="structbcm__plp__base__t__secy__device__params__t_1a4dd6f15c3e90c9b884aea706d3c97874" prot="public" static="no" mutable="no">
+        <type><ref refid="structbcm__plp__base__t__secy__non__matching__control__t" kindref="compound">bcm_plp_base_t_secy_non_matching_control_t</ref> *</type>
+        <definition>bcm_plp_base_t_secy_non_matching_control_t* bcm_plp_base_t_secy_device_params_t::nm_control_p</definition>
+        <argsstring></argsstring>
+        <name>nm_control_p</name>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+<para>Non-matching rule settings </para>        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_base_t_common_sec_defines.h" line="1801" column="1" bodyfile="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_base_t_common_sec_defines.h" bodystart="1801" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="variable" id="structbcm__plp__base__t__secy__device__params__t_1ad93352a82d71f089c9e12991d2670322" prot="public" static="no" mutable="no">
+        <type><ref refid="structbcm__plp__base__t__secy__saf__ctrl__t" kindref="compound">bcm_plp_base_t_secy_saf_ctrl_t</ref> *</type>
+        <definition>bcm_plp_base_t_secy_saf_ctrl_t* bcm_plp_base_t_secy_device_params_t::saf_control_p</definition>
+        <argsstring></argsstring>
+        <name>saf_control_p</name>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+<para>Store and Forward buffer control </para>        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_base_t_common_sec_defines.h" line="1804" column="1" bodyfile="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_base_t_common_sec_defines.h" bodystart="1804" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="variable" id="structbcm__plp__base__t__secy__device__params__t_1ab37cc0e2cd6d2fd9e34f932c1ed682b5" prot="public" static="no" mutable="no">
+        <type><ref refid="structbcm__plp__base__t__secy__ctx__update__ctrl__t" kindref="compound">bcm_plp_base_t_secy_ctx_update_ctrl_t</ref> *</type>
+        <definition>bcm_plp_base_t_secy_ctx_update_ctrl_t* bcm_plp_base_t_secy_device_params_t::update_ctrl_p</definition>
+        <argsstring></argsstring>
+        <name>update_ctrl_p</name>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+<para>Context update control </para>        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_base_t_common_sec_defines.h" line="1807" column="1" bodyfile="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_base_t_common_sec_defines.h" bodystart="1807" bodyend="-1"/>
+      </memberdef>
+      </sectiondef>
+    <briefdescription>
+    </briefdescription>
+    <detaileddescription>
+<para>Device control </para>    </detaileddescription>
+    <collaborationgraph>
+      <node id="919">
+        <label>bcm_plp_base_t_secy_stat_counter_t</label>
+        <link refid="structbcm__plp__base__t__secy__stat__counter__t"/>
+      </node>
+      <node id="917">
+        <label>bcm_plp_base_t_secy_saf_ctrl_t</label>
+        <link refid="structbcm__plp__base__t__secy__saf__ctrl__t"/>
+      </node>
+      <node id="904">
+        <label>bcm_plp_base_t_secy_mpls_parser_t</label>
+        <link refid="structbcm__plp__base__t__secy__mpls__parser__t"/>
+        <childnode refid="905" relation="usage">
+          <edgelabel>mpls_etype</edgelabel>
+        </childnode>
+      </node>
+      <node id="915">
+        <label>bcm_plp_base_t_secy_rules_non_sa_t</label>
+        <link refid="structbcm__plp__base__t__secy__rules__non__sa__t"/>
+      </node>
+      <node id="916">
+        <label>bcm_plp_base_t_secy_ctx_update_ctrl_t</label>
+        <link refid="structbcm__plp__base__t__secy__ctx__update__ctrl__t"/>
+      </node>
+      <node id="901">
+        <label>bcm_plp_base_t_secy_snap_llc_parse_jumbo_t</label>
+        <link refid="structbcm__plp__base__t__secy__snap__llc__parse__jumbo__t"/>
+      </node>
+      <node id="912">
+        <label>bcm_plp_base_t_secy_mac_da_et_match_rule_t</label>
+        <link refid="structbcm__plp__base__t__secy__mac__da__et__match__rule__t"/>
+      </node>
+      <node id="918">
+        <label>bcm_plp_base_t_secy_statistics_control_t</label>
+        <link refid="structbcm__plp__base__t__secy__statistics__control__t"/>
+        <childnode refid="919" relation="usage">
+          <edgelabel>rxcam_count_frame_thr</edgelabel>
+          <edgelabel>tcam_count_frame_thr</edgelabel>
+          <edgelabel>secy_count_frame_thr</edgelabel>
+          <edgelabel>ifc_count_frame_thr</edgelabel>
+          <edgelabel>sa_count_frame_thr</edgelabel>
+          <edgelabel>sa_count_octet_thr</edgelabel>
+          <edgelabel>ifc_count_octet_thr</edgelabel>
+        </childnode>
+      </node>
+      <node id="894">
+        <label>bcm_plp_base_t_secy_device_control_t</label>
+        <link refid="structbcm__plp__base__t__secy__device__control__t"/>
+      </node>
+      <node id="900">
+        <label>bcm_plp_base_t_secy_llc_parser_t</label>
+        <link refid="structbcm__plp__base__t__secy__llc__parser__t"/>
+      </node>
+      <node id="909">
+        <label>bcm_plp_base_t_secy_control_packet_t</label>
+        <link refid="structbcm__plp__base__t__secy__control__packet__t"/>
+        <childnode refid="910" relation="usage">
+          <edgelabel>mac_da_et_range</edgelabel>
+        </childnode>
+        <childnode refid="911" relation="usage">
+          <edgelabel>mac_da_range</edgelabel>
+        </childnode>
+        <childnode refid="912" relation="usage">
+          <edgelabel>mac_da_et_rules</edgelabel>
+        </childnode>
+      </node>
+      <node id="910">
+        <label>bcm_plp_base_t_secy_mac_da_et_range_match_rule_t</label>
+        <link refid="structbcm__plp__base__t__secy__mac__da__et__range__match__rule__t"/>
+        <childnode refid="911" relation="usage">
+          <edgelabel>range</edgelabel>
+        </childnode>
+      </node>
+      <node id="906">
+        <label>bcm_plp_base_t_secy_egress_header_t</label>
+        <link refid="structbcm__plp__base__t__secy__egress__header__t"/>
+      </node>
+      <node id="903">
+        <label>bcm_plp_base_t_secy_pbb_etype_t</label>
+        <link refid="structbcm__plp__base__t__secy__pbb__etype__t"/>
+      </node>
+      <node id="908">
+        <label>bcm_plp_base_t_secy_vlan_parse_tag_t</label>
+        <link refid="structbcm__plp__base__t__secy__vlan__parse__tag__t"/>
+      </node>
+      <node id="895">
+        <label>bcm_plp_base_t_secy_header_parser_t</label>
+        <link refid="structbcm__plp__base__t__secy__header__parser__t"/>
+        <childnode refid="896" relation="usage">
+          <edgelabel>sectag_parser_p</edgelabel>
+        </childnode>
+        <childnode refid="897" relation="usage">
+          <edgelabel>st_vlan_parser_p</edgelabel>
+        </childnode>
+        <childnode refid="898" relation="usage">
+          <edgelabel>snap_llc_parser_p</edgelabel>
+        </childnode>
+        <childnode refid="902" relation="usage">
+          <edgelabel>pbb_parser_p</edgelabel>
+        </childnode>
+        <childnode refid="904" relation="usage">
+          <edgelabel>mpls_parser_p</edgelabel>
+        </childnode>
+        <childnode refid="906" relation="usage">
+          <edgelabel>egress_header_p</edgelabel>
+        </childnode>
+        <childnode refid="907" relation="usage">
+          <edgelabel>vlan_parser_p</edgelabel>
+        </childnode>
+      </node>
+      <node id="905">
+        <label>bcm_plp_base_t_secy_mpls_etype_t</label>
+        <link refid="structbcm__plp__base__t__secy__mpls__etype__t"/>
+      </node>
+      <node id="898">
+        <label>bcm_plp_base_t_secy_snap_llc_parser_t</label>
+        <link refid="structbcm__plp__base__t__secy__snap__llc__parser__t"/>
+        <childnode refid="899" relation="usage">
+          <edgelabel>snap_parser</edgelabel>
+        </childnode>
+        <childnode refid="900" relation="usage">
+          <edgelabel>llc_parser</edgelabel>
+        </childnode>
+        <childnode refid="901" relation="usage">
+          <edgelabel>jumbo_etype</edgelabel>
+        </childnode>
+      </node>
+      <node id="896">
+        <label>bcm_plp_base_t_secy_sectag_parser_t</label>
+        <link refid="structbcm__plp__base__t__secy__sectag__parser__t"/>
+      </node>
+      <node id="911">
+        <label>bcm_plp_base_t_secy_mac_da_range_match_rule_t</label>
+        <link refid="structbcm__plp__base__t__secy__mac__da__range__match__rule__t"/>
+      </node>
+      <node id="907">
+        <label>bcm_plp_base_t_secy_vlan_parser_t</label>
+        <link refid="structbcm__plp__base__t__secy__vlan__parser__t"/>
+        <childnode refid="908" relation="usage">
+          <edgelabel>scp</edgelabel>
+          <edgelabel>cp</edgelabel>
+        </childnode>
+      </node>
+      <node id="897">
+        <label>bcm_plp_base_t_secy_st_vlan_parser_t</label>
+        <link refid="structbcm__plp__base__t__secy__st__vlan__parser__t"/>
+      </node>
+      <node id="902">
+        <label>bcm_plp_base_t_secy_pbb_parser_t</label>
+        <link refid="structbcm__plp__base__t__secy__pbb__parser__t"/>
+        <childnode refid="903" relation="usage">
+          <edgelabel>pbb_etype</edgelabel>
+        </childnode>
+      </node>
+      <node id="893">
+        <label>bcm_plp_base_t_secy_device_params_t</label>
+        <link refid="structbcm__plp__base__t__secy__device__params__t"/>
+        <childnode refid="894" relation="usage">
+          <edgelabel>control_p</edgelabel>
+        </childnode>
+        <childnode refid="895" relation="usage">
+          <edgelabel>header_parser_p</edgelabel>
+        </childnode>
+        <childnode refid="909" relation="usage">
+          <edgelabel>cp_p</edgelabel>
+        </childnode>
+        <childnode refid="913" relation="usage">
+          <edgelabel>nm_control_p</edgelabel>
+        </childnode>
+        <childnode refid="916" relation="usage">
+          <edgelabel>update_ctrl_p</edgelabel>
+        </childnode>
+        <childnode refid="917" relation="usage">
+          <edgelabel>saf_control_p</edgelabel>
+        </childnode>
+        <childnode refid="918" relation="usage">
+          <edgelabel>stat_control_p</edgelabel>
+        </childnode>
+      </node>
+      <node id="899">
+        <label>bcm_plp_base_t_secy_snap_parser_t</label>
+        <link refid="structbcm__plp__base__t__secy__snap__parser__t"/>
+      </node>
+      <node id="914">
+        <label>bcm_plp_base_t_secy_rules_sa_non_match_t</label>
+        <link refid="structbcm__plp__base__t__secy__rules__sa__non__match__t"/>
+        <childnode refid="915" relation="usage">
+          <edgelabel>bad_tag</edgelabel>
+          <edgelabel>untagged</edgelabel>
+          <edgelabel>kaY</edgelabel>
+          <edgelabel>tagged</edgelabel>
+        </childnode>
+      </node>
+      <node id="913">
+        <label>bcm_plp_base_t_secy_non_matching_control_t</label>
+        <link refid="structbcm__plp__base__t__secy__non__matching__control__t"/>
+        <childnode refid="914" relation="usage">
+          <edgelabel>control_drop_bypass</edgelabel>
+          <edgelabel>non_control_drop_bypass</edgelabel>
+        </childnode>
+      </node>
+    </collaborationgraph>
+    <location file="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_base_t_common_sec_defines.h" line="1786" column="1" bodyfile="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_base_t_common_sec_defines.h" bodystart="1785" bodyend="1809"/>
+    <listofallmembers>
+      <member refid="structbcm__plp__base__t__secy__device__params__t_1a701a84a914aa7ee987741ea032a5b2b9" prot="public" virt="non-virtual"><scope>bcm_plp_base_t_secy_device_params_t</scope><name>control_p</name></member>
+      <member refid="structbcm__plp__base__t__secy__device__params__t_1af1157864bd80110f31058946a137cf43" prot="public" virt="non-virtual"><scope>bcm_plp_base_t_secy_device_params_t</scope><name>cp_p</name></member>
+      <member refid="structbcm__plp__base__t__secy__device__params__t_1a5f7b8888ec03994a7bee8ea97e328726" prot="public" virt="non-virtual"><scope>bcm_plp_base_t_secy_device_params_t</scope><name>header_parser_p</name></member>
+      <member refid="structbcm__plp__base__t__secy__device__params__t_1a4dd6f15c3e90c9b884aea706d3c97874" prot="public" virt="non-virtual"><scope>bcm_plp_base_t_secy_device_params_t</scope><name>nm_control_p</name></member>
+      <member refid="structbcm__plp__base__t__secy__device__params__t_1ad93352a82d71f089c9e12991d2670322" prot="public" virt="non-virtual"><scope>bcm_plp_base_t_secy_device_params_t</scope><name>saf_control_p</name></member>
+      <member refid="structbcm__plp__base__t__secy__device__params__t_1ab8475e35e1f5b3e8900100979c0ca10a" prot="public" virt="non-virtual"><scope>bcm_plp_base_t_secy_device_params_t</scope><name>stat_control_p</name></member>
+      <member refid="structbcm__plp__base__t__secy__device__params__t_1ab37cc0e2cd6d2fd9e34f932c1ed682b5" prot="public" virt="non-virtual"><scope>bcm_plp_base_t_secy_device_params_t</scope><name>update_ctrl_p</name></member>
+    </listofallmembers>
+  </compounddef>
+</doxygen>

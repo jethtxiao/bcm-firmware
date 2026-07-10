@@ -1,0 +1,69 @@
+<?xml version='1.0' encoding='UTF-8' standalone='no'?>
+<doxygen xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="compound.xsd" version="1.8.5">
+  <compounddef id="structbcm__plp__avs__regulator__config__s" kind="struct" prot="public">
+    <compoundname>bcm_plp_avs_regulator_config_s</compoundname>
+    <includes local="no">epdm_bcm_common_defines.h</includes>
+      <sectiondef kind="public-attrib">
+      <memberdef kind="variable" id="structbcm__plp__avs__regulator__config__s_1a33aa6784162f5865838bc364feb70cf3" prot="public" static="no" mutable="no">
+        <type><ref refid="epdm__bcm__common__defines_8h_1a49c178e9b6c0543e9087d04086aeadaa" kindref="member">bcm_plp_avs_regulator_channel_t</ref></type>
+        <definition>bcm_plp_avs_regulator_channel_t bcm_plp_avs_regulator_config_s::channel_info[BCM_PLP_AVS_REGULATOR_CHANNELS_MAX]</definition>
+        <argsstring>[BCM_PLP_AVS_REGULATOR_CHANNELS_MAX]</argsstring>
+        <name>channel_info</name>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_common_defines.h" line="3738" column="1" bodyfile="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_common_defines.h" bodystart="3738" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="variable" id="structbcm__plp__avs__regulator__config__s_1a6db9955f28e150f14d20bade242486e0" prot="public" static="no" mutable="no">
+        <type>unsigned char</type>
+        <definition>unsigned char bcm_plp_avs_regulator_config_s::regulator_addr</definition>
+        <argsstring></argsstring>
+        <name>regulator_addr</name>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_common_defines.h" line="3739" column="1" bodyfile="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_common_defines.h" bodystart="3739" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="variable" id="structbcm__plp__avs__regulator__config__s_1af4e85b2cc0bc86c7f25cf13f51ad7e57" prot="public" static="no" mutable="no">
+        <type><ref refid="epdm__bcm__common__defines_8h_1a9743b633ae011070b2960b59f10aa8f3" kindref="member">bcm_plp_avs_regulator_t</ref></type>
+        <definition>bcm_plp_avs_regulator_t bcm_plp_avs_regulator_config_s::regulator_type</definition>
+        <argsstring></argsstring>
+        <name>regulator_type</name>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_common_defines.h" line="3740" column="1" bodyfile="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_common_defines.h" bodystart="3740" bodyend="-1"/>
+      </memberdef>
+      </sectiondef>
+    <briefdescription>
+    </briefdescription>
+    <detaileddescription>
+<para>AVS regulator configuration structure for multiple regulators <linebreak/>
+<itemizedlist>
+<listitem><para>channel_info <linebreak/>
+ Output channel configuration<linebreak/>
+</para></listitem>
+<listitem><para>regulator_addr <linebreak/>
+ AVS regulator I2C address </para></listitem>
+<listitem><para>regulator_type <linebreak/>
+ AVS regulator type defined in bcm_plp_avs_regulator_t<linebreak/>
+</para></listitem>
+</itemizedlist>
+</para>    </detaileddescription>
+    <location file="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_common_defines.h" line="3737" column="1" bodyfile="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_common_defines.h" bodystart="3737" bodyend="3741"/>
+    <listofallmembers>
+      <member refid="structbcm__plp__avs__regulator__config__s_1a33aa6784162f5865838bc364feb70cf3" prot="public" virt="non-virtual"><scope>bcm_plp_avs_regulator_config_s</scope><name>channel_info</name></member>
+      <member refid="structbcm__plp__avs__regulator__config__s_1a6db9955f28e150f14d20bade242486e0" prot="public" virt="non-virtual"><scope>bcm_plp_avs_regulator_config_s</scope><name>regulator_addr</name></member>
+      <member refid="structbcm__plp__avs__regulator__config__s_1af4e85b2cc0bc86c7f25cf13f51ad7e57" prot="public" virt="non-virtual"><scope>bcm_plp_avs_regulator_config_s</scope><name>regulator_type</name></member>
+    </listofallmembers>
+  </compounddef>
+</doxygen>

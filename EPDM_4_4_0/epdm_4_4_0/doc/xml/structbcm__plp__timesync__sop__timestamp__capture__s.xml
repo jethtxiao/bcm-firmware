@@ -1,0 +1,86 @@
+<?xml version='1.0' encoding='UTF-8' standalone='no'?>
+<doxygen xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="compound.xsd" version="1.8.5">
+  <compounddef id="structbcm__plp__timesync__sop__timestamp__capture__s" kind="struct" prot="public">
+    <compoundname>bcm_plp_timesync_sop_timestamp_capture_s</compoundname>
+    <includes local="no">epdm_bcm_common_defines.h</includes>
+      <sectiondef kind="public-attrib">
+      <memberdef kind="variable" id="structbcm__plp__timesync__sop__timestamp__capture__s_1a50cec6ab8826a6c3684ae23889d0d4f9" prot="public" static="no" mutable="no">
+        <type><ref refid="epdm__bcm__common__defines_8h_1a3215b92eaabe4468e7b2a78fd591b691" kindref="member">timesync_property_t</ref></type>
+        <definition>timesync_property_t bcm_plp_timesync_sop_timestamp_capture_s::dp_ts_wclk</definition>
+        <argsstring></argsstring>
+        <name>dp_ts_wclk</name>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+<para>update datapath timestamp from wall clock </para>        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_common_defines.h" line="3392" column="1" bodyfile="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_common_defines.h" bodystart="3392" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="variable" id="structbcm__plp__timesync__sop__timestamp__capture__s_1af015954903a5a9e557dd85f82e894a21" prot="public" static="no" mutable="no">
+        <type><ref refid="epdm__bcm__common__defines_8h_1a3215b92eaabe4468e7b2a78fd591b691" kindref="member">timesync_property_t</ref></type>
+        <definition>timesync_property_t bcm_plp_timesync_sop_timestamp_capture_s::err_ecc2pkt</definition>
+        <argsstring></argsstring>
+        <name>err_ecc2pkt</name>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+<para>contribute ECC error to packet error </para>        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_common_defines.h" line="3393" column="1" bodyfile="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_common_defines.h" bodystart="3393" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="variable" id="structbcm__plp__timesync__sop__timestamp__capture__s_1a81817cdea52946d5dc0423fbcae7d92b" prot="public" static="no" mutable="no">
+        <type><ref refid="epdm__bcm__common__defines_8h_1a6986c36c05d181b5139d1db6eb1b5c91" kindref="member">bcm_plp_timesync_stamping_t</ref></type>
+        <definition>bcm_plp_timesync_stamping_t bcm_plp_timesync_sop_timestamp_capture_s::stamping</definition>
+        <argsstring></argsstring>
+        <name>stamping</name>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+<para>NSE/Tx_PM/Rx_PM/bypass timestamping </para>        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_common_defines.h" line="3394" column="1" bodyfile="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_common_defines.h" bodystart="3394" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="variable" id="structbcm__plp__timesync__sop__timestamp__capture__s_1a723829ddfab0881da1cb2369e7ae2b74" prot="public" static="no" mutable="no">
+        <type><ref refid="epdm__bcm__common__defines_8h_1a3215b92eaabe4468e7b2a78fd591b691" kindref="member">timesync_property_t</ref></type>
+        <definition>timesync_property_t bcm_plp_timesync_sop_timestamp_capture_s::lov</definition>
+        <argsstring></argsstring>
+        <name>lov</name>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+<para>low variation (LOV) mode on Rx </para>        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_common_defines.h" line="3395" column="1" bodyfile="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_common_defines.h" bodystart="3395" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="variable" id="structbcm__plp__timesync__sop__timestamp__capture__s_1aba38366f1a2cbd1092bc1dbc7bcfcf18" prot="public" static="no" mutable="no">
+        <type><ref refid="epdm__bcm__common__defines_8h_1a3215b92eaabe4468e7b2a78fd591b691" kindref="member">timesync_property_t</ref></type>
+        <definition>timesync_property_t bcm_plp_timesync_sop_timestamp_capture_s::ts_cap</definition>
+        <argsstring></argsstring>
+        <name>ts_cap</name>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+<para>enable the timestamp capture on Tx/Rx </para>        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_common_defines.h" line="3396" column="1" bodyfile="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_common_defines.h" bodystart="3396" bodyend="-1"/>
+      </memberdef>
+      </sectiondef>
+    <briefdescription>
+    </briefdescription>
+    <detaileddescription>
+    </detaileddescription>
+    <location file="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_common_defines.h" line="3391" column="1" bodyfile="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_common_defines.h" bodystart="3391" bodyend="3397"/>
+    <listofallmembers>
+      <member refid="structbcm__plp__timesync__sop__timestamp__capture__s_1a50cec6ab8826a6c3684ae23889d0d4f9" prot="public" virt="non-virtual"><scope>bcm_plp_timesync_sop_timestamp_capture_s</scope><name>dp_ts_wclk</name></member>
+      <member refid="structbcm__plp__timesync__sop__timestamp__capture__s_1af015954903a5a9e557dd85f82e894a21" prot="public" virt="non-virtual"><scope>bcm_plp_timesync_sop_timestamp_capture_s</scope><name>err_ecc2pkt</name></member>
+      <member refid="structbcm__plp__timesync__sop__timestamp__capture__s_1a723829ddfab0881da1cb2369e7ae2b74" prot="public" virt="non-virtual"><scope>bcm_plp_timesync_sop_timestamp_capture_s</scope><name>lov</name></member>
+      <member refid="structbcm__plp__timesync__sop__timestamp__capture__s_1a81817cdea52946d5dc0423fbcae7d92b" prot="public" virt="non-virtual"><scope>bcm_plp_timesync_sop_timestamp_capture_s</scope><name>stamping</name></member>
+      <member refid="structbcm__plp__timesync__sop__timestamp__capture__s_1aba38366f1a2cbd1092bc1dbc7bcfcf18" prot="public" virt="non-virtual"><scope>bcm_plp_timesync_sop_timestamp_capture_s</scope><name>ts_cap</name></member>
+    </listofallmembers>
+  </compounddef>
+</doxygen>

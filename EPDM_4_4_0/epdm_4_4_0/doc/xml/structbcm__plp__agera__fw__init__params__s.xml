@@ -1,0 +1,34 @@
+<?xml version='1.0' encoding='UTF-8' standalone='no'?>
+<doxygen xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="compound.xsd" version="1.8.5">
+  <compounddef id="structbcm__plp__agera__fw__init__params__s" kind="struct" prot="public">
+    <compoundname>bcm_plp_agera_fw_init_params_s</compoundname>
+    <includes local="no">epdm_bcm_common_defines.h</includes>
+      <sectiondef kind="public-attrib">
+      <memberdef kind="variable" id="structbcm__plp__agera__fw__init__params__s_1a279fa90190a518bc42b72515774fde0b" prot="public" static="no" mutable="no">
+        <type><ref refid="epdm__bcm__common__defines_8h_1a3b617b82a40af0013bac341b1cf34b6c" kindref="member">bcm_plp_pm_ref_clk_t</ref></type>
+        <definition>bcm_plp_pm_ref_clk_t bcm_plp_agera_fw_init_params_s::ref_clk</definition>
+        <argsstring></argsstring>
+        <name>ref_clk</name>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_common_defines.h" line="2023" column="1" bodyfile="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_common_defines.h" bodystart="2023" bodyend="-1"/>
+      </memberdef>
+      </sectiondef>
+    <briefdescription>
+    </briefdescription>
+    <detaileddescription>
+<para>bcm_plp_agera_fw_init_params_t This structure is intended to configure agera PHY after FW download <itemizedlist>
+<listitem><para>ref_clk<linebreak/>
+ Reference clock information required for PHY configuration. </para></listitem>
+</itemizedlist>
+</para>    </detaileddescription>
+    <location file="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_common_defines.h" line="2022" column="1" bodyfile="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_common_defines.h" bodystart="2022" bodyend="2025"/>
+    <listofallmembers>
+      <member refid="structbcm__plp__agera__fw__init__params__s_1a279fa90190a518bc42b72515774fde0b" prot="public" virt="non-virtual"><scope>bcm_plp_agera_fw_init_params_s</scope><name>ref_clk</name></member>
+    </listofallmembers>
+  </compounddef>
+</doxygen>

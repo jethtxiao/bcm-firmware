@@ -1,0 +1,76 @@
+<?xml version='1.0' encoding='UTF-8' standalone='no'?>
+<doxygen xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="compound.xsd" version="1.8.5">
+  <compounddef id="structbcm__plp__ageralite__device__aux__modes__s" kind="struct" prot="public">
+    <compoundname>bcm_plp_ageralite_device_aux_modes_s</compoundname>
+    <includes local="no">epdm_bcm_common_defines.h</includes>
+      <sectiondef kind="public-attrib">
+      <memberdef kind="variable" id="structbcm__plp__ageralite__device__aux__modes__s_1ae3bbee0e6bf19a91257f43a06bff04ba" prot="public" static="no" mutable="no">
+        <type><ref refid="epdm__bcm__common__defines_8h_1a09bb062e5f8a4b90d39daea816b05370" kindref="member">bcm_plp_lane_data_rate_t</ref></type>
+        <definition>bcm_plp_lane_data_rate_t bcm_plp_ageralite_device_aux_modes_s::lane_data_rate</definition>
+        <argsstring></argsstring>
+        <name>lane_data_rate</name>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_common_defines.h" line="1310" column="1" bodyfile="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_common_defines.h" bodystart="1310" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="variable" id="structbcm__plp__ageralite__device__aux__modes__s_1aae7a154bf3d6d76d60d40b6fa8807e36" prot="public" static="no" mutable="no">
+        <type><ref refid="epdm__bcm__common__defines_8h_1a0821ba0d1bd19604fd78640af114e6d1" kindref="member">bcm_plp_modulation_mode_t</ref></type>
+        <definition>bcm_plp_modulation_mode_t bcm_plp_ageralite_device_aux_modes_s::modulation_mode</definition>
+        <argsstring></argsstring>
+        <name>modulation_mode</name>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_common_defines.h" line="1311" column="1" bodyfile="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_common_defines.h" bodystart="1311" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="variable" id="structbcm__plp__ageralite__device__aux__modes__s_1a20c1b56fdabec4227128804123457cbd" prot="public" static="no" mutable="no">
+        <type>unsigned char</type>
+        <definition>unsigned char bcm_plp_ageralite_device_aux_modes_s::clock_mode</definition>
+        <argsstring></argsstring>
+        <name>clock_mode</name>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_common_defines.h" line="1312" column="1" bodyfile="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_common_defines.h" bodystart="1312" bodyend="-1"/>
+      </memberdef>
+      </sectiondef>
+    <briefdescription>
+    </briefdescription>
+    <detaileddescription>
+<para>Ageralite device aux mode</para><para>This structure can be used to set up multiple modes that ageralite supports. <linebreak/>
+ This structure is used in bcm_plp_mode_config_set/bcm_plp_mode_config_get APIs.</para><para><itemizedlist>
+<listitem><para>lane_data_rate <linebreak/>
+ Ageralite supports multiple lane data rates on System and Line side. Per lane data rate of the port. Ex: For 53.125G. lane_data_rate = bcmplpLaneDataRate_53P125G <linebreak/>
+ When port is created of more than one lane; port speed is same as PCS/MAC port speed and lane data rate will be different based on number of lanes. <linebreak/>
+ Please refer the chip specific data sheet for supported modes <linebreak/>
+ </para></listitem>
+<listitem><para>modulation_mode <linebreak/>
+ Type of modulation used to configure the port. Modulation mode can be PAM4 or NRZ.<linebreak/>
+ This enum bcm_plp_modulation_mode_t has supported modes. <linebreak/>
+ </para></listitem>
+<listitem><para>clock_mode <linebreak/>
+ Type of clock mode used for clock configuration.<linebreak/>
+ clock_mode = 0, Represents Recovered clock(Lane 0 is used as clock source). <linebreak/>
+ clock_mode = 1, Represents Reference clock.<linebreak/>
+ For supported lane_data_rate and modulation_mode, please refer to product specific data sheet<linebreak/>
+</para></listitem>
+</itemizedlist>
+</para>    </detaileddescription>
+    <location file="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_common_defines.h" line="1309" column="1" bodyfile="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_common_defines.h" bodystart="1309" bodyend="1313"/>
+    <listofallmembers>
+      <member refid="structbcm__plp__ageralite__device__aux__modes__s_1a20c1b56fdabec4227128804123457cbd" prot="public" virt="non-virtual"><scope>bcm_plp_ageralite_device_aux_modes_s</scope><name>clock_mode</name></member>
+      <member refid="structbcm__plp__ageralite__device__aux__modes__s_1ae3bbee0e6bf19a91257f43a06bff04ba" prot="public" virt="non-virtual"><scope>bcm_plp_ageralite_device_aux_modes_s</scope><name>lane_data_rate</name></member>
+      <member refid="structbcm__plp__ageralite__device__aux__modes__s_1aae7a154bf3d6d76d60d40b6fa8807e36" prot="public" virt="non-virtual"><scope>bcm_plp_ageralite_device_aux_modes_s</scope><name>modulation_mode</name></member>
+    </listofallmembers>
+  </compounddef>
+</doxygen>

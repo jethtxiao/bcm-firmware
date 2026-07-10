@@ -1,0 +1,99 @@
+<?xml version='1.0' encoding='UTF-8' standalone='no'?>
+<doxygen xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="compound.xsd" version="1.8.5">
+  <compounddef id="structbcm__plp__pai__info__s" kind="struct" prot="public">
+    <compoundname>bcm_plp_pai_info_s</compoundname>
+    <includes local="no">epdm_bcm_common_defines.h</includes>
+      <sectiondef kind="public-attrib">
+      <memberdef kind="variable" id="structbcm__plp__pai__info__s_1a586d9e84f79242a79eca89757ec5b662" prot="public" static="no" mutable="no">
+        <type><ref refid="epdm__bcm__common__defines_8h_1a9994f6e70b3b23927b39b78570028690" kindref="member">bcm_plp_pai_phy_op_t</ref></type>
+        <definition>bcm_plp_pai_phy_op_t bcm_plp_pai_info_s::operation</definition>
+        <argsstring></argsstring>
+        <name>operation</name>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+<para>Indicates whether to convert info from PAI to PHY or vice versa </para>        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_common_defines.h" line="4146" column="1" bodyfile="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_common_defines.h" bodystart="4146" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="variable" id="structbcm__plp__pai__info__s_1ad9d4d45b5735f2bc35688d0a5fa1c990" prot="public" static="no" mutable="no">
+        <type><ref refid="epdm__bcm__common__defines_8h_1a326372fd1c1f623c523d549a8af97bce" kindref="member">bcm_plp_pai_phy_config_t</ref> *</type>
+        <definition>bcm_plp_pai_phy_config_t* bcm_plp_pai_info_s::pai_phy_config</definition>
+        <argsstring></argsstring>
+        <name>pai_phy_config</name>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+<para>Structure with chip information </para>        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_common_defines.h" line="4147" column="1" bodyfile="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_common_defines.h" bodystart="4147" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="variable" id="structbcm__plp__pai__info__s_1a414529bb23e549c65ab1a9ca05081dfb" prot="public" static="no" mutable="no">
+        <type>void *</type>
+        <definition>void* bcm_plp_pai_info_s::epdm_data</definition>
+        <argsstring></argsstring>
+        <name>epdm_data</name>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_common_defines.h" line="4148" column="1" bodyfile="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_common_defines.h" bodystart="4148" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="variable" id="structbcm__plp__pai__info__s_1aedc3e2bfd14113f26efe0f88279eff22" prot="public" static="no" mutable="no">
+        <type>int(*</type>
+        <definition>int(* bcm_plp_pai_info_s::read)(void *user_acc, unsigned int core_addr, unsigned int reg_addr, unsigned int *val)</definition>
+        <argsstring>)(void *user_acc, unsigned int core_addr, unsigned int reg_addr, unsigned int *val)</argsstring>
+        <name>read</name>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+<para>Pointer to chip specific data </para>        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_common_defines.h" line="4149" column="1" bodyfile="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_common_defines.h" bodystart="4149" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="variable" id="structbcm__plp__pai__info__s_1a4a413766dd3969613023cb0bd46330a2" prot="public" static="no" mutable="no">
+        <type>int(*</type>
+        <definition>int(* bcm_plp_pai_info_s::write)(void *user_acc, unsigned int core_addr, unsigned int reg_addr, unsigned int val)</definition>
+        <argsstring>)(void *user_acc, unsigned int core_addr, unsigned int reg_addr, unsigned int val)</argsstring>
+        <name>write</name>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_common_defines.h" line="4150" column="1" bodyfile="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_common_defines.h" bodystart="4150" bodyend="-1"/>
+      </memberdef>
+      </sectiondef>
+    <briefdescription>
+    </briefdescription>
+    <detaileddescription>
+    </detaileddescription>
+    <collaborationgraph>
+      <node id="1322">
+        <label>bcm_plp_pai_info_s</label>
+        <link refid="structbcm__plp__pai__info__s"/>
+        <childnode refid="1323" relation="usage">
+          <edgelabel>pai_phy_config</edgelabel>
+        </childnode>
+      </node>
+      <node id="1323">
+        <label>bcm_plp_pai_phy_config_s</label>
+        <link refid="structbcm__plp__pai__phy__config__s"/>
+      </node>
+    </collaborationgraph>
+    <location file="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_common_defines.h" line="4145" column="1" bodyfile="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_common_defines.h" bodystart="4145" bodyend="4151"/>
+    <listofallmembers>
+      <member refid="structbcm__plp__pai__info__s_1a414529bb23e549c65ab1a9ca05081dfb" prot="public" virt="non-virtual"><scope>bcm_plp_pai_info_s</scope><name>epdm_data</name></member>
+      <member refid="structbcm__plp__pai__info__s_1a586d9e84f79242a79eca89757ec5b662" prot="public" virt="non-virtual"><scope>bcm_plp_pai_info_s</scope><name>operation</name></member>
+      <member refid="structbcm__plp__pai__info__s_1ad9d4d45b5735f2bc35688d0a5fa1c990" prot="public" virt="non-virtual"><scope>bcm_plp_pai_info_s</scope><name>pai_phy_config</name></member>
+      <member refid="structbcm__plp__pai__info__s_1aedc3e2bfd14113f26efe0f88279eff22" prot="public" virt="non-virtual"><scope>bcm_plp_pai_info_s</scope><name>read</name></member>
+      <member refid="structbcm__plp__pai__info__s_1a4a413766dd3969613023cb0bd46330a2" prot="public" virt="non-virtual"><scope>bcm_plp_pai_info_s</scope><name>write</name></member>
+    </listofallmembers>
+  </compounddef>
+</doxygen>

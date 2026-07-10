@@ -1,0 +1,265 @@
+<?xml version='1.0' encoding='UTF-8' standalone='no'?>
+<doxygen xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="compound.xsd" version="1.8.5">
+  <compounddef id="structbcm__plp__secy__sa__ipsec__e__t" kind="struct" prot="public">
+    <compoundname>bcm_plp_secy_sa_ipsec_e_t</compoundname>
+    <includes local="no">epdm_bcm_common_sec_defines.h</includes>
+      <sectiondef kind="public-attrib">
+      <memberdef kind="variable" id="structbcm__plp__secy__sa__ipsec__e__t_1a73fcec8d2959d43e7796b0525c53834f" prot="public" static="no" mutable="no">
+        <type>unsigned char</type>
+        <definition>unsigned char bcm_plp_secy_sa_ipsec_e_t::fsa_in_use</definition>
+        <argsstring></argsstring>
+        <name>fsa_in_use</name>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_common_sec_defines.h" line="1588" column="1" bodyfile="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_common_sec_defines.h" bodystart="1588" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="variable" id="structbcm__plp__secy__sa__ipsec__e__t_1a0d50d8562e6d643084f183d6981ad80f" prot="public" static="no" mutable="no">
+        <type>unsigned char</type>
+        <definition>unsigned char bcm_plp_secy_sa_ipsec_e_t::frollover_mode</definition>
+        <argsstring></argsstring>
+        <name>frollover_mode</name>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_common_sec_defines.h" line="1589" column="1" bodyfile="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_common_sec_defines.h" bodystart="1589" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="variable" id="structbcm__plp__secy__sa__ipsec__e__t_1ac236e954460ac25586bf0457d65fc119" prot="public" static="no" mutable="no">
+        <type>unsigned char</type>
+        <definition>unsigned char bcm_plp_secy_sa_ipsec_e_t::fencr_auth</definition>
+        <argsstring></argsstring>
+        <name>fencr_auth</name>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_common_sec_defines.h" line="1590" column="1" bodyfile="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_common_sec_defines.h" bodystart="1590" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="variable" id="structbcm__plp__secy__sa__ipsec__e__t_1a5677ac8563a721cb77f1da4eb73fbff9" prot="public" static="no" mutable="no">
+        <type>unsigned char</type>
+        <definition>unsigned char bcm_plp_secy_sa_ipsec_e_t::crypto_alg</definition>
+        <argsstring></argsstring>
+        <name>crypto_alg</name>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_common_sec_defines.h" line="1591" column="1" bodyfile="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_common_sec_defines.h" bodystart="1591" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="variable" id="structbcm__plp__secy__sa__ipsec__e__t_1a47a93fd51051ec74d4ffceca5428498c" prot="public" static="no" mutable="no">
+        <type>unsigned char</type>
+        <definition>unsigned char bcm_plp_secy_sa_ipsec_e_t::freplay_check</definition>
+        <argsstring></argsstring>
+        <name>freplay_check</name>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_common_sec_defines.h" line="1592" column="1" bodyfile="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_common_sec_defines.h" bodystart="1592" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="variable" id="structbcm__plp__secy__sa__ipsec__e__t_1ac7f7431b1b18d7a8717482a0138909c6" prot="public" static="no" mutable="no">
+        <type>unsigned char</type>
+        <definition>unsigned char bcm_plp_secy_sa_ipsec_e_t::fig_hdr_insert</definition>
+        <argsstring></argsstring>
+        <name>fig_hdr_insert</name>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_common_sec_defines.h" line="1593" column="1" bodyfile="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_common_sec_defines.h" bodystart="1593" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="variable" id="structbcm__plp__secy__sa__ipsec__e__t_1ac01e72e5ce6e055ed24ee4039f73cadc" prot="public" static="no" mutable="no">
+        <type>unsigned char</type>
+        <definition>unsigned char bcm_plp_secy_sa_ipsec_e_t::fupdate_udp</definition>
+        <argsstring></argsstring>
+        <name>fupdate_udp</name>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_common_sec_defines.h" line="1594" column="1" bodyfile="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_common_sec_defines.h" bodystart="1594" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="variable" id="structbcm__plp__secy__sa__ipsec__e__t_1ad8497a010eadc8359759e70ebde9dfa6" prot="public" static="no" mutable="no">
+        <type>unsigned char</type>
+        <definition>unsigned char bcm_plp_secy_sa_ipsec_e_t::fupdate_ip</definition>
+        <argsstring></argsstring>
+        <name>fupdate_ip</name>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_common_sec_defines.h" line="1595" column="1" bodyfile="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_common_sec_defines.h" bodystart="1595" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="variable" id="structbcm__plp__secy__sa__ipsec__e__t_1a8e29af763a66ef6dd0847cdb2369399c" prot="public" static="no" mutable="no">
+        <type>unsigned char</type>
+        <definition>unsigned char bcm_plp_secy_sa_ipsec_e_t::fnat_udp</definition>
+        <argsstring></argsstring>
+        <name>fnat_udp</name>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_common_sec_defines.h" line="1596" column="1" bodyfile="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_common_sec_defines.h" bodystart="1596" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="variable" id="structbcm__plp__secy__sa__ipsec__e__t_1a6aca2153a1b0b235ea3f3d63c1b88779" prot="public" static="no" mutable="no">
+        <type>unsigned char</type>
+        <definition>unsigned char bcm_plp_secy_sa_ipsec_e_t::fouter_iphdr</definition>
+        <argsstring></argsstring>
+        <name>fouter_iphdr</name>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_common_sec_defines.h" line="1597" column="1" bodyfile="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_common_sec_defines.h" bodystart="1597" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="variable" id="structbcm__plp__secy__sa__ipsec__e__t_1aebfd5a553e6a3b1a0ee2ac521e39ae8f" prot="public" static="no" mutable="no">
+        <type>unsigned char</type>
+        <definition>unsigned char bcm_plp_secy_sa_ipsec_e_t::fconf_protect</definition>
+        <argsstring></argsstring>
+        <name>fconf_protect</name>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_common_sec_defines.h" line="1598" column="1" bodyfile="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_common_sec_defines.h" bodystart="1598" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="variable" id="structbcm__plp__secy__sa__ipsec__e__t_1aee8d4facfba767280d81ac7350d464c9" prot="public" static="no" mutable="no">
+        <type>unsigned char</type>
+        <definition>unsigned char bcm_plp_secy_sa_ipsec_e_t::fprotect_frames</definition>
+        <argsstring></argsstring>
+        <name>fprotect_frames</name>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_common_sec_defines.h" line="1599" column="1" bodyfile="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_common_sec_defines.h" bodystart="1599" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="variable" id="structbcm__plp__secy__sa__ipsec__e__t_1acd8ad44f2106ec95868a0e05e15e8a1e" prot="public" static="no" mutable="no">
+        <type>unsigned char</type>
+        <definition>unsigned char bcm_plp_secy_sa_ipsec_e_t::ftransport</definition>
+        <argsstring></argsstring>
+        <name>ftransport</name>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_common_sec_defines.h" line="1600" column="1" bodyfile="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_common_sec_defines.h" bodystart="1600" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="variable" id="structbcm__plp__secy__sa__ipsec__e__t_1a7b8018ab589ed7c4d5779e18b40ee765" prot="public" static="no" mutable="no">
+        <type>unsigned char</type>
+        <definition>unsigned char bcm_plp_secy_sa_ipsec_e_t::next_hdr</definition>
+        <argsstring></argsstring>
+        <name>next_hdr</name>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_common_sec_defines.h" line="1601" column="1" bodyfile="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_common_sec_defines.h" bodystart="1601" bodyend="-1"/>
+      </memberdef>
+      </sectiondef>
+    <briefdescription>
+    </briefdescription>
+    <detaileddescription>
+<para>SA parameters for IPsec Egress action type</para><para><itemizedlist>
+<listitem><para>fsa_in_use <linebreak/>
+ true - SA is in use, packets classified for it can be transformed <linebreak/>
+ false - SA not in use, packets classified for it can not be transformed <linebreak/>
+ </para></listitem>
+<listitem><para>frollover_mode <linebreak/>
+ true - When nextPN reaching all 1s, it rolls over to value 1 without <linebreak/>
+ a sequence number error generated. <linebreak/>
+ </para></listitem>
+<listitem><para>fencr_auth <linebreak/>
+ true - Encrypt the GHASH output <linebreak/>
+ </para></listitem>
+<listitem><para>crypto_alg <linebreak/>
+ Algorithm for data encryption.<linebreak/>
+ 101b - AES-CTR-128<linebreak/>
+ 111b - AES-CTR-256<linebreak/>
+ </para></listitem>
+<listitem><para>freplay_check <linebreak/>
+ Enabling IPsec replay check with the mask <linebreak/>
+ </para></listitem>
+<listitem><para>fig_hdr_insert <linebreak/>
+ true - enable inserting 4-byte SA-Tag.<linebreak/>
+ false - disable inserting 4-byte SA-Tag <linebreak/>
+ </para></listitem>
+<listitem><para>fupdate_udp <linebreak/>
+ true - If UDP header is present, update length <linebreak/>
+ </para></listitem>
+<listitem><para>fupdate_ip <linebreak/>
+ true - Update outer IP header <linebreak/>
+ </para></listitem>
+<listitem><para>fnat_udp <linebreak/>
+ true - The NAT-T UDP is present after outer IP header <linebreak/>
+ </para></listitem>
+<listitem><para>fouter_iphdr <linebreak/>
+ true - Outer IP header is IPv6 <linebreak/>
+ false - Outer IP header is IPV4 <linebreak/>
+ </para></listitem>
+<listitem><para>fconf_protect <linebreak/>
+ true - enable confidentiality protection <linebreak/>
+ false - disable confidentiality protection <linebreak/>
+ </para></listitem>
+<listitem><para>fprotect_frames <linebreak/>
+ true - enable frame protection <linebreak/>
+ false - bypass frame through device <linebreak/>
+ </para></listitem>
+<listitem><para>ftransport <linebreak/>
+ true - transport mode is used <linebreak/>
+ false - tunnel mode is used <linebreak/>
+ </para></listitem>
+<listitem><para>next_hdr <linebreak/>
+ Next Header byte for Transport mode <linebreak/>
+</para></listitem>
+</itemizedlist>
+</para>    </detaileddescription>
+    <location file="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_common_sec_defines.h" line="1587" column="1" bodyfile="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_common_sec_defines.h" bodystart="1586" bodyend="1602"/>
+    <listofallmembers>
+      <member refid="structbcm__plp__secy__sa__ipsec__e__t_1a5677ac8563a721cb77f1da4eb73fbff9" prot="public" virt="non-virtual"><scope>bcm_plp_secy_sa_ipsec_e_t</scope><name>crypto_alg</name></member>
+      <member refid="structbcm__plp__secy__sa__ipsec__e__t_1aebfd5a553e6a3b1a0ee2ac521e39ae8f" prot="public" virt="non-virtual"><scope>bcm_plp_secy_sa_ipsec_e_t</scope><name>fconf_protect</name></member>
+      <member refid="structbcm__plp__secy__sa__ipsec__e__t_1ac236e954460ac25586bf0457d65fc119" prot="public" virt="non-virtual"><scope>bcm_plp_secy_sa_ipsec_e_t</scope><name>fencr_auth</name></member>
+      <member refid="structbcm__plp__secy__sa__ipsec__e__t_1ac7f7431b1b18d7a8717482a0138909c6" prot="public" virt="non-virtual"><scope>bcm_plp_secy_sa_ipsec_e_t</scope><name>fig_hdr_insert</name></member>
+      <member refid="structbcm__plp__secy__sa__ipsec__e__t_1a8e29af763a66ef6dd0847cdb2369399c" prot="public" virt="non-virtual"><scope>bcm_plp_secy_sa_ipsec_e_t</scope><name>fnat_udp</name></member>
+      <member refid="structbcm__plp__secy__sa__ipsec__e__t_1a6aca2153a1b0b235ea3f3d63c1b88779" prot="public" virt="non-virtual"><scope>bcm_plp_secy_sa_ipsec_e_t</scope><name>fouter_iphdr</name></member>
+      <member refid="structbcm__plp__secy__sa__ipsec__e__t_1aee8d4facfba767280d81ac7350d464c9" prot="public" virt="non-virtual"><scope>bcm_plp_secy_sa_ipsec_e_t</scope><name>fprotect_frames</name></member>
+      <member refid="structbcm__plp__secy__sa__ipsec__e__t_1a47a93fd51051ec74d4ffceca5428498c" prot="public" virt="non-virtual"><scope>bcm_plp_secy_sa_ipsec_e_t</scope><name>freplay_check</name></member>
+      <member refid="structbcm__plp__secy__sa__ipsec__e__t_1a0d50d8562e6d643084f183d6981ad80f" prot="public" virt="non-virtual"><scope>bcm_plp_secy_sa_ipsec_e_t</scope><name>frollover_mode</name></member>
+      <member refid="structbcm__plp__secy__sa__ipsec__e__t_1a73fcec8d2959d43e7796b0525c53834f" prot="public" virt="non-virtual"><scope>bcm_plp_secy_sa_ipsec_e_t</scope><name>fsa_in_use</name></member>
+      <member refid="structbcm__plp__secy__sa__ipsec__e__t_1acd8ad44f2106ec95868a0e05e15e8a1e" prot="public" virt="non-virtual"><scope>bcm_plp_secy_sa_ipsec_e_t</scope><name>ftransport</name></member>
+      <member refid="structbcm__plp__secy__sa__ipsec__e__t_1ad8497a010eadc8359759e70ebde9dfa6" prot="public" virt="non-virtual"><scope>bcm_plp_secy_sa_ipsec_e_t</scope><name>fupdate_ip</name></member>
+      <member refid="structbcm__plp__secy__sa__ipsec__e__t_1ac01e72e5ce6e055ed24ee4039f73cadc" prot="public" virt="non-virtual"><scope>bcm_plp_secy_sa_ipsec_e_t</scope><name>fupdate_udp</name></member>
+      <member refid="structbcm__plp__secy__sa__ipsec__e__t_1a7b8018ab589ed7c4d5779e18b40ee765" prot="public" virt="non-virtual"><scope>bcm_plp_secy_sa_ipsec_e_t</scope><name>next_hdr</name></member>
+    </listofallmembers>
+  </compounddef>
+</doxygen>

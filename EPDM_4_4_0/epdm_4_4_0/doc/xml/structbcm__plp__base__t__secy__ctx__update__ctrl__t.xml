@@ -1,0 +1,45 @@
+<?xml version='1.0' encoding='UTF-8' standalone='no'?>
+<doxygen xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="compound.xsd" version="1.8.5">
+  <compounddef id="structbcm__plp__base__t__secy__ctx__update__ctrl__t" kind="struct" prot="public">
+    <compoundname>bcm_plp_base_t_secy_ctx_update_ctrl_t</compoundname>
+    <includes local="no">epdm_bcm_base_t_common_sec_defines.h</includes>
+      <sectiondef kind="public-attrib">
+      <memberdef kind="variable" id="structbcm__plp__base__t__secy__ctx__update__ctrl__t_1a25c56236b2f291dff68af9b298780001" prot="public" static="no" mutable="no">
+        <type>unsigned char</type>
+        <definition>unsigned char bcm_plp_base_t_secy_ctx_update_ctrl_t::fthreshold_mode</definition>
+        <argsstring></argsstring>
+        <name>fthreshold_mode</name>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+<para>0b = strict comparison<linebreak/>
+1b = greater or equal comparison </para>        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_base_t_common_sec_defines.h" line="982" column="1" bodyfile="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_base_t_common_sec_defines.h" bodystart="982" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="variable" id="structbcm__plp__base__t__secy__ctx__update__ctrl__t_1a2cbe5ff69e8b8af5e220979e4f4d9fdf" prot="public" static="no" mutable="no">
+        <type>unsigned char</type>
+        <definition>unsigned char bcm_plp_base_t_secy_ctx_update_ctrl_t::update_threshold_value</definition>
+        <argsstring></argsstring>
+        <name>update_threshold_value</name>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+<para>Threshold value used to trigger a context update through the context update interface </para>        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_base_t_common_sec_defines.h" line="986" column="1" bodyfile="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_base_t_common_sec_defines.h" bodystart="986" bodyend="-1"/>
+      </memberdef>
+      </sectiondef>
+    <briefdescription>
+    </briefdescription>
+    <detaileddescription>
+<para>Context update control </para>    </detaileddescription>
+    <location file="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_base_t_common_sec_defines.h" line="979" column="1" bodyfile="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_base_t_common_sec_defines.h" bodystart="978" bodyend="987"/>
+    <listofallmembers>
+      <member refid="structbcm__plp__base__t__secy__ctx__update__ctrl__t_1a25c56236b2f291dff68af9b298780001" prot="public" virt="non-virtual"><scope>bcm_plp_base_t_secy_ctx_update_ctrl_t</scope><name>fthreshold_mode</name></member>
+      <member refid="structbcm__plp__base__t__secy__ctx__update__ctrl__t_1a2cbe5ff69e8b8af5e220979e4f4d9fdf" prot="public" virt="non-virtual"><scope>bcm_plp_base_t_secy_ctx_update_ctrl_t</scope><name>update_threshold_value</name></member>
+    </listofallmembers>
+  </compounddef>
+</doxygen>

@@ -1,0 +1,96 @@
+<?xml version='1.0' encoding='UTF-8' standalone='no'?>
+<doxygen xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="compound.xsd" version="1.8.5">
+  <compounddef id="structbcm__plp__laneswap__map__s" kind="struct" prot="public">
+    <compoundname>bcm_plp_laneswap_map_s</compoundname>
+    <includes local="no">epdm_bcm_common_defines.h</includes>
+      <sectiondef kind="public-attrib">
+      <memberdef kind="variable" id="structbcm__plp__laneswap__map__s_1a1c31ddd1995911bab662a79278e40293" prot="public" static="no" mutable="no">
+        <type>unsigned int</type>
+        <definition>unsigned int bcm_plp_laneswap_map_s::num_of_lanes</definition>
+        <argsstring></argsstring>
+        <name>num_of_lanes</name>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_common_defines.h" line="1821" column="1" bodyfile="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_common_defines.h" bodystart="1821" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="variable" id="structbcm__plp__laneswap__map__s_1a251e8ccc5429093890006a81d0a87a9d" prot="public" static="no" mutable="no">
+        <type>unsigned int</type>
+        <definition>unsigned int bcm_plp_laneswap_map_s::lanswap_map[MAX_LANES_PER_CORE]</definition>
+        <argsstring>[MAX_LANES_PER_CORE]</argsstring>
+        <name>lanswap_map</name>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_common_defines.h" line="1827" column="1" bodyfile="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_common_defines.h" bodystart="1827" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="variable" id="structbcm__plp__laneswap__map__s_1ae2fd793fac43461a8e83e250bcb74f94" prot="public" static="no" mutable="no">
+        <type>unsigned int</type>
+        <definition>unsigned int bcm_plp_laneswap_map_s::lane_map_rx[MAX_LANES_PER_CORE]</definition>
+        <argsstring>[MAX_LANES_PER_CORE]</argsstring>
+        <name>lane_map_rx</name>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_common_defines.h" line="1829" column="1" bodyfile="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_common_defines.h" bodystart="1829" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="variable" id="structbcm__plp__laneswap__map__s_1a259748de5c0523431ea6762abf4c3a6b" prot="public" static="no" mutable="no">
+        <type>union bcm_plp_laneswap_map_s::@0</type>
+        <definition>union bcm_plp_laneswap_map_s::@0 bcm_plp_laneswap_map_s::@1</definition>
+        <argsstring></argsstring>
+        <name>@1</name>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_common_defines.h" line="1830" column="1"/>
+      </memberdef>
+      <memberdef kind="variable" id="structbcm__plp__laneswap__map__s_1a6f5a1399a230a253814597cbf2b08234" prot="public" static="no" mutable="no">
+        <type>unsigned int</type>
+        <definition>unsigned int bcm_plp_laneswap_map_s::lane_map_tx[MAX_LANES_PER_CORE]</definition>
+        <argsstring>[MAX_LANES_PER_CORE]</argsstring>
+        <name>lane_map_tx</name>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_common_defines.h" line="1832" column="1" bodyfile="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_common_defines.h" bodystart="1832" bodyend="-1"/>
+      </memberdef>
+      </sectiondef>
+    <briefdescription>
+    </briefdescription>
+    <detaileddescription>
+<para>Lane swap configuration using TX/RX map</para><para><itemizedlist>
+<listitem><para>num_of_lanes <linebreak/>
+ Number of elements in lane_map_rx/tx arrays <linebreak/>
+ </para></listitem>
+<listitem><para>lane_map_rx <linebreak/>
+ lane_map_rx[x]=y means that rx lane x is mapped to rx lane y <linebreak/>
+ </para></listitem>
+<listitem><para>lane_map_tx <linebreak/>
+ lane_map_tx[x]=y means that tx lane x is mapped to tx lane y <linebreak/>
+</para></listitem>
+</itemizedlist>
+</para>    </detaileddescription>
+    <location file="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_common_defines.h" line="1819" column="1" bodyfile="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_common_defines.h" bodystart="1819" bodyend="1833"/>
+    <listofallmembers>
+      <member refid="structbcm__plp__laneswap__map__s_1ae2fd793fac43461a8e83e250bcb74f94" prot="public" virt="non-virtual"><scope>bcm_plp_laneswap_map_s</scope><name>lane_map_rx</name></member>
+      <member refid="structbcm__plp__laneswap__map__s_1a6f5a1399a230a253814597cbf2b08234" prot="public" virt="non-virtual"><scope>bcm_plp_laneswap_map_s</scope><name>lane_map_tx</name></member>
+      <member refid="structbcm__plp__laneswap__map__s_1a251e8ccc5429093890006a81d0a87a9d" prot="public" virt="non-virtual"><scope>bcm_plp_laneswap_map_s</scope><name>lanswap_map</name></member>
+      <member refid="structbcm__plp__laneswap__map__s_1a1c31ddd1995911bab662a79278e40293" prot="public" virt="non-virtual"><scope>bcm_plp_laneswap_map_s</scope><name>num_of_lanes</name></member>
+    </listofallmembers>
+  </compounddef>
+</doxygen>

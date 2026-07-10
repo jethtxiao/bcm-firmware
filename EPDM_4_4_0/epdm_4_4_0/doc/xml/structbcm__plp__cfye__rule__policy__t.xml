@@ -1,0 +1,123 @@
+<?xml version='1.0' encoding='UTF-8' standalone='no'?>
+<doxygen xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="compound.xsd" version="1.8.5">
+  <compounddef id="structbcm__plp__cfye__rule__policy__t" kind="struct" prot="public">
+    <compoundname>bcm_plp_cfye_rule_policy_t</compoundname>
+    <includes local="no">epdm_bcm_common_sec_defines.h</includes>
+      <sectiondef kind="public-attrib">
+      <memberdef kind="variable" id="structbcm__plp__cfye__rule__policy__t_1a1d3ea2f6bc01f5baec9eb75a44ef011e" prot="public" static="no" mutable="no">
+        <type><ref refid="epdm__bcm__common__sec__defines_8h_1adc44d95472d045b5a6e0e0a6ad162062" kindref="member">bcm_plp_cfye_vport_handle_t</ref></type>
+        <definition>bcm_plp_cfye_vport_handle_t bcm_plp_cfye_rule_policy_t::vport_handle</definition>
+        <argsstring></argsstring>
+        <name>vport_handle</name>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_common_sec_defines.h" line="1039" column="1" bodyfile="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_common_sec_defines.h" bodystart="1039" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="variable" id="structbcm__plp__cfye__rule__policy__t_1ac51c9040971d464f939d1fa814183fbf" prot="public" static="no" mutable="no">
+        <type>unsigned char</type>
+        <definition>unsigned char bcm_plp_cfye_rule_policy_t::priority</definition>
+        <argsstring></argsstring>
+        <name>priority</name>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_common_sec_defines.h" line="1040" column="1" bodyfile="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_common_sec_defines.h" bodystart="1040" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="variable" id="structbcm__plp__cfye__rule__policy__t_1aeae06aa1d3d5ede2a7463ec207d820f7" prot="public" static="no" mutable="no">
+        <type>unsigned char</type>
+        <definition>unsigned char bcm_plp_cfye_rule_policy_t::fdrop</definition>
+        <argsstring></argsstring>
+        <name>fdrop</name>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_common_sec_defines.h" line="1041" column="1" bodyfile="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_common_sec_defines.h" bodystart="1041" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="variable" id="structbcm__plp__cfye__rule__policy__t_1af1a7f9fe6d2ffcd565df7bc6e07f347d" prot="public" static="no" mutable="no">
+        <type>unsigned char</type>
+        <definition>unsigned char bcm_plp_cfye_rule_policy_t::fcontrol_packet</definition>
+        <argsstring></argsstring>
+        <name>fcontrol_packet</name>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_common_sec_defines.h" line="1042" column="1" bodyfile="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_common_sec_defines.h" bodystart="1042" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="variable" id="structbcm__plp__cfye__rule__policy__t_1a52a06d31e34b6f0b82a96c58b8ef839e" prot="public" static="no" mutable="no">
+        <type>unsigned char</type>
+        <definition>unsigned char bcm_plp_cfye_rule_policy_t::an</definition>
+        <argsstring></argsstring>
+        <name>an</name>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_common_sec_defines.h" line="1043" column="1" bodyfile="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_common_sec_defines.h" bodystart="1043" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="variable" id="structbcm__plp__cfye__rule__policy__t_1a6a3ab5590fe37ffcc85a207e1f56b3c4" prot="public" static="no" mutable="no">
+        <type>unsigned char</type>
+        <definition>unsigned char bcm_plp_cfye_rule_policy_t::fcontrol_packet_sub</definition>
+        <argsstring></argsstring>
+        <name>fcontrol_packet_sub</name>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_common_sec_defines.h" line="1044" column="1" bodyfile="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_common_sec_defines.h" bodystart="1044" bodyend="-1"/>
+      </memberdef>
+      </sectiondef>
+    <briefdescription>
+    </briefdescription>
+    <detaileddescription>
+<para>vPort matching rule policy</para><para><itemizedlist>
+<listitem><para>vport_handle <linebreak/>
+ vPort handle obtained via bcm_plp_cfye_vPort_Add() function <linebreak/>
+ </para></listitem>
+<listitem><para>priority <linebreak/>
+ Priority value that is used to resolve multiple rule matches. <linebreak/>
+ When multiple rules are hit by a packet simultaneously, the rule with <linebreak/>
+ the higher priority value will be returned. If multiple rules with <linebreak/>
+ an identical priority value are hit, the rule with the lowest rule index is used. <linebreak/>
+ </para></listitem>
+<listitem><para>fdrop <linebreak/>
+ true : drop the packet <linebreak/>
+ </para></listitem>
+<listitem><para>fcontrol_packet <linebreak/>
+ true : process the packet as controlled <linebreak/>
+ </para></listitem>
+<listitem><para>an <linebreak/>
+ vPort to SA association number <linebreak/>
+ </para></listitem>
+<listitem><para>fcontrol_packet_sub <linebreak/>
+ true: mark packets matching the rule as subset control packets <linebreak/>
+</para></listitem>
+</itemizedlist>
+</para>    </detaileddescription>
+    <location file="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_common_sec_defines.h" line="1038" column="1" bodyfile="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_common_sec_defines.h" bodystart="1038" bodyend="1045"/>
+    <listofallmembers>
+      <member refid="structbcm__plp__cfye__rule__policy__t_1a52a06d31e34b6f0b82a96c58b8ef839e" prot="public" virt="non-virtual"><scope>bcm_plp_cfye_rule_policy_t</scope><name>an</name></member>
+      <member refid="structbcm__plp__cfye__rule__policy__t_1af1a7f9fe6d2ffcd565df7bc6e07f347d" prot="public" virt="non-virtual"><scope>bcm_plp_cfye_rule_policy_t</scope><name>fcontrol_packet</name></member>
+      <member refid="structbcm__plp__cfye__rule__policy__t_1a6a3ab5590fe37ffcc85a207e1f56b3c4" prot="public" virt="non-virtual"><scope>bcm_plp_cfye_rule_policy_t</scope><name>fcontrol_packet_sub</name></member>
+      <member refid="structbcm__plp__cfye__rule__policy__t_1aeae06aa1d3d5ede2a7463ec207d820f7" prot="public" virt="non-virtual"><scope>bcm_plp_cfye_rule_policy_t</scope><name>fdrop</name></member>
+      <member refid="structbcm__plp__cfye__rule__policy__t_1ac51c9040971d464f939d1fa814183fbf" prot="public" virt="non-virtual"><scope>bcm_plp_cfye_rule_policy_t</scope><name>priority</name></member>
+      <member refid="structbcm__plp__cfye__rule__policy__t_1a1d3ea2f6bc01f5baec9eb75a44ef011e" prot="public" virt="non-virtual"><scope>bcm_plp_cfye_rule_policy_t</scope><name>vport_handle</name></member>
+    </listofallmembers>
+  </compounddef>
+</doxygen>

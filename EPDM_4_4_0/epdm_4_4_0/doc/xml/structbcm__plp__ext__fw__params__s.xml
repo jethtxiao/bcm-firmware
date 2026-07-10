@@ -1,0 +1,67 @@
+<?xml version='1.0' encoding='UTF-8' standalone='no'?>
+<doxygen xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="compound.xsd" version="1.8.5">
+  <compounddef id="structbcm__plp__ext__fw__params__s" kind="struct" prot="public">
+    <compoundname>bcm_plp_ext_fw_params_s</compoundname>
+    <includes local="no">epdm_bcm_common_defines.h</includes>
+      <sectiondef kind="public-attrib">
+      <memberdef kind="variable" id="structbcm__plp__ext__fw__params__s_1ab48453456cee92f5eb31a6dd3196a04d" prot="public" static="no" mutable="no">
+        <type>unsigned char *</type>
+        <definition>unsigned char* bcm_plp_ext_fw_params_s::firmware_address</definition>
+        <argsstring></argsstring>
+        <name>firmware_address</name>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_common_defines.h" line="1950" column="1" bodyfile="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_common_defines.h" bodystart="1950" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="variable" id="structbcm__plp__ext__fw__params__s_1acaeec0f03c2de4ca34904554e3d37a7e" prot="public" static="no" mutable="no">
+        <type>unsigned int</type>
+        <definition>unsigned int bcm_plp_ext_fw_params_s::fw_length</definition>
+        <argsstring></argsstring>
+        <name>fw_length</name>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_common_defines.h" line="1951" column="1" bodyfile="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_common_defines.h" bodystart="1951" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="variable" id="structbcm__plp__ext__fw__params__s_1acbe0dfcb5aa9713d7bb59ddc32950434" prot="public" static="no" mutable="no">
+        <type>unsigned int</type>
+        <definition>unsigned int bcm_plp_ext_fw_params_s::transfer_size</definition>
+        <argsstring></argsstring>
+        <name>transfer_size</name>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_common_defines.h" line="1952" column="1" bodyfile="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_common_defines.h" bodystart="1952" bodyend="-1"/>
+      </memberdef>
+      </sectiondef>
+    <briefdescription>
+    </briefdescription>
+    <detaileddescription>
+<para>bcm_plp_ext_fw_params_t This structure is used to get the external firmware information from user <itemizedlist>
+<listitem><para>firmware_address <linebreak/>
+ Firmware Buffer address provided by the application </para></listitem>
+<listitem><para>fw_length <linebreak/>
+ Total size of the firmware microcode to download </para></listitem>
+<listitem><para>transfer_size <linebreak/>
+ Transfer size is the size of the buffer that the application to provide for a single transfer.<linebreak/>
+ If total firmaware size is greater than the transfer size, the firmware loader (bcm_firmware_loader_f) function will be called multiple times until total size of firmware ucode is downloaded. Minimum transfer size is 32 bytes. The transfer size has to be an even number, otherwise an error will be returned </para></listitem>
+</itemizedlist>
+</para>    </detaileddescription>
+    <location file="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_common_defines.h" line="1949" column="1" bodyfile="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_common_defines.h" bodystart="1949" bodyend="1953"/>
+    <listofallmembers>
+      <member refid="structbcm__plp__ext__fw__params__s_1ab48453456cee92f5eb31a6dd3196a04d" prot="public" virt="non-virtual"><scope>bcm_plp_ext_fw_params_s</scope><name>firmware_address</name></member>
+      <member refid="structbcm__plp__ext__fw__params__s_1acaeec0f03c2de4ca34904554e3d37a7e" prot="public" virt="non-virtual"><scope>bcm_plp_ext_fw_params_s</scope><name>fw_length</name></member>
+      <member refid="structbcm__plp__ext__fw__params__s_1acbe0dfcb5aa9713d7bb59ddc32950434" prot="public" virt="non-virtual"><scope>bcm_plp_ext_fw_params_s</scope><name>transfer_size</name></member>
+    </listofallmembers>
+  </compounddef>
+</doxygen>

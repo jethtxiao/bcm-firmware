@@ -1,0 +1,128 @@
+<?xml version='1.0' encoding='UTF-8' standalone='no'?>
+<doxygen xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="compound.xsd" version="1.8.5">
+  <compounddef id="structbcm__plp__base__t__cable__diag__s" kind="struct" prot="public">
+    <compoundname>bcm_plp_base_t_cable_diag_s</compoundname>
+    <includes local="no">epdm_bcm_common_defines.h</includes>
+      <sectiondef kind="public-attrib">
+      <memberdef kind="variable" id="structbcm__plp__base__t__cable__diag__s_1a0a2c3d3c7c8e5e92b2e2a9701a9b4e03" prot="public" static="no" mutable="no">
+        <type><ref refid="epdm__bcm__common__defines_8h_1a89e2d979d24cf5f492943bb8ece2e9d3" kindref="member">bcm_plp_base_t_cable_state_t</ref></type>
+        <definition>bcm_plp_base_t_cable_state_t bcm_plp_base_t_cable_diag_s::state</definition>
+        <argsstring></argsstring>
+        <name>state</name>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+<para>state of all pairs </para>        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_common_defines.h" line="2773" column="1" bodyfile="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_common_defines.h" bodystart="2773" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="variable" id="structbcm__plp__base__t__cable__diag__s_1aaa388afb67926441e276bf88f0201a0b" prot="public" static="no" mutable="no">
+        <type>int</type>
+        <definition>int bcm_plp_base_t_cable_diag_s::npairs</definition>
+        <argsstring></argsstring>
+        <name>npairs</name>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+<para>number of pairs </para>        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_common_defines.h" line="2774" column="1" bodyfile="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_common_defines.h" bodystart="2774" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="variable" id="structbcm__plp__base__t__cable__diag__s_1a11f854f06b7dd79f155c556f512b52a1" prot="public" static="no" mutable="no">
+        <type><ref refid="epdm__bcm__common__defines_8h_1a89e2d979d24cf5f492943bb8ece2e9d3" kindref="member">bcm_plp_base_t_cable_state_t</ref></type>
+        <definition>bcm_plp_base_t_cable_state_t bcm_plp_base_t_cable_diag_s::pair_state[4]</definition>
+        <argsstring>[4]</argsstring>
+        <name>pair_state</name>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+<para>pair state </para>        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_common_defines.h" line="2775" column="1" bodyfile="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_common_defines.h" bodystart="2775" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="variable" id="structbcm__plp__base__t__cable__diag__s_1a1d701ebc4756d4c6b8eac2c545ea7fd8" prot="public" static="no" mutable="no">
+        <type>int</type>
+        <definition>int bcm_plp_base_t_cable_diag_s::pair_len[4]</definition>
+        <argsstring>[4]</argsstring>
+        <name>pair_len</name>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+<para>pair length in meters </para>        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_common_defines.h" line="2776" column="1" bodyfile="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_common_defines.h" bodystart="2776" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="variable" id="structbcm__plp__base__t__cable__diag__s_1ac06bc355afd1da647bba61a014b2b91d" prot="public" static="no" mutable="no">
+        <type>int</type>
+        <definition>int bcm_plp_base_t_cable_diag_s::fuzz_len</definition>
+        <argsstring></argsstring>
+        <name>fuzz_len</name>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+<para>len values +/- this </para>        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_common_defines.h" line="2777" column="1" bodyfile="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_common_defines.h" bodystart="2777" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="variable" id="structbcm__plp__base__t__cable__diag__s_1a61a41e2d7803ec7c02b660de7bd0ac43" prot="public" static="no" mutable="no">
+        <type>int</type>
+        <definition>int bcm_plp_base_t_cable_diag_s::ecd_unit</definition>
+        <argsstring></argsstring>
+        <name>ecd_unit</name>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+<para>cable length unit </para>        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_common_defines.h" line="2778" column="1" bodyfile="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_common_defines.h" bodystart="2778" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="variable" id="structbcm__plp__base__t__cable__diag__s_1a7774b014c0b436cc18f246d47b6fa28d" prot="public" static="no" mutable="no">
+        <type>int</type>
+        <definition>int bcm_plp_base_t_cable_diag_s::cable_type</definition>
+        <argsstring></argsstring>
+        <name>cable_type</name>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+<para>Cable type for applicable PHYs 0 = cat6a cable and 10G link partner 1 = cat5e cable and 10G link partner 2 = cat6 cable and 10G link partner 3 = cat6a cable and Gphy link partner 4 = cat5e and Gphy link partner </para>        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_common_defines.h" line="2779" column="1" bodyfile="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_common_defines.h" bodystart="2779" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="variable" id="structbcm__plp__base__t__cable__diag__s_1a13afc2d750cc6bf7e91c9800c13bc76a" prot="public" static="no" mutable="no">
+        <type>int</type>
+        <definition>int bcm_plp_base_t_cable_diag_s::partner_power</definition>
+        <argsstring></argsstring>
+        <name>partner_power</name>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+<para>link partner power status for applicable PHYs For all applicable PHYs 0 = link partner powered UP 2 = link partner powered DOWN </para>        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_common_defines.h" line="2786" column="1" bodyfile="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_common_defines.h" bodystart="2786" bodyend="-1"/>
+      </memberdef>
+      </sectiondef>
+    <briefdescription>
+    </briefdescription>
+    <detaileddescription>
+    </detaileddescription>
+    <location file="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_common_defines.h" line="2772" column="1" bodyfile="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_common_defines.h" bodystart="2772" bodyend="2791"/>
+    <listofallmembers>
+      <member refid="structbcm__plp__base__t__cable__diag__s_1a7774b014c0b436cc18f246d47b6fa28d" prot="public" virt="non-virtual"><scope>bcm_plp_base_t_cable_diag_s</scope><name>cable_type</name></member>
+      <member refid="structbcm__plp__base__t__cable__diag__s_1a61a41e2d7803ec7c02b660de7bd0ac43" prot="public" virt="non-virtual"><scope>bcm_plp_base_t_cable_diag_s</scope><name>ecd_unit</name></member>
+      <member refid="structbcm__plp__base__t__cable__diag__s_1ac06bc355afd1da647bba61a014b2b91d" prot="public" virt="non-virtual"><scope>bcm_plp_base_t_cable_diag_s</scope><name>fuzz_len</name></member>
+      <member refid="structbcm__plp__base__t__cable__diag__s_1aaa388afb67926441e276bf88f0201a0b" prot="public" virt="non-virtual"><scope>bcm_plp_base_t_cable_diag_s</scope><name>npairs</name></member>
+      <member refid="structbcm__plp__base__t__cable__diag__s_1a1d701ebc4756d4c6b8eac2c545ea7fd8" prot="public" virt="non-virtual"><scope>bcm_plp_base_t_cable_diag_s</scope><name>pair_len</name></member>
+      <member refid="structbcm__plp__base__t__cable__diag__s_1a11f854f06b7dd79f155c556f512b52a1" prot="public" virt="non-virtual"><scope>bcm_plp_base_t_cable_diag_s</scope><name>pair_state</name></member>
+      <member refid="structbcm__plp__base__t__cable__diag__s_1a13afc2d750cc6bf7e91c9800c13bc76a" prot="public" virt="non-virtual"><scope>bcm_plp_base_t_cable_diag_s</scope><name>partner_power</name></member>
+      <member refid="structbcm__plp__base__t__cable__diag__s_1a0a2c3d3c7c8e5e92b2e2a9701a9b4e03" prot="public" virt="non-virtual"><scope>bcm_plp_base_t_cable_diag_s</scope><name>state</name></member>
+    </listofallmembers>
+  </compounddef>
+</doxygen>

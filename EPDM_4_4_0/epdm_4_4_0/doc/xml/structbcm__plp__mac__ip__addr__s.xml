@@ -1,0 +1,58 @@
+<?xml version='1.0' encoding='UTF-8' standalone='no'?>
+<doxygen xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="compound.xsd" version="1.8.5">
+  <compounddef id="structbcm__plp__mac__ip__addr__s" kind="struct" prot="public">
+    <compoundname>bcm_plp_mac_ip_addr_s</compoundname>
+    <includes local="no">epdm_bcm_common_defines.h</includes>
+      <sectiondef kind="public-attrib">
+      <memberdef kind="variable" id="structbcm__plp__mac__ip__addr__s_1aa637ef266c4100f5e3d768e6636946f2" prot="public" static="no" mutable="no">
+        <type>unsigned char</type>
+        <definition>unsigned char bcm_plp_mac_ip_addr_s::ip_addr[4]</definition>
+        <argsstring>[4]</argsstring>
+        <name>ip_addr</name>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+<para>ipv4 address </para>        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_common_defines.h" line="2921" column="1" bodyfile="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_common_defines.h" bodystart="2921" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="variable" id="structbcm__plp__mac__ip__addr__s_1abbc759f8d49b335c4c7f4e65db755906" prot="public" static="no" mutable="no">
+        <type>unsigned char</type>
+        <definition>unsigned char bcm_plp_mac_ip_addr_s::mac_addr[6]</definition>
+        <argsstring>[6]</argsstring>
+        <name>mac_addr</name>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+<para>mac address </para>        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_common_defines.h" line="2922" column="1" bodyfile="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_common_defines.h" bodystart="2922" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="variable" id="structbcm__plp__mac__ip__addr__s_1afaf28f3d0cd9e6d83b3d784074de007b" prot="public" static="no" mutable="no">
+        <type>unsigned char</type>
+        <definition>unsigned char bcm_plp_mac_ip_addr_s::ip6_addr[16]</definition>
+        <argsstring>[16]</argsstring>
+        <name>ip6_addr</name>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+<para>ipv6 address </para>        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_common_defines.h" line="2923" column="1" bodyfile="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_common_defines.h" bodystart="2923" bodyend="-1"/>
+      </memberdef>
+      </sectiondef>
+    <briefdescription>
+    </briefdescription>
+    <detaileddescription>
+    </detaileddescription>
+    <location file="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_common_defines.h" line="2920" column="1" bodyfile="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_common_defines.h" bodystart="2920" bodyend="2924"/>
+    <listofallmembers>
+      <member refid="structbcm__plp__mac__ip__addr__s_1afaf28f3d0cd9e6d83b3d784074de007b" prot="public" virt="non-virtual"><scope>bcm_plp_mac_ip_addr_s</scope><name>ip6_addr</name></member>
+      <member refid="structbcm__plp__mac__ip__addr__s_1aa637ef266c4100f5e3d768e6636946f2" prot="public" virt="non-virtual"><scope>bcm_plp_mac_ip_addr_s</scope><name>ip_addr</name></member>
+      <member refid="structbcm__plp__mac__ip__addr__s_1abbc759f8d49b335c4c7f4e65db755906" prot="public" virt="non-virtual"><scope>bcm_plp_mac_ip_addr_s</scope><name>mac_addr</name></member>
+    </listofallmembers>
+  </compounddef>
+</doxygen>

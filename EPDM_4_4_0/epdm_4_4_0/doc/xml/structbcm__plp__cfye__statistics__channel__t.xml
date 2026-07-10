@@ -1,0 +1,174 @@
+<?xml version='1.0' encoding='UTF-8' standalone='no'?>
+<doxygen xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="compound.xsd" version="1.8.5">
+  <compounddef id="structbcm__plp__cfye__statistics__channel__t" kind="struct" prot="public">
+    <compoundname>bcm_plp_cfye_statistics_channel_t</compoundname>
+    <includes local="no">epdm_bcm_common_sec_defines.h</includes>
+      <sectiondef kind="public-attrib">
+      <memberdef kind="variable" id="structbcm__plp__cfye__statistics__channel__t_1aeb4d5d76ee45dfe382f21cbc166ae8a9" prot="public" static="no" mutable="no">
+        <type><ref refid="structbcm__plp__cfye__stat__counter__t" kindref="compound">bcm_plp_cfye_stat_counter_t</ref></type>
+        <definition>bcm_plp_cfye_stat_counter_t bcm_plp_cfye_statistics_channel_t::tcam_hit_multiple</definition>
+        <argsstring></argsstring>
+        <name>tcam_hit_multiple</name>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+<para>Number of packets that hit multiple TCAM entries </para>        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_common_sec_defines.h" line="3267" column="1" bodyfile="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_common_sec_defines.h" bodystart="3267" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="variable" id="structbcm__plp__cfye__statistics__channel__t_1ac8c4dd43b8019a15a6fcbd88767ac54d" prot="public" static="no" mutable="no">
+        <type><ref refid="structbcm__plp__cfye__stat__counter__t" kindref="compound">bcm_plp_cfye_stat_counter_t</ref></type>
+        <definition>bcm_plp_cfye_stat_counter_t bcm_plp_cfye_statistics_channel_t::header_parser_dropped_pkts</definition>
+        <argsstring></argsstring>
+        <name>header_parser_dropped_pkts</name>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+<para>Number of packets that were dropped by header parser </para>        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_common_sec_defines.h" line="3269" column="1" bodyfile="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_common_sec_defines.h" bodystart="3269" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="variable" id="structbcm__plp__cfye__statistics__channel__t_1a87eeb8d5c833c7c08df1bf8241e2be66" prot="public" static="no" mutable="no">
+        <type><ref refid="structbcm__plp__cfye__stat__counter__t" kindref="compound">bcm_plp_cfye_stat_counter_t</ref></type>
+        <definition>bcm_plp_cfye_stat_counter_t bcm_plp_cfye_statistics_channel_t::tcam_miss</definition>
+        <argsstring></argsstring>
+        <name>tcam_miss</name>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+<para>Number of packets that missed TCAM lookup </para>        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_common_sec_defines.h" line="3271" column="1" bodyfile="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_common_sec_defines.h" bodystart="3271" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="variable" id="structbcm__plp__cfye__statistics__channel__t_1a77a03d7fb69506d099a258c2037a6dc8" prot="public" static="no" mutable="no">
+        <type><ref refid="structbcm__plp__cfye__stat__counter__t" kindref="compound">bcm_plp_cfye_stat_counter_t</ref></type>
+        <definition>bcm_plp_cfye_stat_counter_t bcm_plp_cfye_statistics_channel_t::pkts_ctrl</definition>
+        <argsstring></argsstring>
+        <name>pkts_ctrl</name>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+<para>Number of control packets </para>        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_common_sec_defines.h" line="3273" column="1" bodyfile="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_common_sec_defines.h" bodystart="3273" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="variable" id="structbcm__plp__cfye__statistics__channel__t_1a489a385ac450fc24f2b47c3a1f5648af" prot="public" static="no" mutable="no">
+        <type><ref refid="structbcm__plp__cfye__stat__counter__t" kindref="compound">bcm_plp_cfye_stat_counter_t</ref></type>
+        <definition>bcm_plp_cfye_stat_counter_t bcm_plp_cfye_statistics_channel_t::pkts_data</definition>
+        <argsstring></argsstring>
+        <name>pkts_data</name>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+<para>Number of data packets </para>        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_common_sec_defines.h" line="3275" column="1" bodyfile="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_common_sec_defines.h" bodystart="3275" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="variable" id="structbcm__plp__cfye__statistics__channel__t_1a98b8a75eb2087e2d5c33619e36480dfa" prot="public" static="no" mutable="no">
+        <type><ref refid="structbcm__plp__cfye__stat__counter__t" kindref="compound">bcm_plp_cfye_stat_counter_t</ref></type>
+        <definition>bcm_plp_cfye_stat_counter_t bcm_plp_cfye_statistics_channel_t::pkts_dropped</definition>
+        <argsstring></argsstring>
+        <name>pkts_dropped</name>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+<para>Number of packets that were dropped </para>        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_common_sec_defines.h" line="3277" column="1" bodyfile="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_common_sec_defines.h" bodystart="3277" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="variable" id="structbcm__plp__cfye__statistics__channel__t_1a7b7bfa68d0bbf6c1105815156d59c50e" prot="public" static="no" mutable="no">
+        <type><ref refid="structbcm__plp__cfye__stat__counter__t" kindref="compound">bcm_plp_cfye_stat_counter_t</ref></type>
+        <definition>bcm_plp_cfye_stat_counter_t bcm_plp_cfye_statistics_channel_t::pkts_err_in</definition>
+        <argsstring></argsstring>
+        <name>pkts_err_in</name>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+<para>Number of packets marked as error packets in input </para>        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_common_sec_defines.h" line="3279" column="1" bodyfile="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_common_sec_defines.h" bodystart="3279" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="variable" id="structbcm__plp__cfye__statistics__channel__t_1a38cf633ef89191e8a79a1356454a2324" prot="public" static="no" mutable="no">
+        <type><ref refid="structbcm__plp__cfye__stat__counter__t" kindref="compound">bcm_plp_cfye_stat_counter_t</ref></type>
+        <definition>bcm_plp_cfye_stat_counter_t bcm_plp_cfye_statistics_channel_t::mtt_miss</definition>
+        <argsstring></argsstring>
+        <name>mtt_miss</name>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+<para>Number of MTT Misses - Ingress Only </para>        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_common_sec_defines.h" line="3281" column="1" bodyfile="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_common_sec_defines.h" bodystart="3281" bodyend="-1"/>
+      </memberdef>
+      </sectiondef>
+    <briefdescription>
+    </briefdescription>
+    <detaileddescription>
+<para>Per-channel statistics counters</para><para><itemizedlist>
+<listitem><para>tcam_hit_multiple <linebreak/>
+ Number of packets that hit multiple TCAM entries. <linebreak/>
+ </para></listitem>
+<listitem><para>header_parser_dropped_pkts <linebreak/>
+ Number of packets that were dropped by header parser. <linebreak/>
+ </para></listitem>
+<listitem><para>tcam_miss <linebreak/>
+ Number of packets that missed TCAM lookup. <linebreak/>
+ </para></listitem>
+<listitem><para>pkts_ctrl <linebreak/>
+ Number of control packets. <linebreak/>
+ </para></listitem>
+<listitem><para>pkts_data <linebreak/>
+ Number of data packets. <linebreak/>
+ </para></listitem>
+<listitem><para>pkts_dropped <linebreak/>
+ Number of packets that were dropped. <linebreak/>
+ </para></listitem>
+<listitem><para>pkts_err_in <linebreak/>
+ Number of packets marked as error packets in input. <linebreak/>
+ </para></listitem>
+<listitem><para>pkts_err_in <linebreak/>
+ Number of MTT Misses - Ingress Only <linebreak/>
+</para></listitem>
+</itemizedlist>
+</para>    </detaileddescription>
+    <collaborationgraph>
+      <node id="1200">
+        <label>bcm_plp_cfye_statistics_channel_t</label>
+        <link refid="structbcm__plp__cfye__statistics__channel__t"/>
+        <childnode refid="1201" relation="usage">
+          <edgelabel>pkts_data</edgelabel>
+          <edgelabel>pkts_err_in</edgelabel>
+          <edgelabel>pkts_ctrl</edgelabel>
+          <edgelabel>pkts_dropped</edgelabel>
+          <edgelabel>header_parser_dropped_pkts</edgelabel>
+          <edgelabel>tcam_hit_multiple</edgelabel>
+          <edgelabel>mtt_miss</edgelabel>
+          <edgelabel>tcam_miss</edgelabel>
+        </childnode>
+      </node>
+      <node id="1201">
+        <label>bcm_plp_cfye_stat_counter_t</label>
+        <link refid="structbcm__plp__cfye__stat__counter__t"/>
+      </node>
+    </collaborationgraph>
+    <location file="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_common_sec_defines.h" line="3265" column="1" bodyfile="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_common_sec_defines.h" bodystart="3264" bodyend="3282"/>
+    <listofallmembers>
+      <member refid="structbcm__plp__cfye__statistics__channel__t_1ac8c4dd43b8019a15a6fcbd88767ac54d" prot="public" virt="non-virtual"><scope>bcm_plp_cfye_statistics_channel_t</scope><name>header_parser_dropped_pkts</name></member>
+      <member refid="structbcm__plp__cfye__statistics__channel__t_1a38cf633ef89191e8a79a1356454a2324" prot="public" virt="non-virtual"><scope>bcm_plp_cfye_statistics_channel_t</scope><name>mtt_miss</name></member>
+      <member refid="structbcm__plp__cfye__statistics__channel__t_1a77a03d7fb69506d099a258c2037a6dc8" prot="public" virt="non-virtual"><scope>bcm_plp_cfye_statistics_channel_t</scope><name>pkts_ctrl</name></member>
+      <member refid="structbcm__plp__cfye__statistics__channel__t_1a489a385ac450fc24f2b47c3a1f5648af" prot="public" virt="non-virtual"><scope>bcm_plp_cfye_statistics_channel_t</scope><name>pkts_data</name></member>
+      <member refid="structbcm__plp__cfye__statistics__channel__t_1a98b8a75eb2087e2d5c33619e36480dfa" prot="public" virt="non-virtual"><scope>bcm_plp_cfye_statistics_channel_t</scope><name>pkts_dropped</name></member>
+      <member refid="structbcm__plp__cfye__statistics__channel__t_1a7b7bfa68d0bbf6c1105815156d59c50e" prot="public" virt="non-virtual"><scope>bcm_plp_cfye_statistics_channel_t</scope><name>pkts_err_in</name></member>
+      <member refid="structbcm__plp__cfye__statistics__channel__t_1aeb4d5d76ee45dfe382f21cbc166ae8a9" prot="public" virt="non-virtual"><scope>bcm_plp_cfye_statistics_channel_t</scope><name>tcam_hit_multiple</name></member>
+      <member refid="structbcm__plp__cfye__statistics__channel__t_1a87eeb8d5c833c7c08df1bf8241e2be66" prot="public" virt="non-virtual"><scope>bcm_plp_cfye_statistics_channel_t</scope><name>tcam_miss</name></member>
+    </listofallmembers>
+  </compounddef>
+</doxygen>

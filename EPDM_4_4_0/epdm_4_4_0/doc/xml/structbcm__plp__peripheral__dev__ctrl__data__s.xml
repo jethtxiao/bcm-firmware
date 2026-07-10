@@ -1,0 +1,30 @@
+<?xml version='1.0' encoding='UTF-8' standalone='no'?>
+<doxygen xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="compound.xsd" version="1.8.5">
+  <compounddef id="structbcm__plp__peripheral__dev__ctrl__data__s" kind="struct" prot="public">
+    <compoundname>bcm_plp_peripheral_dev_ctrl_data_s</compoundname>
+    <includes local="no">epdm_bcm_common_defines.h</includes>
+      <sectiondef kind="public-attrib">
+      <memberdef kind="variable" id="structbcm__plp__peripheral__dev__ctrl__data__s_1a735e38213083877dcbf2a3f4cd2a561a" prot="public" static="no" mutable="no">
+        <type>int</type>
+        <definition>int bcm_plp_peripheral_dev_ctrl_data_s::value</definition>
+        <argsstring></argsstring>
+        <name>value</name>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_common_defines.h" line="2876" column="1" bodyfile="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_common_defines.h" bodystart="2876" bodyend="-1"/>
+      </memberdef>
+      </sectiondef>
+    <briefdescription>
+    </briefdescription>
+    <detaileddescription>
+    </detaileddescription>
+    <location file="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_common_defines.h" line="2875" column="1" bodyfile="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_common_defines.h" bodystart="2875" bodyend="2877"/>
+    <listofallmembers>
+      <member refid="structbcm__plp__peripheral__dev__ctrl__data__s_1a735e38213083877dcbf2a3f4cd2a561a" prot="public" virt="non-virtual"><scope>bcm_plp_peripheral_dev_ctrl_data_s</scope><name>value</name></member>
+    </listofallmembers>
+  </compounddef>
+</doxygen>

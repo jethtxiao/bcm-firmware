@@ -1,0 +1,120 @@
+<?xml version='1.0' encoding='UTF-8' standalone='no'?>
+<doxygen xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="compound.xsd" version="1.8.5">
+  <compounddef id="structbcm__plp__base__t__secy__rule__t" kind="struct" prot="public">
+    <compoundname>bcm_plp_base_t_secy_rule_t</compoundname>
+    <includes local="no">epdm_bcm_base_t_common_sec_defines.h</includes>
+      <sectiondef kind="public-attrib">
+      <memberdef kind="variable" id="structbcm__plp__base__t__secy__rule__t_1a7396f42e6db945fffa4c21758db45589" prot="public" static="no" mutable="no">
+        <type><ref refid="structbcm__plp__base__t__secy__rule__key__mask__t" kindref="compound">bcm_plp_base_t_secy_rule_key_mask_t</ref></type>
+        <definition>bcm_plp_base_t_secy_rule_key_mask_t bcm_plp_base_t_secy_rule_t::key</definition>
+        <argsstring></argsstring>
+        <name>key</name>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+<para>Sets matching values as specified in <ref refid="structbcm__plp__base__t__secy__rule__key__mask__t" kindref="compound">bcm_plp_base_t_secy_rule_key_mask_t</ref> </para>        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_base_t_common_sec_defines.h" line="1882" column="1" bodyfile="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_base_t_common_sec_defines.h" bodystart="1882" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="variable" id="structbcm__plp__base__t__secy__rule__t_1ad4af62cb3d68a8965ba799bcc0edaa4f" prot="public" static="no" mutable="no">
+        <type><ref refid="structbcm__plp__base__t__secy__rule__key__mask__t" kindref="compound">bcm_plp_base_t_secy_rule_key_mask_t</ref></type>
+        <definition>bcm_plp_base_t_secy_rule_key_mask_t bcm_plp_base_t_secy_rule_t::mask</definition>
+        <argsstring></argsstring>
+        <name>mask</name>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+<para>Mask for matching values, can be used to mask out irrelevant Key bits </para>        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_base_t_common_sec_defines.h" line="1886" column="1" bodyfile="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_base_t_common_sec_defines.h" bodystart="1886" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="variable" id="structbcm__plp__base__t__secy__rule__t_1a35465c70d7eed0d6698c33f4e5eb7c06" prot="public" static="no" mutable="no">
+        <type>unsigned int</type>
+        <definition>unsigned int bcm_plp_base_t_secy_rule_t::data[BCM_PLP_BASE_T_SECY_RULE_NON_CTRL_WORD_COUNT]</definition>
+        <argsstring>[BCM_PLP_BASE_T_SECY_RULE_NON_CTRL_WORD_COUNT]</argsstring>
+        <name>data</name>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+<para>Data[0] : MAC Destination Address least significant bytes (3..0)<linebreak/>
+Data[1] : MAC Destination Address most significant bytes (5, 4)<linebreak/>
+Data[1] : MAC Source Address least significant bytes (1, 0)<linebreak/>
+Data[2] : MAC Source Address most significant bytes (5..2)<linebreak/>
+Data[3] : Frame data (ether_type, VLAN tag, MPLS label, etc..)<linebreak/>
+Data[4] : Frame data (ether_type, VLAN tag, MPLS label, etc..)<linebreak/>
+See TCAM packet data fields description in the EIP-160 Programmer Manual </para>        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_base_t_common_sec_defines.h" line="1896" column="1" bodyfile="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_base_t_common_sec_defines.h" bodystart="1896" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="variable" id="structbcm__plp__base__t__secy__rule__t_1a8e65f344632b51670a98522821908424" prot="public" static="no" mutable="no">
+        <type>unsigned int</type>
+        <definition>unsigned int bcm_plp_base_t_secy_rule_t::data_mask[BCM_PLP_BASE_T_SECY_RULE_NON_CTRL_WORD_COUNT]</definition>
+        <argsstring>[BCM_PLP_BASE_T_SECY_RULE_NON_CTRL_WORD_COUNT]</argsstring>
+        <name>data_mask</name>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+<para>Mask for data values, can be used to mask out irrelevant Data bits </para>        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_base_t_common_sec_defines.h" line="1899" column="1" bodyfile="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_base_t_common_sec_defines.h" bodystart="1899" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="variable" id="structbcm__plp__base__t__secy__rule__t_1abb01e5a2fded461cba007c2d7916401e" prot="public" static="no" mutable="no">
+        <type><ref refid="structbcm__plp__base__t__secy__rule__policy__t" kindref="compound">bcm_plp_base_t_secy_rule_policy_t</ref></type>
+        <definition>bcm_plp_base_t_secy_rule_policy_t bcm_plp_base_t_secy_rule_t::policy</definition>
+        <argsstring></argsstring>
+        <name>policy</name>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+<para>rule policy </para>        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_base_t_common_sec_defines.h" line="1902" column="1" bodyfile="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_base_t_common_sec_defines.h" bodystart="1902" bodyend="-1"/>
+      </memberdef>
+      </sectiondef>
+    <briefdescription>
+    </briefdescription>
+    <detaileddescription>
+<para>vPort matching rule data structure </para>    </detaileddescription>
+    <collaborationgraph>
+      <node id="991">
+        <label>bcm_plp_base_t_secy_rule_key_mask_t</label>
+        <link refid="structbcm__plp__base__t__secy__rule__key__mask__t"/>
+      </node>
+      <node id="988">
+        <label>bcm_plp_base_t_secy_rule_t</label>
+        <link refid="structbcm__plp__base__t__secy__rule__t"/>
+        <childnode refid="989" relation="usage">
+          <edgelabel>policy</edgelabel>
+        </childnode>
+        <childnode refid="991" relation="usage">
+          <edgelabel>key</edgelabel>
+          <edgelabel>mask</edgelabel>
+        </childnode>
+      </node>
+      <node id="990">
+        <label>bcm_plp_base_t_secy_vport_handle_t</label>
+        <link refid="structbcm__plp__base__t__secy__vport__handle__t"/>
+      </node>
+      <node id="989">
+        <label>bcm_plp_base_t_secy_rule_policy_t</label>
+        <link refid="structbcm__plp__base__t__secy__rule__policy__t"/>
+        <childnode refid="990" relation="usage">
+          <edgelabel>vport_handle</edgelabel>
+        </childnode>
+      </node>
+    </collaborationgraph>
+    <location file="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_base_t_common_sec_defines.h" line="1880" column="1" bodyfile="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_base_t_common_sec_defines.h" bodystart="1879" bodyend="1904"/>
+    <listofallmembers>
+      <member refid="structbcm__plp__base__t__secy__rule__t_1a35465c70d7eed0d6698c33f4e5eb7c06" prot="public" virt="non-virtual"><scope>bcm_plp_base_t_secy_rule_t</scope><name>data</name></member>
+      <member refid="structbcm__plp__base__t__secy__rule__t_1a8e65f344632b51670a98522821908424" prot="public" virt="non-virtual"><scope>bcm_plp_base_t_secy_rule_t</scope><name>data_mask</name></member>
+      <member refid="structbcm__plp__base__t__secy__rule__t_1a7396f42e6db945fffa4c21758db45589" prot="public" virt="non-virtual"><scope>bcm_plp_base_t_secy_rule_t</scope><name>key</name></member>
+      <member refid="structbcm__plp__base__t__secy__rule__t_1ad4af62cb3d68a8965ba799bcc0edaa4f" prot="public" virt="non-virtual"><scope>bcm_plp_base_t_secy_rule_t</scope><name>mask</name></member>
+      <member refid="structbcm__plp__base__t__secy__rule__t_1abb01e5a2fded461cba007c2d7916401e" prot="public" virt="non-virtual"><scope>bcm_plp_base_t_secy_rule_t</scope><name>policy</name></member>
+    </listofallmembers>
+  </compounddef>
+</doxygen>

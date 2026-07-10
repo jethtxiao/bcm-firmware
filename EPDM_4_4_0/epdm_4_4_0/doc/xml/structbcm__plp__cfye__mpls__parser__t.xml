@@ -1,0 +1,151 @@
+<?xml version='1.0' encoding='UTF-8' standalone='no'?>
+<doxygen xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="compound.xsd" version="1.8.5">
+  <compounddef id="structbcm__plp__cfye__mpls__parser__t" kind="struct" prot="public">
+    <compoundname>bcm_plp_cfye_mpls_parser_t</compoundname>
+    <includes local="no">epdm_bcm_common_sec_defines.h</includes>
+      <sectiondef kind="public-attrib">
+      <memberdef kind="variable" id="structbcm__plp__cfye__mpls__parser__t_1a6468ccdc441ef108f72fa45accd4c017" prot="public" static="no" mutable="no">
+        <type><ref refid="epdm__bcm__common__sec__defines_8h_1a9aed233b5fd7b06be04dfeb382a39cf9" kindref="member">bcm_plp_cfye_mpls3_select_t</ref></type>
+        <definition>bcm_plp_cfye_mpls3_select_t bcm_plp_cfye_mpls_parser_t::mpls3_select1</definition>
+        <argsstring></argsstring>
+        <name>mpls3_select1</name>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_common_sec_defines.h" line="284" column="1" bodyfile="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_common_sec_defines.h" bodystart="284" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="variable" id="structbcm__plp__cfye__mpls__parser__t_1aa0c4a03e9b3370903f3765920e1f0465" prot="public" static="no" mutable="no">
+        <type><ref refid="epdm__bcm__common__sec__defines_8h_1a9aed233b5fd7b06be04dfeb382a39cf9" kindref="member">bcm_plp_cfye_mpls3_select_t</ref></type>
+        <definition>bcm_plp_cfye_mpls3_select_t bcm_plp_cfye_mpls_parser_t::mpls3_select2</definition>
+        <argsstring></argsstring>
+        <name>mpls3_select2</name>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_common_sec_defines.h" line="285" column="1" bodyfile="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_common_sec_defines.h" bodystart="285" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="variable" id="structbcm__plp__cfye__mpls__parser__t_1a12e02a07ec92ee23bc359afd497b0243" prot="public" static="no" mutable="no">
+        <type><ref refid="epdm__bcm__common__sec__defines_8h_1ae74a3ccd13a336de19248a81e2505ff9" kindref="member">bcm_plp_cfye_mpls4_select_t</ref></type>
+        <definition>bcm_plp_cfye_mpls4_select_t bcm_plp_cfye_mpls_parser_t::mpls4_select1</definition>
+        <argsstring></argsstring>
+        <name>mpls4_select1</name>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_common_sec_defines.h" line="286" column="1" bodyfile="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_common_sec_defines.h" bodystart="286" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="variable" id="structbcm__plp__cfye__mpls__parser__t_1a241a29e69325a13006472aadfa239868" prot="public" static="no" mutable="no">
+        <type><ref refid="epdm__bcm__common__sec__defines_8h_1ae74a3ccd13a336de19248a81e2505ff9" kindref="member">bcm_plp_cfye_mpls4_select_t</ref></type>
+        <definition>bcm_plp_cfye_mpls4_select_t bcm_plp_cfye_mpls_parser_t::mpls4_select2</definition>
+        <argsstring></argsstring>
+        <name>mpls4_select2</name>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_common_sec_defines.h" line="287" column="1" bodyfile="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_common_sec_defines.h" bodystart="287" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="variable" id="structbcm__plp__cfye__mpls__parser__t_1aa97aa4290297c7b12ba380e2dc048340" prot="public" static="no" mutable="no">
+        <type><ref refid="epdm__bcm__common__sec__defines_8h_1ad980524d2c75f7288ba1591f3d9afeb3" kindref="member">bcm_plp_cfye_mpls5_select_t</ref></type>
+        <definition>bcm_plp_cfye_mpls5_select_t bcm_plp_cfye_mpls_parser_t::mpls5_select1</definition>
+        <argsstring></argsstring>
+        <name>mpls5_select1</name>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_common_sec_defines.h" line="288" column="1" bodyfile="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_common_sec_defines.h" bodystart="288" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="variable" id="structbcm__plp__cfye__mpls__parser__t_1af6d7df955a449e11eab500b42847beba" prot="public" static="no" mutable="no">
+        <type><ref refid="epdm__bcm__common__sec__defines_8h_1ad980524d2c75f7288ba1591f3d9afeb3" kindref="member">bcm_plp_cfye_mpls5_select_t</ref></type>
+        <definition>bcm_plp_cfye_mpls5_select_t bcm_plp_cfye_mpls_parser_t::mpls5_select2</definition>
+        <argsstring></argsstring>
+        <name>mpls5_select2</name>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_common_sec_defines.h" line="289" column="1" bodyfile="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_common_sec_defines.h" bodystart="289" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="variable" id="structbcm__plp__cfye__mpls__parser__t_1a78faef47e03c99559fe3f5f3290cd43e" prot="public" static="no" mutable="no">
+        <type><ref refid="structbcm__plp__cfye__mpls__etype__t" kindref="compound">bcm_plp_cfye_mpls_etype_t</ref></type>
+        <definition>bcm_plp_cfye_mpls_etype_t bcm_plp_cfye_mpls_parser_t::mpls_etype[BCM_PLP_CFYE_MPLS_ETYPE_MAX_COUNT]</definition>
+        <argsstring>[BCM_PLP_CFYE_MPLS_ETYPE_MAX_COUNT]</argsstring>
+        <name>mpls_etype</name>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_common_sec_defines.h" line="290" column="1" bodyfile="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_common_sec_defines.h" bodystart="290" bodyend="-1"/>
+      </memberdef>
+      </sectiondef>
+    <briefdescription>
+    </briefdescription>
+    <detaileddescription>
+<para>MPLS parsing control</para><para><itemizedlist>
+<listitem><para>mpls3_select1 <linebreak/>
+</para></listitem>
+<listitem><para>mpls3_select2 <linebreak/>
+ MPLS packet with 3 labels: select 2 labels to use in TCAM key <linebreak/>
+ 1st label select and 2nd label select <linebreak/>
+</para></listitem>
+<listitem><para>mpls4_select1 <linebreak/>
+</para></listitem>
+<listitem><para>mpls4_select2 <linebreak/>
+ MPLS packet with 4 labels: select 2 labels to use in TCAM key <linebreak/>
+ 1st label select and 2nd label select <linebreak/>
+ </para></listitem>
+<listitem><para>mpls5_select1 <linebreak/>
+</para></listitem>
+<listitem><para>mpls5_select2 <linebreak/>
+ MPLS packet with 5 labels: select 2 labels to use in TCAM key <linebreak/>
+ 1st label select and 2nd label select <linebreak/>
+</para></listitem>
+<listitem><para>mpls_etype <linebreak/>
+ Ethertype values (max BCM_PLP_ CFYE_MPLS_ETYPE_MAX_COUNT) to use for <linebreak/>
+ comparison with ethertype field in MPLS packets <linebreak/>
+</para></listitem>
+</itemizedlist>
+</para>    </detaileddescription>
+    <collaborationgraph>
+      <node id="1168">
+        <label>bcm_plp_cfye_mpls_parser_t</label>
+        <link refid="structbcm__plp__cfye__mpls__parser__t"/>
+        <childnode refid="1169" relation="usage">
+          <edgelabel>mpls_etype</edgelabel>
+        </childnode>
+      </node>
+      <node id="1169">
+        <label>bcm_plp_cfye_mpls_etype_t</label>
+        <link refid="structbcm__plp__cfye__mpls__etype__t"/>
+      </node>
+    </collaborationgraph>
+    <location file="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_common_sec_defines.h" line="283" column="1" bodyfile="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_common_sec_defines.h" bodystart="283" bodyend="291"/>
+    <listofallmembers>
+      <member refid="structbcm__plp__cfye__mpls__parser__t_1a6468ccdc441ef108f72fa45accd4c017" prot="public" virt="non-virtual"><scope>bcm_plp_cfye_mpls_parser_t</scope><name>mpls3_select1</name></member>
+      <member refid="structbcm__plp__cfye__mpls__parser__t_1aa0c4a03e9b3370903f3765920e1f0465" prot="public" virt="non-virtual"><scope>bcm_plp_cfye_mpls_parser_t</scope><name>mpls3_select2</name></member>
+      <member refid="structbcm__plp__cfye__mpls__parser__t_1a12e02a07ec92ee23bc359afd497b0243" prot="public" virt="non-virtual"><scope>bcm_plp_cfye_mpls_parser_t</scope><name>mpls4_select1</name></member>
+      <member refid="structbcm__plp__cfye__mpls__parser__t_1a241a29e69325a13006472aadfa239868" prot="public" virt="non-virtual"><scope>bcm_plp_cfye_mpls_parser_t</scope><name>mpls4_select2</name></member>
+      <member refid="structbcm__plp__cfye__mpls__parser__t_1aa97aa4290297c7b12ba380e2dc048340" prot="public" virt="non-virtual"><scope>bcm_plp_cfye_mpls_parser_t</scope><name>mpls5_select1</name></member>
+      <member refid="structbcm__plp__cfye__mpls__parser__t_1af6d7df955a449e11eab500b42847beba" prot="public" virt="non-virtual"><scope>bcm_plp_cfye_mpls_parser_t</scope><name>mpls5_select2</name></member>
+      <member refid="structbcm__plp__cfye__mpls__parser__t_1a78faef47e03c99559fe3f5f3290cd43e" prot="public" virt="non-virtual"><scope>bcm_plp_cfye_mpls_parser_t</scope><name>mpls_etype</name></member>
+    </listofallmembers>
+  </compounddef>
+</doxygen>

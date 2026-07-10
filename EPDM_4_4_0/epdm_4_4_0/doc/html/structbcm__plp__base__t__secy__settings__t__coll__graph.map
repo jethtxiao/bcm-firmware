@@ -1,0 +1,8 @@
+<map id="bcm_plp_base_t_secy_settings_t" name="bcm_plp_base_t_secy_settings_t">
+<area shape="rect" id="node2" href="$structbcm__plp__base__t__secy__rules__sa__non__match__t.html" title="bcm_plp_base_t_secy\l_rules_sa_non_match_t" alt="" coords="279,43,453,85"/>
+<area shape="rect" id="node3" href="$structbcm__plp__base__t__secy__rules__non__sa__t.html" title="bcm_plp_base_t_secy\l_rules_non_sa_t" alt="" coords="5,43,169,85"/>
+<area shape="rect" id="node4" href="$structbcm__plp__base__t__secy__macsec__id__ctrl.html" title="bcm_plp_base_t_secy\l_macsec_id_ctrl" alt="" coords="284,109,448,150"/>
+<area shape="rect" id="node5" href="$structbcm__plp__base__t__secy__error__drop__settings__t.html" title="bcm_plp_base_t_secy\l_error_drop_settings_t" alt="" coords="283,174,449,215"/>
+<area shape="rect" id="node6" href="$structbcm__plp__base__t__secy__ctx__update__ctrl__t.html" title="bcm_plp_base_t_secy\l_ctx_update_ctrl_t" alt="" coords="284,239,448,281"/>
+<area shape="rect" id="node7" href="$structbcm__plp__base__t__secy__saf__ctrl__t.html" title="bcm_plp_base_t_secy\l_saf_ctrl_t" alt="" coords="284,305,448,346"/>
+</map>

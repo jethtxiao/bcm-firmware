@@ -1,0 +1,44 @@
+<?xml version='1.0' encoding='UTF-8' standalone='no'?>
+<doxygen xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="compound.xsd" version="1.8.5">
+  <compounddef id="structbcm__plp__millenio__fw__init__params__s" kind="struct" prot="public">
+    <compoundname>bcm_plp_millenio_fw_init_params_s</compoundname>
+    <includes local="no">epdm_bcm_common_defines.h</includes>
+      <sectiondef kind="public-attrib">
+      <memberdef kind="variable" id="structbcm__plp__millenio__fw__init__params__s_1a9c16214ef159022eb562ad1a38026d2e" prot="public" static="no" mutable="no">
+        <type>unsigned char</type>
+        <definition>unsigned char bcm_plp_millenio_fw_init_params_s::avs_enable</definition>
+        <argsstring></argsstring>
+        <name>avs_enable</name>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+<para>Enable=1 / Disable=0 AVS </para>        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_common_defines.h" line="1020" column="1" bodyfile="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_common_defines.h" bodystart="1020" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="variable" id="structbcm__plp__millenio__fw__init__params__s_1aca1b80e67076adf2bc168915e5c59b92" prot="public" static="no" mutable="no">
+        <type>unsigned char</type>
+        <definition>unsigned char bcm_plp_millenio_fw_init_params_s::phy_mode_reverse</definition>
+        <argsstring></argsstring>
+        <name>phy_mode_reverse</name>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+<para>Enable=1 / Disable=0 </para>        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_common_defines.h" line="1021" column="1" bodyfile="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_common_defines.h" bodystart="1021" bodyend="-1"/>
+      </memberdef>
+      </sectiondef>
+    <briefdescription>
+    </briefdescription>
+    <detaileddescription>
+    </detaileddescription>
+    <location file="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_common_defines.h" line="1019" column="1" bodyfile="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_common_defines.h" bodystart="1019" bodyend="1022"/>
+    <listofallmembers>
+      <member refid="structbcm__plp__millenio__fw__init__params__s_1a9c16214ef159022eb562ad1a38026d2e" prot="public" virt="non-virtual"><scope>bcm_plp_millenio_fw_init_params_s</scope><name>avs_enable</name></member>
+      <member refid="structbcm__plp__millenio__fw__init__params__s_1aca1b80e67076adf2bc168915e5c59b92" prot="public" virt="non-virtual"><scope>bcm_plp_millenio_fw_init_params_s</scope><name>phy_mode_reverse</name></member>
+    </listofallmembers>
+  </compounddef>
+</doxygen>

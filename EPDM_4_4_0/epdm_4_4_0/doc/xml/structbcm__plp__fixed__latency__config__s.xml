@@ -1,0 +1,69 @@
+<?xml version='1.0' encoding='UTF-8' standalone='no'?>
+<doxygen xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="compound.xsd" version="1.8.5">
+  <compounddef id="structbcm__plp__fixed__latency__config__s" kind="struct" prot="public">
+    <compoundname>bcm_plp_fixed_latency_config_s</compoundname>
+    <includes local="no">epdm_bcm_common_defines.h</includes>
+      <sectiondef kind="public-attrib">
+      <memberdef kind="variable" id="structbcm__plp__fixed__latency__config__s_1a2d1b7bfd46e0db99275705dd9400b543" prot="public" static="no" mutable="no">
+        <type>unsigned int</type>
+        <definition>unsigned int bcm_plp_fixed_latency_config_s::enable</definition>
+        <argsstring></argsstring>
+        <name>enable</name>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_common_defines.h" line="1467" column="1" bodyfile="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_common_defines.h" bodystart="1467" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="variable" id="structbcm__plp__fixed__latency__config__s_1a0a96dc0f97ca0a0d3935843c419c4d86" prot="public" static="no" mutable="no">
+        <type>unsigned int</type>
+        <definition>unsigned int bcm_plp_fixed_latency_config_s::start_point</definition>
+        <argsstring></argsstring>
+        <name>start_point</name>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_common_defines.h" line="1468" column="1" bodyfile="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_common_defines.h" bodystart="1468" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="variable" id="structbcm__plp__fixed__latency__config__s_1af01742d56f61d8c23b03f0586e418b02" prot="public" static="no" mutable="no">
+        <type>unsigned int</type>
+        <definition>unsigned int bcm_plp_fixed_latency_config_s::dp_ck_cycles</definition>
+        <argsstring></argsstring>
+        <name>dp_ck_cycles</name>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_common_defines.h" line="1469" column="1" bodyfile="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_common_defines.h" bodystart="1469" bodyend="-1"/>
+      </memberdef>
+      </sectiondef>
+    <briefdescription>
+    </briefdescription>
+    <detaileddescription>
+<para>Fixed latency configuration</para><para>This structure can be used to enable/disable fixed latency in aperta2. It is also used to configure dp_ck_cycles</para><para><itemizedlist>
+<listitem><para>enable <linebreak/>
+ When set to &quot;1&quot; it enables the fixed latency, &quot;0&quot; Disables</para></listitem>
+</itemizedlist>
+<itemizedlist>
+<listitem><para>start_point When set to 1 the Start point is PM rx when 0 it is wall clock timer</para></listitem>
+</itemizedlist>
+<itemizedlist>
+<listitem><para>dp_ck_cycles <linebreak/>
+ This defines the number of dp_ck clock cycles that a packet should take from entering PM2MS interface to leaving MS2PM interface. </para></listitem>
+</itemizedlist>
+</para>    </detaileddescription>
+    <location file="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_common_defines.h" line="1466" column="1" bodyfile="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_common_defines.h" bodystart="1466" bodyend="1470"/>
+    <listofallmembers>
+      <member refid="structbcm__plp__fixed__latency__config__s_1af01742d56f61d8c23b03f0586e418b02" prot="public" virt="non-virtual"><scope>bcm_plp_fixed_latency_config_s</scope><name>dp_ck_cycles</name></member>
+      <member refid="structbcm__plp__fixed__latency__config__s_1a2d1b7bfd46e0db99275705dd9400b543" prot="public" virt="non-virtual"><scope>bcm_plp_fixed_latency_config_s</scope><name>enable</name></member>
+      <member refid="structbcm__plp__fixed__latency__config__s_1a0a96dc0f97ca0a0d3935843c419c4d86" prot="public" virt="non-virtual"><scope>bcm_plp_fixed_latency_config_s</scope><name>start_point</name></member>
+    </listofallmembers>
+  </compounddef>
+</doxygen>

@@ -1,0 +1,106 @@
+<?xml version='1.0' encoding='UTF-8' standalone='no'?>
+<doxygen xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="compound.xsd" version="1.8.5">
+  <compounddef id="unionbcm__plp__base__t__secy__sa__action__u" kind="union" prot="public">
+    <compoundname>bcm_plp_base_t_secy_sa_action_u</compoundname>
+    <includes local="no">epdm_bcm_base_t_common_sec_defines.h</includes>
+      <sectiondef kind="public-attrib">
+      <memberdef kind="variable" id="unionbcm__plp__base__t__secy__sa__action__u_1a7a9801eb93f39b4e85153c8352303363" prot="public" static="no" mutable="no">
+        <type><ref refid="structbcm__plp__base__t__secy__sa__e__t" kindref="compound">bcm_plp_base_t_secy_sa_e_t</ref></type>
+        <definition>bcm_plp_base_t_secy_sa_e_t bcm_plp_base_t_secy_sa_action_u::egress</definition>
+        <argsstring></argsstring>
+        <name>egress</name>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_base_t_common_sec_defines.h" line="606" column="1" bodyfile="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_base_t_common_sec_defines.h" bodystart="606" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="variable" id="unionbcm__plp__base__t__secy__sa__action__u_1ae59838c487d163f0da46817e7b7d1a05" prot="public" static="no" mutable="no">
+        <type><ref refid="structbcm__plp__base__t__secy__sa__i__t" kindref="compound">bcm_plp_base_t_secy_sa_i_t</ref></type>
+        <definition>bcm_plp_base_t_secy_sa_i_t bcm_plp_base_t_secy_sa_action_u::ingress</definition>
+        <argsstring></argsstring>
+        <name>ingress</name>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_base_t_common_sec_defines.h" line="607" column="1" bodyfile="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_base_t_common_sec_defines.h" bodystart="607" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="variable" id="unionbcm__plp__base__t__secy__sa__action__u_1a3d06e53872536419a8bf10db4001c806" prot="public" static="no" mutable="no">
+        <type><ref refid="structbcm__plp__base__t__secy__sa__bd__t" kindref="compound">bcm_plp_base_t_secy_sa_bd_t</ref></type>
+        <definition>bcm_plp_base_t_secy_sa_bd_t bcm_plp_base_t_secy_sa_action_u::bypass_drop</definition>
+        <argsstring></argsstring>
+        <name>bypass_drop</name>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_base_t_common_sec_defines.h" line="608" column="1" bodyfile="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_base_t_common_sec_defines.h" bodystart="608" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="variable" id="unionbcm__plp__base__t__secy__sa__action__u_1ac7beb83ed9f310d2f71884b5b8af5828" prot="public" static="no" mutable="no">
+        <type><ref refid="structbcm__plp__base__t__secy__sa__ca__t" kindref="compound">bcm_plp_base_t_secy_sa_ca_t</ref></type>
+        <definition>bcm_plp_base_t_secy_sa_ca_t bcm_plp_base_t_secy_sa_action_u::crypt_auth</definition>
+        <argsstring></argsstring>
+        <name>crypt_auth</name>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_base_t_common_sec_defines.h" line="609" column="1" bodyfile="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_base_t_common_sec_defines.h" bodystart="609" bodyend="-1"/>
+      </memberdef>
+      </sectiondef>
+    <briefdescription>
+    </briefdescription>
+    <detaileddescription>
+<para>SA parameters </para>    </detaileddescription>
+    <collaborationgraph>
+      <node id="1005">
+        <label>bcm_plp_base_t_secy_sa_ca_t</label>
+        <link refid="structbcm__plp__base__t__secy__sa__ca__t"/>
+      </node>
+      <node id="1001">
+        <label>bcm_plp_base_t_secy_sa_action_u</label>
+        <link refid="unionbcm__plp__base__t__secy__sa__action__u"/>
+        <childnode refid="1002" relation="usage">
+          <edgelabel>egress</edgelabel>
+        </childnode>
+        <childnode refid="1003" relation="usage">
+          <edgelabel>ingress</edgelabel>
+        </childnode>
+        <childnode refid="1004" relation="usage">
+          <edgelabel>bypass_drop</edgelabel>
+        </childnode>
+        <childnode refid="1005" relation="usage">
+          <edgelabel>crypt_auth</edgelabel>
+        </childnode>
+      </node>
+      <node id="1002">
+        <label>bcm_plp_base_t_secy_sa_e_t</label>
+        <link refid="structbcm__plp__base__t__secy__sa__e__t"/>
+      </node>
+      <node id="1004">
+        <label>bcm_plp_base_t_secy_sa_bd_t</label>
+        <link refid="structbcm__plp__base__t__secy__sa__bd__t"/>
+      </node>
+      <node id="1003">
+        <label>bcm_plp_base_t_secy_sa_i_t</label>
+        <link refid="structbcm__plp__base__t__secy__sa__i__t"/>
+      </node>
+    </collaborationgraph>
+    <location file="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_base_t_common_sec_defines.h" line="605" column="1" bodyfile="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_base_t_common_sec_defines.h" bodystart="604" bodyend="610"/>
+    <listofallmembers>
+      <member refid="unionbcm__plp__base__t__secy__sa__action__u_1a3d06e53872536419a8bf10db4001c806" prot="public" virt="non-virtual"><scope>bcm_plp_base_t_secy_sa_action_u</scope><name>bypass_drop</name></member>
+      <member refid="unionbcm__plp__base__t__secy__sa__action__u_1ac7beb83ed9f310d2f71884b5b8af5828" prot="public" virt="non-virtual"><scope>bcm_plp_base_t_secy_sa_action_u</scope><name>crypt_auth</name></member>
+      <member refid="unionbcm__plp__base__t__secy__sa__action__u_1a7a9801eb93f39b4e85153c8352303363" prot="public" virt="non-virtual"><scope>bcm_plp_base_t_secy_sa_action_u</scope><name>egress</name></member>
+      <member refid="unionbcm__plp__base__t__secy__sa__action__u_1ae59838c487d163f0da46817e7b7d1a05" prot="public" virt="non-virtual"><scope>bcm_plp_base_t_secy_sa_action_u</scope><name>ingress</name></member>
+    </listofallmembers>
+  </compounddef>
+</doxygen>

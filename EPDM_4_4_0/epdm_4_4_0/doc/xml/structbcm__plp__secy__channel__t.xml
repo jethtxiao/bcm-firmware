@@ -1,0 +1,317 @@
+<?xml version='1.0' encoding='UTF-8' standalone='no'?>
+<doxygen xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="compound.xsd" version="1.8.5">
+  <compounddef id="structbcm__plp__secy__channel__t" kind="struct" prot="public">
+    <compoundname>bcm_plp_secy_channel_t</compoundname>
+    <includes local="no">epdm_bcm_common_sec_defines.h</includes>
+      <sectiondef kind="public-attrib">
+      <memberdef kind="variable" id="structbcm__plp__secy__channel__t_1a0fc3db70dcbbb772f92d68ea218eb096" prot="public" static="no" mutable="no">
+        <type>unsigned char</type>
+        <definition>unsigned char bcm_plp_secy_channel_t::flow_latency_bypass</definition>
+        <argsstring></argsstring>
+        <name>flow_latency_bypass</name>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_common_sec_defines.h" line="2880" column="1" bodyfile="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_common_sec_defines.h" bodystart="2880" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="variable" id="structbcm__plp__secy__channel__t_1a5e5a319fb844f27d4e7d37e496578c03" prot="public" static="no" mutable="no">
+        <type>unsigned char</type>
+        <definition>unsigned char bcm_plp_secy_channel_t::flatency_enable</definition>
+        <argsstring></argsstring>
+        <name>flatency_enable</name>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_common_sec_defines.h" line="2881" column="1" bodyfile="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_common_sec_defines.h" bodystart="2881" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="variable" id="structbcm__plp__secy__channel__t_1a1dc82243545a77b4703f1df52e64b24d" prot="public" static="no" mutable="no">
+        <type>unsigned short</type>
+        <definition>unsigned short bcm_plp_secy_channel_t::latency</definition>
+        <argsstring></argsstring>
+        <name>latency</name>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_common_sec_defines.h" line="2882" column="1" bodyfile="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_common_sec_defines.h" bodystart="2882" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="variable" id="structbcm__plp__secy__channel__t_1abfb3addd1f7211809e1892de5f29432b" prot="public" static="no" mutable="no">
+        <type>unsigned char</type>
+        <definition>unsigned char bcm_plp_secy_channel_t::burst_limit</definition>
+        <argsstring></argsstring>
+        <name>burst_limit</name>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_common_sec_defines.h" line="2883" column="1" bodyfile="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_common_sec_defines.h" bodystart="2883" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="variable" id="structbcm__plp__secy__channel__t_1aa7c35fdcda15e81d5b317d9016dba926" prot="public" static="no" mutable="no">
+        <type><ref refid="structbcm__plp__secy__channel__stat__control__t" kindref="compound">bcm_plp_secy_channel_stat_control_t</ref></type>
+        <definition>bcm_plp_secy_channel_stat_control_t bcm_plp_secy_channel_t::stat_ctrl</definition>
+        <argsstring></argsstring>
+        <name>stat_ctrl</name>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_common_sec_defines.h" line="2884" column="1" bodyfile="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_common_sec_defines.h" bodystart="2884" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="variable" id="structbcm__plp__secy__channel__t_1a76ac73f4a1e86fe2f05a2dce2b4556cc" prot="public" static="no" mutable="no">
+        <type>unsigned char</type>
+        <definition>unsigned char bcm_plp_secy_channel_t::fpkt_num_thr_mode</definition>
+        <argsstring></argsstring>
+        <name>fpkt_num_thr_mode</name>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_common_sec_defines.h" line="2885" column="1" bodyfile="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_common_sec_defines.h" bodystart="2885" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="variable" id="structbcm__plp__secy__channel__t_1adc2899bd4572d0eead602b1b574c8ea0" prot="public" static="no" mutable="no">
+        <type>unsigned short</type>
+        <definition>unsigned short bcm_plp_secy_channel_t::ether_type</definition>
+        <argsstring></argsstring>
+        <name>ether_type</name>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_common_sec_defines.h" line="2886" column="1" bodyfile="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_common_sec_defines.h" bodystart="2886" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="variable" id="structbcm__plp__secy__channel__t_1a8b36e6a07d80c2e6d8a1d516acab4e32" prot="public" static="no" mutable="no">
+        <type><ref refid="structbcm__plp__secy__rule__sectag__t" kindref="compound">bcm_plp_secy_rule_sectag_t</ref></type>
+        <definition>bcm_plp_secy_rule_sectag_t bcm_plp_secy_channel_t::rule_sectag</definition>
+        <argsstring></argsstring>
+        <name>rule_sectag</name>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_common_sec_defines.h" line="2887" column="1" bodyfile="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_common_sec_defines.h" bodystart="2887" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="variable" id="structbcm__plp__secy__channel__t_1af5b9191628011db9f94d8c9d682d0ab7" prot="public" static="no" mutable="no">
+        <type>unsigned char</type>
+        <definition>unsigned char bcm_plp_secy_channel_t::fshould_secure</definition>
+        <argsstring></argsstring>
+        <name>fshould_secure</name>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_common_sec_defines.h" line="2888" column="1" bodyfile="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_common_sec_defines.h" bodystart="2888" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="variable" id="structbcm__plp__secy__channel__t_1a7635a3b153d471457d73edc719714eb5" prot="public" static="no" mutable="no">
+        <type>unsigned char</type>
+        <definition>unsigned char bcm_plp_secy_channel_t::fipsec</definition>
+        <argsstring></argsstring>
+        <name>fipsec</name>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_common_sec_defines.h" line="2889" column="1" bodyfile="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_common_sec_defines.h" bodystart="2889" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="variable" id="structbcm__plp__secy__channel__t_1abdb485f1fcf82b970e78ce1df76b1814" prot="public" static="no" mutable="no">
+        <type>unsigned char</type>
+        <definition>unsigned char bcm_plp_secy_channel_t::fbypass_status</definition>
+        <argsstring></argsstring>
+        <name>fbypass_status</name>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_common_sec_defines.h" line="2890" column="1" bodyfile="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_common_sec_defines.h" bodystart="2890" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="variable" id="structbcm__plp__secy__channel__t_1a22e62b48e80f2ae52772457e453e3d75" prot="public" static="no" mutable="no">
+        <type>unsigned char</type>
+        <definition>unsigned char bcm_plp_secy_channel_t::fbypass_mode</definition>
+        <argsstring></argsstring>
+        <name>fbypass_mode</name>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_common_sec_defines.h" line="2891" column="1" bodyfile="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_common_sec_defines.h" bodystart="2891" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="variable" id="structbcm__plp__secy__channel__t_1aa187fc2b2e7790491518fe27a8f57c8e" prot="public" static="no" mutable="no">
+        <type>unsigned char</type>
+        <definition>unsigned char bcm_plp_secy_channel_t::fpad_nh_check</definition>
+        <argsstring></argsstring>
+        <name>fpad_nh_check</name>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_common_sec_defines.h" line="2892" column="1" bodyfile="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_common_sec_defines.h" bodystart="2892" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="variable" id="structbcm__plp__secy__channel__t_1afbb05cd22d7613d8c3d11e8d3a4f7aed" prot="public" static="no" mutable="no">
+        <type>unsigned char</type>
+        <definition>unsigned char bcm_plp_secy_channel_t::fpad_len_check</definition>
+        <argsstring></argsstring>
+        <name>fpad_len_check</name>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_common_sec_defines.h" line="2893" column="1" bodyfile="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_common_sec_defines.h" bodystart="2893" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="variable" id="structbcm__plp__secy__channel__t_1a8f3ade898ef384d38faf283d07bc42e0" prot="public" static="no" mutable="no">
+        <type>unsigned char</type>
+        <definition>unsigned char bcm_plp_secy_channel_t::fpad_pattern_check</definition>
+        <argsstring></argsstring>
+        <name>fpad_pattern_check</name>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_common_sec_defines.h" line="2894" column="1" bodyfile="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_common_sec_defines.h" bodystart="2894" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="variable" id="structbcm__plp__secy__channel__t_1ae0cec9b5e500a9f6a972dcf06f7759cc" prot="public" static="no" mutable="no">
+        <type>unsigned char</type>
+        <definition>unsigned char bcm_plp_secy_channel_t::fpad_dummy_check</definition>
+        <argsstring></argsstring>
+        <name>fpad_dummy_check</name>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_common_sec_defines.h" line="2895" column="1" bodyfile="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_common_sec_defines.h" bodystart="2895" bodyend="-1"/>
+      </memberdef>
+      </sectiondef>
+    <briefdescription>
+    </briefdescription>
+    <detaileddescription>
+<para>Channel configuration parameters</para><para><itemizedlist>
+<listitem><para>flow_latency_bypass Indicates if the low latency bypass must be enabled (true) for channel or the MACsec mode (false)</para></listitem>
+</itemizedlist>
+<itemizedlist>
+<listitem><para>flatency_enable Indicates if the channel-specific latency must be enabled (true), this can be enabled for MACsec channels only with flow_latency_bypass set to false, otherwise this setting will be ignored</para></listitem>
+</itemizedlist>
+<itemizedlist>
+<listitem><para>latency Channel-specific latency this can be set for MACsec channels only with flow_latency_bypass set to false, otherwise this setting will be ignored</para></listitem>
+</itemizedlist>
+<itemizedlist>
+<listitem><para>burst_limit Burst limit. Set to 0 to disable burst limiting, set to value between 4 and 15 to insert a dummy cycle after BurstLimit transfers</para></listitem>
+</itemizedlist>
+<itemizedlist>
+<listitem><para>stat_ctrl Channel statistics control settings (threshold values)</para></listitem>
+</itemizedlist>
+<itemizedlist>
+<listitem><para>fpkt_num_thr_mode Mode for packet sequence number threshold comparison:<linebreak/>
+ false - comparison is greater or equal,<linebreak/>
+ true - comparison is strictly equal.</para></listitem>
+</itemizedlist>
+<itemizedlist>
+<listitem><para>ether_type EtherType field for MACsec to be inserted in the SecTAG for outbound MACsec packet processing. Default (reset) value is 0x88E5.</para></listitem>
+</itemizedlist>
+<itemizedlist>
+<listitem><para>rule_sectag MACsec SecTAG parsing rules, see above for details</para></listitem>
+</itemizedlist>
+<itemizedlist>
+<listitem><para>fshould_secure set channel to should-secure</para></listitem>
+</itemizedlist>
+<itemizedlist>
+<listitem><para>fipsec 1 - for IPsec mode</para></listitem>
+</itemizedlist>
+<itemizedlist>
+<listitem><para>fbypass_status Read-only, Per-channel bypass status</para></listitem>
+</itemizedlist>
+<itemizedlist>
+<listitem><para>fbypass_mode bypass mode</para></listitem>
+</itemizedlist>
+<itemizedlist>
+<listitem><para>fpad_nh_check Enable IPsec pad Next Header field check</para></listitem>
+</itemizedlist>
+<itemizedlist>
+<listitem><para>fpad_len_check Enable IPsec pad length field check</para></listitem>
+</itemizedlist>
+<itemizedlist>
+<listitem><para>fpad_pattern_check Enable IPsec pad pattern field check</para></listitem>
+</itemizedlist>
+<itemizedlist>
+<listitem><para>fpad_dummy_check Enable IPsec dummy packet detection </para></listitem>
+</itemizedlist>
+</para>    </detaileddescription>
+    <collaborationgraph>
+      <node id="1405">
+        <label>bcm_plp_secy_stat_counter_t</label>
+        <link refid="structbcm__plp__secy__stat__counter__t"/>
+      </node>
+      <node id="1404">
+        <label>bcm_plp_secy_channel_stat_control_t</label>
+        <link refid="structbcm__plp__secy__channel__stat__control__t"/>
+        <childnode refid="1405" relation="usage">
+          <edgelabel>seq_nr_threshold_64</edgelabel>
+        </childnode>
+      </node>
+      <node id="1403">
+        <label>bcm_plp_secy_rule_sectag_t</label>
+        <link refid="structbcm__plp__secy__rule__sectag__t"/>
+      </node>
+      <node id="1402">
+        <label>bcm_plp_secy_channel_t</label>
+        <link refid="structbcm__plp__secy__channel__t"/>
+        <childnode refid="1403" relation="usage">
+          <edgelabel>rule_sectag</edgelabel>
+        </childnode>
+        <childnode refid="1404" relation="usage">
+          <edgelabel>stat_ctrl</edgelabel>
+        </childnode>
+      </node>
+    </collaborationgraph>
+    <location file="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_common_sec_defines.h" line="2879" column="1" bodyfile="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_common_sec_defines.h" bodystart="2879" bodyend="2896"/>
+    <listofallmembers>
+      <member refid="structbcm__plp__secy__channel__t_1abfb3addd1f7211809e1892de5f29432b" prot="public" virt="non-virtual"><scope>bcm_plp_secy_channel_t</scope><name>burst_limit</name></member>
+      <member refid="structbcm__plp__secy__channel__t_1adc2899bd4572d0eead602b1b574c8ea0" prot="public" virt="non-virtual"><scope>bcm_plp_secy_channel_t</scope><name>ether_type</name></member>
+      <member refid="structbcm__plp__secy__channel__t_1a22e62b48e80f2ae52772457e453e3d75" prot="public" virt="non-virtual"><scope>bcm_plp_secy_channel_t</scope><name>fbypass_mode</name></member>
+      <member refid="structbcm__plp__secy__channel__t_1abdb485f1fcf82b970e78ce1df76b1814" prot="public" virt="non-virtual"><scope>bcm_plp_secy_channel_t</scope><name>fbypass_status</name></member>
+      <member refid="structbcm__plp__secy__channel__t_1a7635a3b153d471457d73edc719714eb5" prot="public" virt="non-virtual"><scope>bcm_plp_secy_channel_t</scope><name>fipsec</name></member>
+      <member refid="structbcm__plp__secy__channel__t_1a5e5a319fb844f27d4e7d37e496578c03" prot="public" virt="non-virtual"><scope>bcm_plp_secy_channel_t</scope><name>flatency_enable</name></member>
+      <member refid="structbcm__plp__secy__channel__t_1a0fc3db70dcbbb772f92d68ea218eb096" prot="public" virt="non-virtual"><scope>bcm_plp_secy_channel_t</scope><name>flow_latency_bypass</name></member>
+      <member refid="structbcm__plp__secy__channel__t_1ae0cec9b5e500a9f6a972dcf06f7759cc" prot="public" virt="non-virtual"><scope>bcm_plp_secy_channel_t</scope><name>fpad_dummy_check</name></member>
+      <member refid="structbcm__plp__secy__channel__t_1afbb05cd22d7613d8c3d11e8d3a4f7aed" prot="public" virt="non-virtual"><scope>bcm_plp_secy_channel_t</scope><name>fpad_len_check</name></member>
+      <member refid="structbcm__plp__secy__channel__t_1aa187fc2b2e7790491518fe27a8f57c8e" prot="public" virt="non-virtual"><scope>bcm_plp_secy_channel_t</scope><name>fpad_nh_check</name></member>
+      <member refid="structbcm__plp__secy__channel__t_1a8f3ade898ef384d38faf283d07bc42e0" prot="public" virt="non-virtual"><scope>bcm_plp_secy_channel_t</scope><name>fpad_pattern_check</name></member>
+      <member refid="structbcm__plp__secy__channel__t_1a76ac73f4a1e86fe2f05a2dce2b4556cc" prot="public" virt="non-virtual"><scope>bcm_plp_secy_channel_t</scope><name>fpkt_num_thr_mode</name></member>
+      <member refid="structbcm__plp__secy__channel__t_1af5b9191628011db9f94d8c9d682d0ab7" prot="public" virt="non-virtual"><scope>bcm_plp_secy_channel_t</scope><name>fshould_secure</name></member>
+      <member refid="structbcm__plp__secy__channel__t_1a1dc82243545a77b4703f1df52e64b24d" prot="public" virt="non-virtual"><scope>bcm_plp_secy_channel_t</scope><name>latency</name></member>
+      <member refid="structbcm__plp__secy__channel__t_1a8b36e6a07d80c2e6d8a1d516acab4e32" prot="public" virt="non-virtual"><scope>bcm_plp_secy_channel_t</scope><name>rule_sectag</name></member>
+      <member refid="structbcm__plp__secy__channel__t_1aa7c35fdcda15e81d5b317d9016dba926" prot="public" virt="non-virtual"><scope>bcm_plp_secy_channel_t</scope><name>stat_ctrl</name></member>
+    </listofallmembers>
+  </compounddef>
+</doxygen>

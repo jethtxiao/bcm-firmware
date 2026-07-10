@@ -1,0 +1,105 @@
+<?xml version='1.0' encoding='UTF-8' standalone='no'?>
+<doxygen xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="compound.xsd" version="1.8.5">
+  <compounddef id="structbcm__plp__cfye__mtt__keymask__t" kind="struct" prot="public">
+    <compoundname>bcm_plp_cfye_mtt_keymask_t</compoundname>
+    <includes local="no">epdm_bcm_common_sec_defines.h</includes>
+      <sectiondef kind="public-attrib">
+      <memberdef kind="variable" id="structbcm__plp__cfye__mtt__keymask__t_1a6822f69a43999bfe78f7763840360341" prot="public" static="no" mutable="no">
+        <type>unsigned char</type>
+        <definition>unsigned char bcm_plp_cfye_mtt_keymask_t::fipv6</definition>
+        <argsstring></argsstring>
+        <name>fipv6</name>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_common_sec_defines.h" line="3654" column="1" bodyfile="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_common_sec_defines.h" bodystart="3654" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="variable" id="structbcm__plp__cfye__mtt__keymask__t_1a38817aefe86d401d23bddef393486c85" prot="public" static="no" mutable="no">
+        <type>unsigned int</type>
+        <definition>unsigned int bcm_plp_cfye_mtt_keymask_t::tag_label1</definition>
+        <argsstring></argsstring>
+        <name>tag_label1</name>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_common_sec_defines.h" line="3655" column="1" bodyfile="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_common_sec_defines.h" bodystart="3655" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="variable" id="structbcm__plp__cfye__mtt__keymask__t_1ad8196542b56564ab352554c3e2a33878" prot="public" static="no" mutable="no">
+        <type>unsigned int</type>
+        <definition>unsigned int bcm_plp_cfye_mtt_keymask_t::tag_label2</definition>
+        <argsstring></argsstring>
+        <name>tag_label2</name>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_common_sec_defines.h" line="3656" column="1" bodyfile="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_common_sec_defines.h" bodystart="3656" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="variable" id="structbcm__plp__cfye__mtt__keymask__t_1a55d581cd62f5c4785308a50ebc2d9248" prot="public" static="no" mutable="no">
+        <type>unsigned char</type>
+        <definition>unsigned char bcm_plp_cfye_mtt_keymask_t::fip_hdr_valid</definition>
+        <argsstring></argsstring>
+        <name>fip_hdr_valid</name>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_common_sec_defines.h" line="3657" column="1" bodyfile="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_common_sec_defines.h" bodystart="3657" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="variable" id="structbcm__plp__cfye__mtt__keymask__t_1a9ee00a58ec59ef073307651526f51236" prot="public" static="no" mutable="no">
+        <type>unsigned char</type>
+        <definition>unsigned char bcm_plp_cfye_mtt_keymask_t::fpacket_type</definition>
+        <argsstring></argsstring>
+        <name>fpacket_type</name>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_common_sec_defines.h" line="3658" column="1" bodyfile="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_common_sec_defines.h" bodystart="3658" bodyend="-1"/>
+      </memberdef>
+      </sectiondef>
+    <briefdescription>
+    </briefdescription>
+    <detaileddescription>
+<para>MTT matching rule key/mask data structure</para><para><itemizedlist>
+<listitem><para>fipv6 <linebreak/>
+ false : IPv4 <linebreak/>
+ true : IPv6 <linebreak/>
+ </para></listitem>
+<listitem><para>tag_label1 <linebreak/>
+ VLAN tag label <linebreak/>
+ </para></listitem>
+<listitem><para>tag_label2 <linebreak/>
+ VLAN tag label2 <linebreak/>
+ </para></listitem>
+<listitem><para>fip_hdr_valid <linebreak/>
+ true - speculatively parsed IP header <linebreak/>
+ </para></listitem>
+<listitem><para>fpacket_type <linebreak/>
+ false : Untagged/VLAN packet <linebreak/>
+ true : MPLS packet <linebreak/>
+</para></listitem>
+</itemizedlist>
+</para>    </detaileddescription>
+    <location file="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_common_sec_defines.h" line="3653" column="1" bodyfile="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_common_sec_defines.h" bodystart="3652" bodyend="3659"/>
+    <listofallmembers>
+      <member refid="structbcm__plp__cfye__mtt__keymask__t_1a55d581cd62f5c4785308a50ebc2d9248" prot="public" virt="non-virtual"><scope>bcm_plp_cfye_mtt_keymask_t</scope><name>fip_hdr_valid</name></member>
+      <member refid="structbcm__plp__cfye__mtt__keymask__t_1a6822f69a43999bfe78f7763840360341" prot="public" virt="non-virtual"><scope>bcm_plp_cfye_mtt_keymask_t</scope><name>fipv6</name></member>
+      <member refid="structbcm__plp__cfye__mtt__keymask__t_1a9ee00a58ec59ef073307651526f51236" prot="public" virt="non-virtual"><scope>bcm_plp_cfye_mtt_keymask_t</scope><name>fpacket_type</name></member>
+      <member refid="structbcm__plp__cfye__mtt__keymask__t_1a38817aefe86d401d23bddef393486c85" prot="public" virt="non-virtual"><scope>bcm_plp_cfye_mtt_keymask_t</scope><name>tag_label1</name></member>
+      <member refid="structbcm__plp__cfye__mtt__keymask__t_1ad8196542b56564ab352554c3e2a33878" prot="public" virt="non-virtual"><scope>bcm_plp_cfye_mtt_keymask_t</scope><name>tag_label2</name></member>
+    </listofallmembers>
+  </compounddef>
+</doxygen>

@@ -1,0 +1,30 @@
+<?xml version='1.0' encoding='UTF-8' standalone='no'?>
+<doxygen xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="compound.xsd" version="1.8.5">
+  <compounddef id="structplp__static__config__s" kind="struct" prot="public">
+    <compoundname>plp_static_config_s</compoundname>
+    <includes local="no">epdm_bcm_common_defines.h</includes>
+      <sectiondef kind="public-attrib">
+      <memberdef kind="variable" id="structplp__static__config__s_1a806538b285122532991eec7a1d297f1d" prot="public" static="no" mutable="no">
+        <type>unsigned int</type>
+        <definition>unsigned int plp_static_config_s::ull_dp</definition>
+        <argsstring></argsstring>
+        <name>ull_dp</name>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_common_defines.h" line="1875" column="1" bodyfile="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_common_defines.h" bodystart="1875" bodyend="-1"/>
+      </memberdef>
+      </sectiondef>
+    <briefdescription>
+    </briefdescription>
+    <detaileddescription>
+    </detaileddescription>
+    <location file="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_common_defines.h" line="1874" column="1" bodyfile="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_common_defines.h" bodystart="1874" bodyend="1876"/>
+    <listofallmembers>
+      <member refid="structplp__static__config__s_1a806538b285122532991eec7a1d297f1d" prot="public" virt="non-virtual"><scope>plp_static_config_s</scope><name>ull_dp</name></member>
+    </listofallmembers>
+  </compounddef>
+</doxygen>

@@ -1,0 +1,44 @@
+<?xml version='1.0' encoding='UTF-8' standalone='no'?>
+<doxygen xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="compound.xsd" version="1.8.5">
+  <compounddef id="structbcm__plp__base__t__secy__mac__da__range__match__rule__t" kind="struct" prot="public">
+    <compoundname>bcm_plp_base_t_secy_mac_da_range_match_rule_t</compoundname>
+    <includes local="no">epdm_bcm_base_t_common_sec_defines.h</includes>
+      <sectiondef kind="public-attrib">
+      <memberdef kind="variable" id="structbcm__plp__base__t__secy__mac__da__range__match__rule__t_1abb75adabeecc76613dabbde51c7a22f5" prot="public" static="no" mutable="no">
+        <type>unsigned char *</type>
+        <definition>unsigned char* bcm_plp_base_t_secy_mac_da_range_match_rule_t::mac_da_start_p</definition>
+        <argsstring></argsstring>
+        <name>mac_da_start_p</name>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+<para>Start MAC destination address, 6 bytes </para>        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_base_t_common_sec_defines.h" line="1629" column="1" bodyfile="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_base_t_common_sec_defines.h" bodystart="1629" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="variable" id="structbcm__plp__base__t__secy__mac__da__range__match__rule__t_1a0331264e3724e5a68fb2bf92b54af94e" prot="public" static="no" mutable="no">
+        <type>unsigned char *</type>
+        <definition>unsigned char* bcm_plp_base_t_secy_mac_da_range_match_rule_t::mac_da_end_p</definition>
+        <argsstring></argsstring>
+        <name>mac_da_end_p</name>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+<para>Set to NULL if not used End MAC destination address, 6 bytes </para>        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_base_t_common_sec_defines.h" line="1632" column="1" bodyfile="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_base_t_common_sec_defines.h" bodystart="1632" bodyend="-1"/>
+      </memberdef>
+      </sectiondef>
+    <briefdescription>
+    </briefdescription>
+    <detaileddescription>
+<para>Packet match rule using range of MAC destination addresses </para>    </detaileddescription>
+    <location file="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_base_t_common_sec_defines.h" line="1627" column="1" bodyfile="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_base_t_common_sec_defines.h" bodystart="1626" bodyend="1635"/>
+    <listofallmembers>
+      <member refid="structbcm__plp__base__t__secy__mac__da__range__match__rule__t_1a0331264e3724e5a68fb2bf92b54af94e" prot="public" virt="non-virtual"><scope>bcm_plp_base_t_secy_mac_da_range_match_rule_t</scope><name>mac_da_end_p</name></member>
+      <member refid="structbcm__plp__base__t__secy__mac__da__range__match__rule__t_1abb75adabeecc76613dabbde51c7a22f5" prot="public" virt="non-virtual"><scope>bcm_plp_base_t_secy_mac_da_range_match_rule_t</scope><name>mac_da_start_p</name></member>
+    </listofallmembers>
+  </compounddef>
+</doxygen>

@@ -1,0 +1,99 @@
+<?xml version='1.0' encoding='UTF-8' standalone='no'?>
+<doxygen xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="compound.xsd" version="1.8.5">
+  <compounddef id="structbcm__plp__timesync__timespec__s" kind="struct" prot="public">
+    <compoundname>bcm_plp_timesync_timespec_s</compoundname>
+    <includes local="no">epdm_bcm_common_defines.h</includes>
+      <sectiondef kind="public-attrib">
+      <memberdef kind="variable" id="structbcm__plp__timesync__timespec__s_1a1451f88e2113a7e07b43f2806fa53a77" prot="public" static="no" mutable="no">
+        <type>unsigned char</type>
+        <definition>unsigned char bcm_plp_timesync_timespec_s::isnegative</definition>
+        <argsstring></argsstring>
+        <name>isnegative</name>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+<para>Sign identifier </para>        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_common_defines.h" line="3465" column="1" bodyfile="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_common_defines.h" bodystart="3465" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="variable" id="structbcm__plp__timesync__timespec__s_1aed6d56e8f68c4126193efb6137f542cb" prot="public" static="no" mutable="no">
+        <type><ref refid="epdm__bcm__common__defines_8h_1a3ee1c25876a0e309dec7178685f73f14" kindref="member">plp_uint64_t</ref></type>
+        <definition>plp_uint64_t bcm_plp_timesync_timespec_s::seconds</definition>
+        <argsstring></argsstring>
+        <name>seconds</name>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+<para>Seconds absolute value </para>        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_common_defines.h" line="3466" column="1" bodyfile="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_common_defines.h" bodystart="3466" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="variable" id="structbcm__plp__timesync__timespec__s_1abc8af84811a9f9df628495c2814c467e" prot="public" static="no" mutable="no">
+        <type>unsigned int</type>
+        <definition>unsigned int bcm_plp_timesync_timespec_s::nanoseconds</definition>
+        <argsstring></argsstring>
+        <name>nanoseconds</name>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+<para>30-bit Nanoseconds absolute value </para>        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_common_defines.h" line="3467" column="1" bodyfile="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_common_defines.h" bodystart="3467" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="variable" id="structbcm__plp__timesync__timespec__s_1a4ac50b2fcb1109cd698952bf742c7565" prot="public" static="no" mutable="no">
+        <type><ref refid="epdm__bcm__common__defines_8h_1a3ee1c25876a0e309dec7178685f73f14" kindref="member">plp_uint64_t</ref></type>
+        <definition>plp_uint64_t bcm_plp_timesync_timespec_s::nanoseconds64</definition>
+        <argsstring></argsstring>
+        <name>nanoseconds64</name>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+<para>64 bit Nanoseconds absolute value </para>        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_common_defines.h" line="3468" column="1" bodyfile="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_common_defines.h" bodystart="3468" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="variable" id="structbcm__plp__timesync__timespec__s_1a2a5f0e2b629b0baa5cb2bb31ab6befbc" prot="public" static="no" mutable="no">
+        <type><ref refid="epdm__bcm__common__defines_8h_1a19e0e50fc89d03889f8c198d8fdfd827" kindref="member">bcm_plp_timesync_value_override_t</ref></type>
+        <definition>bcm_plp_timesync_value_override_t bcm_plp_timesync_timespec_s::syncref_delay</definition>
+        <argsstring></argsstring>
+        <name>syncref_delay</name>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+<para>Syncref delay configuration </para>        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_common_defines.h" line="3469" column="1" bodyfile="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_common_defines.h" bodystart="3469" bodyend="-1"/>
+      </memberdef>
+      </sectiondef>
+    <briefdescription>
+    </briefdescription>
+    <detaileddescription>
+<para>TimeSync 1588 time code data structure </para>    </detaileddescription>
+    <collaborationgraph>
+      <node id="1567">
+        <label>bcm_plp_timesync_value_override_s</label>
+        <link refid="structbcm__plp__timesync__value__override__s"/>
+      </node>
+      <node id="1566">
+        <label>bcm_plp_timesync_timespec_s</label>
+        <link refid="structbcm__plp__timesync__timespec__s"/>
+        <childnode refid="1567" relation="usage">
+          <edgelabel>syncref_delay</edgelabel>
+        </childnode>
+      </node>
+    </collaborationgraph>
+    <location file="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_common_defines.h" line="3464" column="1" bodyfile="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_common_defines.h" bodystart="3464" bodyend="3470"/>
+    <listofallmembers>
+      <member refid="structbcm__plp__timesync__timespec__s_1a1451f88e2113a7e07b43f2806fa53a77" prot="public" virt="non-virtual"><scope>bcm_plp_timesync_timespec_s</scope><name>isnegative</name></member>
+      <member refid="structbcm__plp__timesync__timespec__s_1abc8af84811a9f9df628495c2814c467e" prot="public" virt="non-virtual"><scope>bcm_plp_timesync_timespec_s</scope><name>nanoseconds</name></member>
+      <member refid="structbcm__plp__timesync__timespec__s_1a4ac50b2fcb1109cd698952bf742c7565" prot="public" virt="non-virtual"><scope>bcm_plp_timesync_timespec_s</scope><name>nanoseconds64</name></member>
+      <member refid="structbcm__plp__timesync__timespec__s_1aed6d56e8f68c4126193efb6137f542cb" prot="public" virt="non-virtual"><scope>bcm_plp_timesync_timespec_s</scope><name>seconds</name></member>
+      <member refid="structbcm__plp__timesync__timespec__s_1a2a5f0e2b629b0baa5cb2bb31ab6befbc" prot="public" virt="non-virtual"><scope>bcm_plp_timesync_timespec_s</scope><name>syncref_delay</name></member>
+    </listofallmembers>
+  </compounddef>
+</doxygen>

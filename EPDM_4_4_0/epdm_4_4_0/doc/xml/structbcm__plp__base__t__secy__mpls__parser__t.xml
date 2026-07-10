@@ -1,0 +1,141 @@
+<?xml version='1.0' encoding='UTF-8' standalone='no'?>
+<doxygen xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="compound.xsd" version="1.8.5">
+  <compounddef id="structbcm__plp__base__t__secy__mpls__parser__t" kind="struct" prot="public">
+    <compoundname>bcm_plp_base_t_secy_mpls_parser_t</compoundname>
+    <includes local="no">epdm_bcm_base_t_common_sec_defines.h</includes>
+      <sectiondef kind="public-attrib">
+      <memberdef kind="variable" id="structbcm__plp__base__t__secy__mpls__parser__t_1a73fb2fe5d2996ca21d9c99536bee9d9c" prot="public" static="no" mutable="no">
+        <type><ref refid="epdm__bcm__base__t__common__sec__defines_8h_1a2274227fcb1403854e28ba6b7b238503" kindref="member">bcm_plp_base_t_secy_mpls3_select_t</ref></type>
+        <definition>bcm_plp_base_t_secy_mpls3_select_t bcm_plp_base_t_secy_mpls_parser_t::mpls3_select1</definition>
+        <argsstring></argsstring>
+        <name>mpls3_select1</name>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+<para>MPLS packet with 3 labels: select 2 labels to use in TCAM key </para>        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_base_t_common_sec_defines.h" line="1410" column="1" bodyfile="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_base_t_common_sec_defines.h" bodystart="1410" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="variable" id="structbcm__plp__base__t__secy__mpls__parser__t_1abe87b553783660f4ffb492d30ee706e4" prot="public" static="no" mutable="no">
+        <type><ref refid="epdm__bcm__base__t__common__sec__defines_8h_1a2274227fcb1403854e28ba6b7b238503" kindref="member">bcm_plp_base_t_secy_mpls3_select_t</ref></type>
+        <definition>bcm_plp_base_t_secy_mpls3_select_t bcm_plp_base_t_secy_mpls_parser_t::mpls3_select2</definition>
+        <argsstring></argsstring>
+        <name>mpls3_select2</name>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+<para>1st label select </para>        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_base_t_common_sec_defines.h" line="1411" column="1" bodyfile="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_base_t_common_sec_defines.h" bodystart="1411" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="variable" id="structbcm__plp__base__t__secy__mpls__parser__t_1a08c4dd9e09c7af5b16c7ac102aa3ea68" prot="public" static="no" mutable="no">
+        <type><ref refid="epdm__bcm__base__t__common__sec__defines_8h_1a19109ef56a2c4c058c1a5e64b8e425cf" kindref="member">bcm_plp_base_t_secy_mpls4_select_t</ref></type>
+        <definition>bcm_plp_base_t_secy_mpls4_select_t bcm_plp_base_t_secy_mpls_parser_t::mpls4_select1</definition>
+        <argsstring></argsstring>
+        <name>mpls4_select1</name>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+<para>2nd label select MPLS packet with 4 labels: select 2 labels to use in TCAM key </para>        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_base_t_common_sec_defines.h" line="1414" column="1" bodyfile="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_base_t_common_sec_defines.h" bodystart="1414" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="variable" id="structbcm__plp__base__t__secy__mpls__parser__t_1afe6b249a56cc146261e21113fd83ce2e" prot="public" static="no" mutable="no">
+        <type><ref refid="epdm__bcm__base__t__common__sec__defines_8h_1a19109ef56a2c4c058c1a5e64b8e425cf" kindref="member">bcm_plp_base_t_secy_mpls4_select_t</ref></type>
+        <definition>bcm_plp_base_t_secy_mpls4_select_t bcm_plp_base_t_secy_mpls_parser_t::mpls4_select2</definition>
+        <argsstring></argsstring>
+        <name>mpls4_select2</name>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+<para>1st label select </para>        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_base_t_common_sec_defines.h" line="1415" column="1" bodyfile="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_base_t_common_sec_defines.h" bodystart="1415" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="variable" id="structbcm__plp__base__t__secy__mpls__parser__t_1a1e1b15d3a1ea99a785400f796596e09c" prot="public" static="no" mutable="no">
+        <type><ref refid="epdm__bcm__base__t__common__sec__defines_8h_1ac5bd83e3774907a82691fafd1def82be" kindref="member">bcm_plp_base_t_secy_mpls5_select_t</ref></type>
+        <definition>bcm_plp_base_t_secy_mpls5_select_t bcm_plp_base_t_secy_mpls_parser_t::mpls5_select1</definition>
+        <argsstring></argsstring>
+        <name>mpls5_select1</name>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+<para>2nd label select MPLS packet with 5 labels: select 2 labels to use in TCAM key </para>        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_base_t_common_sec_defines.h" line="1418" column="1" bodyfile="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_base_t_common_sec_defines.h" bodystart="1418" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="variable" id="structbcm__plp__base__t__secy__mpls__parser__t_1a9b29daa9d60c8c6a7383d2a6fd74293f" prot="public" static="no" mutable="no">
+        <type><ref refid="epdm__bcm__base__t__common__sec__defines_8h_1ac5bd83e3774907a82691fafd1def82be" kindref="member">bcm_plp_base_t_secy_mpls5_select_t</ref></type>
+        <definition>bcm_plp_base_t_secy_mpls5_select_t bcm_plp_base_t_secy_mpls_parser_t::mpls5_select2</definition>
+        <argsstring></argsstring>
+        <name>mpls5_select2</name>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+<para>1st label select </para>        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_base_t_common_sec_defines.h" line="1419" column="1" bodyfile="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_base_t_common_sec_defines.h" bodystart="1419" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="variable" id="structbcm__plp__base__t__secy__mpls__parser__t_1a55557701261c856b95154eb4ea0ee8b2" prot="public" static="no" mutable="no">
+        <type>unsigned char</type>
+        <definition>unsigned char bcm_plp_base_t_secy_mpls_parser_t::bmpls_parse_gt5_lbl</definition>
+        <argsstring></argsstring>
+        <name>bmpls_parse_gt5_lbl</name>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+<para>2nd label select Allow SecTAG detection for more than 5 MPLS labels </para>        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_base_t_common_sec_defines.h" line="1422" column="1" bodyfile="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_base_t_common_sec_defines.h" bodystart="1422" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="variable" id="structbcm__plp__base__t__secy__mpls__parser__t_1aca7df5e2bebbc26b6fdd6cb5a2b44d42" prot="public" static="no" mutable="no">
+        <type><ref refid="structbcm__plp__base__t__secy__mpls__etype__t" kindref="compound">bcm_plp_base_t_secy_mpls_etype_t</ref></type>
+        <definition>bcm_plp_base_t_secy_mpls_etype_t bcm_plp_base_t_secy_mpls_parser_t::mpls_etype[BCM_PLP_BASE_T_SECY_MPLS_ETYPE_MAX_COUNT]</definition>
+        <argsstring>[BCM_PLP_BASE_T_SECY_MPLS_ETYPE_MAX_COUNT]</argsstring>
+        <name>mpls_etype</name>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+<para>Ethertype values (max XTSECY_MPLS_ETYPE_MAX_COUNT) to use for comparison with ethertype field in MPLS packets </para>        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_base_t_common_sec_defines.h" line="1426" column="1" bodyfile="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_base_t_common_sec_defines.h" bodystart="1426" bodyend="-1"/>
+      </memberdef>
+      </sectiondef>
+    <briefdescription>
+    </briefdescription>
+    <detaileddescription>
+<para>MPLS parsing control </para>    </detaileddescription>
+    <collaborationgraph>
+      <node id="969">
+        <label>bcm_plp_base_t_secy_mpls_parser_t</label>
+        <link refid="structbcm__plp__base__t__secy__mpls__parser__t"/>
+        <childnode refid="970" relation="usage">
+          <edgelabel>mpls_etype</edgelabel>
+        </childnode>
+      </node>
+      <node id="970">
+        <label>bcm_plp_base_t_secy_mpls_etype_t</label>
+        <link refid="structbcm__plp__base__t__secy__mpls__etype__t"/>
+      </node>
+    </collaborationgraph>
+    <location file="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_base_t_common_sec_defines.h" line="1408" column="1" bodyfile="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_base_t_common_sec_defines.h" bodystart="1407" bodyend="1428"/>
+    <listofallmembers>
+      <member refid="structbcm__plp__base__t__secy__mpls__parser__t_1a55557701261c856b95154eb4ea0ee8b2" prot="public" virt="non-virtual"><scope>bcm_plp_base_t_secy_mpls_parser_t</scope><name>bmpls_parse_gt5_lbl</name></member>
+      <member refid="structbcm__plp__base__t__secy__mpls__parser__t_1a73fb2fe5d2996ca21d9c99536bee9d9c" prot="public" virt="non-virtual"><scope>bcm_plp_base_t_secy_mpls_parser_t</scope><name>mpls3_select1</name></member>
+      <member refid="structbcm__plp__base__t__secy__mpls__parser__t_1abe87b553783660f4ffb492d30ee706e4" prot="public" virt="non-virtual"><scope>bcm_plp_base_t_secy_mpls_parser_t</scope><name>mpls3_select2</name></member>
+      <member refid="structbcm__plp__base__t__secy__mpls__parser__t_1a08c4dd9e09c7af5b16c7ac102aa3ea68" prot="public" virt="non-virtual"><scope>bcm_plp_base_t_secy_mpls_parser_t</scope><name>mpls4_select1</name></member>
+      <member refid="structbcm__plp__base__t__secy__mpls__parser__t_1afe6b249a56cc146261e21113fd83ce2e" prot="public" virt="non-virtual"><scope>bcm_plp_base_t_secy_mpls_parser_t</scope><name>mpls4_select2</name></member>
+      <member refid="structbcm__plp__base__t__secy__mpls__parser__t_1a1e1b15d3a1ea99a785400f796596e09c" prot="public" virt="non-virtual"><scope>bcm_plp_base_t_secy_mpls_parser_t</scope><name>mpls5_select1</name></member>
+      <member refid="structbcm__plp__base__t__secy__mpls__parser__t_1a9b29daa9d60c8c6a7383d2a6fd74293f" prot="public" virt="non-virtual"><scope>bcm_plp_base_t_secy_mpls_parser_t</scope><name>mpls5_select2</name></member>
+      <member refid="structbcm__plp__base__t__secy__mpls__parser__t_1aca7df5e2bebbc26b6fdd6cb5a2b44d42" prot="public" virt="non-virtual"><scope>bcm_plp_base_t_secy_mpls_parser_t</scope><name>mpls_etype</name></member>
+    </listofallmembers>
+  </compounddef>
+</doxygen>

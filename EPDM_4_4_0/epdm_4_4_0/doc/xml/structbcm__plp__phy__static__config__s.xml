@@ -1,0 +1,57 @@
+<?xml version='1.0' encoding='UTF-8' standalone='no'?>
+<doxygen xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="compound.xsd" version="1.8.5">
+  <compounddef id="structbcm__plp__phy__static__config__s" kind="struct" prot="public">
+    <compoundname>bcm_plp_phy_static_config_s</compoundname>
+    <includes local="no">epdm_bcm_common_defines.h</includes>
+      <sectiondef kind="public-attrib">
+      <memberdef kind="variable" id="structbcm__plp__phy__static__config__s_1abcda89463ce182430f4124654bacd62c" prot="public" static="no" mutable="no">
+        <type>unsigned int</type>
+        <definition>unsigned int bcm_plp_phy_static_config_s::phy_id</definition>
+        <argsstring></argsstring>
+        <name>phy_id</name>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_common_defines.h" line="1879" column="1" bodyfile="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_common_defines.h" bodystart="1879" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="variable" id="structbcm__plp__phy__static__config__s_1aebdd02e7e31e0f6117ca28646b4e90e4" prot="public" static="no" mutable="no">
+        <type><ref refid="epdm__bcm__common__defines_8h_1a7fc24f863d7601703bc5f652c2ddb550" kindref="member">plp_static_config_t</ref> *</type>
+        <definition>plp_static_config_t* bcm_plp_phy_static_config_s::bcm_static_config</definition>
+        <argsstring></argsstring>
+        <name>bcm_static_config</name>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_common_defines.h" line="1880" column="1" bodyfile="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_common_defines.h" bodystart="1880" bodyend="-1"/>
+      </memberdef>
+      </sectiondef>
+    <briefdescription>
+    </briefdescription>
+    <detaileddescription>
+    </detaileddescription>
+    <collaborationgraph>
+      <node id="1354">
+        <label>bcm_plp_phy_static_config_s</label>
+        <link refid="structbcm__plp__phy__static__config__s"/>
+        <childnode refid="1355" relation="usage">
+          <edgelabel>bcm_static_config</edgelabel>
+        </childnode>
+      </node>
+      <node id="1355">
+        <label>plp_static_config_s</label>
+        <link refid="structplp__static__config__s"/>
+      </node>
+    </collaborationgraph>
+    <location file="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_common_defines.h" line="1878" column="1" bodyfile="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_common_defines.h" bodystart="1878" bodyend="1881"/>
+    <listofallmembers>
+      <member refid="structbcm__plp__phy__static__config__s_1aebdd02e7e31e0f6117ca28646b4e90e4" prot="public" virt="non-virtual"><scope>bcm_plp_phy_static_config_s</scope><name>bcm_static_config</name></member>
+      <member refid="structbcm__plp__phy__static__config__s_1abcda89463ce182430f4124654bacd62c" prot="public" virt="non-virtual"><scope>bcm_plp_phy_static_config_s</scope><name>phy_id</name></member>
+    </listofallmembers>
+  </compounddef>
+</doxygen>

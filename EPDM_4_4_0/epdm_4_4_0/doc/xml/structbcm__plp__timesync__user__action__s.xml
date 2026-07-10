@@ -1,0 +1,142 @@
+<?xml version='1.0' encoding='UTF-8' standalone='no'?>
+<doxygen xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="compound.xsd" version="1.8.5">
+  <compounddef id="structbcm__plp__timesync__user__action__s" kind="struct" prot="public">
+    <compoundname>bcm_plp_timesync_user_action_s</compoundname>
+    <includes local="no">epdm_bcm_common_defines.h</includes>
+      <sectiondef kind="public-attrib">
+      <memberdef kind="variable" id="structbcm__plp__timesync__user__action__s_1af2c5d09ed400e5c911a13399bb28f37b" prot="public" static="no" mutable="no">
+        <type><ref refid="epdm__bcm__common__defines_8h_1a10001add46481cb55db5753f14b25192" kindref="member">bcm_plp_timesync_lookup_action_t</ref></type>
+        <definition>bcm_plp_timesync_lookup_action_t bcm_plp_timesync_user_action_s::sync_1step</definition>
+        <argsstring></argsstring>
+        <name>sync_1step</name>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+<para>&lt; classified PTP packet types one-step Sync packet </para>        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_common_defines.h" line="3373" column="1" bodyfile="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_common_defines.h" bodystart="3373" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="variable" id="structbcm__plp__timesync__user__action__s_1a92371fe8717a770df4586f3cbdd2cd13" prot="public" static="no" mutable="no">
+        <type><ref refid="epdm__bcm__common__defines_8h_1a10001add46481cb55db5753f14b25192" kindref="member">bcm_plp_timesync_lookup_action_t</ref></type>
+        <definition>bcm_plp_timesync_lookup_action_t bcm_plp_timesync_user_action_s::sync_2step</definition>
+        <argsstring></argsstring>
+        <name>sync_2step</name>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+<para>two-step Sync packet </para>        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_common_defines.h" line="3374" column="1" bodyfile="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_common_defines.h" bodystart="3374" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="variable" id="structbcm__plp__timesync__user__action__s_1a69ce6069a305acfa120fafb953b1da8c" prot="public" static="no" mutable="no">
+        <type><ref refid="epdm__bcm__common__defines_8h_1a10001add46481cb55db5753f14b25192" kindref="member">bcm_plp_timesync_lookup_action_t</ref></type>
+        <definition>bcm_plp_timesync_lookup_action_t bcm_plp_timesync_user_action_s::delay_request</definition>
+        <argsstring></argsstring>
+        <name>delay_request</name>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+<para>Delay Request packet </para>        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_common_defines.h" line="3375" column="1" bodyfile="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_common_defines.h" bodystart="3375" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="variable" id="structbcm__plp__timesync__user__action__s_1a6551f9d924f097e14cc05aba3544239d" prot="public" static="no" mutable="no">
+        <type><ref refid="epdm__bcm__common__defines_8h_1a10001add46481cb55db5753f14b25192" kindref="member">bcm_plp_timesync_lookup_action_t</ref></type>
+        <definition>bcm_plp_timesync_lookup_action_t bcm_plp_timesync_user_action_s::sync_followup</definition>
+        <argsstring></argsstring>
+        <name>sync_followup</name>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+<para>followup Sync packet </para>        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_common_defines.h" line="3376" column="1" bodyfile="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_common_defines.h" bodystart="3376" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="variable" id="structbcm__plp__timesync__user__action__s_1a3df699e622994400e082147b41b7e161" prot="public" static="no" mutable="no">
+        <type><ref refid="epdm__bcm__common__defines_8h_1a10001add46481cb55db5753f14b25192" kindref="member">bcm_plp_timesync_lookup_action_t</ref></type>
+        <definition>bcm_plp_timesync_lookup_action_t bcm_plp_timesync_user_action_s::pdelay_request</definition>
+        <argsstring></argsstring>
+        <name>pdelay_request</name>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+<para>PDelay Request packet </para>        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_common_defines.h" line="3377" column="1" bodyfile="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_common_defines.h" bodystart="3377" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="variable" id="structbcm__plp__timesync__user__action__s_1a685b823ba91bdd71752b9ae69a48e5fb" prot="public" static="no" mutable="no">
+        <type><ref refid="epdm__bcm__common__defines_8h_1a10001add46481cb55db5753f14b25192" kindref="member">bcm_plp_timesync_lookup_action_t</ref></type>
+        <definition>bcm_plp_timesync_lookup_action_t bcm_plp_timesync_user_action_s::pdelay_response_1step</definition>
+        <argsstring></argsstring>
+        <name>pdelay_response_1step</name>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+<para>one-step PDelay Response packet </para>        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_common_defines.h" line="3378" column="1" bodyfile="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_common_defines.h" bodystart="3378" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="variable" id="structbcm__plp__timesync__user__action__s_1ad6e082e12f57bb0b3abcd1737a718909" prot="public" static="no" mutable="no">
+        <type><ref refid="epdm__bcm__common__defines_8h_1a10001add46481cb55db5753f14b25192" kindref="member">bcm_plp_timesync_lookup_action_t</ref></type>
+        <definition>bcm_plp_timesync_lookup_action_t bcm_plp_timesync_user_action_s::pdelay_response_2step</definition>
+        <argsstring></argsstring>
+        <name>pdelay_response_2step</name>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+<para>two-step PDelay Response packet </para>        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_common_defines.h" line="3379" column="1" bodyfile="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_common_defines.h" bodystart="3379" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="variable" id="structbcm__plp__timesync__user__action__s_1ad91fd243f746acbe2867a1e7fcf3c2c6" prot="public" static="no" mutable="no">
+        <type><ref refid="epdm__bcm__common__defines_8h_1a10001add46481cb55db5753f14b25192" kindref="member">bcm_plp_timesync_lookup_action_t</ref></type>
+        <definition>bcm_plp_timesync_lookup_action_t bcm_plp_timesync_user_action_s::pdelay_response_followup</definition>
+        <argsstring></argsstring>
+        <name>pdelay_response_followup</name>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+<para>folowup PDelay Response packet </para>        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_common_defines.h" line="3380" column="1" bodyfile="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_common_defines.h" bodystart="3380" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="variable" id="structbcm__plp__timesync__user__action__s_1abcfd54edc571fad10ad79b9bee333742" prot="public" static="no" mutable="no">
+        <type><ref refid="epdm__bcm__common__defines_8h_1a10001add46481cb55db5753f14b25192" kindref="member">bcm_plp_timesync_lookup_action_t</ref></type>
+        <definition>bcm_plp_timesync_lookup_action_t bcm_plp_timesync_user_action_s::delay_response</definition>
+        <argsstring></argsstring>
+        <name>delay_response</name>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+<para>Delay Response packet </para>        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_common_defines.h" line="3381" column="1" bodyfile="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_common_defines.h" bodystart="3381" bodyend="-1"/>
+      </memberdef>
+      </sectiondef>
+    <briefdescription>
+    </briefdescription>
+    <detaileddescription>
+<para>PTP-v2.1 data structure for specifying the user-defined PTP lookup actions for the 9 </para>    </detaileddescription>
+    <location file="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_common_defines.h" line="3372" column="1" bodyfile="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_common_defines.h" bodystart="3372" bodyend="3382"/>
+    <listofallmembers>
+      <member refid="structbcm__plp__timesync__user__action__s_1a69ce6069a305acfa120fafb953b1da8c" prot="public" virt="non-virtual"><scope>bcm_plp_timesync_user_action_s</scope><name>delay_request</name></member>
+      <member refid="structbcm__plp__timesync__user__action__s_1abcfd54edc571fad10ad79b9bee333742" prot="public" virt="non-virtual"><scope>bcm_plp_timesync_user_action_s</scope><name>delay_response</name></member>
+      <member refid="structbcm__plp__timesync__user__action__s_1a3df699e622994400e082147b41b7e161" prot="public" virt="non-virtual"><scope>bcm_plp_timesync_user_action_s</scope><name>pdelay_request</name></member>
+      <member refid="structbcm__plp__timesync__user__action__s_1a685b823ba91bdd71752b9ae69a48e5fb" prot="public" virt="non-virtual"><scope>bcm_plp_timesync_user_action_s</scope><name>pdelay_response_1step</name></member>
+      <member refid="structbcm__plp__timesync__user__action__s_1ad6e082e12f57bb0b3abcd1737a718909" prot="public" virt="non-virtual"><scope>bcm_plp_timesync_user_action_s</scope><name>pdelay_response_2step</name></member>
+      <member refid="structbcm__plp__timesync__user__action__s_1ad91fd243f746acbe2867a1e7fcf3c2c6" prot="public" virt="non-virtual"><scope>bcm_plp_timesync_user_action_s</scope><name>pdelay_response_followup</name></member>
+      <member refid="structbcm__plp__timesync__user__action__s_1af2c5d09ed400e5c911a13399bb28f37b" prot="public" virt="non-virtual"><scope>bcm_plp_timesync_user_action_s</scope><name>sync_1step</name></member>
+      <member refid="structbcm__plp__timesync__user__action__s_1a92371fe8717a770df4586f3cbdd2cd13" prot="public" virt="non-virtual"><scope>bcm_plp_timesync_user_action_s</scope><name>sync_2step</name></member>
+      <member refid="structbcm__plp__timesync__user__action__s_1a6551f9d924f097e14cc05aba3544239d" prot="public" virt="non-virtual"><scope>bcm_plp_timesync_user_action_s</scope><name>sync_followup</name></member>
+    </listofallmembers>
+  </compounddef>
+</doxygen>

@@ -1,0 +1,72 @@
+<?xml version='1.0' encoding='UTF-8' standalone='no'?>
+<doxygen xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="compound.xsd" version="1.8.5">
+  <compounddef id="structbcm__plp__secy__device__status__t" kind="struct" prot="public">
+    <compoundname>bcm_plp_secy_device_status_t</compoundname>
+    <includes local="no">epdm_bcm_common_sec_defines.h</includes>
+      <sectiondef kind="public-attrib">
+      <memberdef kind="variable" id="structbcm__plp__secy__device__status__t_1a10627873e1606c57586b365fddae1590" prot="public" static="no" mutable="no">
+        <type><ref refid="structbcm__plp__secy__pkt__process__debug__t" kindref="compound">bcm_plp_secy_pkt_process_debug_t</ref> *</type>
+        <definition>bcm_plp_secy_pkt_process_debug_t* bcm_plp_secy_device_status_t::pkt_process_debug_p</definition>
+        <argsstring></argsstring>
+        <name>pkt_process_debug_p</name>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+<para>may be NULL if parser debug info is not desired. </para>        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_common_sec_defines.h" line="3407" column="1" bodyfile="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_common_sec_defines.h" bodystart="3407" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="variable" id="structbcm__plp__secy__device__status__t_1aa45f72633a936527865c56c84599593b" prot="public" static="no" mutable="no">
+        <type><ref refid="structbcm__plp__secy__ecc__status__t" kindref="compound">bcm_plp_secy_ecc_status_t</ref> *</type>
+        <definition>bcm_plp_secy_ecc_status_t* bcm_plp_secy_device_status_t::ecc_status_p</definition>
+        <argsstring></argsstring>
+        <name>ecc_status_p</name>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+<para>may be NULL if ECC status is not desired. </para>        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_common_sec_defines.h" line="3410" column="1" bodyfile="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_common_sec_defines.h" bodystart="3410" bodyend="-1"/>
+      </memberdef>
+      </sectiondef>
+    <briefdescription>
+    </briefdescription>
+    <detaileddescription>
+<para>Overall SecY device status.</para><para><itemizedlist>
+<listitem><para>pkg_procses_debug_p <linebreak/>
+ May be NULL if parser debug info is not desired. <linebreak/>
+ </para></listitem>
+<listitem><para>ecc_status_p <linebreak/>
+ May be NULL if ECC status is not desired. <linebreak/>
+</para></listitem>
+</itemizedlist>
+</para>    </detaileddescription>
+    <collaborationgraph>
+      <node id="1418">
+        <label>bcm_plp_secy_device_status_t</label>
+        <link refid="structbcm__plp__secy__device__status__t"/>
+        <childnode refid="1419" relation="usage">
+          <edgelabel>ecc_status_p</edgelabel>
+        </childnode>
+        <childnode refid="1420" relation="usage">
+          <edgelabel>pkt_process_debug_p</edgelabel>
+        </childnode>
+      </node>
+      <node id="1419">
+        <label>bcm_plp_secy_ecc_status_t</label>
+        <link refid="structbcm__plp__secy__ecc__status__t"/>
+      </node>
+      <node id="1420">
+        <label>bcm_plp_secy_pkt_process_debug_t</label>
+        <link refid="structbcm__plp__secy__pkt__process__debug__t"/>
+      </node>
+    </collaborationgraph>
+    <location file="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_common_sec_defines.h" line="3405" column="1" bodyfile="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_common_sec_defines.h" bodystart="3404" bodyend="3411"/>
+    <listofallmembers>
+      <member refid="structbcm__plp__secy__device__status__t_1aa45f72633a936527865c56c84599593b" prot="public" virt="non-virtual"><scope>bcm_plp_secy_device_status_t</scope><name>ecc_status_p</name></member>
+      <member refid="structbcm__plp__secy__device__status__t_1a10627873e1606c57586b365fddae1590" prot="public" virt="non-virtual"><scope>bcm_plp_secy_device_status_t</scope><name>pkt_process_debug_p</name></member>
+    </listofallmembers>
+  </compounddef>
+</doxygen>

@@ -1,0 +1,106 @@
+<?xml version='1.0' encoding='UTF-8' standalone='no'?>
+<doxygen xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="compound.xsd" version="1.8.5">
+  <compounddef id="structbcm__plp__base__t__secy__rule__key__mask__t" kind="struct" prot="public">
+    <compoundname>bcm_plp_base_t_secy_rule_key_mask_t</compoundname>
+    <includes local="no">epdm_bcm_base_t_common_sec_defines.h</includes>
+      <sectiondef kind="public-attrib">
+      <memberdef kind="variable" id="structbcm__plp__base__t__secy__rule__key__mask__t_1a309b7135202d7e0dafd2f97fbd25195b" prot="public" static="no" mutable="no">
+        <type><ref refid="epdm__bcm__base__t__common__sec__defines_8h_1a280f2b8c949cb388e7f836e110ac2da2" kindref="member">bcm_plp_base_t_secy_rule_packet_type_t</ref></type>
+        <definition>bcm_plp_base_t_secy_rule_packet_type_t bcm_plp_base_t_secy_rule_key_mask_t::packet_type</definition>
+        <argsstring></argsstring>
+        <name>packet_type</name>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+<para>rule Packet type </para>        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_base_t_common_sec_defines.h" line="1832" column="1" bodyfile="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_base_t_common_sec_defines.h" bodystart="1832" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="variable" id="structbcm__plp__base__t__secy__rule__key__mask__t_1a3f3086552ae2e78461101a6775cac30d" prot="public" static="no" mutable="no">
+        <type>unsigned char</type>
+        <definition>unsigned char bcm_plp_base_t_secy_rule_key_mask_t::num_tags</definition>
+        <argsstring></argsstring>
+        <name>num_tags</name>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+<para>Bit 0 = 1 : No (ST)VLAN tags<linebreak/>
+Bit 1 = 1 : 1 (ST)VLAN tag<linebreak/>
+Bit 2 = 1 : 2 VLAN tags<linebreak/>
+Bit 3 = 1 : 3 VLAN tags<linebreak/>
+Bit 4 = 1 : 4 VLAN tags<linebreak/>
+Bit 5 = 1 : 5 Reserved<linebreak/>
+Bit 6 = 1 : &gt;4 VLAN tags bit mask, only 7 bits [6:0] are used, see above how </para>        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_base_t_common_sec_defines.h" line="1841" column="1" bodyfile="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_base_t_common_sec_defines.h" bodystart="1841" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="variable" id="structbcm__plp__base__t__secy__rule__key__mask__t_1a27c617474d776a31a5424d19ee7bba21" prot="public" static="no" mutable="no">
+        <type>unsigned char</type>
+        <definition>unsigned char bcm_plp_base_t_secy_rule_key_mask_t::st_vlan</definition>
+        <argsstring></argsstring>
+        <name>st_vlan</name>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+<para>true is STVLAN enabled </para>        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_base_t_common_sec_defines.h" line="1845" column="1" bodyfile="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_base_t_common_sec_defines.h" bodystart="1845" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="variable" id="structbcm__plp__base__t__secy__rule__key__mask__t_1a250bd54680f9e47cf9c0be7a5895ae21" prot="public" static="no" mutable="no">
+        <type><ref refid="epdm__bcm__base__t__common__sec__defines_8h_1ac79cf1b71383a14578ee871f366aba24" kindref="member">bcm_plp_base_t_secy_rule_frame_type_t</ref></type>
+        <definition>bcm_plp_base_t_secy_rule_frame_type_t bcm_plp_base_t_secy_rule_key_mask_t::frame_type</definition>
+        <argsstring></argsstring>
+        <name>frame_type</name>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+<para>rule for frame type </para>        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_base_t_common_sec_defines.h" line="1848" column="1" bodyfile="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_base_t_common_sec_defines.h" bodystart="1848" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="variable" id="structbcm__plp__base__t__secy__rule__key__mask__t_1a47e85257c26b8509c11cfe2e2635b319" prot="public" static="no" mutable="no">
+        <type>unsigned char</type>
+        <definition>unsigned char bcm_plp_base_t_secy_rule_key_mask_t::macsec_tagged</definition>
+        <argsstring></argsstring>
+        <name>macsec_tagged</name>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+<para>true is MaCsec tagged </para>        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_base_t_common_sec_defines.h" line="1851" column="1" bodyfile="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_base_t_common_sec_defines.h" bodystart="1851" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="variable" id="structbcm__plp__base__t__secy__rule__key__mask__t_1adb2f152d03e969cece102c9913eb3049" prot="public" static="no" mutable="no">
+        <type>unsigned char</type>
+        <definition>unsigned char bcm_plp_base_t_secy_rule_key_mask_t::from_Redirect</definition>
+        <argsstring></argsstring>
+        <name>from_Redirect</name>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+<para>true is coming from Redirect </para>        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_base_t_common_sec_defines.h" line="1853" column="1" bodyfile="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_base_t_common_sec_defines.h" bodystart="1853" bodyend="-1"/>
+      </memberdef>
+      </sectiondef>
+    <briefdescription>
+    </briefdescription>
+    <detaileddescription>
+<para>vPort matching rule Key/Mask data structure </para>    </detaileddescription>
+    <location file="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_base_t_common_sec_defines.h" line="1830" column="1" bodyfile="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_base_t_common_sec_defines.h" bodystart="1829" bodyend="1855"/>
+    <listofallmembers>
+      <member refid="structbcm__plp__base__t__secy__rule__key__mask__t_1a250bd54680f9e47cf9c0be7a5895ae21" prot="public" virt="non-virtual"><scope>bcm_plp_base_t_secy_rule_key_mask_t</scope><name>frame_type</name></member>
+      <member refid="structbcm__plp__base__t__secy__rule__key__mask__t_1adb2f152d03e969cece102c9913eb3049" prot="public" virt="non-virtual"><scope>bcm_plp_base_t_secy_rule_key_mask_t</scope><name>from_Redirect</name></member>
+      <member refid="structbcm__plp__base__t__secy__rule__key__mask__t_1a47e85257c26b8509c11cfe2e2635b319" prot="public" virt="non-virtual"><scope>bcm_plp_base_t_secy_rule_key_mask_t</scope><name>macsec_tagged</name></member>
+      <member refid="structbcm__plp__base__t__secy__rule__key__mask__t_1a3f3086552ae2e78461101a6775cac30d" prot="public" virt="non-virtual"><scope>bcm_plp_base_t_secy_rule_key_mask_t</scope><name>num_tags</name></member>
+      <member refid="structbcm__plp__base__t__secy__rule__key__mask__t_1a309b7135202d7e0dafd2f97fbd25195b" prot="public" virt="non-virtual"><scope>bcm_plp_base_t_secy_rule_key_mask_t</scope><name>packet_type</name></member>
+      <member refid="structbcm__plp__base__t__secy__rule__key__mask__t_1a27c617474d776a31a5424d19ee7bba21" prot="public" virt="non-virtual"><scope>bcm_plp_base_t_secy_rule_key_mask_t</scope><name>st_vlan</name></member>
+    </listofallmembers>
+  </compounddef>
+</doxygen>

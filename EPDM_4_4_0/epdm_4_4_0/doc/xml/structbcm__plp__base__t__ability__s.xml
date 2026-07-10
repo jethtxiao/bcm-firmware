@@ -1,0 +1,100 @@
+<?xml version='1.0' encoding='UTF-8' standalone='no'?>
+<doxygen xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="compound.xsd" version="1.8.5">
+  <compounddef id="structbcm__plp__base__t__ability__s" kind="struct" prot="public">
+    <compoundname>bcm_plp_base_t_ability_s</compoundname>
+    <includes local="no">epdm_bcm_common_defines.h</includes>
+      <sectiondef kind="public-attrib">
+      <memberdef kind="variable" id="structbcm__plp__base__t__ability__s_1a95bc03e7c676239d253837b92393a892" prot="public" static="no" mutable="no">
+        <type><ref refid="epdm__bcm__common__defines_8h_1ab7aff13b86548bf40bd04bbd556bf9ec" kindref="member">bcm_plp_base_t_speed_t</ref></type>
+        <definition>bcm_plp_base_t_speed_t bcm_plp_base_t_ability_s::speed_half_duplex</definition>
+        <argsstring></argsstring>
+        <name>speed_half_duplex</name>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+<para>speed abilities for HD </para>        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_common_defines.h" line="2752" column="1" bodyfile="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_common_defines.h" bodystart="2752" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="variable" id="structbcm__plp__base__t__ability__s_1a2cd6ce6f55718aed7adf6a101f57f6ed" prot="public" static="no" mutable="no">
+        <type><ref refid="epdm__bcm__common__defines_8h_1ab7aff13b86548bf40bd04bbd556bf9ec" kindref="member">bcm_plp_base_t_speed_t</ref></type>
+        <definition>bcm_plp_base_t_speed_t bcm_plp_base_t_ability_s::speed_full_duplex</definition>
+        <argsstring></argsstring>
+        <name>speed_full_duplex</name>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+<para>speed abilities for FD </para>        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_common_defines.h" line="2753" column="1" bodyfile="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_common_defines.h" bodystart="2753" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="variable" id="structbcm__plp__base__t__ability__s_1a48f27c1f288cdfa3bf0a24f4fd3c07f2" prot="public" static="no" mutable="no">
+        <type><ref refid="epdm__bcm__common__defines_8h_1a21e91216eae74b802a07946f143c4e06" kindref="member">bcm_plp_base_t_pause_t</ref></type>
+        <definition>bcm_plp_base_t_pause_t bcm_plp_base_t_ability_s::pause</definition>
+        <argsstring></argsstring>
+        <name>pause</name>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+<para>flow control ability </para>        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_common_defines.h" line="2754" column="1" bodyfile="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_common_defines.h" bodystart="2754" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="variable" id="structbcm__plp__base__t__ability__s_1ab6fce0810b44ec3749ae1a01bc63f7c5" prot="public" static="no" mutable="no">
+        <type><ref refid="epdm__bcm__common__defines_8h_1a0d64ad587fb08184bf9428da58a4da9b" kindref="member">bcm_plp_base_t_eee_ability_t</ref></type>
+        <definition>bcm_plp_base_t_eee_ability_t bcm_plp_base_t_ability_s::eee</definition>
+        <argsstring></argsstring>
+        <name>eee</name>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+<para>EEE abilities </para>        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_common_defines.h" line="2755" column="1" bodyfile="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_common_defines.h" bodystart="2755" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="variable" id="structbcm__plp__base__t__ability__s_1aef2fbe42c8f2b302d01d780fc7ac99af" prot="public" static="no" mutable="no">
+        <type><ref refid="epdm__bcm__common__defines_8h_1ab7aff13b86548bf40bd04bbd556bf9ec" kindref="member">bcm_plp_base_t_speed_t</ref></type>
+        <definition>bcm_plp_base_t_speed_t bcm_plp_base_t_ability_s::speed_2pair</definition>
+        <argsstring></argsstring>
+        <name>speed_2pair</name>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+<para>2-pair ethernet mode </para>        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_common_defines.h" line="2756" column="1" bodyfile="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_common_defines.h" bodystart="2756" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="variable" id="structbcm__plp__base__t__ability__s_1a8fd154db7cf0ccf943323467842e38fc" prot="public" static="no" mutable="no">
+        <type>int</type>
+        <definition>int bcm_plp_base_t_ability_s::an_side</definition>
+        <argsstring></argsstring>
+        <name>an_side</name>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+<para>AN side, 0 - Get local ability 1 - Get remote ability </para>        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_common_defines.h" line="2757" column="1" bodyfile="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_common_defines.h" bodystart="2757" bodyend="-1"/>
+      </memberdef>
+      </sectiondef>
+    <briefdescription>
+    </briefdescription>
+    <detaileddescription>
+    </detaileddescription>
+    <location file="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_common_defines.h" line="2751" column="1" bodyfile="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_common_defines.h" bodystart="2751" bodyend="2759"/>
+    <listofallmembers>
+      <member refid="structbcm__plp__base__t__ability__s_1a8fd154db7cf0ccf943323467842e38fc" prot="public" virt="non-virtual"><scope>bcm_plp_base_t_ability_s</scope><name>an_side</name></member>
+      <member refid="structbcm__plp__base__t__ability__s_1ab6fce0810b44ec3749ae1a01bc63f7c5" prot="public" virt="non-virtual"><scope>bcm_plp_base_t_ability_s</scope><name>eee</name></member>
+      <member refid="structbcm__plp__base__t__ability__s_1a48f27c1f288cdfa3bf0a24f4fd3c07f2" prot="public" virt="non-virtual"><scope>bcm_plp_base_t_ability_s</scope><name>pause</name></member>
+      <member refid="structbcm__plp__base__t__ability__s_1aef2fbe42c8f2b302d01d780fc7ac99af" prot="public" virt="non-virtual"><scope>bcm_plp_base_t_ability_s</scope><name>speed_2pair</name></member>
+      <member refid="structbcm__plp__base__t__ability__s_1a2cd6ce6f55718aed7adf6a101f57f6ed" prot="public" virt="non-virtual"><scope>bcm_plp_base_t_ability_s</scope><name>speed_full_duplex</name></member>
+      <member refid="structbcm__plp__base__t__ability__s_1a95bc03e7c676239d253837b92393a892" prot="public" virt="non-virtual"><scope>bcm_plp_base_t_ability_s</scope><name>speed_half_duplex</name></member>
+    </listofallmembers>
+  </compounddef>
+</doxygen>

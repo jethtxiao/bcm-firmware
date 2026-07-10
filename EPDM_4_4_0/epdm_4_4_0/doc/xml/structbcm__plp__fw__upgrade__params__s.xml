@@ -1,0 +1,128 @@
+<?xml version='1.0' encoding='UTF-8' standalone='no'?>
+<doxygen xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="compound.xsd" version="1.8.5">
+  <compounddef id="structbcm__plp__fw__upgrade__params__s" kind="struct" prot="public">
+    <compoundname>bcm_plp_fw_upgrade_params_s</compoundname>
+    <includes local="no">epdm_bcm_common_defines.h</includes>
+      <sectiondef kind="public-attrib">
+      <memberdef kind="variable" id="structbcm__plp__fw__upgrade__params__s_1a2ed33397702d8a20ab004f3cb48395f6" prot="public" static="no" mutable="no">
+        <type>unsigned char *</type>
+        <definition>unsigned char* bcm_plp_fw_upgrade_params_s::img_addr</definition>
+        <argsstring></argsstring>
+        <name>img_addr</name>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+<para>Image Buffer address provided by the application </para>        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_common_defines.h" line="4308" column="1" bodyfile="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_common_defines.h" bodystart="4308" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="variable" id="structbcm__plp__fw__upgrade__params__s_1a2b9316cc2537904cf28803acd54588f8" prot="public" static="no" mutable="no">
+        <type>unsigned int</type>
+        <definition>unsigned int bcm_plp_fw_upgrade_params_s::img_len</definition>
+        <argsstring></argsstring>
+        <name>img_len</name>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+<para>Total size of the image </para>        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_common_defines.h" line="4309" column="1" bodyfile="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_common_defines.h" bodystart="4309" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="variable" id="structbcm__plp__fw__upgrade__params__s_1a3206ed07bc15256cb15005d09acb992b" prot="public" static="no" mutable="no">
+        <type>unsigned char</type>
+        <definition>unsigned char bcm_plp_fw_upgrade_params_s::comp_type</definition>
+        <argsstring></argsstring>
+        <name>comp_type</name>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+<para>Compression type </para>        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_common_defines.h" line="4310" column="1" bodyfile="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_common_defines.h" bodystart="4310" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="variable" id="structbcm__plp__fw__upgrade__params__s_1ade36dd6c24b14e2f09e8b6326da3d292" prot="public" static="no" mutable="no">
+        <type>unsigned short</type>
+        <definition>unsigned short bcm_plp_fw_upgrade_params_s::img_crc</definition>
+        <argsstring></argsstring>
+        <name>img_crc</name>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+<para>Image CRC </para>        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_common_defines.h" line="4311" column="1" bodyfile="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_common_defines.h" bodystart="4311" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="variable" id="structbcm__plp__fw__upgrade__params__s_1a8b7ef1db3828ecb1fd1892feca488035" prot="public" static="no" mutable="no">
+        <type>unsigned short</type>
+        <definition>unsigned short bcm_plp_fw_upgrade_params_s::img_param0</definition>
+        <argsstring></argsstring>
+        <name>img_param0</name>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+<para>Image parameter 0 </para>        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_common_defines.h" line="4312" column="1" bodyfile="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_common_defines.h" bodystart="4312" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="variable" id="structbcm__plp__fw__upgrade__params__s_1a46a15814d8a7faf6a098a929b98f4f68" prot="public" static="no" mutable="no">
+        <type>unsigned short</type>
+        <definition>unsigned short bcm_plp_fw_upgrade_params_s::img_param1</definition>
+        <argsstring></argsstring>
+        <name>img_param1</name>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+<para>Image parameter 1 </para>        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_common_defines.h" line="4313" column="1" bodyfile="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_common_defines.h" bodystart="4313" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="variable" id="structbcm__plp__fw__upgrade__params__s_1a6c9c5fb0a69479c830c0fcd2c1d853bb" prot="public" static="no" mutable="no">
+        <type>unsigned short</type>
+        <definition>unsigned short bcm_plp_fw_upgrade_params_s::page_num</definition>
+        <argsstring></argsstring>
+        <name>page_num</name>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+<para>Page number </para>        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_common_defines.h" line="4314" column="1" bodyfile="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_common_defines.h" bodystart="4314" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="variable" id="structbcm__plp__fw__upgrade__params__s_1ac299d3e535efc206580ba858aecfea09" prot="public" static="no" mutable="no">
+        <type>unsigned short</type>
+        <definition>unsigned short bcm_plp_fw_upgrade_params_s::page_size</definition>
+        <argsstring></argsstring>
+        <name>page_size</name>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+<para>Page size is the size of the buffer that application provides for a single transfer </para>        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_common_defines.h" line="4315" column="1" bodyfile="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_common_defines.h" bodystart="4315" bodyend="-1"/>
+      </memberdef>
+      </sectiondef>
+    <briefdescription>
+    </briefdescription>
+    <detaileddescription>
+<para>The structure for configuring firmware upgrade parameters externally </para>    </detaileddescription>
+    <location file="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_common_defines.h" line="4307" column="1" bodyfile="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_common_defines.h" bodystart="4307" bodyend="4316"/>
+    <listofallmembers>
+      <member refid="structbcm__plp__fw__upgrade__params__s_1a3206ed07bc15256cb15005d09acb992b" prot="public" virt="non-virtual"><scope>bcm_plp_fw_upgrade_params_s</scope><name>comp_type</name></member>
+      <member refid="structbcm__plp__fw__upgrade__params__s_1a2ed33397702d8a20ab004f3cb48395f6" prot="public" virt="non-virtual"><scope>bcm_plp_fw_upgrade_params_s</scope><name>img_addr</name></member>
+      <member refid="structbcm__plp__fw__upgrade__params__s_1ade36dd6c24b14e2f09e8b6326da3d292" prot="public" virt="non-virtual"><scope>bcm_plp_fw_upgrade_params_s</scope><name>img_crc</name></member>
+      <member refid="structbcm__plp__fw__upgrade__params__s_1a2b9316cc2537904cf28803acd54588f8" prot="public" virt="non-virtual"><scope>bcm_plp_fw_upgrade_params_s</scope><name>img_len</name></member>
+      <member refid="structbcm__plp__fw__upgrade__params__s_1a8b7ef1db3828ecb1fd1892feca488035" prot="public" virt="non-virtual"><scope>bcm_plp_fw_upgrade_params_s</scope><name>img_param0</name></member>
+      <member refid="structbcm__plp__fw__upgrade__params__s_1a46a15814d8a7faf6a098a929b98f4f68" prot="public" virt="non-virtual"><scope>bcm_plp_fw_upgrade_params_s</scope><name>img_param1</name></member>
+      <member refid="structbcm__plp__fw__upgrade__params__s_1a6c9c5fb0a69479c830c0fcd2c1d853bb" prot="public" virt="non-virtual"><scope>bcm_plp_fw_upgrade_params_s</scope><name>page_num</name></member>
+      <member refid="structbcm__plp__fw__upgrade__params__s_1ac299d3e535efc206580ba858aecfea09" prot="public" virt="non-virtual"><scope>bcm_plp_fw_upgrade_params_s</scope><name>page_size</name></member>
+    </listofallmembers>
+  </compounddef>
+</doxygen>

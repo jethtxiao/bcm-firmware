@@ -1,0 +1,52 @@
+<?xml version='1.0' encoding='UTF-8' standalone='no'?>
+<doxygen xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="compound.xsd" version="1.8.5">
+  <compounddef id="structbcm__plp__secy__sa__retire__conf__t" kind="struct" prot="public">
+    <compoundname>bcm_plp_secy_sa_retire_conf_t</compoundname>
+    <includes local="no">epdm_bcm_common_sec_defines.h</includes>
+      <sectiondef kind="public-attrib">
+      <memberdef kind="variable" id="structbcm__plp__secy__sa__retire__conf__t_1a3a95cd4c5de372bd63004003ed5c7ed3" prot="public" static="no" mutable="no">
+        <type>unsigned int</type>
+        <definition>unsigned int bcm_plp_secy_sa_retire_conf_t::timer_prescale</definition>
+        <argsstring></argsstring>
+        <name>timer_prescale</name>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_common_sec_defines.h" line="2967" column="1" bodyfile="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_common_sec_defines.h" bodystart="2967" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="variable" id="structbcm__plp__secy__sa__retire__conf__t_1a27e7477e9e8404e7046ff41f253080d5" prot="public" static="no" mutable="no">
+        <type>unsigned int</type>
+        <definition>unsigned int bcm_plp_secy_sa_retire_conf_t::sa_timeout</definition>
+        <argsstring></argsstring>
+        <name>sa_timeout</name>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_common_sec_defines.h" line="2968" column="1" bodyfile="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_common_sec_defines.h" bodystart="2968" bodyend="-1"/>
+      </memberdef>
+      </sectiondef>
+    <briefdescription>
+    </briefdescription>
+    <detaileddescription>
+<para>SA retire configuration parameters</para><para><itemizedlist>
+<listitem><para>timer_prescale <linebreak/>
+ Timer prescale value, set to 0 to disable the feature <linebreak/>
+ </para></listitem>
+<listitem><para>sa_timeout <linebreak/>
+ SA Timeout value <linebreak/>
+</para></listitem>
+</itemizedlist>
+</para>    </detaileddescription>
+    <location file="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_common_sec_defines.h" line="2966" column="1" bodyfile="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_common_sec_defines.h" bodystart="2965" bodyend="2969"/>
+    <listofallmembers>
+      <member refid="structbcm__plp__secy__sa__retire__conf__t_1a27e7477e9e8404e7046ff41f253080d5" prot="public" virt="non-virtual"><scope>bcm_plp_secy_sa_retire_conf_t</scope><name>sa_timeout</name></member>
+      <member refid="structbcm__plp__secy__sa__retire__conf__t_1a3a95cd4c5de372bd63004003ed5c7ed3" prot="public" virt="non-virtual"><scope>bcm_plp_secy_sa_retire_conf_t</scope><name>timer_prescale</name></member>
+    </listofallmembers>
+  </compounddef>
+</doxygen>

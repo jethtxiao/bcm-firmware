@@ -1,0 +1,31 @@
+<?xml version='1.0' encoding='UTF-8' standalone='no'?>
+<doxygen xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="compound.xsd" version="1.8.5">
+  <compounddef id="structbcm__plp__base__t__secy__vport__handle__t" kind="struct" prot="public">
+    <compoundname>bcm_plp_base_t_secy_vport_handle_t</compoundname>
+    <includes local="no">epdm_bcm_base_t_common_sec_defines.h</includes>
+      <sectiondef kind="public-attrib">
+      <memberdef kind="variable" id="structbcm__plp__base__t__secy__vport__handle__t_1ac7e08e3bfc567b4e3693c9f3f30123a8" prot="public" static="no" mutable="no">
+        <type>void *</type>
+        <definition>void* bcm_plp_base_t_secy_vport_handle_t::p</definition>
+        <argsstring></argsstring>
+        <name>p</name>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+<para>Reference handle to an vPort </para>        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_base_t_common_sec_defines.h" line="323" column="1" bodyfile="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_base_t_common_sec_defines.h" bodystart="323" bodyend="-1"/>
+      </memberdef>
+      </sectiondef>
+    <briefdescription>
+    </briefdescription>
+    <detaileddescription>
+<para><hruler/>
+ <ref refid="structbcm__plp__base__t__secy__vport__handle__t" kindref="compound">bcm_plp_base_t_secy_vport_handle_t</ref></para><para>This handle is a reference to a vPort. It is returned when a vPort is added and it remains valid until the vPort is removed.</para><para>The handle is set to NULL when <ref refid="structbcm__plp__base__t__secy__vport__handle__t" kindref="compound">bcm_plp_base_t_secy_vport_handle_t</ref> handle.p is equal to NULL. </para>    </detaileddescription>
+    <location file="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_base_t_common_sec_defines.h" line="321" column="1" bodyfile="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_base_t_common_sec_defines.h" bodystart="320" bodyend="324"/>
+    <listofallmembers>
+      <member refid="structbcm__plp__base__t__secy__vport__handle__t_1ac7e08e3bfc567b4e3693c9f3f30123a8" prot="public" virt="non-virtual"><scope>bcm_plp_base_t_secy_vport_handle_t</scope><name>p</name></member>
+    </listofallmembers>
+  </compounddef>
+</doxygen>

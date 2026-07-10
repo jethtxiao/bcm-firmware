@@ -1,0 +1,74 @@
+<?xml version='1.0' encoding='UTF-8' standalone='no'?>
+<doxygen xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="compound.xsd" version="1.8.5">
+  <compounddef id="structbcm__plp__kp4__prbs__config__s" kind="struct" prot="public">
+    <compoundname>bcm_plp_kp4_prbs_config_s</compoundname>
+    <includes local="no">epdm_bcm_common_defines.h</includes>
+      <sectiondef kind="public-attrib">
+      <memberdef kind="variable" id="structbcm__plp__kp4__prbs__config__s_1abb6724e9727d68b86b18916e2a089c22" prot="public" static="no" mutable="no">
+        <type><ref refid="epdm__bcm__common__defines_8h_1a9fba9e3fadcc61cca0beebb3804f12bb" kindref="member">bcm_pm_prbs_poly_t</ref></type>
+        <definition>bcm_pm_prbs_poly_t bcm_plp_kp4_prbs_config_s::poly</definition>
+        <argsstring></argsstring>
+        <name>poly</name>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+<para>PRBS polynomial </para>        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_common_defines.h" line="2272" column="1" bodyfile="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_common_defines.h" bodystart="2272" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="variable" id="structbcm__plp__kp4__prbs__config__s_1a1f007c7a042a5c0db74e3b4f11f09ece" prot="public" static="no" mutable="no">
+        <type>unsigned int</type>
+        <definition>unsigned int bcm_plp_kp4_prbs_config_s::enable</definition>
+        <argsstring></argsstring>
+        <name>enable</name>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+<para>PRBS enable </para>        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_common_defines.h" line="2273" column="1" bodyfile="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_common_defines.h" bodystart="2273" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="variable" id="structbcm__plp__kp4__prbs__config__s_1a9748584be6f4264b430c929262df614c" prot="public" static="no" mutable="no">
+        <type>unsigned int</type>
+        <definition>unsigned int bcm_plp_kp4_prbs_config_s::invert</definition>
+        <argsstring></argsstring>
+        <name>invert</name>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+<para>PRBS invert </para>        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_common_defines.h" line="2274" column="1" bodyfile="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_common_defines.h" bodystart="2274" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="variable" id="structbcm__plp__kp4__prbs__config__s_1ad0cdd135b12d112a6157fd313346c4be" prot="public" static="no" mutable="no">
+        <type>unsigned int</type>
+        <definition>unsigned int bcm_plp_kp4_prbs_config_s::tx_rx</definition>
+        <argsstring></argsstring>
+        <name>tx_rx</name>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+<para>0 = Both transmit and receive PRBS <linebreak/>
+ 1 = Receive side PRBS<linebreak/>
+2 = Transmit side PRBS. Input only </para>        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_common_defines.h" line="2275" column="1" bodyfile="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_common_defines.h" bodystart="2275" bodyend="-1"/>
+      </memberdef>
+      </sectiondef>
+    <briefdescription>
+    </briefdescription>
+    <detaileddescription>
+    </detaileddescription>
+    <location file="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_common_defines.h" line="2271" column="1" bodyfile="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_common_defines.h" bodystart="2271" bodyend="2277"/>
+    <listofallmembers>
+      <member refid="structbcm__plp__kp4__prbs__config__s_1a1f007c7a042a5c0db74e3b4f11f09ece" prot="public" virt="non-virtual"><scope>bcm_plp_kp4_prbs_config_s</scope><name>enable</name></member>
+      <member refid="structbcm__plp__kp4__prbs__config__s_1a9748584be6f4264b430c929262df614c" prot="public" virt="non-virtual"><scope>bcm_plp_kp4_prbs_config_s</scope><name>invert</name></member>
+      <member refid="structbcm__plp__kp4__prbs__config__s_1abb6724e9727d68b86b18916e2a089c22" prot="public" virt="non-virtual"><scope>bcm_plp_kp4_prbs_config_s</scope><name>poly</name></member>
+      <member refid="structbcm__plp__kp4__prbs__config__s_1ad0cdd135b12d112a6157fd313346c4be" prot="public" virt="non-virtual"><scope>bcm_plp_kp4_prbs_config_s</scope><name>tx_rx</name></member>
+    </listofallmembers>
+  </compounddef>
+</doxygen>

@@ -1,0 +1,100 @@
+<?xml version='1.0' encoding='UTF-8' standalone='no'?>
+<doxygen xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="compound.xsd" version="1.8.5">
+  <compounddef id="structbcm__plp__if__phymod__phy__id__s" kind="struct" prot="public">
+    <compoundname>bcm_plp_if_phymod_phy_id_s</compoundname>
+    <includes local="no">epdm_bcm_base_t_common_sec_defines.h</includes>
+      <sectiondef kind="public-attrib">
+      <memberdef kind="variable" id="structbcm__plp__if__phymod__phy__id__s_1a332c1690b98b2fc791353cf774d9bd03" prot="public" static="no" mutable="no">
+        <type>void *</type>
+        <definition>void* bcm_plp_if_phymod_phy_id_s::user_acc</definition>
+        <argsstring></argsstring>
+        <name>user_acc</name>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_base_t_common_sec_defines.h" line="137" column="1" bodyfile="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_base_t_common_sec_defines.h" bodystart="137" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="variable" id="structbcm__plp__if__phymod__phy__id__s_1a983acc967a19d1e936bd558bee7c1c01" prot="public" static="no" mutable="no">
+        <type>unsigned int</type>
+        <definition>unsigned int bcm_plp_if_phymod_phy_id_s::phy_id</definition>
+        <argsstring></argsstring>
+        <name>phy_id</name>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_base_t_common_sec_defines.h" line="138" column="1" bodyfile="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_base_t_common_sec_defines.h" bodystart="138" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="variable" id="structbcm__plp__if__phymod__phy__id__s_1aaa46d0a4c1475351fb115e42e48c07c8" prot="public" static="no" mutable="no">
+        <type>unsigned char</type>
+        <definition>unsigned char bcm_plp_if_phymod_phy_id_s::valid</definition>
+        <argsstring></argsstring>
+        <name>valid</name>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_base_t_common_sec_defines.h" line="139" column="1" bodyfile="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_base_t_common_sec_defines.h" bodystart="139" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="variable" id="structbcm__plp__if__phymod__phy__id__s_1acda2f6c043b49e6b5bb027b6dd843bd8" prot="public" static="no" mutable="no">
+        <type>int</type>
+        <definition>int bcm_plp_if_phymod_phy_id_s::unit</definition>
+        <argsstring></argsstring>
+        <name>unit</name>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_base_t_common_sec_defines.h" line="140" column="1" bodyfile="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_base_t_common_sec_defines.h" bodystart="140" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="variable" id="structbcm__plp__if__phymod__phy__id__s_1ad06051b331e70e4a5dec222457b4e461" prot="public" static="no" mutable="no">
+        <type>int(*</type>
+        <definition>int(* bcm_plp_if_phymod_phy_id_s::read)(int, unsigned int, unsigned int, unsigned short *)</definition>
+        <argsstring>)(int, unsigned int, unsigned int, unsigned short *)</argsstring>
+        <name>read</name>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_base_t_common_sec_defines.h" line="145" column="1" bodyfile="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_base_t_common_sec_defines.h" bodystart="145" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="variable" id="structbcm__plp__if__phymod__phy__id__s_1af22fcb7c66627e51ee0b370ebf409184" prot="public" static="no" mutable="no">
+        <type>int(*</type>
+        <definition>int(* bcm_plp_if_phymod_phy_id_s::write)(int, unsigned int, unsigned int, unsigned short)</definition>
+        <argsstring>)(int, unsigned int, unsigned int, unsigned short)</argsstring>
+        <name>write</name>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_base_t_common_sec_defines.h" line="146" column="1" bodyfile="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_base_t_common_sec_defines.h" bodystart="146" bodyend="-1"/>
+      </memberdef>
+      </sectiondef>
+    <briefdescription>
+    </briefdescription>
+    <detaileddescription>
+    </detaileddescription>
+    <location file="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_base_t_common_sec_defines.h" line="136" column="1" bodyfile="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_base_t_common_sec_defines.h" bodystart="136" bodyend="148"/>
+    <listofallmembers>
+      <member refid="structbcm__plp__if__phymod__phy__id__s_1a983acc967a19d1e936bd558bee7c1c01" prot="public" virt="non-virtual"><scope>bcm_plp_if_phymod_phy_id_s</scope><name>phy_id</name></member>
+      <member refid="structbcm__plp__if__phymod__phy__id__s_1ad06051b331e70e4a5dec222457b4e461" prot="public" virt="non-virtual"><scope>bcm_plp_if_phymod_phy_id_s</scope><name>read</name></member>
+      <member refid="structbcm__plp__if__phymod__phy__id__s_1acda2f6c043b49e6b5bb027b6dd843bd8" prot="public" virt="non-virtual"><scope>bcm_plp_if_phymod_phy_id_s</scope><name>unit</name></member>
+      <member refid="structbcm__plp__if__phymod__phy__id__s_1a332c1690b98b2fc791353cf774d9bd03" prot="public" virt="non-virtual"><scope>bcm_plp_if_phymod_phy_id_s</scope><name>user_acc</name></member>
+      <member refid="structbcm__plp__if__phymod__phy__id__s_1aaa46d0a4c1475351fb115e42e48c07c8" prot="public" virt="non-virtual"><scope>bcm_plp_if_phymod_phy_id_s</scope><name>valid</name></member>
+      <member refid="structbcm__plp__if__phymod__phy__id__s_1af22fcb7c66627e51ee0b370ebf409184" prot="public" virt="non-virtual"><scope>bcm_plp_if_phymod_phy_id_s</scope><name>write</name></member>
+    </listofallmembers>
+  </compounddef>
+</doxygen>

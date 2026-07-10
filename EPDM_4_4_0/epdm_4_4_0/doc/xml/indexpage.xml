@@ -1,0 +1,15 @@
+<?xml version='1.0' encoding='UTF-8' standalone='no'?>
+<doxygen xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="compound.xsd" version="1.8.5">
+  <compounddef id="indexpage" kind="page">
+    <compoundname>index</compoundname>
+    <title>EPDM (External PHY Device Manager) Documentation</title>
+    <innerpage refid="EPDM-doc">External PHY Device Manager API Documentation</innerpage>
+    <detaileddescription>
+<para><simplesect kind="version"><para>4.4.0</para></simplesect>
+<simplesect kind="author"><para>PLP SW team</para></simplesect>
+<simplesect kind="date"><para>05/17/2024</para></simplesect>
+<itemizedlist>
+<listitem><para><ref refid="EPDM-doc" kindref="compound">External PHY Device Manager API Documentation</ref> </para></listitem></itemizedlist>
+</para>    </detaileddescription>
+  </compounddef>
+</doxygen>

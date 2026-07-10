@@ -1,0 +1,142 @@
+<?xml version='1.0' encoding='UTF-8' standalone='no'?>
+<doxygen xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="compound.xsd" version="1.8.5">
+  <compounddef id="structbcm__plp__ieee__fec__rx__status__s" kind="struct" prot="public">
+    <compoundname>bcm_plp_ieee_fec_rx_status_s</compoundname>
+    <includes local="no">epdm_bcm_common_defines.h</includes>
+      <sectiondef kind="public-attrib">
+      <memberdef kind="variable" id="structbcm__plp__ieee__fec__rx__status__s_1aa5f9c5a88a784e24b6fd46ca2152ca70" prot="public" static="no" mutable="no">
+        <type>unsigned short</type>
+        <definition>unsigned short bcm_plp_ieee_fec_rx_status_s::ieee_rsfec_ctrl</definition>
+        <argsstring></argsstring>
+        <name>ieee_rsfec_ctrl</name>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+<para>1.200 for 50G/100G ; 3.800 for 200G </para>        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_common_defines.h" line="2396" column="1" bodyfile="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_common_defines.h" bodystart="2396" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="variable" id="structbcm__plp__ieee__fec__rx__status__s_1aac8f1a3e93da7244ad89f0f7e9e6c382" prot="public" static="no" mutable="no">
+        <type>unsigned short</type>
+        <definition>unsigned short bcm_plp_ieee_fec_rx_status_s::ieee_rsfec_stat</definition>
+        <argsstring></argsstring>
+        <name>ieee_rsfec_stat</name>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+<para>1.201 for 50G/100G ; 3.801 for 200G </para>        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_common_defines.h" line="2397" column="1" bodyfile="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_common_defines.h" bodystart="2397" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="variable" id="structbcm__plp__ieee__fec__rx__status__s_1ace156c7f3e49bc8f7c1c13c0501c5f21" prot="public" static="no" mutable="no">
+        <type>unsigned short</type>
+        <definition>unsigned short bcm_plp_ieee_fec_rx_status_s::ieee_fec_lane_mapping</definition>
+        <argsstring></argsstring>
+        <name>ieee_fec_lane_mapping</name>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+<para>ln0_map[1:0]; ln1_map[3:2]; ln2_map[5:4]; ln3_map[7:6] 1.206 for 100G/50G only </para>        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_common_defines.h" line="2398" column="1" bodyfile="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_common_defines.h" bodystart="2398" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="variable" id="structbcm__plp__ieee__fec__rx__status__s_1ac4594f995359d0774362436b0a6d358e" prot="public" static="no" mutable="no">
+        <type>unsigned short</type>
+        <definition>unsigned short bcm_plp_ieee_fec_rx_status_s::ieee_corr_cw_cnt</definition>
+        <argsstring></argsstring>
+        <name>ieee_corr_cw_cnt</name>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+<para>1.202+1.203 - RS-FEC corrected codewords counter </para>        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_common_defines.h" line="2400" column="1" bodyfile="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_common_defines.h" bodystart="2400" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="variable" id="structbcm__plp__ieee__fec__rx__status__s_1ac1e6eafbfabe59b67bb4940fb265c015" prot="public" static="no" mutable="no">
+        <type>unsigned short</type>
+        <definition>unsigned short bcm_plp_ieee_fec_rx_status_s::ieee_uncorr_cw_cnt</definition>
+        <argsstring></argsstring>
+        <name>ieee_uncorr_cw_cnt</name>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+<para>1.204+1.205 - RS-FEC uncorrected codewords counter </para>        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_common_defines.h" line="2401" column="1" bodyfile="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_common_defines.h" bodystart="2401" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="variable" id="structbcm__plp__ieee__fec__rx__status__s_1ad1bb7fb12c116463aba884ff18c690ad" prot="public" static="no" mutable="no">
+        <type>unsigned short</type>
+        <definition>unsigned short bcm_plp_ieee_fec_rx_status_s::ieee_symbols_corr_cnt_fln[8]</definition>
+        <argsstring>[8]</argsstring>
+        <name>ieee_symbols_corr_cnt_fln</name>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+<para>1.210+1.211..1.216+1.217 - Symbol error per fec lane for 50G(2ln)/100G(4ln); 3.600+3.601..3.614+3.615 for 200G(8ln) </para>        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_common_defines.h" line="2402" column="1" bodyfile="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_common_defines.h" bodystart="2402" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="variable" id="structbcm__plp__ieee__fec__rx__status__s_1a8c823c14d5ea2a7757f460afceafd44b" prot="public" static="no" mutable="no">
+        <type>unsigned short</type>
+        <definition>unsigned short bcm_plp_ieee_fec_rx_status_s::ieee_fecpcs_alignment_status_1</definition>
+        <argsstring></argsstring>
+        <name>ieee_fecpcs_alignment_status_1</name>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+<para>3.50 - pcs lane align @12 for 200g only </para>        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_common_defines.h" line="2404" column="1" bodyfile="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_common_defines.h" bodystart="2404" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="variable" id="structbcm__plp__ieee__fec__rx__status__s_1aa372e82cd3752df7d3ccef6f63bd657d" prot="public" static="no" mutable="no">
+        <type>unsigned short</type>
+        <definition>unsigned short bcm_plp_ieee_fec_rx_status_s::ieee_fecpcs_alignment_status_3</definition>
+        <argsstring></argsstring>
+        <name>ieee_fecpcs_alignment_status_3</name>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+<para>3.52 - align_status @0..7 for 200g only </para>        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_common_defines.h" line="2405" column="1" bodyfile="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_common_defines.h" bodystart="2405" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="variable" id="structbcm__plp__ieee__fec__rx__status__s_1a506936cf7051239be015753b3a507f05" prot="public" static="no" mutable="no">
+        <type>unsigned short</type>
+        <definition>unsigned short bcm_plp_ieee_fec_rx_status_s::ieee_fecpcs_lane_mapping[8]</definition>
+        <argsstring>[8]</argsstring>
+        <name>ieee_fecpcs_lane_mapping</name>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+<para>3.400..3.407 - pcs lane mapping [4:0]; for 200g only </para>        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_common_defines.h" line="2406" column="1" bodyfile="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_common_defines.h" bodystart="2406" bodyend="-1"/>
+      </memberdef>
+      </sectiondef>
+    <briefdescription>
+    </briefdescription>
+    <detaileddescription>
+    </detaileddescription>
+    <location file="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_common_defines.h" line="2395" column="1" bodyfile="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_common_defines.h" bodystart="2395" bodyend="2407"/>
+    <listofallmembers>
+      <member refid="structbcm__plp__ieee__fec__rx__status__s_1ac4594f995359d0774362436b0a6d358e" prot="public" virt="non-virtual"><scope>bcm_plp_ieee_fec_rx_status_s</scope><name>ieee_corr_cw_cnt</name></member>
+      <member refid="structbcm__plp__ieee__fec__rx__status__s_1ace156c7f3e49bc8f7c1c13c0501c5f21" prot="public" virt="non-virtual"><scope>bcm_plp_ieee_fec_rx_status_s</scope><name>ieee_fec_lane_mapping</name></member>
+      <member refid="structbcm__plp__ieee__fec__rx__status__s_1a8c823c14d5ea2a7757f460afceafd44b" prot="public" virt="non-virtual"><scope>bcm_plp_ieee_fec_rx_status_s</scope><name>ieee_fecpcs_alignment_status_1</name></member>
+      <member refid="structbcm__plp__ieee__fec__rx__status__s_1aa372e82cd3752df7d3ccef6f63bd657d" prot="public" virt="non-virtual"><scope>bcm_plp_ieee_fec_rx_status_s</scope><name>ieee_fecpcs_alignment_status_3</name></member>
+      <member refid="structbcm__plp__ieee__fec__rx__status__s_1a506936cf7051239be015753b3a507f05" prot="public" virt="non-virtual"><scope>bcm_plp_ieee_fec_rx_status_s</scope><name>ieee_fecpcs_lane_mapping</name></member>
+      <member refid="structbcm__plp__ieee__fec__rx__status__s_1aa5f9c5a88a784e24b6fd46ca2152ca70" prot="public" virt="non-virtual"><scope>bcm_plp_ieee_fec_rx_status_s</scope><name>ieee_rsfec_ctrl</name></member>
+      <member refid="structbcm__plp__ieee__fec__rx__status__s_1aac8f1a3e93da7244ad89f0f7e9e6c382" prot="public" virt="non-virtual"><scope>bcm_plp_ieee_fec_rx_status_s</scope><name>ieee_rsfec_stat</name></member>
+      <member refid="structbcm__plp__ieee__fec__rx__status__s_1ad1bb7fb12c116463aba884ff18c690ad" prot="public" virt="non-virtual"><scope>bcm_plp_ieee_fec_rx_status_s</scope><name>ieee_symbols_corr_cnt_fln</name></member>
+      <member refid="structbcm__plp__ieee__fec__rx__status__s_1ac1e6eafbfabe59b67bb4940fb265c015" prot="public" virt="non-virtual"><scope>bcm_plp_ieee_fec_rx_status_s</scope><name>ieee_uncorr_cw_cnt</name></member>
+    </listofallmembers>
+  </compounddef>
+</doxygen>

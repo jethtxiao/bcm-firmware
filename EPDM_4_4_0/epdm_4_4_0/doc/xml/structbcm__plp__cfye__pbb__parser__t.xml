@@ -1,0 +1,67 @@
+<?xml version='1.0' encoding='UTF-8' standalone='no'?>
+<doxygen xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="compound.xsd" version="1.8.5">
+  <compounddef id="structbcm__plp__cfye__pbb__parser__t" kind="struct" prot="public">
+    <compoundname>bcm_plp_cfye_pbb_parser_t</compoundname>
+    <includes local="no">epdm_bcm_common_sec_defines.h</includes>
+      <sectiondef kind="public-attrib">
+      <memberdef kind="variable" id="structbcm__plp__cfye__pbb__parser__t_1a8b441b54211671f82bfdd4661a3cd84d" prot="public" static="no" mutable="no">
+        <type>unsigned char</type>
+        <definition>unsigned char bcm_plp_cfye_pbb_parser_t::fcompare</definition>
+        <argsstring></argsstring>
+        <name>fcompare</name>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_common_sec_defines.h" line="319" column="1" bodyfile="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_common_sec_defines.h" bodystart="319" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="variable" id="structbcm__plp__cfye__pbb__parser__t_1a6fe97f5d1ac0f99b59706344ccd255c2" prot="public" static="no" mutable="no">
+        <type><ref refid="structbcm__plp__cfye__pbb__etype__t" kindref="compound">bcm_plp_cfye_pbb_etype_t</ref></type>
+        <definition>bcm_plp_cfye_pbb_etype_t bcm_plp_cfye_pbb_parser_t::pbb_etype</definition>
+        <argsstring></argsstring>
+        <name>pbb_etype</name>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_common_sec_defines.h" line="320" column="1" bodyfile="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_common_sec_defines.h" bodystart="320" bodyend="-1"/>
+      </memberdef>
+      </sectiondef>
+    <briefdescription>
+    </briefdescription>
+    <detaileddescription>
+<para>PBB parsing control</para><para><itemizedlist>
+<listitem><para>fcompare <linebreak/>
+ true - use PBB header parsing for a specific channel, <linebreak/>
+ btag_etype and itag_etype values for comparison with ethertype <linebreak/>
+ fields in an PBB packet <linebreak/>
+ </para></listitem>
+<listitem><para>pbb_etype <linebreak/>
+ PBB Etype values for all channels. Set to NULL if no update is required <linebreak/>
+</para></listitem>
+</itemizedlist>
+</para>    </detaileddescription>
+    <collaborationgraph>
+      <node id="1182">
+        <label>bcm_plp_cfye_pbb_etype_t</label>
+        <link refid="structbcm__plp__cfye__pbb__etype__t"/>
+      </node>
+      <node id="1181">
+        <label>bcm_plp_cfye_pbb_parser_t</label>
+        <link refid="structbcm__plp__cfye__pbb__parser__t"/>
+        <childnode refid="1182" relation="usage">
+          <edgelabel>pbb_etype</edgelabel>
+        </childnode>
+      </node>
+    </collaborationgraph>
+    <location file="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_common_sec_defines.h" line="318" column="1" bodyfile="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_common_sec_defines.h" bodystart="318" bodyend="321"/>
+    <listofallmembers>
+      <member refid="structbcm__plp__cfye__pbb__parser__t_1a8b441b54211671f82bfdd4661a3cd84d" prot="public" virt="non-virtual"><scope>bcm_plp_cfye_pbb_parser_t</scope><name>fcompare</name></member>
+      <member refid="structbcm__plp__cfye__pbb__parser__t_1a6fe97f5d1ac0f99b59706344ccd255c2" prot="public" virt="non-virtual"><scope>bcm_plp_cfye_pbb_parser_t</scope><name>pbb_etype</name></member>
+    </listofallmembers>
+  </compounddef>
+</doxygen>

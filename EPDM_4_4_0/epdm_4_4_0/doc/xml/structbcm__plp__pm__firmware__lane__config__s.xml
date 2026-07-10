@@ -1,0 +1,324 @@
+<?xml version='1.0' encoding='UTF-8' standalone='no'?>
+<doxygen xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="compound.xsd" version="1.8.5">
+  <compounddef id="structbcm__plp__pm__firmware__lane__config__s" kind="struct" prot="public">
+    <compoundname>bcm_plp_pm_firmware_lane_config_s</compoundname>
+    <includes local="no">epdm_bcm_common_defines.h</includes>
+      <sectiondef kind="public-attrib">
+      <memberdef kind="variable" id="structbcm__plp__pm__firmware__lane__config__s_1aa21e2618ea7a6addc74926286f37140d" prot="public" static="no" mutable="no">
+        <type><ref refid="epdm__bcm__common__defines_8h_1a617eae220a887ef633ebbc0395364ad0" kindref="member">bcm_plp_pm_firmware_mode_t</ref></type>
+        <definition>bcm_plp_pm_firmware_mode_t bcm_plp_pm_firmware_lane_config_s::firmware_mode</definition>
+        <argsstring></argsstring>
+        <name>firmware_mode</name>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_common_defines.h" line="1884" column="1" bodyfile="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_common_defines.h" bodystart="1884" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="variable" id="structbcm__plp__pm__firmware__lane__config__s_1a438e621b4cb837074681d90f84c54700" prot="public" static="no" mutable="no">
+        <type>unsigned int</type>
+        <definition>unsigned int bcm_plp_pm_firmware_lane_config_s::ena_dis</definition>
+        <argsstring></argsstring>
+        <name>ena_dis</name>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_common_defines.h" line="1885" column="1" bodyfile="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_common_defines.h" bodystart="1885" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="variable" id="structbcm__plp__pm__firmware__lane__config__s_1a5ddd8134011a301c0e1d18c4b9bc573a" prot="public" static="no" mutable="no">
+        <type>unsigned int</type>
+        <definition>unsigned int bcm_plp_pm_firmware_lane_config_s::LaneConfigFromPCS</definition>
+        <argsstring></argsstring>
+        <name>LaneConfigFromPCS</name>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_common_defines.h" line="1886" column="1" bodyfile="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_common_defines.h" bodystart="1886" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="variable" id="structbcm__plp__pm__firmware__lane__config__s_1a8b8595f65804561114deca6dab3ab913" prot="public" static="no" mutable="no">
+        <type>unsigned int</type>
+        <definition>unsigned int bcm_plp_pm_firmware_lane_config_s::AnEnabled</definition>
+        <argsstring></argsstring>
+        <name>AnEnabled</name>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+<para>Autoneg </para>        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_common_defines.h" line="1887" column="1" bodyfile="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_common_defines.h" bodystart="1887" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="variable" id="structbcm__plp__pm__firmware__lane__config__s_1aa66f3dfa40a845d8d837da05d4065bb9" prot="public" static="no" mutable="no">
+        <type><ref refid="epdm__bcm__common__defines_8h_1a8b8aa19fb8f901a51c37ea25c461f7c9" kindref="member">bcm_plp_pm_firmware_media_type_t</ref></type>
+        <definition>bcm_plp_pm_firmware_media_type_t bcm_plp_pm_firmware_lane_config_s::MediaType</definition>
+        <argsstring></argsstring>
+        <name>MediaType</name>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+<para>Media Type </para>        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_common_defines.h" line="1888" column="1" bodyfile="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_common_defines.h" bodystart="1888" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="variable" id="structbcm__plp__pm__firmware__lane__config__s_1a1c98b0f99c15d0305942931b2a235437" prot="public" static="no" mutable="no">
+        <type>unsigned int</type>
+        <definition>unsigned int bcm_plp_pm_firmware_lane_config_s::UnreliableLos</definition>
+        <argsstring></argsstring>
+        <name>UnreliableLos</name>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+<para>For optical use </para>        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_common_defines.h" line="1889" column="1" bodyfile="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_common_defines.h" bodystart="1889" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="variable" id="structbcm__plp__pm__firmware__lane__config__s_1aa78dd82c6db23c983874ea76f9b44806" prot="public" static="no" mutable="no">
+        <type>unsigned int</type>
+        <definition>unsigned int bcm_plp_pm_firmware_lane_config_s::ScramblingDisable</definition>
+        <argsstring></argsstring>
+        <name>ScramblingDisable</name>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+<para>disable scrambling </para>        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_common_defines.h" line="1890" column="1" bodyfile="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_common_defines.h" bodystart="1890" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="variable" id="structbcm__plp__pm__firmware__lane__config__s_1a7d7cda0575873067ee321a478c575886" prot="public" static="no" mutable="no">
+        <type>unsigned int</type>
+        <definition>unsigned int bcm_plp_pm_firmware_lane_config_s::Cl72AutoPolEn</definition>
+        <argsstring></argsstring>
+        <name>Cl72AutoPolEn</name>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+<para>Forced CL72 </para>        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_common_defines.h" line="1891" column="1" bodyfile="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_common_defines.h" bodystart="1891" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="variable" id="structbcm__plp__pm__firmware__lane__config__s_1a73fb1d65ce28a6972fafe23052c7c417" prot="public" static="no" mutable="no">
+        <type>unsigned int</type>
+        <definition>unsigned int bcm_plp_pm_firmware_lane_config_s::Cl72RestTO</definition>
+        <argsstring></argsstring>
+        <name>Cl72RestTO</name>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+<para>Forced CL72 </para>        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_common_defines.h" line="1892" column="1" bodyfile="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_common_defines.h" bodystart="1892" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="variable" id="structbcm__plp__pm__firmware__lane__config__s_1a7b8f3ad3d5fb6d589bc20478dc62b970" prot="public" static="no" mutable="no">
+        <type>unsigned int</type>
+        <definition>unsigned int bcm_plp_pm_firmware_lane_config_s::ForceES</definition>
+        <argsstring></argsstring>
+        <name>ForceES</name>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+<para>Force ES Mode </para>        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_common_defines.h" line="1893" column="1" bodyfile="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_common_defines.h" bodystart="1893" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="variable" id="structbcm__plp__pm__firmware__lane__config__s_1a0c3fe5ddd6a54d2f31eb162083b44e2e" prot="public" static="no" mutable="no">
+        <type>unsigned int</type>
+        <definition>unsigned int bcm_plp_pm_firmware_lane_config_s::ForceNS</definition>
+        <argsstring></argsstring>
+        <name>ForceNS</name>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+<para>Force NS Mode </para>        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_common_defines.h" line="1894" column="1" bodyfile="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_common_defines.h" bodystart="1894" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="variable" id="structbcm__plp__pm__firmware__lane__config__s_1a68c1889fb42ca19c8169cae7b68f32b7" prot="public" static="no" mutable="no">
+        <type>unsigned int</type>
+        <definition>unsigned int bcm_plp_pm_firmware_lane_config_s::LinkPartnerPrecoderEnable</definition>
+        <argsstring></argsstring>
+        <name>LinkPartnerPrecoderEnable</name>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+<para>Link Partner has Precoder Enable </para>        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_common_defines.h" line="1895" column="1" bodyfile="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_common_defines.h" bodystart="1895" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="variable" id="structbcm__plp__pm__firmware__lane__config__s_1a121be4642e4d49be3d3c909be90f96f4" prot="public" static="no" mutable="no">
+        <type>unsigned int</type>
+        <definition>unsigned int bcm_plp_pm_firmware_lane_config_s::ForcePAM4Mode</definition>
+        <argsstring></argsstring>
+        <name>ForcePAM4Mode</name>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+<para>Override the PAM4 mode pin with PAM4_MODE </para>        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_common_defines.h" line="1896" column="1" bodyfile="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_common_defines.h" bodystart="1896" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="variable" id="structbcm__plp__pm__firmware__lane__config__s_1a6dc9f31d0d52d4ce53a9905d23d5b9fa" prot="public" static="no" mutable="no">
+        <type>unsigned int</type>
+        <definition>unsigned int bcm_plp_pm_firmware_lane_config_s::ForceNRZMode</definition>
+        <argsstring></argsstring>
+        <name>ForceNRZMode</name>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+<para>Override the PAM4 mode pin with NRZ_MODE </para>        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_common_defines.h" line="1897" column="1" bodyfile="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_common_defines.h" bodystart="1897" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="variable" id="structbcm__plp__pm__firmware__lane__config__s_1a82b7786eb150a33734938ad1973331ba" prot="public" static="no" mutable="no">
+        <type>unsigned int</type>
+        <definition>unsigned int bcm_plp_pm_firmware_lane_config_s::DbLoss</definition>
+        <argsstring></argsstring>
+        <name>DbLoss</name>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+<para>DB loss </para>        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_common_defines.h" line="1898" column="1" bodyfile="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_common_defines.h" bodystart="1898" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="variable" id="structbcm__plp__pm__firmware__lane__config__s_1abfb24fa44bf390b19b2dcab927b53d25" prot="public" static="no" mutable="no">
+        <type>unsigned int</type>
+        <definition>unsigned int bcm_plp_pm_firmware_lane_config_s::LinkTrainingReStartTimeOut</definition>
+        <argsstring></argsstring>
+        <name>LinkTrainingReStartTimeOut</name>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+<para>Link Training restart timeout </para>        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_common_defines.h" line="1899" column="1" bodyfile="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_common_defines.h" bodystart="1899" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="variable" id="structbcm__plp__pm__firmware__lane__config__s_1a11390d9f7f94babfda969b0a3bf2f558" prot="public" static="no" mutable="no">
+        <type>unsigned int</type>
+        <definition>unsigned int bcm_plp_pm_firmware_lane_config_s::OppositeCdrFirst</definition>
+        <argsstring></argsstring>
+        <name>OppositeCdrFirst</name>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+<para>1:Wait for opposite cdr_lock is ready before link training start 0: Start link training firstly, then check oppositei cdr_lock status </para>        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_common_defines.h" line="1900" column="1" bodyfile="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_common_defines.h" bodystart="1900" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="variable" id="structbcm__plp__pm__firmware__lane__config__s_1af0221f5de3b157d322973d124780c3d2" prot="public" static="no" mutable="no">
+        <type>unsigned int</type>
+        <definition>unsigned int bcm_plp_pm_firmware_lane_config_s::AnTimer</definition>
+        <argsstring></argsstring>
+        <name>AnTimer</name>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+<para>0:IEEE standard 3s link inhibit timer, 1:6s link inhibit timer: Applicable only PAM4 modes </para>        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_common_defines.h" line="1903" column="1" bodyfile="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_common_defines.h" bodystart="1903" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="variable" id="structbcm__plp__pm__firmware__lane__config__s_1a3582c28e63a6083bd513e707bb3fbb66" prot="public" static="no" mutable="no">
+        <type>unsigned int</type>
+        <definition>unsigned int bcm_plp_pm_firmware_lane_config_s::DfeOn</definition>
+        <argsstring></argsstring>
+        <name>DfeOn</name>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+<para>Enable DFE </para>        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_common_defines.h" line="1905" column="1" bodyfile="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_common_defines.h" bodystart="1905" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="variable" id="structbcm__plp__pm__firmware__lane__config__s_1a1a14c0da0b766ea9408310a5358cfd8d" prot="public" static="no" mutable="no">
+        <type>unsigned int</type>
+        <definition>unsigned int bcm_plp_pm_firmware_lane_config_s::ForceBrDfe</definition>
+        <argsstring></argsstring>
+        <name>ForceBrDfe</name>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+<para>Force Baud rate DFE </para>        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_common_defines.h" line="1906" column="1" bodyfile="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_common_defines.h" bodystart="1906" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="variable" id="structbcm__plp__pm__firmware__lane__config__s_1a7d2d0a92575ff4f8aeebd82af0599c3b" prot="public" static="no" mutable="no">
+        <type>unsigned int</type>
+        <definition>unsigned int bcm_plp_pm_firmware_lane_config_s::LpDfeOn</definition>
+        <argsstring></argsstring>
+        <name>LpDfeOn</name>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+<para>Enable low power DFE </para>        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_common_defines.h" line="1907" column="1" bodyfile="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_common_defines.h" bodystart="1907" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="variable" id="structbcm__plp__pm__firmware__lane__config__s_1ac314f68e68c109120b6dd2f20720af79" prot="public" static="no" mutable="no">
+        <type>unsigned int</type>
+        <definition>unsigned int bcm_plp_pm_firmware_lane_config_s::TxSquelchOrPrbs</definition>
+        <argsstring></argsstring>
+        <name>TxSquelchOrPrbs</name>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+<para>Squelch TX or send PRBS58 pattern if a fault occurs. 0: Squelch TX, 1: Send PRBS58 </para>        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_common_defines.h" line="1908" column="1" bodyfile="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_common_defines.h" bodystart="1908" bodyend="-1"/>
+      </memberdef>
+      </sectiondef>
+    <briefdescription>
+    </briefdescription>
+    <detaileddescription>
+    </detaileddescription>
+    <location file="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_common_defines.h" line="1883" column="1" bodyfile="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_common_defines.h" bodystart="1883" bodyend="1910"/>
+    <listofallmembers>
+      <member refid="structbcm__plp__pm__firmware__lane__config__s_1a8b8595f65804561114deca6dab3ab913" prot="public" virt="non-virtual"><scope>bcm_plp_pm_firmware_lane_config_s</scope><name>AnEnabled</name></member>
+      <member refid="structbcm__plp__pm__firmware__lane__config__s_1af0221f5de3b157d322973d124780c3d2" prot="public" virt="non-virtual"><scope>bcm_plp_pm_firmware_lane_config_s</scope><name>AnTimer</name></member>
+      <member refid="structbcm__plp__pm__firmware__lane__config__s_1a7d7cda0575873067ee321a478c575886" prot="public" virt="non-virtual"><scope>bcm_plp_pm_firmware_lane_config_s</scope><name>Cl72AutoPolEn</name></member>
+      <member refid="structbcm__plp__pm__firmware__lane__config__s_1a73fb1d65ce28a6972fafe23052c7c417" prot="public" virt="non-virtual"><scope>bcm_plp_pm_firmware_lane_config_s</scope><name>Cl72RestTO</name></member>
+      <member refid="structbcm__plp__pm__firmware__lane__config__s_1a82b7786eb150a33734938ad1973331ba" prot="public" virt="non-virtual"><scope>bcm_plp_pm_firmware_lane_config_s</scope><name>DbLoss</name></member>
+      <member refid="structbcm__plp__pm__firmware__lane__config__s_1a3582c28e63a6083bd513e707bb3fbb66" prot="public" virt="non-virtual"><scope>bcm_plp_pm_firmware_lane_config_s</scope><name>DfeOn</name></member>
+      <member refid="structbcm__plp__pm__firmware__lane__config__s_1a438e621b4cb837074681d90f84c54700" prot="public" virt="non-virtual"><scope>bcm_plp_pm_firmware_lane_config_s</scope><name>ena_dis</name></member>
+      <member refid="structbcm__plp__pm__firmware__lane__config__s_1aa21e2618ea7a6addc74926286f37140d" prot="public" virt="non-virtual"><scope>bcm_plp_pm_firmware_lane_config_s</scope><name>firmware_mode</name></member>
+      <member refid="structbcm__plp__pm__firmware__lane__config__s_1a1a14c0da0b766ea9408310a5358cfd8d" prot="public" virt="non-virtual"><scope>bcm_plp_pm_firmware_lane_config_s</scope><name>ForceBrDfe</name></member>
+      <member refid="structbcm__plp__pm__firmware__lane__config__s_1a7b8f3ad3d5fb6d589bc20478dc62b970" prot="public" virt="non-virtual"><scope>bcm_plp_pm_firmware_lane_config_s</scope><name>ForceES</name></member>
+      <member refid="structbcm__plp__pm__firmware__lane__config__s_1a6dc9f31d0d52d4ce53a9905d23d5b9fa" prot="public" virt="non-virtual"><scope>bcm_plp_pm_firmware_lane_config_s</scope><name>ForceNRZMode</name></member>
+      <member refid="structbcm__plp__pm__firmware__lane__config__s_1a0c3fe5ddd6a54d2f31eb162083b44e2e" prot="public" virt="non-virtual"><scope>bcm_plp_pm_firmware_lane_config_s</scope><name>ForceNS</name></member>
+      <member refid="structbcm__plp__pm__firmware__lane__config__s_1a121be4642e4d49be3d3c909be90f96f4" prot="public" virt="non-virtual"><scope>bcm_plp_pm_firmware_lane_config_s</scope><name>ForcePAM4Mode</name></member>
+      <member refid="structbcm__plp__pm__firmware__lane__config__s_1a5ddd8134011a301c0e1d18c4b9bc573a" prot="public" virt="non-virtual"><scope>bcm_plp_pm_firmware_lane_config_s</scope><name>LaneConfigFromPCS</name></member>
+      <member refid="structbcm__plp__pm__firmware__lane__config__s_1a68c1889fb42ca19c8169cae7b68f32b7" prot="public" virt="non-virtual"><scope>bcm_plp_pm_firmware_lane_config_s</scope><name>LinkPartnerPrecoderEnable</name></member>
+      <member refid="structbcm__plp__pm__firmware__lane__config__s_1abfb24fa44bf390b19b2dcab927b53d25" prot="public" virt="non-virtual"><scope>bcm_plp_pm_firmware_lane_config_s</scope><name>LinkTrainingReStartTimeOut</name></member>
+      <member refid="structbcm__plp__pm__firmware__lane__config__s_1a7d2d0a92575ff4f8aeebd82af0599c3b" prot="public" virt="non-virtual"><scope>bcm_plp_pm_firmware_lane_config_s</scope><name>LpDfeOn</name></member>
+      <member refid="structbcm__plp__pm__firmware__lane__config__s_1aa66f3dfa40a845d8d837da05d4065bb9" prot="public" virt="non-virtual"><scope>bcm_plp_pm_firmware_lane_config_s</scope><name>MediaType</name></member>
+      <member refid="structbcm__plp__pm__firmware__lane__config__s_1a11390d9f7f94babfda969b0a3bf2f558" prot="public" virt="non-virtual"><scope>bcm_plp_pm_firmware_lane_config_s</scope><name>OppositeCdrFirst</name></member>
+      <member refid="structbcm__plp__pm__firmware__lane__config__s_1aa78dd82c6db23c983874ea76f9b44806" prot="public" virt="non-virtual"><scope>bcm_plp_pm_firmware_lane_config_s</scope><name>ScramblingDisable</name></member>
+      <member refid="structbcm__plp__pm__firmware__lane__config__s_1ac314f68e68c109120b6dd2f20720af79" prot="public" virt="non-virtual"><scope>bcm_plp_pm_firmware_lane_config_s</scope><name>TxSquelchOrPrbs</name></member>
+      <member refid="structbcm__plp__pm__firmware__lane__config__s_1a1c98b0f99c15d0305942931b2a235437" prot="public" virt="non-virtual"><scope>bcm_plp_pm_firmware_lane_config_s</scope><name>UnreliableLos</name></member>
+    </listofallmembers>
+  </compounddef>
+</doxygen>

@@ -1,0 +1,70 @@
+<?xml version='1.0' encoding='UTF-8' standalone='no'?>
+<doxygen xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="compound.xsd" version="1.8.5">
+  <compounddef id="structbcm__plp__aperta__fw__init__params__s" kind="struct" prot="public">
+    <compoundname>bcm_plp_aperta_fw_init_params_s</compoundname>
+    <includes local="no">epdm_bcm_common_defines.h</includes>
+      <sectiondef kind="public-attrib">
+      <memberdef kind="variable" id="structbcm__plp__aperta__fw__init__params__s_1a3a29e577040e519b0b5727373243b48d" prot="public" static="no" mutable="no">
+        <type>unsigned int</type>
+        <definition>unsigned int bcm_plp_aperta_fw_init_params_s::macsec_static_bypass</definition>
+        <argsstring></argsstring>
+        <name>macsec_static_bypass</name>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_common_defines.h" line="2012" column="1" bodyfile="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_common_defines.h" bodystart="2012" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="variable" id="structbcm__plp__aperta__fw__init__params__s_1ab1f6001d16d27593eab8168eb1ca8049" prot="public" static="no" mutable="no">
+        <type><ref refid="epdm__bcm__common__defines_8h_1ab1943fb75592bbe9fa4374179c0b88b8" kindref="member">bcm_plp_aperta_pll1_vco_t</ref></type>
+        <definition>bcm_plp_aperta_pll1_vco_t bcm_plp_aperta_fw_init_params_s::pll1_vco_rate</definition>
+        <argsstring></argsstring>
+        <name>pll1_vco_rate</name>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_common_defines.h" line="2013" column="1" bodyfile="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_common_defines.h" bodystart="2013" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="variable" id="structbcm__plp__aperta__fw__init__params__s_1a8805536a211ebb2a2ce989a7d0985852" prot="public" static="no" mutable="no">
+        <type>unsigned int</type>
+        <definition>unsigned int bcm_plp_aperta_fw_init_params_s::tx_drv_supply</definition>
+        <argsstring></argsstring>
+        <name>tx_drv_supply</name>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_common_defines.h" line="2014" column="1" bodyfile="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_common_defines.h" bodystart="2014" bodyend="-1"/>
+      </memberdef>
+      </sectiondef>
+    <briefdescription>
+    </briefdescription>
+    <detaileddescription>
+<para>bcm_plp_aperta_fw_init_params_t This structure is intended to initialize HW configuration after FW download <itemizedlist>
+<listitem><para>macsec_static_bypass<linebreak/>
+ When set to 1, macsec(EIP 163 &amp; EIP 164) is bypassed otherwise user needs to initialize MACSEC.</para></listitem>
+</itemizedlist>
+<itemizedlist>
+<listitem><para>pll1_vco_rate<linebreak/>
+ Used to choose the max vco rate for PLL1.</para></listitem>
+</itemizedlist>
+<itemizedlist>
+<listitem><para>tx_drv_supply<linebreak/>
+ Forced value for tx driver supply. 1 : TVDD1P25 supply is set to 1.0 V 0 : TVDD1P25 supply is set to 1.25 V </para></listitem>
+</itemizedlist>
+</para>    </detaileddescription>
+    <location file="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_common_defines.h" line="2011" column="1" bodyfile="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_common_defines.h" bodystart="2011" bodyend="2015"/>
+    <listofallmembers>
+      <member refid="structbcm__plp__aperta__fw__init__params__s_1a3a29e577040e519b0b5727373243b48d" prot="public" virt="non-virtual"><scope>bcm_plp_aperta_fw_init_params_s</scope><name>macsec_static_bypass</name></member>
+      <member refid="structbcm__plp__aperta__fw__init__params__s_1ab1f6001d16d27593eab8168eb1ca8049" prot="public" virt="non-virtual"><scope>bcm_plp_aperta_fw_init_params_s</scope><name>pll1_vco_rate</name></member>
+      <member refid="structbcm__plp__aperta__fw__init__params__s_1a8805536a211ebb2a2ce989a7d0985852" prot="public" virt="non-virtual"><scope>bcm_plp_aperta_fw_init_params_s</scope><name>tx_drv_supply</name></member>
+    </listofallmembers>
+  </compounddef>
+</doxygen>

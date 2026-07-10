@@ -1,0 +1,44 @@
+<?xml version='1.0' encoding='UTF-8' standalone='no'?>
+<doxygen xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="compound.xsd" version="1.8.5">
+  <compounddef id="structbcm__plp__l1__intr__status__s" kind="struct" prot="public">
+    <compoundname>bcm_plp_l1_intr_status_s</compoundname>
+    <includes local="no">epdm_bcm_common_defines.h</includes>
+      <sectiondef kind="public-attrib">
+      <memberdef kind="variable" id="structbcm__plp__l1__intr__status__s_1a9aa79953bca3563888b0ce2846db34a9" prot="public" static="no" mutable="no">
+        <type>unsigned int</type>
+        <definition>unsigned int bcm_plp_l1_intr_status_s::l1_intr_sts</definition>
+        <argsstring></argsstring>
+        <name>l1_intr_sts</name>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_common_defines.h" line="2140" column="1" bodyfile="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_common_defines.h" bodystart="2140" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="variable" id="structbcm__plp__l1__intr__status__s_1a25bce94c5f585446d248eaeebbe9d90e" prot="public" static="no" mutable="no">
+        <type>unsigned int</type>
+        <definition>unsigned int bcm_plp_l1_intr_status_s::reserved</definition>
+        <argsstring></argsstring>
+        <name>reserved</name>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_common_defines.h" line="2141" column="1" bodyfile="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_common_defines.h" bodystart="2141" bodyend="-1"/>
+      </memberdef>
+      </sectiondef>
+    <briefdescription>
+    </briefdescription>
+    <detaileddescription>
+    </detaileddescription>
+    <location file="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_common_defines.h" line="2139" column="1" bodyfile="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_common_defines.h" bodystart="2139" bodyend="2142"/>
+    <listofallmembers>
+      <member refid="structbcm__plp__l1__intr__status__s_1a9aa79953bca3563888b0ce2846db34a9" prot="public" virt="non-virtual"><scope>bcm_plp_l1_intr_status_s</scope><name>l1_intr_sts</name></member>
+      <member refid="structbcm__plp__l1__intr__status__s_1a25bce94c5f585446d248eaeebbe9d90e" prot="public" virt="non-virtual"><scope>bcm_plp_l1_intr_status_s</scope><name>reserved</name></member>
+    </listofallmembers>
+  </compounddef>
+</doxygen>

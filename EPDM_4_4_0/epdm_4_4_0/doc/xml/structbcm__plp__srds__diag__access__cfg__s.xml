@@ -1,0 +1,72 @@
+<?xml version='1.0' encoding='UTF-8' standalone='no'?>
+<doxygen xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="compound.xsd" version="1.8.5">
+  <compounddef id="structbcm__plp__srds__diag__access__cfg__s" kind="struct" prot="public">
+    <compoundname>bcm_plp_srds_diag_access_cfg_s</compoundname>
+    <includes local="no">epdm_bcm_common_defines.h</includes>
+      <sectiondef kind="public-attrib">
+      <memberdef kind="variable" id="structbcm__plp__srds__diag__access__cfg__s_1acb5f2b49998a46db5f1b2a750b507ab5" prot="public" static="no" mutable="no">
+        <type>unsigned short</type>
+        <definition>unsigned short bcm_plp_srds_diag_access_cfg_s::addr</definition>
+        <argsstring></argsstring>
+        <name>addr</name>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+<para>In most cases is the address of the register or RAM location </para>        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_common_defines.h" line="4044" column="1" bodyfile="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_common_defines.h" bodystart="4044" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="variable" id="structbcm__plp__srds__diag__access__cfg__s_1acd77fdf49af87bf09f8e15dc26568a8a" prot="public" static="no" mutable="no">
+        <type>unsigned short</type>
+        <definition>unsigned short bcm_plp_srds_diag_access_cfg_s::data</definition>
+        <argsstring></argsstring>
+        <name>data</name>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+<para>In most cases is the data to be written </para>        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_common_defines.h" line="4045" column="1" bodyfile="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_common_defines.h" bodystart="4045" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="variable" id="structbcm__plp__srds__diag__access__cfg__s_1a34b500d6814c8c9ff4a69d6b67c92ffd" prot="public" static="no" mutable="no">
+        <type>unsigned short</type>
+        <definition>unsigned short bcm_plp_srds_diag_access_cfg_s::param</definition>
+        <argsstring></argsstring>
+        <name>param</name>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+<para>It is a multipurpose parameter which can be a mask or other data </para>        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_common_defines.h" line="4046" column="1" bodyfile="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_common_defines.h" bodystart="4046" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="variable" id="structbcm__plp__srds__diag__access__cfg__s_1abe20651e0105daecb012098ca75f1e79" prot="public" static="no" mutable="no">
+        <type><ref refid="epdm__bcm__common__defines_8h_1a63db05d6c0e80e19c1ce4d9ef2047899" kindref="member">bcm_plp_srds_diag_access_t</ref></type>
+        <definition>bcm_plp_srds_diag_access_t bcm_plp_srds_diag_access_cfg_s::access_type</definition>
+        <argsstring></argsstring>
+        <name>access_type</name>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+<para>Controls the type of access requested for diagnostics purposes </para>        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_common_defines.h" line="4047" column="1" bodyfile="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_common_defines.h" bodystart="4047" bodyend="-1"/>
+      </memberdef>
+      </sectiondef>
+    <briefdescription>
+    </briefdescription>
+    <detaileddescription>
+    </detaileddescription>
+    <location file="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_common_defines.h" line="4043" column="1" bodyfile="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_common_defines.h" bodystart="4043" bodyend="4048"/>
+    <listofallmembers>
+      <member refid="structbcm__plp__srds__diag__access__cfg__s_1abe20651e0105daecb012098ca75f1e79" prot="public" virt="non-virtual"><scope>bcm_plp_srds_diag_access_cfg_s</scope><name>access_type</name></member>
+      <member refid="structbcm__plp__srds__diag__access__cfg__s_1acb5f2b49998a46db5f1b2a750b507ab5" prot="public" virt="non-virtual"><scope>bcm_plp_srds_diag_access_cfg_s</scope><name>addr</name></member>
+      <member refid="structbcm__plp__srds__diag__access__cfg__s_1acd77fdf49af87bf09f8e15dc26568a8a" prot="public" virt="non-virtual"><scope>bcm_plp_srds_diag_access_cfg_s</scope><name>data</name></member>
+      <member refid="structbcm__plp__srds__diag__access__cfg__s_1a34b500d6814c8c9ff4a69d6b67c92ffd" prot="public" virt="non-virtual"><scope>bcm_plp_srds_diag_access_cfg_s</scope><name>param</name></member>
+    </listofallmembers>
+  </compounddef>
+</doxygen>

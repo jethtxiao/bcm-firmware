@@ -1,0 +1,134 @@
+<?xml version='1.0' encoding='UTF-8' standalone='no'?>
+<doxygen xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="compound.xsd" version="1.8.5">
+  <compounddef id="structbcm__plp__access__s" kind="struct" prot="public">
+    <compoundname>bcm_plp_access_s</compoundname>
+    <includes local="no">epdm_bcm_common_defines.h</includes>
+      <sectiondef kind="public-attrib">
+      <memberdef kind="variable" id="structbcm__plp__access__s_1ad7873b773072fac5fd11a297c82c9730" prot="public" static="no" mutable="no">
+        <type>void *</type>
+        <definition>void* bcm_plp_access_s::platform_ctxt</definition>
+        <argsstring></argsstring>
+        <name>platform_ctxt</name>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_common_defines.h" line="486" column="1" bodyfile="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_common_defines.h" bodystart="486" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="variable" id="structbcm__plp__access__s_1aea9a900a5fc633bf8854e7690e76f7dc" prot="public" static="no" mutable="no">
+        <type>unsigned int</type>
+        <definition>unsigned int bcm_plp_access_s::phy_addr</definition>
+        <argsstring></argsstring>
+        <name>phy_addr</name>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_common_defines.h" line="487" column="1" bodyfile="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_common_defines.h" bodystart="487" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="variable" id="structbcm__plp__access__s_1a2da6df31f1aa7a9ea0c3d3f5675c56cc" prot="public" static="no" mutable="no">
+        <type>unsigned int</type>
+        <definition>unsigned int bcm_plp_access_s::if_side</definition>
+        <argsstring></argsstring>
+        <name>if_side</name>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_common_defines.h" line="488" column="1" bodyfile="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_common_defines.h" bodystart="488" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="variable" id="structbcm__plp__access__s_1a1dd10f11153e2b569ba007db053b806b" prot="public" static="no" mutable="no">
+        <type>unsigned int</type>
+        <definition>unsigned int bcm_plp_access_s::lane_map</definition>
+        <argsstring></argsstring>
+        <name>lane_map</name>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_common_defines.h" line="489" column="1" bodyfile="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_common_defines.h" bodystart="489" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="variable" id="structbcm__plp__access__s_1a3f79c8247c2f60ac4508e7cc25153371" prot="public" static="no" mutable="no">
+        <type>unsigned int</type>
+        <definition>unsigned int bcm_plp_access_s::flags</definition>
+        <argsstring></argsstring>
+        <name>flags</name>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_common_defines.h" line="490" column="1" bodyfile="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_common_defines.h" bodystart="490" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="variable" id="structbcm__plp__access__s_1a958703fe72442b1c76c4afe8ec627dde" prot="public" static="no" mutable="no">
+        <type><ref refid="epdm__bcm__common__defines_8h_1a27a5b5374104d381bb6acca193189960" kindref="member">bcm_plp_data_path_direction_t</ref></type>
+        <definition>bcm_plp_data_path_direction_t bcm_plp_access_s::data_path_dir</definition>
+        <argsstring></argsstring>
+        <name>data_path_dir</name>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_common_defines.h" line="491" column="1" bodyfile="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_common_defines.h" bodystart="491" bodyend="-1"/>
+      </memberdef>
+      </sectiondef>
+    <briefdescription>
+    </briefdescription>
+    <detaileddescription>
+<para>PHY Access Information</para><para><itemizedlist>
+<listitem><para>void *platform_ctxt <linebreak/>
+ Represents user data. This member is passed to<linebreak/>
+ register read/write APIs. It can be NULL if not used.</para></listitem>
+</itemizedlist>
+<itemizedlist>
+<listitem><para>unsigned int phy_addr <linebreak/>
+ Represents PHY-ID<linebreak/>
+ </para></listitem>
+<listitem><para>unsigned int if_side <linebreak/>
+ Represents the interface side <linebreak/>
+ 0 - line side of the PHY device<linebreak/>
+ 1 - system side of the PHY device<linebreak/>
+ </para></listitem>
+<listitem><para>unsigned int lane_map <linebreak/>
+ Represents the Lane mapping of a port<linebreak/>
+ LSB Bit 0 represents lane 0 of the specified PHY-ID.<linebreak/>
+ LSB Bit 1 represents lane 1 of the specified PHY-ID<linebreak/>
+ and similarly for lane 2 to lane N,<linebreak/>
+ where N is the maximum number of lanes on a PHY. It also supports multicast<linebreak/>
+ Eg: 0x3 represents lane 0 and 1 <linebreak/>
+ 0xF represents lane 0 to lane 3<linebreak/>
+ </para></listitem>
+<listitem><para>unsigned int flags <linebreak/>
+ BCM_PLP_WARM_BOOT (1 &lt;&lt; 0) BCM_PLP_AN_MODE_CL37 (1 &lt;&lt; 1) BCM_PLP_CL37_SGMII_MASTER_MODE (1 &lt;&lt; 2) BCM_PLP_INTERNAL_DUMP (1 &lt;&lt; 3) BCM_PLP_INTERNAL_CHIP_DUMP (1 &lt;&lt; 4) BCM_PLP_INTERNAL_CORE_LANE_DUMP (1 &lt;&lt; 5) BCM_PLP_INTERNAL_CHIP_DSC_DUMP (1 &lt;&lt; 6) BCM_PLP_INTERNAL_DIAG_REG_DUMP (1 &lt;&lt; 7) BCM_PLP_INTERNAL_EVENT_UC_DUMP (1 &lt;&lt; 8) BCM_PLP_INTERNAL_DUMP_L1 (1 &lt;&lt; 9) BCM_PLP_INTERNAL_DUMP_L2 (1 &lt;&lt; 10) BCM_PLP_INTERNAL_DUMP_L3 (1 &lt;&lt; 11) BCM_PHY_MASTER_PORT (1 &lt;&lt; 30) BCM_PHY_PHYSICAL_ADDR_GIVEN_BY_APP (1 &lt;&lt; 31) Flags usage will be extended in the future as needed.</para></listitem>
+</itemizedlist>
+<itemizedlist>
+<listitem><para>data_path_dir <linebreak/>
+ Represents the data path direction of a port <linebreak/>
+ Eg: For Egress : bcmplpDataPathDirectionEgress <linebreak/>
+ for Ingress : bcmplpDataPathDirectionIngress <linebreak/>
+ for Both(Egress/Ingress : bcmplpDataPathDirectionEgressIngress <linebreak/>
+</para></listitem>
+</itemizedlist>
+</para>    </detaileddescription>
+    <location file="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_common_defines.h" line="485" column="1" bodyfile="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_common_defines.h" bodystart="485" bodyend="492"/>
+    <listofallmembers>
+      <member refid="structbcm__plp__access__s_1a958703fe72442b1c76c4afe8ec627dde" prot="public" virt="non-virtual"><scope>bcm_plp_access_s</scope><name>data_path_dir</name></member>
+      <member refid="structbcm__plp__access__s_1a3f79c8247c2f60ac4508e7cc25153371" prot="public" virt="non-virtual"><scope>bcm_plp_access_s</scope><name>flags</name></member>
+      <member refid="structbcm__plp__access__s_1a2da6df31f1aa7a9ea0c3d3f5675c56cc" prot="public" virt="non-virtual"><scope>bcm_plp_access_s</scope><name>if_side</name></member>
+      <member refid="structbcm__plp__access__s_1a1dd10f11153e2b569ba007db053b806b" prot="public" virt="non-virtual"><scope>bcm_plp_access_s</scope><name>lane_map</name></member>
+      <member refid="structbcm__plp__access__s_1aea9a900a5fc633bf8854e7690e76f7dc" prot="public" virt="non-virtual"><scope>bcm_plp_access_s</scope><name>phy_addr</name></member>
+      <member refid="structbcm__plp__access__s_1ad7873b773072fac5fd11a297c82c9730" prot="public" virt="non-virtual"><scope>bcm_plp_access_s</scope><name>platform_ctxt</name></member>
+    </listofallmembers>
+  </compounddef>
+</doxygen>

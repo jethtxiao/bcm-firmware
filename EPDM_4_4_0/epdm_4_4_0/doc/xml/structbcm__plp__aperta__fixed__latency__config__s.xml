@@ -1,0 +1,70 @@
+<?xml version='1.0' encoding='UTF-8' standalone='no'?>
+<doxygen xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="compound.xsd" version="1.8.5">
+  <compounddef id="structbcm__plp__aperta__fixed__latency__config__s" kind="struct" prot="public">
+    <compoundname>bcm_plp_aperta_fixed_latency_config_s</compoundname>
+    <includes local="no">epdm_bcm_common_defines.h</includes>
+      <sectiondef kind="public-attrib">
+      <memberdef kind="variable" id="structbcm__plp__aperta__fixed__latency__config__s_1a385b7cc63feafad33ad58a6eafcf6d38" prot="public" static="no" mutable="no">
+        <type>unsigned int</type>
+        <definition>unsigned int bcm_plp_aperta_fixed_latency_config_s::enable</definition>
+        <argsstring></argsstring>
+        <name>enable</name>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_common_defines.h" line="1161" column="1" bodyfile="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_common_defines.h" bodystart="1161" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="variable" id="structbcm__plp__aperta__fixed__latency__config__s_1ac8f8a15235d0311dbdc7812e07f012cd" prot="public" static="no" mutable="no">
+        <type>unsigned int</type>
+        <definition>unsigned int bcm_plp_aperta_fixed_latency_config_s::igr_dp_ck_cycles</definition>
+        <argsstring></argsstring>
+        <name>igr_dp_ck_cycles</name>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_common_defines.h" line="1162" column="1" bodyfile="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_common_defines.h" bodystart="1162" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="variable" id="structbcm__plp__aperta__fixed__latency__config__s_1a435f58ff060f18299363ba78f436c5f9" prot="public" static="no" mutable="no">
+        <type>unsigned int</type>
+        <definition>unsigned int bcm_plp_aperta_fixed_latency_config_s::egr_dp_ck_cycles</definition>
+        <argsstring></argsstring>
+        <name>egr_dp_ck_cycles</name>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_common_defines.h" line="1163" column="1" bodyfile="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_common_defines.h" bodystart="1163" bodyend="-1"/>
+      </memberdef>
+      </sectiondef>
+    <briefdescription>
+    </briefdescription>
+    <detaileddescription>
+<para>Aperta Fixed latency configuration</para><para>This structure can be used to enable/disable fixed latency in aperta. It is also used to configure dp_ck_cycles</para><para><itemizedlist>
+<listitem><para>enable <linebreak/>
+ When set to &quot;1&quot; it enables the fixed latency, &quot;0&quot; Disables</para></listitem>
+</itemizedlist>
+<itemizedlist>
+<listitem><para>igr_dp_ck_cycles <linebreak/>
+ This defines the number of dp_ck clock cycles that a packet should take from entering PM2MS interface to leaving MS2PM interface.</para></listitem>
+</itemizedlist>
+<itemizedlist>
+<listitem><para>egr_dp_ck_cycles <linebreak/>
+ This defines the number of dp_ck clock cycles that a packet should take from entering MS2PM interface to leaving PM2MS interface. </para></listitem>
+</itemizedlist>
+</para>    </detaileddescription>
+    <location file="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_common_defines.h" line="1160" column="1" bodyfile="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_common_defines.h" bodystart="1160" bodyend="1164"/>
+    <listofallmembers>
+      <member refid="structbcm__plp__aperta__fixed__latency__config__s_1a435f58ff060f18299363ba78f436c5f9" prot="public" virt="non-virtual"><scope>bcm_plp_aperta_fixed_latency_config_s</scope><name>egr_dp_ck_cycles</name></member>
+      <member refid="structbcm__plp__aperta__fixed__latency__config__s_1a385b7cc63feafad33ad58a6eafcf6d38" prot="public" virt="non-virtual"><scope>bcm_plp_aperta_fixed_latency_config_s</scope><name>enable</name></member>
+      <member refid="structbcm__plp__aperta__fixed__latency__config__s_1ac8f8a15235d0311dbdc7812e07f012cd" prot="public" virt="non-virtual"><scope>bcm_plp_aperta_fixed_latency_config_s</scope><name>igr_dp_ck_cycles</name></member>
+    </listofallmembers>
+  </compounddef>
+</doxygen>

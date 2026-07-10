@@ -1,0 +1,44 @@
+<?xml version='1.0' encoding='UTF-8' standalone='no'?>
+<doxygen xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="compound.xsd" version="1.8.5">
+  <compounddef id="structbcm__plp__pm__phy__reset__s" kind="struct" prot="public">
+    <compoundname>bcm_plp_pm_phy_reset_s</compoundname>
+    <includes local="no">epdm_bcm_common_defines.h</includes>
+      <sectiondef kind="public-attrib">
+      <memberdef kind="variable" id="structbcm__plp__pm__phy__reset__s_1a589f6cc1e177172ad0af3f2b306d2704" prot="public" static="no" mutable="no">
+        <type><ref refid="epdm__bcm__common__defines_8h_1a2ba83f79d8c31c5215f6f0a7079f8150" kindref="member">bcm_plp_pm_reset_direction_t</ref></type>
+        <definition>bcm_plp_pm_reset_direction_t bcm_plp_pm_phy_reset_s::rx</definition>
+        <argsstring></argsstring>
+        <name>rx</name>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_common_defines.h" line="1870" column="1" bodyfile="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_common_defines.h" bodystart="1870" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="variable" id="structbcm__plp__pm__phy__reset__s_1a49835654f83e7d03cc79faff7b731508" prot="public" static="no" mutable="no">
+        <type><ref refid="epdm__bcm__common__defines_8h_1a2ba83f79d8c31c5215f6f0a7079f8150" kindref="member">bcm_plp_pm_reset_direction_t</ref></type>
+        <definition>bcm_plp_pm_reset_direction_t bcm_plp_pm_phy_reset_s::tx</definition>
+        <argsstring></argsstring>
+        <name>tx</name>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_common_defines.h" line="1871" column="1" bodyfile="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_common_defines.h" bodystart="1871" bodyend="-1"/>
+      </memberdef>
+      </sectiondef>
+    <briefdescription>
+    </briefdescription>
+    <detaileddescription>
+    </detaileddescription>
+    <location file="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_common_defines.h" line="1869" column="1" bodyfile="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_common_defines.h" bodystart="1869" bodyend="1872"/>
+    <listofallmembers>
+      <member refid="structbcm__plp__pm__phy__reset__s_1a589f6cc1e177172ad0af3f2b306d2704" prot="public" virt="non-virtual"><scope>bcm_plp_pm_phy_reset_s</scope><name>rx</name></member>
+      <member refid="structbcm__plp__pm__phy__reset__s_1a49835654f83e7d03cc79faff7b731508" prot="public" virt="non-virtual"><scope>bcm_plp_pm_phy_reset_s</scope><name>tx</name></member>
+    </listofallmembers>
+  </compounddef>
+</doxygen>

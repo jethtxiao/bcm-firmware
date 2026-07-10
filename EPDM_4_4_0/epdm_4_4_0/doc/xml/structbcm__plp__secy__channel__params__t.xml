@@ -1,0 +1,84 @@
+<?xml version='1.0' encoding='UTF-8' standalone='no'?>
+<doxygen xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="compound.xsd" version="1.8.5">
+  <compounddef id="structbcm__plp__secy__channel__params__t" kind="struct" prot="public">
+    <compoundname>bcm_plp_secy_channel_params_t</compoundname>
+    <includes local="no">epdm_bcm_common_sec_defines.h</includes>
+      <sectiondef kind="public-attrib">
+      <memberdef kind="variable" id="structbcm__plp__secy__channel__params__t_1a0e962437d98f43e38b55c7ab2fab6e6d" prot="public" static="no" mutable="no">
+        <type>unsigned char</type>
+        <definition>unsigned char bcm_plp_secy_channel_params_t::fchannel_config</definition>
+        <argsstring></argsstring>
+        <name>fchannel_config</name>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_common_sec_defines.h" line="2907" column="1" bodyfile="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_common_sec_defines.h" bodystart="2907" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="variable" id="structbcm__plp__secy__channel__params__t_1ae3f35757ba70d9becaafb196982357fa" prot="public" static="no" mutable="no">
+        <type><ref refid="structbcm__plp__secy__channel__t" kindref="compound">bcm_plp_secy_channel_t</ref> *</type>
+        <definition>bcm_plp_secy_channel_t* bcm_plp_secy_channel_params_t::channel_p</definition>
+        <argsstring></argsstring>
+        <name>channel_p</name>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_common_sec_defines.h" line="2908" column="1" bodyfile="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_common_sec_defines.h" bodystart="2908" bodyend="-1"/>
+      </memberdef>
+      </sectiondef>
+    <briefdescription>
+    </briefdescription>
+    <detaileddescription>
+<para>Channels params</para><para><itemizedlist>
+<listitem><para>fchannel_config Set to 1 if channels configuration is required using <ref refid="structbcm__plp__secy__channel__t" kindref="compound">bcm_plp_secy_channel_t</ref> * channel_p</para></listitem>
+</itemizedlist>
+<itemizedlist>
+<listitem><para>channel_p Channel configuration parameters for channels to re-configure </para></listitem>
+</itemizedlist>
+</para>    </detaileddescription>
+    <collaborationgraph>
+      <node id="1394">
+        <label>bcm_plp_secy_stat_counter_t</label>
+        <link refid="structbcm__plp__secy__stat__counter__t"/>
+      </node>
+      <node id="1393">
+        <label>bcm_plp_secy_channel_stat_control_t</label>
+        <link refid="structbcm__plp__secy__channel__stat__control__t"/>
+        <childnode refid="1394" relation="usage">
+          <edgelabel>seq_nr_threshold_64</edgelabel>
+        </childnode>
+      </node>
+      <node id="1392">
+        <label>bcm_plp_secy_rule_sectag_t</label>
+        <link refid="structbcm__plp__secy__rule__sectag__t"/>
+      </node>
+      <node id="1391">
+        <label>bcm_plp_secy_channel_t</label>
+        <link refid="structbcm__plp__secy__channel__t"/>
+        <childnode refid="1392" relation="usage">
+          <edgelabel>rule_sectag</edgelabel>
+        </childnode>
+        <childnode refid="1393" relation="usage">
+          <edgelabel>stat_ctrl</edgelabel>
+        </childnode>
+      </node>
+      <node id="1390">
+        <label>bcm_plp_secy_channel_params_t</label>
+        <link refid="structbcm__plp__secy__channel__params__t"/>
+        <childnode refid="1391" relation="usage">
+          <edgelabel>channel_p</edgelabel>
+        </childnode>
+      </node>
+    </collaborationgraph>
+    <location file="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_common_sec_defines.h" line="2906" column="1" bodyfile="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_common_sec_defines.h" bodystart="2906" bodyend="2909"/>
+    <listofallmembers>
+      <member refid="structbcm__plp__secy__channel__params__t_1ae3f35757ba70d9becaafb196982357fa" prot="public" virt="non-virtual"><scope>bcm_plp_secy_channel_params_t</scope><name>channel_p</name></member>
+      <member refid="structbcm__plp__secy__channel__params__t_1a0e962437d98f43e38b55c7ab2fab6e6d" prot="public" virt="non-virtual"><scope>bcm_plp_secy_channel_params_t</scope><name>fchannel_config</name></member>
+    </listofallmembers>
+  </compounddef>
+</doxygen>

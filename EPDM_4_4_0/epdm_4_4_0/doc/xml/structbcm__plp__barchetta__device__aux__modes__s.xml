@@ -1,0 +1,153 @@
+<?xml version='1.0' encoding='UTF-8' standalone='no'?>
+<doxygen xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="compound.xsd" version="1.8.5">
+  <compounddef id="structbcm__plp__barchetta__device__aux__modes__s" kind="struct" prot="public">
+    <compoundname>bcm_plp_barchetta_device_aux_modes_s</compoundname>
+    <includes local="no">epdm_bcm_common_defines.h</includes>
+      <sectiondef kind="public-attrib">
+      <memberdef kind="variable" id="structbcm__plp__barchetta__device__aux__modes__s_1a4e8721ab48219769c281a4d5c8e3e567" prot="public" static="no" mutable="no">
+        <type><ref refid="epdm__bcm__common__defines_8h_1a2c5a7a053f609f3bc80717c66562b465" kindref="member">bcm_plp_barchetta_lane_data_rate_t</ref></type>
+        <definition>bcm_plp_barchetta_lane_data_rate_t bcm_plp_barchetta_device_aux_modes_s::lane_data_rate</definition>
+        <argsstring></argsstring>
+        <name>lane_data_rate</name>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_common_defines.h" line="785" column="1" bodyfile="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_common_defines.h" bodystart="785" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="variable" id="structbcm__plp__barchetta__device__aux__modes__s_1a1eaed3622b4f1dad747e8adfe4a72445" prot="public" static="no" mutable="no">
+        <type><ref refid="epdm__bcm__common__defines_8h_1a0821ba0d1bd19604fd78640af114e6d1" kindref="member">bcm_plp_modulation_mode_t</ref></type>
+        <definition>bcm_plp_modulation_mode_t bcm_plp_barchetta_device_aux_modes_s::modulation_mode</definition>
+        <argsstring></argsstring>
+        <name>modulation_mode</name>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_common_defines.h" line="786" column="1" bodyfile="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_common_defines.h" bodystart="786" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="variable" id="structbcm__plp__barchetta__device__aux__modes__s_1aa15343b86e6516e244e253cfdcdc2b03" prot="public" static="no" mutable="no">
+        <type>unsigned char</type>
+        <definition>unsigned char bcm_plp_barchetta_device_aux_modes_s::clock_mode</definition>
+        <argsstring></argsstring>
+        <name>clock_mode</name>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_common_defines.h" line="787" column="1" bodyfile="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_common_defines.h" bodystart="787" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="variable" id="structbcm__plp__barchetta__device__aux__modes__s_1ac992608f3d7d1ba1f53cec7692fe4868" prot="public" static="no" mutable="no">
+        <type>unsigned char</type>
+        <definition>unsigned char bcm_plp_barchetta_device_aux_modes_s::ll_mode</definition>
+        <argsstring></argsstring>
+        <name>ll_mode</name>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_common_defines.h" line="788" column="1" bodyfile="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_common_defines.h" bodystart="788" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="variable" id="structbcm__plp__barchetta__device__aux__modes__s_1ab6f72cc72b3f4c2a377a67666502db04" prot="public" static="no" mutable="no">
+        <type>unsigned int</type>
+        <definition>unsigned int bcm_plp_barchetta_device_aux_modes_s::failover_lane_map</definition>
+        <argsstring></argsstring>
+        <name>failover_lane_map</name>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_common_defines.h" line="789" column="1" bodyfile="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_common_defines.h" bodystart="789" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="variable" id="structbcm__plp__barchetta__device__aux__modes__s_1add18c9dcc16caa9212f38e5a938461c0" prot="public" static="no" mutable="no">
+        <type>unsigned int</type>
+        <definition>unsigned int bcm_plp_barchetta_device_aux_modes_s::phy_mode</definition>
+        <argsstring></argsstring>
+        <name>phy_mode</name>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_common_defines.h" line="790" column="1" bodyfile="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_common_defines.h" bodystart="790" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="variable" id="structbcm__plp__barchetta__device__aux__modes__s_1a2651faec4d05450b2e8726fe8f85a0a5" prot="public" static="no" mutable="no">
+        <type><ref refid="epdm__bcm__common__defines_8h_1a757bc67d323f7b57ac7ef7aa7a19beec" kindref="member">bcm_plp_barchetta_tx_driver_mode_t</ref></type>
+        <definition>bcm_plp_barchetta_tx_driver_mode_t bcm_plp_barchetta_device_aux_modes_s::tx_driver_mode</definition>
+        <argsstring></argsstring>
+        <name>tx_driver_mode</name>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_common_defines.h" line="791" column="1" bodyfile="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_common_defines.h" bodystart="791" bodyend="-1"/>
+      </memberdef>
+      </sectiondef>
+    <briefdescription>
+    </briefdescription>
+    <detaileddescription>
+<para>Barchetta device aux mode</para><para>This structure can be used to set up multiple modes that barchetta supports. <linebreak/>
+ This structure is used in bcm_plp_mode_config_set/bcm_plp_mode_config_get APIs. <linebreak/>
+ Gearbox or Inverse or Passthrough modes are created based on lane_map combinations on respective sides using bcm_plp_mode_config_set API.</para><para><itemizedlist>
+<listitem><para>lane_data_rate <linebreak/>
+ Barchetta supports multiple lane data rates on System and Line side based on FEC modes selected (bcm_plp_fec_mode_sel_t). <linebreak/>
+ Per lane data rate of the port. Ex: For 56.25G. lane_data_rate = bcmpLplaneDataRate_56P25G <linebreak/>
+ When port is created of more than one lane; port speed is same as PCS/MAC port speed and lane data rate will be different based on number of lanes and FEC operations. <linebreak/>
+ Please refer the chip specific data sheet for supported modes <linebreak/>
+ </para></listitem>
+<listitem><para>modulation_mode <linebreak/>
+ Type of modulation used to configure the port. Modulation mode can be PAM4 or NRZ.<linebreak/>
+ This enum bcm_plp_modulation_mode_t has supported modes. <linebreak/>
+ </para></listitem>
+<listitem><para>clock_mode <linebreak/>
+ Type of clock mode used for clock configuration.<linebreak/>
+ clock_mode = 0, Represents Recovered clock(Lane 0 is used as clock source). <linebreak/>
+ clock_mode = 1, Represents Reference clock.<linebreak/>
+ </para></listitem>
+<listitem><para>ll_mode <linebreak/>
+ Low latency mode. <linebreak/>
+ ll_mode.BIT[0] = 0, Represents Ingress low latency disabled. <linebreak/>
+ ll_mode.BIT[0] = 1, Represents Ingress low latency enabled. Set this for all PAM4 and 1G mode. <linebreak/>
+ ll_mode.BIT[1] = 0, Represents Egress low latency disabled ll_mode.BIT[1] = 1, Represents Egress low latency enabled. Set this for all PAM4 and 1G mode. <linebreak/>
+ </para></listitem>
+<listitem><para>failover_lane_map <linebreak/>
+ Lane map of the secondary port in case of fail over mode.<linebreak/>
+ In case of RETIMER, GB and RGB modes the failover_lane_map should be zero for both sides(Line and System). <linebreak/>
+ In case of fail over mode the failover_lane_map should be non-zero in either of the sides(Line or System) .<linebreak/>
+ </para></listitem>
+<listitem><para>phy_mode <linebreak/>
+ Mode of the PHY .<linebreak/>
+ 0 : General PHY 1 : Local PHY 2 : Remote PHY</para></listitem>
+</itemizedlist>
+<itemizedlist>
+<listitem><para>tx_driver_mode <linebreak/>
+Configures tx to drive high voltage.<linebreak/>
+ 0 : bcmplptxdriveHWdefaults 1 : bcmplptxdrive0P8Volt 2 : bcmplptxdrive1P2Volt</para></listitem>
+</itemizedlist>
+Not all the combinations are supported. For supported combinations; please refer to product specific data sheet<linebreak/>
+</para>    </detaileddescription>
+    <location file="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_common_defines.h" line="784" column="1" bodyfile="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_common_defines.h" bodystart="784" bodyend="792"/>
+    <listofallmembers>
+      <member refid="structbcm__plp__barchetta__device__aux__modes__s_1aa15343b86e6516e244e253cfdcdc2b03" prot="public" virt="non-virtual"><scope>bcm_plp_barchetta_device_aux_modes_s</scope><name>clock_mode</name></member>
+      <member refid="structbcm__plp__barchetta__device__aux__modes__s_1ab6f72cc72b3f4c2a377a67666502db04" prot="public" virt="non-virtual"><scope>bcm_plp_barchetta_device_aux_modes_s</scope><name>failover_lane_map</name></member>
+      <member refid="structbcm__plp__barchetta__device__aux__modes__s_1a4e8721ab48219769c281a4d5c8e3e567" prot="public" virt="non-virtual"><scope>bcm_plp_barchetta_device_aux_modes_s</scope><name>lane_data_rate</name></member>
+      <member refid="structbcm__plp__barchetta__device__aux__modes__s_1ac992608f3d7d1ba1f53cec7692fe4868" prot="public" virt="non-virtual"><scope>bcm_plp_barchetta_device_aux_modes_s</scope><name>ll_mode</name></member>
+      <member refid="structbcm__plp__barchetta__device__aux__modes__s_1a1eaed3622b4f1dad747e8adfe4a72445" prot="public" virt="non-virtual"><scope>bcm_plp_barchetta_device_aux_modes_s</scope><name>modulation_mode</name></member>
+      <member refid="structbcm__plp__barchetta__device__aux__modes__s_1add18c9dcc16caa9212f38e5a938461c0" prot="public" virt="non-virtual"><scope>bcm_plp_barchetta_device_aux_modes_s</scope><name>phy_mode</name></member>
+      <member refid="structbcm__plp__barchetta__device__aux__modes__s_1a2651faec4d05450b2e8726fe8f85a0a5" prot="public" virt="non-virtual"><scope>bcm_plp_barchetta_device_aux_modes_s</scope><name>tx_driver_mode</name></member>
+    </listofallmembers>
+  </compounddef>
+</doxygen>

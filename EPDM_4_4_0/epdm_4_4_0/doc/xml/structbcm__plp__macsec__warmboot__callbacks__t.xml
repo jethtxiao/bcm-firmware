@@ -1,0 +1,116 @@
+<?xml version='1.0' encoding='UTF-8' standalone='no'?>
+<doxygen xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="compound.xsd" version="1.8.5">
+  <compounddef id="structbcm__plp__macsec__warmboot__callbacks__t" kind="struct" prot="public">
+    <compoundname>bcm_plp_macsec_warmboot_callbacks_t</compoundname>
+    <includes local="no">epdm_bcm_common_sec_defines.h</includes>
+      <sectiondef kind="public-attrib">
+      <memberdef kind="variable" id="structbcm__plp__macsec__warmboot__callbacks__t_1a66c56b57be84e6bfe495c9ccd2b6954a" prot="public" static="no" mutable="no">
+        <type><ref refid="epdm__bcm__common__sec__defines_8h_1aae2e5a3ed060c596dda32d61146aaf53" kindref="member">bcm_plp_warmboot_alloc_callback_t</ref></type>
+        <definition>bcm_plp_warmboot_alloc_callback_t bcm_plp_macsec_warmboot_callbacks_t::alloc_cb</definition>
+        <argsstring></argsstring>
+        <name>alloc_cb</name>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_common_sec_defines.h" line="3553" column="1" bodyfile="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_common_sec_defines.h" bodystart="3553" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="variable" id="structbcm__plp__macsec__warmboot__callbacks__t_1addba850bc9cb7290cedbc30726f568c0" prot="public" static="no" mutable="no">
+        <type><ref refid="epdm__bcm__common__sec__defines_8h_1aec1ef3bad07e3f288b2e3a5fa139ef58" kindref="member">bcm_plp_warmboot_free_callback_t</ref></type>
+        <definition>bcm_plp_warmboot_free_callback_t bcm_plp_macsec_warmboot_callbacks_t::free_cb</definition>
+        <argsstring></argsstring>
+        <name>free_cb</name>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_common_sec_defines.h" line="3554" column="1" bodyfile="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_common_sec_defines.h" bodystart="3554" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="variable" id="structbcm__plp__macsec__warmboot__callbacks__t_1a904e1599cf7351110e9b6f863b9dbb29" prot="public" static="no" mutable="no">
+        <type><ref refid="epdm__bcm__common__sec__defines_8h_1a5f106e510ae0d86166efb58656a9f5e1" kindref="member">bcm_plp_warmboot_write_callback_t</ref></type>
+        <definition>bcm_plp_warmboot_write_callback_t bcm_plp_macsec_warmboot_callbacks_t::write_cb</definition>
+        <argsstring></argsstring>
+        <name>write_cb</name>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_common_sec_defines.h" line="3555" column="1" bodyfile="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_common_sec_defines.h" bodystart="3555" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="variable" id="structbcm__plp__macsec__warmboot__callbacks__t_1afb6ab0ab1bd67fdee2cb03ee3bcbc8af" prot="public" static="no" mutable="no">
+        <type><ref refid="epdm__bcm__common__sec__defines_8h_1ae0870927ac721fde267c9b371d9a5aa5" kindref="member">bcm_plp_warmboot_read_callback_t</ref></type>
+        <definition>bcm_plp_warmboot_read_callback_t bcm_plp_macsec_warmboot_callbacks_t::read_cb</definition>
+        <argsstring></argsstring>
+        <name>read_cb</name>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_common_sec_defines.h" line="3556" column="1" bodyfile="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_common_sec_defines.h" bodystart="3556" bodyend="-1"/>
+      </memberdef>
+      </sectiondef>
+    <briefdescription>
+    </briefdescription>
+    <detaileddescription>
+<para>Macsec Warmboot Callbacks.</para><para><itemizedlist>
+<listitem><para>alloc_cb <linebreak/>
+ Persistent Memory Allocation Callback. <linebreak/>
+ </para></listitem>
+<listitem><para>free_cb <linebreak/>
+ Persistent Memory Free Callback. <linebreak/>
+ </para></listitem>
+<listitem><para>write_cb <linebreak/>
+ Callback used to save macsec config in Persistent Memory. <linebreak/>
+ </para></listitem>
+<listitem><para>read_cb <linebreak/>
+ Callback used to restore macsec config from Persistent Memory. <linebreak/>
+</para></listitem>
+</itemizedlist>
+</para>    </detaileddescription>
+    <collaborationgraph>
+      <node id="1308">
+        <label>bcm_plp_sec_phy_access_s</label>
+        <link refid="structbcm__plp__sec__phy__access__s"/>
+        <childnode refid="1309" relation="usage">
+          <edgelabel>mutex</edgelabel>
+        </childnode>
+        <childnode refid="1310" relation="usage">
+          <edgelabel>phy_info</edgelabel>
+        </childnode>
+      </node>
+      <node id="1309">
+        <label>bcm_plp_sec_mutex_s</label>
+        <link refid="structbcm__plp__sec__mutex__s"/>
+      </node>
+      <node id="1310">
+        <label>bcm_plp_access_s</label>
+        <link refid="structbcm__plp__access__s"/>
+      </node>
+      <node id="1307">
+        <label>bcm_plp_macsec_warmboot_callbacks_t</label>
+        <link refid="structbcm__plp__macsec__warmboot__callbacks__t"/>
+        <childnode refid="1308" relation="usage">
+          <edgelabel>alloc_cb</edgelabel>
+          <edgelabel>read_cb</edgelabel>
+          <edgelabel>write_cb</edgelabel>
+          <edgelabel>free_cb</edgelabel>
+        </childnode>
+      </node>
+    </collaborationgraph>
+    <location file="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_common_sec_defines.h" line="3552" column="1" bodyfile="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_common_sec_defines.h" bodystart="3551" bodyend="3557"/>
+    <listofallmembers>
+      <member refid="structbcm__plp__macsec__warmboot__callbacks__t_1a66c56b57be84e6bfe495c9ccd2b6954a" prot="public" virt="non-virtual"><scope>bcm_plp_macsec_warmboot_callbacks_t</scope><name>alloc_cb</name></member>
+      <member refid="structbcm__plp__macsec__warmboot__callbacks__t_1addba850bc9cb7290cedbc30726f568c0" prot="public" virt="non-virtual"><scope>bcm_plp_macsec_warmboot_callbacks_t</scope><name>free_cb</name></member>
+      <member refid="structbcm__plp__macsec__warmboot__callbacks__t_1afb6ab0ab1bd67fdee2cb03ee3bcbc8af" prot="public" virt="non-virtual"><scope>bcm_plp_macsec_warmboot_callbacks_t</scope><name>read_cb</name></member>
+      <member refid="structbcm__plp__macsec__warmboot__callbacks__t_1a904e1599cf7351110e9b6f863b9dbb29" prot="public" virt="non-virtual"><scope>bcm_plp_macsec_warmboot_callbacks_t</scope><name>write_cb</name></member>
+    </listofallmembers>
+  </compounddef>
+</doxygen>

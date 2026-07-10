@@ -1,0 +1,58 @@
+<?xml version='1.0' encoding='UTF-8' standalone='no'?>
+<doxygen xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="compound.xsd" version="1.8.5">
+  <compounddef id="structbcm__plp__pattern__s" kind="struct" prot="public">
+    <compoundname>bcm_plp_pattern_s</compoundname>
+    <includes local="no">epdm_bcm_common_defines.h</includes>
+      <sectiondef kind="public-attrib">
+      <memberdef kind="variable" id="structbcm__plp__pattern__s_1a057783b73891040debff506fdcaa9a94" prot="public" static="no" mutable="no">
+        <type>unsigned int</type>
+        <definition>unsigned int bcm_plp_pattern_s::enable</definition>
+        <argsstring></argsstring>
+        <name>enable</name>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+<para>enable/disable pattern generation. For set API this is an input and for get API it is an output </para>        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_common_defines.h" line="4014" column="1" bodyfile="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_common_defines.h" bodystart="4014" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="variable" id="structbcm__plp__pattern__s_1a6e252af0d5e66b5aadabe8a116b4473c" prot="public" static="no" mutable="no">
+        <type>unsigned int</type>
+        <definition>unsigned int bcm_plp_pattern_s::pattern_len</definition>
+        <argsstring></argsstring>
+        <name>pattern_len</name>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+<para>Pattern length or mode if applicable. Currently only supported for SquareWave. Use enum bcm_plp_pattern_len_t </para>        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_common_defines.h" line="4015" column="1" bodyfile="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_common_defines.h" bodystart="4015" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="variable" id="structbcm__plp__pattern__s_1aa16f729a28c69750f345b58957bdbc21" prot="public" static="no" mutable="no">
+        <type>unsigned int *</type>
+        <definition>unsigned int* bcm_plp_pattern_s::pattern</definition>
+        <argsstring></argsstring>
+        <name>pattern</name>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+<para>Pattern type to set use bcm_plp_pattern_type_t. This is always input for set and get APIs </para>        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_common_defines.h" line="4016" column="1" bodyfile="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_common_defines.h" bodystart="4016" bodyend="-1"/>
+      </memberdef>
+      </sectiondef>
+    <briefdescription>
+    </briefdescription>
+    <detaileddescription>
+    </detaileddescription>
+    <location file="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_common_defines.h" line="4013" column="1" bodyfile="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_common_defines.h" bodystart="4013" bodyend="4017"/>
+    <listofallmembers>
+      <member refid="structbcm__plp__pattern__s_1a057783b73891040debff506fdcaa9a94" prot="public" virt="non-virtual"><scope>bcm_plp_pattern_s</scope><name>enable</name></member>
+      <member refid="structbcm__plp__pattern__s_1aa16f729a28c69750f345b58957bdbc21" prot="public" virt="non-virtual"><scope>bcm_plp_pattern_s</scope><name>pattern</name></member>
+      <member refid="structbcm__plp__pattern__s_1a6e252af0d5e66b5aadabe8a116b4473c" prot="public" virt="non-virtual"><scope>bcm_plp_pattern_s</scope><name>pattern_len</name></member>
+    </listofallmembers>
+  </compounddef>
+</doxygen>

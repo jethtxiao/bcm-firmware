@@ -1,0 +1,932 @@
+<?xml version='1.0' encoding='UTF-8' standalone='no'?>
+<doxygen xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="compound.xsd" version="1.8.5">
+  <compounddef id="structbcm__plp__pm__phy__diagnostics__s" kind="struct" prot="public">
+    <compoundname>bcm_plp_pm_phy_diagnostics_s</compoundname>
+    <includes local="no">epdm_bcm_common_defines.h</includes>
+      <sectiondef kind="public-attrib">
+      <memberdef kind="variable" id="structbcm__plp__pm__phy__diagnostics__s_1ac8a9c3435934f4635088cc38bfbcc81a" prot="public" static="no" mutable="no">
+        <type>unsigned int</type>
+        <definition>unsigned int bcm_plp_pm_phy_diagnostics_s::signal_detect</definition>
+        <argsstring></argsstring>
+        <name>signal_detect</name>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_common_defines.h" line="1604" column="1" bodyfile="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_common_defines.h" bodystart="1604" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="variable" id="structbcm__plp__pm__phy__diagnostics__s_1ad526dfb36bd1ae0adb9f60078f0dbecf" prot="public" static="no" mutable="no">
+        <type>unsigned int</type>
+        <definition>unsigned int bcm_plp_pm_phy_diagnostics_s::vga_bias_reduced</definition>
+        <argsstring></argsstring>
+        <name>vga_bias_reduced</name>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_common_defines.h" line="1605" column="1" bodyfile="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_common_defines.h" bodystart="1605" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="variable" id="structbcm__plp__pm__phy__diagnostics__s_1a383f76eee2dded0a3a18711a69ecfd68" prot="public" static="no" mutable="no">
+        <type>unsigned int</type>
+        <definition>unsigned int bcm_plp_pm_phy_diagnostics_s::postc_metric</definition>
+        <argsstring></argsstring>
+        <name>postc_metric</name>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_common_defines.h" line="1606" column="1" bodyfile="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_common_defines.h" bodystart="1606" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="variable" id="structbcm__plp__pm__phy__diagnostics__s_1a489e151f84d80ad8048ab13b6daa5a7a" prot="public" static="no" mutable="no">
+        <type><ref refid="epdm__bcm__common__defines_8h_1a1a623d707d4df148647ed26e70a5c3e3" kindref="member">bcm_plp_pm_osr_mode_t</ref></type>
+        <definition>bcm_plp_pm_osr_mode_t bcm_plp_pm_phy_diagnostics_s::osr_mode</definition>
+        <argsstring></argsstring>
+        <name>osr_mode</name>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_common_defines.h" line="1607" column="1" bodyfile="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_common_defines.h" bodystart="1607" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="variable" id="structbcm__plp__pm__phy__diagnostics__s_1a093f9a1f232a37546754995d20a4c0da" prot="public" static="no" mutable="no">
+        <type><ref refid="epdm__bcm__common__defines_8h_1a99ae68da5771011035fba40b14861b5d" kindref="member">bcm_plp_pm_pmd_mode_t</ref></type>
+        <definition>bcm_plp_pm_pmd_mode_t bcm_plp_pm_phy_diagnostics_s::pmd_mode</definition>
+        <argsstring></argsstring>
+        <name>pmd_mode</name>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_common_defines.h" line="1608" column="1" bodyfile="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_common_defines.h" bodystart="1608" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="variable" id="structbcm__plp__pm__phy__diagnostics__s_1ae2969b1a758dbd837188bb1366da921c" prot="public" static="no" mutable="no">
+        <type>unsigned int</type>
+        <definition>unsigned int bcm_plp_pm_phy_diagnostics_s::rx_lock</definition>
+        <argsstring></argsstring>
+        <name>rx_lock</name>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_common_defines.h" line="1609" column="1" bodyfile="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_common_defines.h" bodystart="1609" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="variable" id="structbcm__plp__pm__phy__diagnostics__s_1ad3633f5fa2d64c01c3f223973b03c87b" prot="public" static="no" mutable="no">
+        <type>unsigned int</type>
+        <definition>unsigned int bcm_plp_pm_phy_diagnostics_s::rx_ppm</definition>
+        <argsstring></argsstring>
+        <name>rx_ppm</name>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_common_defines.h" line="1610" column="1" bodyfile="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_common_defines.h" bodystart="1610" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="variable" id="structbcm__plp__pm__phy__diagnostics__s_1a7675cbab4f9241a9a22787e664329185" prot="public" static="no" mutable="no">
+        <type>unsigned int</type>
+        <definition>unsigned int bcm_plp_pm_phy_diagnostics_s::tx_ppm</definition>
+        <argsstring></argsstring>
+        <name>tx_ppm</name>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_common_defines.h" line="1611" column="1" bodyfile="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_common_defines.h" bodystart="1611" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="variable" id="structbcm__plp__pm__phy__diagnostics__s_1aaedfddb74210190fe023ea30d4deffd6" prot="public" static="no" mutable="no">
+        <type>unsigned int</type>
+        <definition>unsigned int bcm_plp_pm_phy_diagnostics_s::clk90_offset</definition>
+        <argsstring></argsstring>
+        <name>clk90_offset</name>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_common_defines.h" line="1612" column="1" bodyfile="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_common_defines.h" bodystart="1612" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="variable" id="structbcm__plp__pm__phy__diagnostics__s_1a13bd00947cca36e251e110f346351161" prot="public" static="no" mutable="no">
+        <type>unsigned int</type>
+        <definition>unsigned int bcm_plp_pm_phy_diagnostics_s::clkp1_offset</definition>
+        <argsstring></argsstring>
+        <name>clkp1_offset</name>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_common_defines.h" line="1613" column="1" bodyfile="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_common_defines.h" bodystart="1613" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="variable" id="structbcm__plp__pm__phy__diagnostics__s_1a43eb12e0906e005fc58277f6e9eee989" prot="public" static="no" mutable="no">
+        <type>unsigned int</type>
+        <definition>unsigned int bcm_plp_pm_phy_diagnostics_s::p1_lvl</definition>
+        <argsstring></argsstring>
+        <name>p1_lvl</name>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_common_defines.h" line="1614" column="1" bodyfile="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_common_defines.h" bodystart="1614" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="variable" id="structbcm__plp__pm__phy__diagnostics__s_1ab02a03ae6bde90e2b48a28479e1e3927" prot="public" static="no" mutable="no">
+        <type>unsigned int</type>
+        <definition>unsigned int bcm_plp_pm_phy_diagnostics_s::m1_lvl</definition>
+        <argsstring></argsstring>
+        <name>m1_lvl</name>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_common_defines.h" line="1615" column="1" bodyfile="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_common_defines.h" bodystart="1615" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="variable" id="structbcm__plp__pm__phy__diagnostics__s_1ac03bdc56b062541773b6f176522ed2ba" prot="public" static="no" mutable="no">
+        <type>unsigned int</type>
+        <definition>unsigned int bcm_plp_pm_phy_diagnostics_s::dfe1_dcd</definition>
+        <argsstring></argsstring>
+        <name>dfe1_dcd</name>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_common_defines.h" line="1616" column="1" bodyfile="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_common_defines.h" bodystart="1616" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="variable" id="structbcm__plp__pm__phy__diagnostics__s_1a27e0e2da5fcb3dbedbb5c34c5e2437c0" prot="public" static="no" mutable="no">
+        <type>unsigned int</type>
+        <definition>unsigned int bcm_plp_pm_phy_diagnostics_s::dfe2_dcd</definition>
+        <argsstring></argsstring>
+        <name>dfe2_dcd</name>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_common_defines.h" line="1617" column="1" bodyfile="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_common_defines.h" bodystart="1617" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="variable" id="structbcm__plp__pm__phy__diagnostics__s_1ae7837b93ff94d375d4f40892fb268bcc" prot="public" static="no" mutable="no">
+        <type>unsigned int</type>
+        <definition>unsigned int bcm_plp_pm_phy_diagnostics_s::slicer_target</definition>
+        <argsstring></argsstring>
+        <name>slicer_target</name>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_common_defines.h" line="1618" column="1" bodyfile="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_common_defines.h" bodystart="1618" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="variable" id="structbcm__plp__pm__phy__diagnostics__s_1abb25132045ae86f238b1953a2a3fbef0" prot="public" static="no" mutable="no">
+        <type><ref refid="epdm__bcm__common__defines_8h_1a62b30746030bb453b9ffdcd7bfdc4147" kindref="member">bcm_plp_pm_diag_slicer_offset_t</ref></type>
+        <definition>bcm_plp_pm_diag_slicer_offset_t bcm_plp_pm_phy_diagnostics_s::slicer_offset</definition>
+        <argsstring></argsstring>
+        <name>slicer_offset</name>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_common_defines.h" line="1619" column="1" bodyfile="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_common_defines.h" bodystart="1619" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="variable" id="structbcm__plp__pm__phy__diagnostics__s_1adbb36bd99479e5b47acfddc5bb9e75fc" prot="public" static="no" mutable="no">
+        <type><ref refid="epdm__bcm__common__defines_8h_1a3cdea3cac66f6e2c3ca134743b1d134a" kindref="member">bcm_plp_pm_diag_eyescan_t</ref></type>
+        <definition>bcm_plp_pm_diag_eyescan_t bcm_plp_pm_phy_diagnostics_s::eyescan</definition>
+        <argsstring></argsstring>
+        <name>eyescan</name>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_common_defines.h" line="1620" column="1" bodyfile="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_common_defines.h" bodystart="1620" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="variable" id="structbcm__plp__pm__phy__diagnostics__s_1aa212db6e13f903c0176f474de7cc31b0" prot="public" static="no" mutable="no">
+        <type>unsigned int</type>
+        <definition>unsigned int bcm_plp_pm_phy_diagnostics_s::state_machine_status</definition>
+        <argsstring></argsstring>
+        <name>state_machine_status</name>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_common_defines.h" line="1621" column="1" bodyfile="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_common_defines.h" bodystart="1621" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="variable" id="structbcm__plp__pm__phy__diagnostics__s_1a8a0c7e8aee78b24221696041b9c8425b" prot="public" static="no" mutable="no">
+        <type>unsigned int</type>
+        <definition>unsigned int bcm_plp_pm_phy_diagnostics_s::link_time</definition>
+        <argsstring></argsstring>
+        <name>link_time</name>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+<para>Added as required by Falcon core </para>        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_common_defines.h" line="1622" column="1" bodyfile="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_common_defines.h" bodystart="1622" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="variable" id="structbcm__plp__pm__phy__diagnostics__s_1afe44103c01993ce219460f91a4c79f39" prot="public" static="no" mutable="no">
+        <type>int</type>
+        <definition>int bcm_plp_pm_phy_diagnostics_s::pf_main</definition>
+        <argsstring></argsstring>
+        <name>pf_main</name>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_common_defines.h" line="1623" column="1" bodyfile="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_common_defines.h" bodystart="1623" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="variable" id="structbcm__plp__pm__phy__diagnostics__s_1a9794e5c18e7bb622b43a5d00d7a65bf6" prot="public" static="no" mutable="no">
+        <type>int</type>
+        <definition>int bcm_plp_pm_phy_diagnostics_s::pf_hiz</definition>
+        <argsstring></argsstring>
+        <name>pf_hiz</name>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_common_defines.h" line="1624" column="1" bodyfile="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_common_defines.h" bodystart="1624" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="variable" id="structbcm__plp__pm__phy__diagnostics__s_1a20b5e47d243b18463fc3eac81b9ed314" prot="public" static="no" mutable="no">
+        <type>int</type>
+        <definition>int bcm_plp_pm_phy_diagnostics_s::pf_bst</definition>
+        <argsstring></argsstring>
+        <name>pf_bst</name>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_common_defines.h" line="1625" column="1" bodyfile="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_common_defines.h" bodystart="1625" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="variable" id="structbcm__plp__pm__phy__diagnostics__s_1a29d06ced3cb3ea67dd2cfb5054b942d7" prot="public" static="no" mutable="no">
+        <type>int</type>
+        <definition>int bcm_plp_pm_phy_diagnostics_s::pf_low</definition>
+        <argsstring></argsstring>
+        <name>pf_low</name>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_common_defines.h" line="1626" column="1" bodyfile="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_common_defines.h" bodystart="1626" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="variable" id="structbcm__plp__pm__phy__diagnostics__s_1a8af3db482fbd66f461f0ab0276d72453" prot="public" static="no" mutable="no">
+        <type>int</type>
+        <definition>int bcm_plp_pm_phy_diagnostics_s::pf2_ctrl</definition>
+        <argsstring></argsstring>
+        <name>pf2_ctrl</name>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_common_defines.h" line="1627" column="1" bodyfile="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_common_defines.h" bodystart="1627" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="variable" id="structbcm__plp__pm__phy__diagnostics__s_1a47608f3686f4da962501f3a44250ac2a" prot="public" static="no" mutable="no">
+        <type>int</type>
+        <definition>int bcm_plp_pm_phy_diagnostics_s::vga</definition>
+        <argsstring></argsstring>
+        <name>vga</name>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_common_defines.h" line="1628" column="1" bodyfile="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_common_defines.h" bodystart="1628" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="variable" id="structbcm__plp__pm__phy__diagnostics__s_1a9ba15f0a8e576191a5a3d334a3c06fc0" prot="public" static="no" mutable="no">
+        <type>int</type>
+        <definition>int bcm_plp_pm_phy_diagnostics_s::dc_offset</definition>
+        <argsstring></argsstring>
+        <name>dc_offset</name>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_common_defines.h" line="1629" column="1" bodyfile="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_common_defines.h" bodystart="1629" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="variable" id="structbcm__plp__pm__phy__diagnostics__s_1a20dc444fd516bae7be27e4c31d808a0e" prot="public" static="no" mutable="no">
+        <type>int</type>
+        <definition>int bcm_plp_pm_phy_diagnostics_s::p1_lvl_ctrl</definition>
+        <argsstring></argsstring>
+        <name>p1_lvl_ctrl</name>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_common_defines.h" line="1630" column="1" bodyfile="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_common_defines.h" bodystart="1630" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="variable" id="structbcm__plp__pm__phy__diagnostics__s_1a58c3569f169dff1ffeea4775f1becb5f" prot="public" static="no" mutable="no">
+        <type>int</type>
+        <definition>int bcm_plp_pm_phy_diagnostics_s::dfe1</definition>
+        <argsstring></argsstring>
+        <name>dfe1</name>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_common_defines.h" line="1631" column="1" bodyfile="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_common_defines.h" bodystart="1631" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="variable" id="structbcm__plp__pm__phy__diagnostics__s_1a1ddbcf4c303dc23b9f62f9d5897b54dd" prot="public" static="no" mutable="no">
+        <type>int</type>
+        <definition>int bcm_plp_pm_phy_diagnostics_s::dfe2</definition>
+        <argsstring></argsstring>
+        <name>dfe2</name>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_common_defines.h" line="1632" column="1" bodyfile="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_common_defines.h" bodystart="1632" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="variable" id="structbcm__plp__pm__phy__diagnostics__s_1af0bab6da98842d7f1e3f1ce6db4cb4b1" prot="public" static="no" mutable="no">
+        <type>int</type>
+        <definition>int bcm_plp_pm_phy_diagnostics_s::dfe3</definition>
+        <argsstring></argsstring>
+        <name>dfe3</name>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_common_defines.h" line="1633" column="1" bodyfile="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_common_defines.h" bodystart="1633" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="variable" id="structbcm__plp__pm__phy__diagnostics__s_1a65fd8e27c1503699058ba35e047d3124" prot="public" static="no" mutable="no">
+        <type>int</type>
+        <definition>int bcm_plp_pm_phy_diagnostics_s::dfe4</definition>
+        <argsstring></argsstring>
+        <name>dfe4</name>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_common_defines.h" line="1634" column="1" bodyfile="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_common_defines.h" bodystart="1634" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="variable" id="structbcm__plp__pm__phy__diagnostics__s_1a5708ba157c0fe4a1ee93d1e40d287171" prot="public" static="no" mutable="no">
+        <type>int</type>
+        <definition>int bcm_plp_pm_phy_diagnostics_s::dfe5</definition>
+        <argsstring></argsstring>
+        <name>dfe5</name>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_common_defines.h" line="1635" column="1" bodyfile="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_common_defines.h" bodystart="1635" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="variable" id="structbcm__plp__pm__phy__diagnostics__s_1aa2a64efa00624414b133bfbf7c01dcef" prot="public" static="no" mutable="no">
+        <type>int</type>
+        <definition>int bcm_plp_pm_phy_diagnostics_s::dfe6</definition>
+        <argsstring></argsstring>
+        <name>dfe6</name>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_common_defines.h" line="1636" column="1" bodyfile="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_common_defines.h" bodystart="1636" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="variable" id="structbcm__plp__pm__phy__diagnostics__s_1ad01ba9a8fa56c98858b802f80e995f1b" prot="public" static="no" mutable="no">
+        <type>int</type>
+        <definition>int bcm_plp_pm_phy_diagnostics_s::txfir_pre</definition>
+        <argsstring></argsstring>
+        <name>txfir_pre</name>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_common_defines.h" line="1637" column="1" bodyfile="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_common_defines.h" bodystart="1637" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="variable" id="structbcm__plp__pm__phy__diagnostics__s_1a41f86ef0c4767b8a56957a7f0d07bd57" prot="public" static="no" mutable="no">
+        <type>int</type>
+        <definition>int bcm_plp_pm_phy_diagnostics_s::txfir_main</definition>
+        <argsstring></argsstring>
+        <name>txfir_main</name>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_common_defines.h" line="1638" column="1" bodyfile="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_common_defines.h" bodystart="1638" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="variable" id="structbcm__plp__pm__phy__diagnostics__s_1a6976adf2657af73c592c031c30b9333e" prot="public" static="no" mutable="no">
+        <type>int</type>
+        <definition>int bcm_plp_pm_phy_diagnostics_s::txfir_post1</definition>
+        <argsstring></argsstring>
+        <name>txfir_post1</name>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_common_defines.h" line="1639" column="1" bodyfile="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_common_defines.h" bodystart="1639" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="variable" id="structbcm__plp__pm__phy__diagnostics__s_1a4a53967ed69c12811eae30b24ca3280b" prot="public" static="no" mutable="no">
+        <type>int</type>
+        <definition>int bcm_plp_pm_phy_diagnostics_s::txfir_post2</definition>
+        <argsstring></argsstring>
+        <name>txfir_post2</name>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_common_defines.h" line="1640" column="1" bodyfile="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_common_defines.h" bodystart="1640" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="variable" id="structbcm__plp__pm__phy__diagnostics__s_1a31e95b47d25dd289c42ec24f56e35fbb" prot="public" static="no" mutable="no">
+        <type>int</type>
+        <definition>int bcm_plp_pm_phy_diagnostics_s::txfir_post3</definition>
+        <argsstring></argsstring>
+        <name>txfir_post3</name>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_common_defines.h" line="1641" column="1" bodyfile="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_common_defines.h" bodystart="1641" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="variable" id="structbcm__plp__pm__phy__diagnostics__s_1ad0d909eb639f3fbd018058a3631c0f56" prot="public" static="no" mutable="no">
+        <type>int</type>
+        <definition>int bcm_plp_pm_phy_diagnostics_s::tx_amp_ctrl</definition>
+        <argsstring></argsstring>
+        <name>tx_amp_ctrl</name>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_common_defines.h" line="1642" column="1" bodyfile="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_common_defines.h" bodystart="1642" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="variable" id="structbcm__plp__pm__phy__diagnostics__s_1a81d47bad5162be1d7ca8c010c173dafe" prot="public" static="no" mutable="no">
+        <type>unsigned char</type>
+        <definition>unsigned char bcm_plp_pm_phy_diagnostics_s::br_pd_en</definition>
+        <argsstring></argsstring>
+        <name>br_pd_en</name>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_common_defines.h" line="1643" column="1" bodyfile="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_common_defines.h" bodystart="1643" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="variable" id="structbcm__plp__pm__phy__diagnostics__s_1a087ea52718b35a464b97d2ac40f5ac4a" prot="public" static="no" mutable="no">
+        <type>unsigned int</type>
+        <definition>unsigned int bcm_plp_pm_phy_diagnostics_s::state_mfg_diag_inst</definition>
+        <argsstring></argsstring>
+        <name>state_mfg_diag_inst</name>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+<para>Specfic device block </para>        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_common_defines.h" line="1644" column="1" bodyfile="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_common_defines.h" bodystart="1644" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="variable" id="structbcm__plp__pm__phy__diagnostics__s_1a738c6c298eee0b43f1942e73f8c2780f" prot="public" static="no" mutable="no">
+        <type>int</type>
+        <definition>int bcm_plp_pm_phy_diagnostics_s::state_mfg_diag_op_type</definition>
+        <argsstring></argsstring>
+        <name>state_mfg_diag_op_type</name>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+<para>Operation type </para>        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_common_defines.h" line="1645" column="1" bodyfile="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_common_defines.h" bodystart="1645" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="variable" id="structbcm__plp__pm__phy__diagnostics__s_1a79870d162bb5b82abfd857eb74dd017e" prot="public" static="no" mutable="no">
+        <type>int</type>
+        <definition>int bcm_plp_pm_phy_diagnostics_s::state_mfg_diag_op_cmd</definition>
+        <argsstring></argsstring>
+        <name>state_mfg_diag_op_cmd</name>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+<para>Operation type </para>        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_common_defines.h" line="1646" column="1" bodyfile="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_common_defines.h" bodystart="1646" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="variable" id="structbcm__plp__pm__phy__diagnostics__s_1aa1eef814f94dae2d05f1727efa8531a1" prot="public" static="no" mutable="no">
+        <type>void *</type>
+        <definition>void* bcm_plp_pm_phy_diagnostics_s::state_mfg_diag_arg</definition>
+        <argsstring></argsstring>
+        <name>state_mfg_diag_arg</name>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+<para>Argument pointer </para>        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_common_defines.h" line="1647" column="1" bodyfile="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_common_defines.h" bodystart="1647" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="variable" id="structbcm__plp__pm__phy__diagnostics__s_1ad05e42f1b02bfae77641098a36e3af34" prot="public" static="no" mutable="no">
+        <type>int</type>
+        <definition>int bcm_plp_pm_phy_diagnostics_s::txfir_pre2</definition>
+        <argsstring></argsstring>
+        <name>txfir_pre2</name>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_common_defines.h" line="1648" column="1" bodyfile="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_common_defines.h" bodystart="1648" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="variable" id="structbcm__plp__pm__phy__diagnostics__s_1add6de1fe21142b839de6d14f86b8326b" prot="public" static="no" mutable="no">
+        <type>int</type>
+        <definition>int bcm_plp_pm_phy_diagnostics_s::pf3_ctrl</definition>
+        <argsstring></argsstring>
+        <name>pf3_ctrl</name>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_common_defines.h" line="1649" column="1" bodyfile="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_common_defines.h" bodystart="1649" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="variable" id="structbcm__plp__pm__phy__diagnostics__s_1a712e6884f9f81a4bcf46b92be1ac6d07" prot="public" static="no" mutable="no">
+        <type>int</type>
+        <definition>int bcm_plp_pm_phy_diagnostics_s::ffe_enable</definition>
+        <argsstring></argsstring>
+        <name>ffe_enable</name>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_common_defines.h" line="1650" column="1" bodyfile="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_common_defines.h" bodystart="1650" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="variable" id="structbcm__plp__pm__phy__diagnostics__s_1a0dee0854fd18a7e0272ae527cc0b3c51" prot="public" static="no" mutable="no">
+        <type>int</type>
+        <definition>int bcm_plp_pm_phy_diagnostics_s::ffe1</definition>
+        <argsstring></argsstring>
+        <name>ffe1</name>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_common_defines.h" line="1651" column="1" bodyfile="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_common_defines.h" bodystart="1651" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="variable" id="structbcm__plp__pm__phy__diagnostics__s_1aa50cc18f40c141b55a212fa183e3e099" prot="public" static="no" mutable="no">
+        <type>int</type>
+        <definition>int bcm_plp_pm_phy_diagnostics_s::ffe2</definition>
+        <argsstring></argsstring>
+        <name>ffe2</name>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_common_defines.h" line="1652" column="1" bodyfile="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_common_defines.h" bodystart="1652" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="variable" id="structbcm__plp__pm__phy__diagnostics__s_1a5ece22590d1715b201fd3515745b71d0" prot="public" static="no" mutable="no">
+        <type>unsigned char</type>
+        <definition>unsigned char bcm_plp_pm_phy_diagnostics_s::lane_reset_state</definition>
+        <argsstring></argsstring>
+        <name>lane_reset_state</name>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_common_defines.h" line="1653" column="1" bodyfile="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_common_defines.h" bodystart="1653" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="variable" id="structbcm__plp__pm__phy__diagnostics__s_1ab9db9fd490ce956bce29e859b2734a26" prot="public" static="no" mutable="no">
+        <type>unsigned char</type>
+        <definition>unsigned char bcm_plp_pm_phy_diagnostics_s::tx_reset_state</definition>
+        <argsstring></argsstring>
+        <name>tx_reset_state</name>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_common_defines.h" line="1654" column="1" bodyfile="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_common_defines.h" bodystart="1654" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="variable" id="structbcm__plp__pm__phy__diagnostics__s_1a4dc811579cf3bd0327debabc5f799790" prot="public" static="no" mutable="no">
+        <type>unsigned char</type>
+        <definition>unsigned char bcm_plp_pm_phy_diagnostics_s::uc_stop_state</definition>
+        <argsstring></argsstring>
+        <name>uc_stop_state</name>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_common_defines.h" line="1655" column="1" bodyfile="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_common_defines.h" bodystart="1655" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="variable" id="structbcm__plp__pm__phy__diagnostics__s_1a48e72cba73652b8d9374046ce62467ea" prot="public" static="no" mutable="no">
+        <type>unsigned char</type>
+        <definition>unsigned char bcm_plp_pm_phy_diagnostics_s::ucv_lane_status</definition>
+        <argsstring></argsstring>
+        <name>ucv_lane_status</name>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_common_defines.h" line="1656" column="1" bodyfile="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_common_defines.h" bodystart="1656" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="variable" id="structbcm__plp__pm__phy__diagnostics__s_1aca6ba0c63dd659471489480e39da21fb" prot="public" static="no" mutable="no">
+        <type>unsigned char</type>
+        <definition>unsigned char bcm_plp_pm_phy_diagnostics_s::tx_pll_select</definition>
+        <argsstring></argsstring>
+        <name>tx_pll_select</name>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_common_defines.h" line="1657" column="1" bodyfile="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_common_defines.h" bodystart="1657" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="variable" id="structbcm__plp__pm__phy__diagnostics__s_1a5c2ac7298fae3a7918b9be6ef2e7716f" prot="public" static="no" mutable="no">
+        <type>unsigned char</type>
+        <definition>unsigned char bcm_plp_pm_phy_diagnostics_s::rx_pll_select</definition>
+        <argsstring></argsstring>
+        <name>rx_pll_select</name>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_common_defines.h" line="1658" column="1" bodyfile="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_common_defines.h" bodystart="1658" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="variable" id="structbcm__plp__pm__phy__diagnostics__s_1a267da91e7640ed5cea57fd68b9db10f0" prot="public" static="no" mutable="no">
+        <type>int</type>
+        <definition>int bcm_plp_pm_phy_diagnostics_s::pcs_sync</definition>
+        <argsstring></argsstring>
+        <name>pcs_sync</name>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_common_defines.h" line="1659" column="1" bodyfile="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_common_defines.h" bodystart="1659" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="variable" id="structbcm__plp__pm__phy__diagnostics__s_1a662c54626a5c80b7f6cc2de3e2e4a14f" prot="public" static="no" mutable="no">
+        <type>int</type>
+        <definition>int bcm_plp_pm_phy_diagnostics_s::pcs_blk_lock</definition>
+        <argsstring></argsstring>
+        <name>pcs_blk_lock</name>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_common_defines.h" line="1660" column="1" bodyfile="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_common_defines.h" bodystart="1660" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="variable" id="structbcm__plp__pm__phy__diagnostics__s_1ae34494aaa774ea163e7a3542177852e3" prot="public" static="no" mutable="no">
+        <type>int</type>
+        <definition>int bcm_plp_pm_phy_diagnostics_s::pcs_rx_fault</definition>
+        <argsstring></argsstring>
+        <name>pcs_rx_fault</name>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_common_defines.h" line="1661" column="1" bodyfile="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_common_defines.h" bodystart="1661" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="variable" id="structbcm__plp__pm__phy__diagnostics__s_1ad4b27f5dc1d42595d5dbd4bdd2a6d171" prot="public" static="no" mutable="no">
+        <type>int</type>
+        <definition>int bcm_plp_pm_phy_diagnostics_s::pcs_tx_fault</definition>
+        <argsstring></argsstring>
+        <name>pcs_tx_fault</name>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_common_defines.h" line="1662" column="1" bodyfile="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_common_defines.h" bodystart="1662" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="variable" id="structbcm__plp__pm__phy__diagnostics__s_1a4735709c8c7c35b10059a6737f13d2c2" prot="public" static="no" mutable="no">
+        <type>int</type>
+        <definition>int bcm_plp_pm_phy_diagnostics_s::pmd_rx_fault</definition>
+        <argsstring></argsstring>
+        <name>pmd_rx_fault</name>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_common_defines.h" line="1663" column="1" bodyfile="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_common_defines.h" bodystart="1663" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="variable" id="structbcm__plp__pm__phy__diagnostics__s_1afcfafb51fd9615a64513b28732d32682" prot="public" static="no" mutable="no">
+        <type>int</type>
+        <definition>int bcm_plp_pm_phy_diagnostics_s::pmd_tx_fault</definition>
+        <argsstring></argsstring>
+        <name>pmd_tx_fault</name>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_common_defines.h" line="1664" column="1" bodyfile="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_common_defines.h" bodystart="1664" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="variable" id="structbcm__plp__pm__phy__diagnostics__s_1a377e174cc2edc770d37a9244728febda" prot="public" static="no" mutable="no">
+        <type>int</type>
+        <definition>int bcm_plp_pm_phy_diagnostics_s::hi_ber</definition>
+        <argsstring></argsstring>
+        <name>hi_ber</name>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_common_defines.h" line="1665" column="1" bodyfile="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_common_defines.h" bodystart="1665" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="variable" id="structbcm__plp__pm__phy__diagnostics__s_1aac3ec911cc8053c105f799966c7f6b32" prot="public" static="no" mutable="no">
+        <type>int</type>
+        <definition>int bcm_plp_pm_phy_diagnostics_s::ber_cnt</definition>
+        <argsstring></argsstring>
+        <name>ber_cnt</name>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_common_defines.h" line="1666" column="1" bodyfile="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_common_defines.h" bodystart="1666" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="variable" id="structbcm__plp__pm__phy__diagnostics__s_1a599158e72703f8bcf8794596fe3216be" prot="public" static="no" mutable="no">
+        <type>int</type>
+        <definition>int bcm_plp_pm_phy_diagnostics_s::delay_skew</definition>
+        <argsstring></argsstring>
+        <name>delay_skew</name>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_common_defines.h" line="1667" column="1" bodyfile="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_common_defines.h" bodystart="1667" bodyend="-1"/>
+      </memberdef>
+      </sectiondef>
+    <briefdescription>
+    </briefdescription>
+    <detaileddescription>
+    </detaileddescription>
+    <collaborationgraph>
+      <node id="1364">
+        <label>bcm_plp_pm_diag_slicer_offset_s</label>
+        <link refid="structbcm__plp__pm__diag__slicer__offset__s"/>
+      </node>
+      <node id="1365">
+        <label>bcm_plp_pm_diag_eyescan_s</label>
+        <link refid="structbcm__plp__pm__diag__eyescan__s"/>
+      </node>
+      <node id="1363">
+        <label>bcm_plp_pm_phy_diagnostics_s</label>
+        <link refid="structbcm__plp__pm__phy__diagnostics__s"/>
+        <childnode refid="1364" relation="usage">
+          <edgelabel>slicer_offset</edgelabel>
+        </childnode>
+        <childnode refid="1365" relation="usage">
+          <edgelabel>eyescan</edgelabel>
+        </childnode>
+      </node>
+    </collaborationgraph>
+    <location file="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_common_defines.h" line="1603" column="1" bodyfile="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_common_defines.h" bodystart="1603" bodyend="1668"/>
+    <listofallmembers>
+      <member refid="structbcm__plp__pm__phy__diagnostics__s_1aac3ec911cc8053c105f799966c7f6b32" prot="public" virt="non-virtual"><scope>bcm_plp_pm_phy_diagnostics_s</scope><name>ber_cnt</name></member>
+      <member refid="structbcm__plp__pm__phy__diagnostics__s_1a81d47bad5162be1d7ca8c010c173dafe" prot="public" virt="non-virtual"><scope>bcm_plp_pm_phy_diagnostics_s</scope><name>br_pd_en</name></member>
+      <member refid="structbcm__plp__pm__phy__diagnostics__s_1aaedfddb74210190fe023ea30d4deffd6" prot="public" virt="non-virtual"><scope>bcm_plp_pm_phy_diagnostics_s</scope><name>clk90_offset</name></member>
+      <member refid="structbcm__plp__pm__phy__diagnostics__s_1a13bd00947cca36e251e110f346351161" prot="public" virt="non-virtual"><scope>bcm_plp_pm_phy_diagnostics_s</scope><name>clkp1_offset</name></member>
+      <member refid="structbcm__plp__pm__phy__diagnostics__s_1a9ba15f0a8e576191a5a3d334a3c06fc0" prot="public" virt="non-virtual"><scope>bcm_plp_pm_phy_diagnostics_s</scope><name>dc_offset</name></member>
+      <member refid="structbcm__plp__pm__phy__diagnostics__s_1a599158e72703f8bcf8794596fe3216be" prot="public" virt="non-virtual"><scope>bcm_plp_pm_phy_diagnostics_s</scope><name>delay_skew</name></member>
+      <member refid="structbcm__plp__pm__phy__diagnostics__s_1a58c3569f169dff1ffeea4775f1becb5f" prot="public" virt="non-virtual"><scope>bcm_plp_pm_phy_diagnostics_s</scope><name>dfe1</name></member>
+      <member refid="structbcm__plp__pm__phy__diagnostics__s_1ac03bdc56b062541773b6f176522ed2ba" prot="public" virt="non-virtual"><scope>bcm_plp_pm_phy_diagnostics_s</scope><name>dfe1_dcd</name></member>
+      <member refid="structbcm__plp__pm__phy__diagnostics__s_1a1ddbcf4c303dc23b9f62f9d5897b54dd" prot="public" virt="non-virtual"><scope>bcm_plp_pm_phy_diagnostics_s</scope><name>dfe2</name></member>
+      <member refid="structbcm__plp__pm__phy__diagnostics__s_1a27e0e2da5fcb3dbedbb5c34c5e2437c0" prot="public" virt="non-virtual"><scope>bcm_plp_pm_phy_diagnostics_s</scope><name>dfe2_dcd</name></member>
+      <member refid="structbcm__plp__pm__phy__diagnostics__s_1af0bab6da98842d7f1e3f1ce6db4cb4b1" prot="public" virt="non-virtual"><scope>bcm_plp_pm_phy_diagnostics_s</scope><name>dfe3</name></member>
+      <member refid="structbcm__plp__pm__phy__diagnostics__s_1a65fd8e27c1503699058ba35e047d3124" prot="public" virt="non-virtual"><scope>bcm_plp_pm_phy_diagnostics_s</scope><name>dfe4</name></member>
+      <member refid="structbcm__plp__pm__phy__diagnostics__s_1a5708ba157c0fe4a1ee93d1e40d287171" prot="public" virt="non-virtual"><scope>bcm_plp_pm_phy_diagnostics_s</scope><name>dfe5</name></member>
+      <member refid="structbcm__plp__pm__phy__diagnostics__s_1aa2a64efa00624414b133bfbf7c01dcef" prot="public" virt="non-virtual"><scope>bcm_plp_pm_phy_diagnostics_s</scope><name>dfe6</name></member>
+      <member refid="structbcm__plp__pm__phy__diagnostics__s_1adbb36bd99479e5b47acfddc5bb9e75fc" prot="public" virt="non-virtual"><scope>bcm_plp_pm_phy_diagnostics_s</scope><name>eyescan</name></member>
+      <member refid="structbcm__plp__pm__phy__diagnostics__s_1a0dee0854fd18a7e0272ae527cc0b3c51" prot="public" virt="non-virtual"><scope>bcm_plp_pm_phy_diagnostics_s</scope><name>ffe1</name></member>
+      <member refid="structbcm__plp__pm__phy__diagnostics__s_1aa50cc18f40c141b55a212fa183e3e099" prot="public" virt="non-virtual"><scope>bcm_plp_pm_phy_diagnostics_s</scope><name>ffe2</name></member>
+      <member refid="structbcm__plp__pm__phy__diagnostics__s_1a712e6884f9f81a4bcf46b92be1ac6d07" prot="public" virt="non-virtual"><scope>bcm_plp_pm_phy_diagnostics_s</scope><name>ffe_enable</name></member>
+      <member refid="structbcm__plp__pm__phy__diagnostics__s_1a377e174cc2edc770d37a9244728febda" prot="public" virt="non-virtual"><scope>bcm_plp_pm_phy_diagnostics_s</scope><name>hi_ber</name></member>
+      <member refid="structbcm__plp__pm__phy__diagnostics__s_1a5ece22590d1715b201fd3515745b71d0" prot="public" virt="non-virtual"><scope>bcm_plp_pm_phy_diagnostics_s</scope><name>lane_reset_state</name></member>
+      <member refid="structbcm__plp__pm__phy__diagnostics__s_1a8a0c7e8aee78b24221696041b9c8425b" prot="public" virt="non-virtual"><scope>bcm_plp_pm_phy_diagnostics_s</scope><name>link_time</name></member>
+      <member refid="structbcm__plp__pm__phy__diagnostics__s_1ab02a03ae6bde90e2b48a28479e1e3927" prot="public" virt="non-virtual"><scope>bcm_plp_pm_phy_diagnostics_s</scope><name>m1_lvl</name></member>
+      <member refid="structbcm__plp__pm__phy__diagnostics__s_1a489e151f84d80ad8048ab13b6daa5a7a" prot="public" virt="non-virtual"><scope>bcm_plp_pm_phy_diagnostics_s</scope><name>osr_mode</name></member>
+      <member refid="structbcm__plp__pm__phy__diagnostics__s_1a43eb12e0906e005fc58277f6e9eee989" prot="public" virt="non-virtual"><scope>bcm_plp_pm_phy_diagnostics_s</scope><name>p1_lvl</name></member>
+      <member refid="structbcm__plp__pm__phy__diagnostics__s_1a20dc444fd516bae7be27e4c31d808a0e" prot="public" virt="non-virtual"><scope>bcm_plp_pm_phy_diagnostics_s</scope><name>p1_lvl_ctrl</name></member>
+      <member refid="structbcm__plp__pm__phy__diagnostics__s_1a662c54626a5c80b7f6cc2de3e2e4a14f" prot="public" virt="non-virtual"><scope>bcm_plp_pm_phy_diagnostics_s</scope><name>pcs_blk_lock</name></member>
+      <member refid="structbcm__plp__pm__phy__diagnostics__s_1ae34494aaa774ea163e7a3542177852e3" prot="public" virt="non-virtual"><scope>bcm_plp_pm_phy_diagnostics_s</scope><name>pcs_rx_fault</name></member>
+      <member refid="structbcm__plp__pm__phy__diagnostics__s_1a267da91e7640ed5cea57fd68b9db10f0" prot="public" virt="non-virtual"><scope>bcm_plp_pm_phy_diagnostics_s</scope><name>pcs_sync</name></member>
+      <member refid="structbcm__plp__pm__phy__diagnostics__s_1ad4b27f5dc1d42595d5dbd4bdd2a6d171" prot="public" virt="non-virtual"><scope>bcm_plp_pm_phy_diagnostics_s</scope><name>pcs_tx_fault</name></member>
+      <member refid="structbcm__plp__pm__phy__diagnostics__s_1a8af3db482fbd66f461f0ab0276d72453" prot="public" virt="non-virtual"><scope>bcm_plp_pm_phy_diagnostics_s</scope><name>pf2_ctrl</name></member>
+      <member refid="structbcm__plp__pm__phy__diagnostics__s_1add6de1fe21142b839de6d14f86b8326b" prot="public" virt="non-virtual"><scope>bcm_plp_pm_phy_diagnostics_s</scope><name>pf3_ctrl</name></member>
+      <member refid="structbcm__plp__pm__phy__diagnostics__s_1a20b5e47d243b18463fc3eac81b9ed314" prot="public" virt="non-virtual"><scope>bcm_plp_pm_phy_diagnostics_s</scope><name>pf_bst</name></member>
+      <member refid="structbcm__plp__pm__phy__diagnostics__s_1a9794e5c18e7bb622b43a5d00d7a65bf6" prot="public" virt="non-virtual"><scope>bcm_plp_pm_phy_diagnostics_s</scope><name>pf_hiz</name></member>
+      <member refid="structbcm__plp__pm__phy__diagnostics__s_1a29d06ced3cb3ea67dd2cfb5054b942d7" prot="public" virt="non-virtual"><scope>bcm_plp_pm_phy_diagnostics_s</scope><name>pf_low</name></member>
+      <member refid="structbcm__plp__pm__phy__diagnostics__s_1afe44103c01993ce219460f91a4c79f39" prot="public" virt="non-virtual"><scope>bcm_plp_pm_phy_diagnostics_s</scope><name>pf_main</name></member>
+      <member refid="structbcm__plp__pm__phy__diagnostics__s_1a093f9a1f232a37546754995d20a4c0da" prot="public" virt="non-virtual"><scope>bcm_plp_pm_phy_diagnostics_s</scope><name>pmd_mode</name></member>
+      <member refid="structbcm__plp__pm__phy__diagnostics__s_1a4735709c8c7c35b10059a6737f13d2c2" prot="public" virt="non-virtual"><scope>bcm_plp_pm_phy_diagnostics_s</scope><name>pmd_rx_fault</name></member>
+      <member refid="structbcm__plp__pm__phy__diagnostics__s_1afcfafb51fd9615a64513b28732d32682" prot="public" virt="non-virtual"><scope>bcm_plp_pm_phy_diagnostics_s</scope><name>pmd_tx_fault</name></member>
+      <member refid="structbcm__plp__pm__phy__diagnostics__s_1a383f76eee2dded0a3a18711a69ecfd68" prot="public" virt="non-virtual"><scope>bcm_plp_pm_phy_diagnostics_s</scope><name>postc_metric</name></member>
+      <member refid="structbcm__plp__pm__phy__diagnostics__s_1ae2969b1a758dbd837188bb1366da921c" prot="public" virt="non-virtual"><scope>bcm_plp_pm_phy_diagnostics_s</scope><name>rx_lock</name></member>
+      <member refid="structbcm__plp__pm__phy__diagnostics__s_1a5c2ac7298fae3a7918b9be6ef2e7716f" prot="public" virt="non-virtual"><scope>bcm_plp_pm_phy_diagnostics_s</scope><name>rx_pll_select</name></member>
+      <member refid="structbcm__plp__pm__phy__diagnostics__s_1ad3633f5fa2d64c01c3f223973b03c87b" prot="public" virt="non-virtual"><scope>bcm_plp_pm_phy_diagnostics_s</scope><name>rx_ppm</name></member>
+      <member refid="structbcm__plp__pm__phy__diagnostics__s_1ac8a9c3435934f4635088cc38bfbcc81a" prot="public" virt="non-virtual"><scope>bcm_plp_pm_phy_diagnostics_s</scope><name>signal_detect</name></member>
+      <member refid="structbcm__plp__pm__phy__diagnostics__s_1abb25132045ae86f238b1953a2a3fbef0" prot="public" virt="non-virtual"><scope>bcm_plp_pm_phy_diagnostics_s</scope><name>slicer_offset</name></member>
+      <member refid="structbcm__plp__pm__phy__diagnostics__s_1ae7837b93ff94d375d4f40892fb268bcc" prot="public" virt="non-virtual"><scope>bcm_plp_pm_phy_diagnostics_s</scope><name>slicer_target</name></member>
+      <member refid="structbcm__plp__pm__phy__diagnostics__s_1aa212db6e13f903c0176f474de7cc31b0" prot="public" virt="non-virtual"><scope>bcm_plp_pm_phy_diagnostics_s</scope><name>state_machine_status</name></member>
+      <member refid="structbcm__plp__pm__phy__diagnostics__s_1aa1eef814f94dae2d05f1727efa8531a1" prot="public" virt="non-virtual"><scope>bcm_plp_pm_phy_diagnostics_s</scope><name>state_mfg_diag_arg</name></member>
+      <member refid="structbcm__plp__pm__phy__diagnostics__s_1a087ea52718b35a464b97d2ac40f5ac4a" prot="public" virt="non-virtual"><scope>bcm_plp_pm_phy_diagnostics_s</scope><name>state_mfg_diag_inst</name></member>
+      <member refid="structbcm__plp__pm__phy__diagnostics__s_1a79870d162bb5b82abfd857eb74dd017e" prot="public" virt="non-virtual"><scope>bcm_plp_pm_phy_diagnostics_s</scope><name>state_mfg_diag_op_cmd</name></member>
+      <member refid="structbcm__plp__pm__phy__diagnostics__s_1a738c6c298eee0b43f1942e73f8c2780f" prot="public" virt="non-virtual"><scope>bcm_plp_pm_phy_diagnostics_s</scope><name>state_mfg_diag_op_type</name></member>
+      <member refid="structbcm__plp__pm__phy__diagnostics__s_1ad0d909eb639f3fbd018058a3631c0f56" prot="public" virt="non-virtual"><scope>bcm_plp_pm_phy_diagnostics_s</scope><name>tx_amp_ctrl</name></member>
+      <member refid="structbcm__plp__pm__phy__diagnostics__s_1aca6ba0c63dd659471489480e39da21fb" prot="public" virt="non-virtual"><scope>bcm_plp_pm_phy_diagnostics_s</scope><name>tx_pll_select</name></member>
+      <member refid="structbcm__plp__pm__phy__diagnostics__s_1a7675cbab4f9241a9a22787e664329185" prot="public" virt="non-virtual"><scope>bcm_plp_pm_phy_diagnostics_s</scope><name>tx_ppm</name></member>
+      <member refid="structbcm__plp__pm__phy__diagnostics__s_1ab9db9fd490ce956bce29e859b2734a26" prot="public" virt="non-virtual"><scope>bcm_plp_pm_phy_diagnostics_s</scope><name>tx_reset_state</name></member>
+      <member refid="structbcm__plp__pm__phy__diagnostics__s_1a41f86ef0c4767b8a56957a7f0d07bd57" prot="public" virt="non-virtual"><scope>bcm_plp_pm_phy_diagnostics_s</scope><name>txfir_main</name></member>
+      <member refid="structbcm__plp__pm__phy__diagnostics__s_1a6976adf2657af73c592c031c30b9333e" prot="public" virt="non-virtual"><scope>bcm_plp_pm_phy_diagnostics_s</scope><name>txfir_post1</name></member>
+      <member refid="structbcm__plp__pm__phy__diagnostics__s_1a4a53967ed69c12811eae30b24ca3280b" prot="public" virt="non-virtual"><scope>bcm_plp_pm_phy_diagnostics_s</scope><name>txfir_post2</name></member>
+      <member refid="structbcm__plp__pm__phy__diagnostics__s_1a31e95b47d25dd289c42ec24f56e35fbb" prot="public" virt="non-virtual"><scope>bcm_plp_pm_phy_diagnostics_s</scope><name>txfir_post3</name></member>
+      <member refid="structbcm__plp__pm__phy__diagnostics__s_1ad01ba9a8fa56c98858b802f80e995f1b" prot="public" virt="non-virtual"><scope>bcm_plp_pm_phy_diagnostics_s</scope><name>txfir_pre</name></member>
+      <member refid="structbcm__plp__pm__phy__diagnostics__s_1ad05e42f1b02bfae77641098a36e3af34" prot="public" virt="non-virtual"><scope>bcm_plp_pm_phy_diagnostics_s</scope><name>txfir_pre2</name></member>
+      <member refid="structbcm__plp__pm__phy__diagnostics__s_1a4dc811579cf3bd0327debabc5f799790" prot="public" virt="non-virtual"><scope>bcm_plp_pm_phy_diagnostics_s</scope><name>uc_stop_state</name></member>
+      <member refid="structbcm__plp__pm__phy__diagnostics__s_1a48e72cba73652b8d9374046ce62467ea" prot="public" virt="non-virtual"><scope>bcm_plp_pm_phy_diagnostics_s</scope><name>ucv_lane_status</name></member>
+      <member refid="structbcm__plp__pm__phy__diagnostics__s_1a47608f3686f4da962501f3a44250ac2a" prot="public" virt="non-virtual"><scope>bcm_plp_pm_phy_diagnostics_s</scope><name>vga</name></member>
+      <member refid="structbcm__plp__pm__phy__diagnostics__s_1ad526dfb36bd1ae0adb9f60078f0dbecf" prot="public" virt="non-virtual"><scope>bcm_plp_pm_phy_diagnostics_s</scope><name>vga_bias_reduced</name></member>
+    </listofallmembers>
+  </compounddef>
+</doxygen>

@@ -1,0 +1,646 @@
+<?xml version='1.0' encoding='UTF-8' standalone='no'?>
+<doxygen xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="compound.xsd" version="1.8.5">
+  <compounddef id="structbcm__plp__secy__sa__t" kind="struct" prot="public">
+    <compoundname>bcm_plp_secy_sa_t</compoundname>
+    <includes local="no">epdm_bcm_common_sec_defines.h</includes>
+      <sectiondef kind="public-attrib">
+      <memberdef kind="variable" id="structbcm__plp__secy__sa__t_1a9b5125a13feb949387daa1e881e75e1b" prot="public" static="no" mutable="no">
+        <type>unsigned int</type>
+        <definition>unsigned int bcm_plp_secy_sa_t::sa_word_count</definition>
+        <argsstring></argsstring>
+        <name>sa_word_count</name>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_common_sec_defines.h" line="2076" column="1" bodyfile="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_common_sec_defines.h" bodystart="2076" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="variable" id="structbcm__plp__secy__sa__t_1a4c1afdc3cb890ee439b5671090ca8d96" prot="public" static="no" mutable="no">
+        <type>unsigned int *</type>
+        <definition>unsigned int* bcm_plp_secy_sa_t::transform_record_p</definition>
+        <argsstring></argsstring>
+        <name>transform_record_p</name>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_common_sec_defines.h" line="2077" column="1" bodyfile="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_common_sec_defines.h" bodystart="2077" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="variable" id="structbcm__plp__secy__sa__t_1adadc0d919468ad68dcc61efa97aaf812" prot="public" static="no" mutable="no">
+        <type><ref refid="structbcm__plp__secy__sa__e__t" kindref="compound">bcm_plp_secy_sa_e_t</ref></type>
+        <definition>bcm_plp_secy_sa_e_t bcm_plp_secy_sa_t::egress</definition>
+        <argsstring></argsstring>
+        <name>egress</name>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_common_sec_defines.h" line="2079" column="1" bodyfile="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_common_sec_defines.h" bodystart="2079" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="variable" id="structbcm__plp__secy__sa__t_1a2937c3950c3b922ecf4c231fac2b3ab2" prot="public" static="no" mutable="no">
+        <type><ref refid="structbcm__plp__secy__sa__i__t" kindref="compound">bcm_plp_secy_sa_i_t</ref></type>
+        <definition>bcm_plp_secy_sa_i_t bcm_plp_secy_sa_t::ingress</definition>
+        <argsstring></argsstring>
+        <name>ingress</name>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_common_sec_defines.h" line="2080" column="1" bodyfile="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_common_sec_defines.h" bodystart="2080" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="variable" id="structbcm__plp__secy__sa__t_1ace1a49e8a20049647f02e42cc8544c47" prot="public" static="no" mutable="no">
+        <type><ref refid="structbcm__plp__secy__sa__bd__t" kindref="compound">bcm_plp_secy_sa_bd_t</ref></type>
+        <definition>bcm_plp_secy_sa_bd_t bcm_plp_secy_sa_t::bypass_drop</definition>
+        <argsstring></argsstring>
+        <name>bypass_drop</name>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_common_sec_defines.h" line="2081" column="1" bodyfile="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_common_sec_defines.h" bodystart="2081" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="variable" id="structbcm__plp__secy__sa__t_1acd35f19c1e95181efc3473b10865ccf3" prot="public" static="no" mutable="no">
+        <type><ref refid="structbcm__plp__secy__sa__ca__t" kindref="compound">bcm_plp_secy_sa_ca_t</ref></type>
+        <definition>bcm_plp_secy_sa_ca_t bcm_plp_secy_sa_t::crypt_auth</definition>
+        <argsstring></argsstring>
+        <name>crypt_auth</name>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_common_sec_defines.h" line="2082" column="1" bodyfile="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_common_sec_defines.h" bodystart="2082" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="variable" id="structbcm__plp__secy__sa__t_1af4e7e19121654eb2710d89a30bf8ce6a" prot="public" static="no" mutable="no">
+        <type><ref refid="structbcm__plp__secy__sa__ipsec__e__t" kindref="compound">bcm_plp_secy_sa_ipsec_e_t</ref></type>
+        <definition>bcm_plp_secy_sa_ipsec_e_t bcm_plp_secy_sa_t::ipsec_egress</definition>
+        <argsstring></argsstring>
+        <name>ipsec_egress</name>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_common_sec_defines.h" line="2083" column="1" bodyfile="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_common_sec_defines.h" bodystart="2083" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="variable" id="structbcm__plp__secy__sa__t_1a1aa6ae3e73c42642cc2b81c662880dc5" prot="public" static="no" mutable="no">
+        <type><ref refid="structbcm__plp__secy__sa__ipsec__i__t" kindref="compound">bcm_plp_secy_sa_ipsec_i_t</ref></type>
+        <definition>bcm_plp_secy_sa_ipsec_i_t bcm_plp_secy_sa_t::ipsec_ingress</definition>
+        <argsstring></argsstring>
+        <name>ipsec_ingress</name>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_common_sec_defines.h" line="2084" column="1" bodyfile="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_common_sec_defines.h" bodystart="2084" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="variable" id="structbcm__plp__secy__sa__t_1ad41e81b087be60d05e46e30c7d58c7a1" prot="public" static="no" mutable="no">
+        <type>union bcm_plp_secy_sa_t::@2</type>
+        <definition>union bcm_plp_secy_sa_t::@2  bcm_plp_secy_sa_t::params</definition>
+        <argsstring></argsstring>
+        <name>params</name>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_common_sec_defines.h" line="2085" column="1"/>
+      </memberdef>
+      <memberdef kind="variable" id="structbcm__plp__secy__sa__t_1ae53d0a08a5bb86b649d3ed3725dd338f" prot="public" static="no" mutable="no">
+        <type><ref refid="epdm__bcm__common__sec__defines_8h_1a87467b2f202807cddf234effe8cc2f23" kindref="member">bcm_plp_secy_sa_action_type_t</ref></type>
+        <definition>bcm_plp_secy_sa_action_type_t bcm_plp_secy_sa_t::action_type</definition>
+        <argsstring></argsstring>
+        <name>action_type</name>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_common_sec_defines.h" line="2086" column="1" bodyfile="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_common_sec_defines.h" bodystart="2086" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="variable" id="structbcm__plp__secy__sa__t_1ad8b9e347f4511161979b67f25f57afa4" prot="public" static="no" mutable="no">
+        <type><ref refid="epdm__bcm__common__sec__defines_8h_1a872c7a5523a9f26297676080a79380b1" kindref="member">bcm_plp_secy_drop_type_t</ref></type>
+        <definition>bcm_plp_secy_drop_type_t bcm_plp_secy_sa_t::drop_type</definition>
+        <argsstring></argsstring>
+        <name>drop_type</name>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_common_sec_defines.h" line="2087" column="1" bodyfile="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_common_sec_defines.h" bodystart="2087" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="variable" id="structbcm__plp__secy__sa__t_1a41db723ee00b473cbc352d5a48d97d63" prot="public" static="no" mutable="no">
+        <type><ref refid="epdm__bcm__common__sec__defines_8h_1a1bb82f4c0ec147dd7881bd1ec25d900d" kindref="member">bcm_plp_secy_port_type_t</ref></type>
+        <definition>bcm_plp_secy_port_type_t bcm_plp_secy_sa_t::dest_port</definition>
+        <argsstring></argsstring>
+        <name>dest_port</name>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_common_sec_defines.h" line="2088" column="1" bodyfile="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_common_sec_defines.h" bodystart="2088" bodyend="-1"/>
+      </memberdef>
+      </sectiondef>
+    <briefdescription>
+    </briefdescription>
+    <detaileddescription>
+<para><ref refid="structbcm__plp__secy__sa__t" kindref="compound">bcm_plp_secy_sa_t</ref></para><para>SecY SA data structure that contains data required to add a new SA. <linebreak/>
+ <itemizedlist>
+<listitem><para>sa_word_count <linebreak/>
+ Size of the transform record (transform_record_p) associated with SA in 32-bit words <linebreak/>
+</para></listitem>
+<listitem><para>transform_record_p <linebreak/>
+ Pointer to the transform record data <linebreak/>
+ All fields of the transform record must be populated by the Host software before the corresponding SA flow can be enabled. For bypass and drop flows, the transform record is not used. For MACsec transformations, the hardware only updates the sequence number field; it will not modify the other fields during MACsec egress and ingress processing. Transform record has fixed layout for all supported MACsec use cases. <bold>Note: The unused bytes at the end of the record must be written with zeroes.</bold><linebreak/>
+ <bold> Transform record format 24 * 32 bits for Miura, Evora, and Europa</bold> <linebreak/>
+<table rows="25" cols="3"><row>
+<entry thead="yes"><para></para></entry><entry thead="yes"><para>Egress Fields </para></entry><entry thead="yes"><para>Ingress Fields  </para></entry></row>
+<row>
+<entry thead="no"><para>0  </para></entry><entry thead="no"><para>Ctrl  </para></entry><entry thead="no"><para>Ctrl   </para></entry></row>
+<row>
+<entry thead="no"><para>1  </para></entry><entry thead="no"><para>ID  </para></entry><entry thead="no"><para>ID   </para></entry></row>
+<row>
+<entry thead="no"><para>2  </para></entry><entry thead="no"><para>Key0  </para></entry><entry thead="no"><para>Key0   </para></entry></row>
+<row>
+<entry thead="no"><para>3  </para></entry><entry thead="no"><para>Key1  </para></entry><entry thead="no"><para>Key1   </para></entry></row>
+<row>
+<entry thead="no"><para>4  </para></entry><entry thead="no"><para>Key2  </para></entry><entry thead="no"><para>Key2   </para></entry></row>
+<row>
+<entry thead="no"><para>5  </para></entry><entry thead="no"><para>Key3  </para></entry><entry thead="no"><para>Key3   </para></entry></row>
+<row>
+<entry thead="no"><para>6  </para></entry><entry thead="no"><para>Key4  </para></entry><entry thead="no"><para>Key4   </para></entry></row>
+<row>
+<entry thead="no"><para>7  </para></entry><entry thead="no"><para>Key5  </para></entry><entry thead="no"><para>Key5   </para></entry></row>
+<row>
+<entry thead="no"><para>8  </para></entry><entry thead="no"><para>Key6  </para></entry><entry thead="no"><para>Key6   </para></entry></row>
+<row>
+<entry thead="no"><para>9  </para></entry><entry thead="no"><para>Key7  </para></entry><entry thead="no"><para>Key7   </para></entry></row>
+<row>
+<entry thead="no"><para>10  </para></entry><entry thead="no"><para>Hkey0  </para></entry><entry thead="no"><para>Hkey0   </para></entry></row>
+<row>
+<entry thead="no"><para>11  </para></entry><entry thead="no"><para>Hkey1  </para></entry><entry thead="no"><para>Hkey1   </para></entry></row>
+<row>
+<entry thead="no"><para>12  </para></entry><entry thead="no"><para>Hkey2  </para></entry><entry thead="no"><para>Hkey2   </para></entry></row>
+<row>
+<entry thead="no"><para>13  </para></entry><entry thead="no"><para>Hkey3  </para></entry><entry thead="no"><para>Hkey3   </para></entry></row>
+<row>
+<entry thead="no"><para>14  </para></entry><entry thead="no"><para>Seq0  </para></entry><entry thead="no"><para>Seq0   </para></entry></row>
+<row>
+<entry thead="no"><para>15  </para></entry><entry thead="no"><para>Seq1  </para></entry><entry thead="no"><para>Seq1   </para></entry></row>
+<row>
+<entry thead="no"><para>16  </para></entry><entry thead="no"><para>(Zero)  </para></entry><entry thead="no"><para>Mask   </para></entry></row>
+<row>
+<entry thead="no"><para>17  </para></entry><entry thead="no"><para>ISO(CtxSalt)  </para></entry><entry thead="no"><para>ISO(CtxSalt)   </para></entry></row>
+<row>
+<entry thead="no"><para>18  </para></entry><entry thead="no"><para>IS1(CtxSalt)  </para></entry><entry thead="no"><para>IS1(CtxSalt)   </para></entry></row>
+<row>
+<entry thead="no"><para>19  </para></entry><entry thead="no"><para>IS2(CtxSalt)  </para></entry><entry thead="no"><para>IS2(CtxSalt)   </para></entry></row>
+<row>
+<entry thead="no"><para>20  </para></entry><entry thead="no"><para>IV0(SCI0)  </para></entry><entry thead="no"><para>IVO(SCI0)   </para></entry></row>
+<row>
+<entry thead="no"><para>21  </para></entry><entry thead="no"><para>IV1(SCI1)  </para></entry><entry thead="no"><para>IV1(SCI1)   </para></entry></row>
+<row>
+<entry thead="no"><para>22  </para></entry><entry thead="no"><para>(Zero)  </para></entry><entry thead="no"><para>(Zero)   </para></entry></row>
+<row>
+<entry thead="no"><para>23  </para></entry><entry thead="no"><para>SA upd ctrl  </para></entry><entry thead="no"><para>SA upd ctrl   </para></entry></row>
+<caption>Transform record format table</caption>
+</table>
+</para></listitem>
+</itemizedlist>
+<bold> MACsec Transform record format 22 * 32 bits for Aperta and Aperta2</bold> <linebreak/>
+<table rows="23" cols="3"><row>
+<entry thead="yes"><para></para></entry><entry thead="yes"><para>Egress Fields </para></entry><entry thead="yes"><para>Ingress Fields  </para></entry></row>
+<row>
+<entry thead="no"><para>0  </para></entry><entry thead="no"><para>Ctrl  </para></entry><entry thead="no"><para>Ctrl   </para></entry></row>
+<row>
+<entry thead="no"><para>1  </para></entry><entry thead="no"><para>SA upd ctrl  </para></entry><entry thead="no"><para>SA upd ctrl   </para></entry></row>
+<row>
+<entry thead="no"><para>2  </para></entry><entry thead="no"><para>Key0  </para></entry><entry thead="no"><para>Key0   </para></entry></row>
+<row>
+<entry thead="no"><para>3  </para></entry><entry thead="no"><para>Key1  </para></entry><entry thead="no"><para>Key1   </para></entry></row>
+<row>
+<entry thead="no"><para>4  </para></entry><entry thead="no"><para>Key2  </para></entry><entry thead="no"><para>Key2   </para></entry></row>
+<row>
+<entry thead="no"><para>5  </para></entry><entry thead="no"><para>Key3  </para></entry><entry thead="no"><para>Key3   </para></entry></row>
+<row>
+<entry thead="no"><para>6  </para></entry><entry thead="no"><para>Key4  </para></entry><entry thead="no"><para>Key4   </para></entry></row>
+<row>
+<entry thead="no"><para>7  </para></entry><entry thead="no"><para>Key5  </para></entry><entry thead="no"><para>Key5   </para></entry></row>
+<row>
+<entry thead="no"><para>8  </para></entry><entry thead="no"><para>Key6  </para></entry><entry thead="no"><para>Key6   </para></entry></row>
+<row>
+<entry thead="no"><para>9  </para></entry><entry thead="no"><para>Key7  </para></entry><entry thead="no"><para>Key7   </para></entry></row>
+<row>
+<entry thead="no"><para>10  </para></entry><entry thead="no"><para>Hkey0  </para></entry><entry thead="no"><para>Hkey0   </para></entry></row>
+<row>
+<entry thead="no"><para>11  </para></entry><entry thead="no"><para>Hkey1  </para></entry><entry thead="no"><para>Hkey1   </para></entry></row>
+<row>
+<entry thead="no"><para>12  </para></entry><entry thead="no"><para>Hkey2  </para></entry><entry thead="no"><para>Hkey2   </para></entry></row>
+<row>
+<entry thead="no"><para>13  </para></entry><entry thead="no"><para>Hkey3  </para></entry><entry thead="no"><para>Hkey3   </para></entry></row>
+<row>
+<entry thead="no"><para>14  </para></entry><entry thead="no"><para>Seq0  </para></entry><entry thead="no"><para>Seq0   </para></entry></row>
+<row>
+<entry thead="no"><para>15  </para></entry><entry thead="no"><para>Seq1  </para></entry><entry thead="no"><para>Seq1   </para></entry></row>
+<row>
+<entry thead="no"><para>16  </para></entry><entry thead="no"><para>MTU  </para></entry><entry thead="no"><para>Mask   </para></entry></row>
+<row>
+<entry thead="no"><para>17  </para></entry><entry thead="no"><para>ISO(CtxSalt)  </para></entry><entry thead="no"><para>ISO(CtxSalt)/ IV0(SCI0)   </para></entry></row>
+<row>
+<entry thead="no"><para>18  </para></entry><entry thead="no"><para>IS1(CtxSalt)  </para></entry><entry thead="no"><para>IS1(CtxSalt)/ IV1(SCI1)   </para></entry></row>
+<row>
+<entry thead="no"><para>19  </para></entry><entry thead="no"><para>IS2(CtxSalt)  </para></entry><entry thead="no"><para>IS2(CtxSalt)/ Zero   </para></entry></row>
+<row>
+<entry thead="no"><para>20  </para></entry><entry thead="no"><para>IV0(SCI0)   </para></entry></row>
+<row>
+<entry thead="no"><para>21  </para></entry><entry thead="no"><para>IV1(SCI1)   </para></entry></row>
+<caption>Transform record format table</caption>
+</table>
+</para><para><bold> IPsec transform record format 22 * 32 bits for Aperta2</bold> <linebreak/>
+<table rows="23" cols="3"><row>
+<entry thead="yes"><para></para></entry><entry thead="yes"><para>Egress Fields </para></entry><entry thead="yes"><para>Ingress Fields  </para></entry></row>
+<row>
+<entry thead="no"><para>0  </para></entry><entry thead="no"><para>Ctrl  </para></entry><entry thead="no"><para>Ctrl   </para></entry></row>
+<row>
+<entry thead="no"><para>1  </para></entry><entry thead="no"><para>SA upd ctrl  </para></entry><entry thead="no"><para>SA upd ctrl   </para></entry></row>
+<row>
+<entry thead="no"><para>2  </para></entry><entry thead="no"><para>Key0  </para></entry><entry thead="no"><para>Key0   </para></entry></row>
+<row>
+<entry thead="no"><para>3  </para></entry><entry thead="no"><para>Key1  </para></entry><entry thead="no"><para>Key1   </para></entry></row>
+<row>
+<entry thead="no"><para>4  </para></entry><entry thead="no"><para>Key2  </para></entry><entry thead="no"><para>Key2   </para></entry></row>
+<row>
+<entry thead="no"><para>5  </para></entry><entry thead="no"><para>Key3  </para></entry><entry thead="no"><para>Key3   </para></entry></row>
+<row>
+<entry thead="no"><para>6  </para></entry><entry thead="no"><para>Key4  </para></entry><entry thead="no"><para>Key4   </para></entry></row>
+<row>
+<entry thead="no"><para>7  </para></entry><entry thead="no"><para>Key5  </para></entry><entry thead="no"><para>Key5   </para></entry></row>
+<row>
+<entry thead="no"><para>8  </para></entry><entry thead="no"><para>Key6  </para></entry><entry thead="no"><para>Key6   </para></entry></row>
+<row>
+<entry thead="no"><para>9  </para></entry><entry thead="no"><para>Key7  </para></entry><entry thead="no"><para>Key7   </para></entry></row>
+<row>
+<entry thead="no"><para>10  </para></entry><entry thead="no"><para>Hkey0  </para></entry><entry thead="no"><para>Hkey0   </para></entry></row>
+<row>
+<entry thead="no"><para>11  </para></entry><entry thead="no"><para>Hkey1  </para></entry><entry thead="no"><para>Hkey1   </para></entry></row>
+<row>
+<entry thead="no"><para>12  </para></entry><entry thead="no"><para>Hkey2  </para></entry><entry thead="no"><para>Hkey2   </para></entry></row>
+<row>
+<entry thead="no"><para>13  </para></entry><entry thead="no"><para>Hkey3  </para></entry><entry thead="no"><para>Hkey3   </para></entry></row>
+<row>
+<entry thead="no"><para>14  </para></entry><entry thead="no"><para>Seq0  </para></entry><entry thead="no"><para>Seq0   </para></entry></row>
+<row>
+<entry thead="no"><para>15  </para></entry><entry thead="no"><para>Seq1  </para></entry><entry thead="no"><para>Seq1   </para></entry></row>
+<row>
+<entry thead="no"><para>16  </para></entry><entry thead="no"><para>MTU  </para></entry><entry thead="no"><para>Mask   </para></entry></row>
+<row>
+<entry thead="no"><para>17  </para></entry><entry thead="no"><para>Salt  </para></entry><entry thead="no"><para>Salt   </para></entry></row>
+<row>
+<entry thead="no"><para>18  </para></entry><entry thead="no"><para>Zero  </para></entry><entry thead="no"><para>Zero   </para></entry></row>
+<row>
+<entry thead="no"><para>19  </para></entry><entry thead="no"><para>Zero  </para></entry><entry thead="no"><para>Zero   </para></entry></row>
+<row>
+<entry thead="no"><para>20  </para></entry><entry thead="no"><para>SPI   </para></entry></row>
+<row>
+<entry thead="no"><para>21  </para></entry><entry thead="no"><para>Zero   </para></entry></row>
+<caption>Transform record format table</caption>
+</table>
+</para><para>The following fields must be written with zeroes when not used: Key4 - Key7 fields, if cipher key is 128-bit long Seq1 and IS0-S2, if 32-bit packet numbering is used</para><para><bold> Context Control word </bold> The following fields of the transform record store the parameters needed for cryptographic transformations:<linebreak/>
+<bold> Following Context Control word structure format is only applicable to Miura, Evora, and Europa. </bold> <table rows="22" cols="3"><row>
+<entry thead="yes"><para>Bits </para></entry><entry thead="yes"><para>Name </para></entry><entry thead="yes"><para>Description  </para></entry></row>
+<row>
+<entry thead="no"><para>[3:0]  </para></entry><entry thead="no"><para>ToP  </para></entry><entry thead="no"><para>Type of packet: the only valid values are 0110b for egress and 1111b for ingress   </para></entry></row>
+<row>
+<entry thead="no"><para>[4]  </para></entry><entry thead="no"><para>Reserved  </para></entry><entry thead="no"><para>Write with zero and ignore on read   </para></entry></row>
+<row>
+<entry thead="no"><para>[5]  </para></entry><entry thead="no"><para>IV0  </para></entry><entry thead="no"><para>First word of IV present in context (is SCI for MACsec). Value depends on direction and presence of 64-bit packet numbering   </para></entry></row>
+<row>
+<entry thead="no"><para>[6]  </para></entry><entry thead="no"><para>IV1  </para></entry><entry thead="no"><para>Second word of IV present in context (is SCI for MACsec). Value depends on direction and presence of 64-bit packet numbering   </para></entry></row>
+<row>
+<entry thead="no"><para>[7]  </para></entry><entry thead="no"><para>IV2  </para></entry><entry thead="no"><para>Third word of IV present in context. Value depends on direction and presence of 64-bit packet numbering   </para></entry></row>
+<row>
+<entry thead="no"><para>[8]  </para></entry><entry thead="no"><para>Reserved  </para></entry><entry thead="no"><para>Write with zero and ignore on read   </para></entry></row>
+<row>
+<entry thead="no"><para>[9]  </para></entry><entry thead="no"><para>Reserved  </para></entry><entry thead="no"><para>Write with zero and ignore on read   </para></entry></row>
+<row>
+<entry thead="no"><para>[10]  </para></entry><entry thead="no"><para>Rollover_mode  </para></entry><entry thead="no"><para>Egress:1b = When nextPN reaching all 1&apos;s, it rolls over to value &apos;1&apos; without sequence number error generated.<linebreak/>
+Ingress: 1b = When packet is received with PN equal to all 1&apos;s, Sequence number field in transform record becomes &apos;0&apos;. This allows receiving and accepting packets with PN starting with value &apos;1&apos;.Key4   </para></entry></row>
+<row>
+<entry thead="no"><para>[18-11]  </para></entry><entry thead="no"><para>Reserved  </para></entry><entry thead="no"><para>Write with zero and ignore on read   </para></entry></row>
+<row>
+<entry thead="no"><para>[13]  </para></entry><entry thead="no"><para>Update seq  </para></entry><entry thead="no"><para>Update sequence number. Must be set to 1b for MACsec.  </para></entry></row>
+<row>
+<entry thead="no"><para>[14]  </para></entry><entry thead="no"><para>IV Format  </para></entry><entry thead="no"><para>If set, use sequence number as part of IV. Value depends on direction and presence of 64-bit packet numbering.  </para></entry></row>
+<row>
+<entry thead="no"><para>[15]  </para></entry><entry thead="no"><para>Encrypt auth  </para></entry><entry thead="no"><para>If set, encrypt ICV. Must be set to 1b for MACsec.  </para></entry></row>
+<row>
+<entry thead="no"><para>[16]  </para></entry><entry thead="no"><para>Key  </para></entry><entry thead="no"><para>Load crypto key from context. Must be set to 1b for MACsec.  </para></entry></row>
+<row>
+<entry thead="no"><para>[19-17]  </para></entry><entry thead="no"><para>Crypto algorithm  </para></entry><entry thead="no"><para>Algorithm for data encryption. 101b - AES-CTR-128, 111b - AES-CTR-256. The other values are reserved   </para></entry></row>
+<row>
+<entry thead="no"><para>[20]  </para></entry><entry thead="no"><para>Reserved  </para></entry><entry thead="no"><para>Write with zero and ignore on read   </para></entry></row>
+<row>
+<entry thead="no"><para>[22-21]  </para></entry><entry thead="no"><para>Digest type  </para></entry><entry thead="no"><para>Type of digest key. Only single digest key is supported, setting 10b.   </para></entry></row>
+<row>
+<entry thead="no"><para>[25-23]  </para></entry><entry thead="no"><para>Auth algorithm  </para></entry><entry thead="no"><para>Algorithm for authentication. Only AES-GHASH is supported, setting 100b.  </para></entry></row>
+<row>
+<entry thead="no"><para>[27-26]  </para></entry><entry thead="no"><para>AN  </para></entry><entry thead="no"><para>The two-bit Association Number, which will be inserted into the SecTag for egress operations. Must be kept 00b for ingress   </para></entry></row>
+<row>
+<entry thead="no"><para>[29-28]  </para></entry><entry thead="no"><para>Seq type  </para></entry><entry thead="no"><para>Type of sequence number: 01b - for 32-bit sequence number, 10b - for 64-bit sequence numbeKey5   </para></entry></row>
+<row>
+<entry thead="no"><para>[30]  </para></entry><entry thead="no"><para>Seq mask  </para></entry><entry thead="no"><para>Sequence mask is present in context: set to 1b for ingress, set to 0b for egress.   </para></entry></row>
+<row>
+<entry thead="no"><para>[31]  </para></entry><entry thead="no"><para>Context ID  </para></entry><entry thead="no"><para>Context ID present: must be set to 1b.  </para></entry></row>
+<caption>Context control word 32 bit table </caption>
+</table>
+</para><para><bold> Context Control word structure format for Aperta is as follows: </bold></para><para><table rows="16" cols="3"><row>
+<entry thead="yes"><para>Bits </para></entry><entry thead="yes"><para>Name </para></entry><entry thead="yes"><para>Description  </para></entry></row>
+<row>
+<entry thead="no"><para>[3:0]  </para></entry><entry thead="no"><para>ToP  </para></entry><entry thead="no"><para>Type of packet:<linebreak/>
+0110b: egress MACsec and basic AES-GCM. 1111b: ingress MACsec and basic AES-GCM. 0100b: AES-CTR encrypt/decrypt. All other values are reserved. </para></entry></row>
+<row>
+<entry thead="no"><para>[7:4]  </para></entry><entry thead="no"><para>Reserved  </para></entry><entry thead="no"><para>Write with zero and ignore on read   </para></entry></row>
+<row>
+<entry thead="no"><para>[8]  </para></entry><entry thead="no"><para>retain_icv  </para></entry><entry thead="no"><para>Ingress-only.<linebreak/>
+If set to 1b, ICV is retained after MACsec decryption. ICV can be retained only if SecTAG is retained. If SecTAG is not retained, a context error is generated.<linebreak/>
+If set to 0b, ICV is removed after MACsec decryption. This value must be also programmed into the flow control register. This value must be also programmed into the flow control register.   </para></entry></row>
+<row>
+<entry thead="no"><para>[9]  </para></entry><entry thead="no"><para>retain_sectag  </para></entry><entry thead="no"><para>Ingress-only.<linebreak/>
+If set to 1b, SecTAG is retained after MACsec decryption.<linebreak/>
+If set to 0b, SecTAG is removed after MACsec decryption.<linebreak/>
+This value must be also programmed into the flow control register.   </para></entry></row>
+<row>
+<entry thead="no"><para>[10]  </para></entry><entry thead="no"><para>rollover_mode  </para></entry><entry thead="no"><para>Egress:1b = When nextPN reaching all 1&apos;s, it rolls over to value &apos;1&apos; without sequence number error generated.<linebreak/>
+Ingress: 1b = When packet is received with PN equal to all 1&apos;s, Sequence number field in transform record becomes &apos;0&apos;. This allows receiving and accepting packets with PN starting with value &apos;1&apos;.   </para></entry></row>
+<row>
+<entry thead="no"><para>[12:11]  </para></entry><entry thead="no"><para>Reserved  </para></entry><entry thead="no"><para>Write with zero and ignore on read   </para></entry></row>
+<row>
+<entry thead="no"><para>[13]  </para></entry><entry thead="no"><para>update_seq  </para></entry><entry thead="no"><para>Update sequence number control, for ingress only.<linebreak/>
+Must be set to 1b for MACsec SC with all validation settings enabled. Must be set to 0b for MACsec SC that have validateFrames disabled, such that replay check still performed but context is never updated.   </para></entry></row>
+<row>
+<entry thead="no"><para>[14]  </para></entry><entry thead="no"><para>Reserved  </para></entry><entry thead="no"><para>Write with zero and ignore on read.   </para></entry></row>
+<row>
+<entry thead="no"><para>[15]  </para></entry><entry thead="no"><para>Encrypt auth  </para></entry><entry thead="no"><para>If set, Encrypt the GHASH output. Must be set to 1b.   </para></entry></row>
+<row>
+<entry thead="no"><para>[16]  </para></entry><entry thead="no"><para>Reserved  </para></entry><entry thead="no"><para>Write with zero and ignore on read.   </para></entry></row>
+<row>
+<entry thead="no"><para>[19:17]  </para></entry><entry thead="no"><para>Crypto algorithm  </para></entry><entry thead="no"><para>Algorithm for data encryption. 101b - AES-CTR-128, 111b - AES-CTR-256. The other values are reserved   </para></entry></row>
+<row>
+<entry thead="no"><para>[25:20]  </para></entry><entry thead="no"><para>Reserved  </para></entry><entry thead="no"><para>Write with zero and ignore on read   </para></entry></row>
+<row>
+<entry thead="no"><para>[27:26]  </para></entry><entry thead="no"><para>AN  </para></entry><entry thead="no"><para>The two-bit Association Number, which will be inserted into the SecTag for egress operations. Must be kept 00b for ingress   </para></entry></row>
+<row>
+<entry thead="no"><para>[29:28]  </para></entry><entry thead="no"><para>Seq type  </para></entry><entry thead="no"><para>Type of sequence number: 01b - for 32-bit sequence number, 10b - for 64-bit sequence number. The other values are reserved.   </para></entry></row>
+<row>
+<entry thead="no"><para>[31:30]  </para></entry><entry thead="no"><para>Reserved  </para></entry><entry thead="no"><para>Write with zero and ignore on read.   </para></entry></row>
+<caption>Context control word 32 bit table</caption>
+</table>
+</para><para><bold> Context Control word structure format for Aperta2 is as follows: </bold></para><para><table rows="20" cols="3"><row>
+<entry thead="yes"><para>Bits </para></entry><entry thead="yes"><para>Name </para></entry><entry thead="yes"><para>Description  </para></entry></row>
+<row>
+<entry thead="no"><para>[3:0]  </para></entry><entry thead="no"><para>ToP  </para></entry><entry thead="no"><para>Type of packet:<linebreak/>
+For MACsec:<linebreak/>
+0110b: egress MACsec and basic AES-GCM.<linebreak/>
+ 1111b: ingress MACsec and basic AES-GCM.<linebreak/>
+ 0100b: AES-CTR encrypt/decrypt.<linebreak/>
+ All other values are reserved.<linebreak/>
+For IPsec:<linebreak/>
+0110b: egress IPsec.<linebreak/>
+ 1111b: ingress IPsec.<linebreak/>
+</para></entry></row>
+<row>
+<entry thead="no"><para>[4]  </para></entry><entry thead="no"><para>late_hdr_check  </para></entry><entry thead="no"><para>Only for ingress (MACsec and IPsec).<linebreak/>
+1b - Enable late packet detection at SOP.<linebreak/>
+0b - Feature is disabled.<linebreak/>
+</para></entry></row>
+<row>
+<entry thead="no"><para>[5]  </para></entry><entry thead="no"><para>late_hdr_drop  </para></entry><entry thead="no"><para>Drop action for late packet detection at SOP.<linebreak/>
+1b - Internal drop.<linebreak/>
+0b - Do not drop. The post-processing logic can still implement bad FCS based on late indication. </para></entry></row>
+<row>
+<entry thead="no"><para>[7:6]  </para></entry><entry thead="no"><para>Reserved  </para></entry><entry thead="no"><para>Write with zero and ignore on read   </para></entry></row>
+<row>
+<entry thead="no"><para>[8]  </para></entry><entry thead="no"><para>retain_icv  </para></entry><entry thead="no"><para>Ingress-only.<linebreak/>
+For MACsec:<linebreak/>
+If set to 1b, ICV is retained after MACsec decryption. ICV can be retained only if SecTAG is retained. If SecTAG is not retained, a context error is generated.<linebreak/>
+If set to 0b, ICV is removed after MACsec decryption. This value must be also programmed into the flow control register.<linebreak/>
+This value must be also programmed into the flow control register.<linebreak/>
+For IPsec: Must be 0b.  </para></entry></row>
+<row>
+<entry thead="no"><para>[9]  </para></entry><entry thead="no"><para>retain_sectag  </para></entry><entry thead="no"><para>Ingress-only.<linebreak/>
+For MACsec:<linebreak/>
+If set to 1b, SecTAG is retained after MACsec decryption.<linebreak/>
+If set to 0b, SecTAG is removed after MACsec decryption.<linebreak/>
+This value must be also programmed into the flow control register.<linebreak/>
+For IPsec: Must be 0b.  </para></entry></row>
+<row>
+<entry thead="no"><para>[10]  </para></entry><entry thead="no"><para>rollover_mode  </para></entry><entry thead="no"><para>Egress:1b = When nextPN reaching all 1&apos;s, it rolls over to value &apos;1&apos; without sequence number error generated.<linebreak/>
+Ingress: 1b = When packet is received with PN equal to all 1&apos;s, Sequence number field in transform record becomes &apos;0&apos;. This allows receiving and accepting packets with PN starting with value &apos;1&apos;.   </para></entry></row>
+<row>
+<entry thead="no"><para>[11]  </para></entry><entry thead="no"><para>retain_pad  </para></entry><entry thead="no"><para>Ingress IPsec only.<linebreak/>
+1b - IPsec padding is not removed.<linebreak/>
+0b - IPsec padding removal is enabled. Result depends on length of the padding.<linebreak/>
+</para></entry></row>
+<row>
+<entry thead="no"><para>[12]  </para></entry><entry thead="no"><para>pad_check  </para></entry><entry thead="no"><para>Ingress IPsec only.<linebreak/>
+1b - IPsec pad check is enabled.<linebreak/>
+0b - IPsec pad check is disabled.<linebreak/>
+</para></entry></row>
+<row>
+<entry thead="no"><para>[13]  </para></entry><entry thead="no"><para>update_seq  </para></entry><entry thead="no"><para>Update sequence number control, for ingress only.<linebreak/>
+For MACsec:<linebreak/>
+Must be set to 1b for MACsec SC with all validation settings enabled.<linebreak/>
+Must be set to 0b for MACsec SC that have validateFrames disabled, such that replay check still performed but context is never updated.<linebreak/>
+For IPsec: Must be set to 1b.  </para></entry></row>
+<row>
+<entry thead="no"><para>[14]  </para></entry><entry thead="no"><para>Reserved  </para></entry><entry thead="no"><para>Write with zero and ignore on read.   </para></entry></row>
+<row>
+<entry thead="no"><para>[15]  </para></entry><entry thead="no"><para>Encrypt auth  </para></entry><entry thead="no"><para>If set, Encrypt the GHASH output. Must be set to 1b.   </para></entry></row>
+<row>
+<entry thead="no"><para>[16]  </para></entry><entry thead="no"><para>Reserved  </para></entry><entry thead="no"><para>Write with zero and ignore on read.   </para></entry></row>
+<row>
+<entry thead="no"><para>[19:17]  </para></entry><entry thead="no"><para>Crypto algorithm  </para></entry><entry thead="no"><para>Algorithm for data encryption. 101b - AES-CTR-128,<linebreak/>
+ 111b - AES-CTR-256.<linebreak/>
+ The other values are reserved   </para></entry></row>
+<row>
+<entry thead="no"><para>[25:20]  </para></entry><entry thead="no"><para>Reserved  </para></entry><entry thead="no"><para>Write with zero and ignore on read   </para></entry></row>
+<row>
+<entry thead="no"><para>[27:26]  </para></entry><entry thead="no"><para>AN  </para></entry><entry thead="no"><para>For MACSsec: The two-bit Association Number, which will be inserted into the SecTag for egress operations. Must be kept 00b for ingress<linebreak/>
+For IPsec: Must be set to 0b  </para></entry></row>
+<row>
+<entry thead="no"><para>[29:28]  </para></entry><entry thead="no"><para>Seq type  </para></entry><entry thead="no"><para>Type of sequence number: 01b - for 32-bit sequence number,<linebreak/>
+ 10b - for 64-bit sequence number.<linebreak/>
+ The other values are reserved.   </para></entry></row>
+<row>
+<entry thead="no"><para>[30]  </para></entry><entry thead="no"><para>replay_check  </para></entry><entry thead="no"><para>Enabling IPsec replay check with the mask.<linebreak/>
+1b - enabled (must be set for IPsec).<linebreak/>
+0b - disabled (IPsec debugging only).<linebreak/>
+Note: Late check is always performed. </para></entry></row>
+<row>
+<entry thead="no"><para>[31]  </para></entry><entry thead="no"><para>ig_hdr_insert  </para></entry><entry thead="no"><para>IPsec only.<linebreak/>
+1b - enable inserting 4-byte SA-Tag.<linebreak/>
+0b - disable.<linebreak/>
+</para></entry></row>
+<caption>Context control word 32 bit table</caption>
+</table>
+</para><para><bold> Context ID word </bold> This is a unique identifier for each context. In the EIP-164 it is sufficient to give all transform records a different context ID, possibly be assigning them a number from 0 to maximum index. <bold> This field is only applicable to Miura, Evora, and Europa. </bold></para><para><bold> Cryptographic parameters </bold> The following fields of the transform record store the parameters needed for cryptographic transformations:</para><para><bold> Key 0 - Key 7 </bold></para><para>This is the AES encryption key for the MACsec SA. Each word of the key is a 32-bit integer representing four bytes of the key in little-endian order. The number of words is fixed regardless of operation. The unused 32-bit words must be filled with zeroes. Example: if the AES key is 128-bit long: 00_11_22_33_44_55_66_77_88_99_AA_BB_CC_DD_EE_FF, <linebreak/>
+Key 0 = 0x33221100 <linebreak/>
+Key 1 = 0x77665544 <linebreak/>
+Key 2 = 0xBBAA9988 <linebreak/>
+Key 3 = 0xFFEEDDCC <linebreak/>
+ <bold> HKey 0 - HKey 3 </bold> This is a 128-bit key for the authentication operation. It is represented in the same byte order as Key 0...Key 7. It is derived from Key 0...Key 7 as follows: H_key=E(Key, 0128). This means performing a 128-bit AES-ECB block encryption operation with Key 0...Key 7 as the key and a block of 128 zero bits as the plaintext input. The cipher-text result of the AES block encryption is the 128-bit H_Key. Usage of the following fields depends on the direction and selection of extended packet numbering. All egress transform records and ingress transform records, contain an SCI, placed at the IV0 and IV1 fields. For ingress with 64 bit packet numbering the SCI is not needed in the transform record because it is not part of any operation</para><para><bold> IV0 and IV1 (SCI 0 and SCI 1) </bold> This is the SCI that belongs to the specific MACsec SA. Even in modes that do not explicitly transmit or receive the SCI with each packet, an SCI is defined, which depends on the source MAC address and the ES and SCB bits. It is a 64-bit block, represented by two 32-bit integers in little-endian order. This is the same byte order in which SAM_SCI_MATCH_HI/SAM_SCI_MATCH_LO represent an SCI.</para><para>Example: the SCI is 00_01_02_03_04_05_06_07 (hexadecimal). Then: <linebreak/>
+SCI 0 = 0x03020100 <linebreak/>
+SCI 1 = 0x07060504 <linebreak/>
+ <bold> IS0, IS1 and IS2 (CtxSalt) </bold> The egress and ingress transform records with 64-bit packet numbering also contain a 96-bit CtxSalt. This is a 96-bit Salt as described in IEEE 802.1AEbw but with the most significant 32-bits are XOR-ed with the SSCI field. This makes the actual IV for the 32 MSB. For the 64 LSB, the EIP-164 only needs to perform an XOR of the lower 64-bits of the CtxSalt with the 64-bit packet number to get the IV. Example: <linebreak/>
+The Salt is E6_30_E8_1A_48_DE_86_A2_1C_66_FA_6D. <linebreak/>
+The SSCI is 7A_30_C1_18 <linebreak/>
+Then the CtxSalt is: 9C_00_29_02_48_DE_86_A2_1C_66_FA_6D <linebreak/>
+ The CtxSalt is placed at IS0-S2 as following: <linebreak/>
+IS0: 0x0229009C (Salt XOR-ed with SSCI) <linebreak/>
+IS1: 0xA286DE48 (Salt) <linebreak/>
+IS2: 0x6DFA661C (Salt) <linebreak/>
+ <bold> Packet numbering and replay check </bold> The following fields are used to control MACsec packet number processing: Sequence Number (Seq0 for 32-bit packet number, Seq0/1 for 64-bit packet number):<linebreak/>
+ For egress MACsec this is one less than the sequence number (PN) that is to be inserted into the MACsec frame. For a new SA to generate the first MACsec packet with PN=1 this must be initialized to 0. After each egress packet, this field is incremented by 1. If it rolls over from 0xFFFFFFFF to &apos;0&apos; (0xFFFFFFFF_FFFFFFFF to 0 for 64-bit packet numbering), a sequence number error will occur and the context will not be updated. This event is a trigger to update the flow control word pointing to the current SA. For ingress MACsec the Sequence Number should be initialized to 1.</para><para>Mask (replay window size): <linebreak/>
+This specifies the window size for ingress sequence number checking. Value 0 is enforced for strict ordering For inbound frames, the EIP-164 supports both 32-bit and 64-bit packet numbering. Replay checking for these modes is different When performing replay checking for 32-bit packet numbers, the PN is compared against the sequence number (PN) from the context, resulting in one of the following three cases.<orderedlist>
+<listitem><para>If the received number is greater or equal to the number in the context: <linebreak/>
+ received_PN &gt;= next_PN <linebreak/>
+In this case, the context sequence number (PN) is updated (if the Update seq bit is set to 1b). The updated value is the received number plus one.</para></listitem><listitem><para>If the received number is below the number from the context, but within the greplayWindow: <linebreak/>
+ received_PN &lt; next_PN <linebreak/>
+received_PN &gt;= (next_PN - replayWindow) <linebreak/>
+In this case, no context update is required.</para></listitem><listitem><para>If the received number is below the number from the context, and outside the greplayWindow:<linebreak/>
+received_PN &lt; (next_PN - replayWindow) <linebreak/>
+In this case, the sequence number check fails and error bit e10 is set in the result token. No context update is done</para></listitem></orderedlist>
+</para><para>When performing replay checking for 64-bit packet numbers, the lower 32-bits of the packet number are retrieved from the packet and the upper 32-bits are recovered (estimated) based on replay check window size and full 64-bit value (the highest packet number that was correctly recovered for the correctly processed packet, incremented with 1). This value is stored in the transform record (sequence number field).</para><para>Attention: <linebreak/>
+According to IEEE 802.1AEbw, if extended packet numbering is used, the value of the replay window should not exceed 230, even if network management software sets it to a higher value. Software must ensure that such a higher value is not programmed in the transform record.</para><para>Attention: <linebreak/>
+For 32-bit packet numbering, this value can be up to 23^32-1, in which case any nonzero sequence number is accepted.</para><para>Note: When the sequence number of an egress SA is about to roll over, it must be replaced by a new SA with different keys. It is not allowed to reset the Sequence Number of an egress SA to a lower value - doing so will (in general) lead to Sequence Number checking failures at the receiving end of the connection.</para><para>For IPsec, replay window size must be configured to 128-bits</para><para><bold> SA update control word </bold> For automatic SA expiry (all directions) and switching (egress-only MACsec), the transform record contains an SA update control word that controls SA update when the packet number for the current SA is expired.</para><para><table rows="7" cols="3"><row>
+<entry thead="yes"><para>Bits </para></entry><entry thead="yes"><para>Name </para></entry><entry thead="yes"><para>Description  </para></entry></row>
+<row>
+<entry thead="no"><para>[13-0]  </para></entry><entry thead="no"><para>sa_index  </para></entry><entry thead="no"><para>Egress: Index of the next SA. This index is valid only if sa_index_valid is set to 1b. <linebreak/>
+ Ingress: Index of the current SA. This value is used to set bit in the SA_EXP_SUMMARY register.   </para></entry></row>
+<row>
+<entry thead="no"><para>[14]  </para></entry><entry thead="no"><para>sa_expired_irq  </para></entry><entry thead="no"><para>When set to 1b, allows annotation into the SA expired summary register and generates a subsequent interrupt when the SA expires. For the egress processing, this is performed regardless whether the next SA is available. When set to 0b, no annotation in the SA expired summary register is done.<linebreak/>
+Note: This field is valid only if update_en set to 1bWrite with zero and ignore on read   </para></entry></row>
+<row>
+<entry thead="no"><para>[15]  </para></entry><entry thead="no"><para>sa_index_valid  </para></entry><entry thead="no"><para>Egress: Next SA index valid. When set to 1b, indicates that the sa_index field contains a valid index pointing to the installed transform record. If the next SA is not installed yet, this field must be set to 0b. If the next SA was not installed in time and the current SA expired, the SA is invalidated and an SA expired interrupt is generated along with a flag set in the SA expired summary register. Ingress: Must be to zero becase on ingress processing only expiration can be performed   </para></entry></row>
+<row>
+<entry thead="no"><para>[28:16]  </para></entry><entry thead="no"><para>sc_index  </para></entry><entry thead="no"><para>Egress: Index of the TxSC for the current SA. If SA switching is successful, it gets the next SA index. Ingress: Index of the RxSC for the current SA   </para></entry></row>
+<row>
+<entry thead="no"><para>[30:29]  </para></entry><entry thead="no"><para>sa_an  </para></entry><entry thead="no"><para>Egress: Must be to zero. Ingress: AN number of the SA   </para></entry></row>
+<row>
+<entry thead="no"><para>[31]  </para></entry><entry thead="no"><para>update_en  </para></entry><entry thead="no"><para>Egress: SA index update enable. If set to 1b, enables the SA index update when the Packet Number for the current transform record has expired. The current SA index in the corresponding flow control register is updated with the sa_index if sa_index_valid is 1b. If sa_index_valid is 0b, the SA is invalidated by setting the value of the sa_in_use field to 0b in the flow control register. Ingress: SA expiration enable. If set to 1b, enables the automatic inUse flag clearing when the Packet Number for the current transform record has expired   </para></entry></row>
+<caption>SA update control word </caption>
+</table>
+</para><para><bold> MTU (This field is only applicable to Aperta and Aperta2) </bold> The context record contains a 16-bit MTU value and the related flags to control usage of maximum size control. This functionality is required for egress processing to check the MTU versus the expanded packet as required by IEEE 802.1AE</para><para><table rows="5" cols="3"><row>
+<entry thead="yes"><para>Bits </para></entry><entry thead="yes"><para>Name </para></entry><entry thead="yes"><para>Description  </para></entry></row>
+<row>
+<entry thead="no"><para>[15:0]  </para></entry><entry thead="no"><para>mtu  </para></entry><entry thead="no"><para>Maximum size of the packet. This value is output with start of packet.   </para></entry></row>
+<row>
+<entry thead="no"><para>[16]  </para></entry><entry thead="no"><para>enable  </para></entry><entry thead="no"><para>When set to 1b, it enables usage of mtu value for comparison with output length. If output length is greater than mtu value, the sa.OutPktsTooLong counter is incremented.   </para></entry></row>
+<row>
+<entry thead="no"><para>[17]  </para></entry><entry thead="no"><para>drop  </para></entry><entry thead="no"><para>Specifies action if encrypted packet is larger than MTU field:<linebreak/>
+If set to 0b, packet is not dropped and forwarded as good packet if all other operations are succeeded.<linebreak/>
+If set to 1b, packet is dropped via CRC error signaling.   </para></entry></row>
+<row>
+<entry thead="no"><para>[31:18]  </para></entry><entry thead="no"><para>reserved  </para></entry><entry thead="no"><para>Write with zero and ignore on read   </para></entry></row>
+<caption>MTU </caption>
+</table>
+</para><para><bold> Egress SPI (This field is only applicable to Aperta2) </bold> An SPI value that is going to be inserted into the packet must be placed in network byte order format.</para><para><itemizedlist>
+<listitem><para>params <linebreak/>
+ SA parameters based on MACsec/IPsec/Crypt operation<linebreak/>
+ </para></listitem>
+<listitem><para>action_type <linebreak/>
+ SA action type, see bcm_plp_secy_SA_action_type_t <linebreak/>
+ </para></listitem>
+<listitem><para>drop_type <linebreak/>
+ SA drop type, see bcm_plp_secy_drop_type_t <linebreak/>
+ </para></listitem>
+<listitem><para>dest_port <linebreak/>
+ Destination port <linebreak/>
+</para></listitem>
+</itemizedlist>
+</para>    </detaileddescription>
+    <collaborationgraph>
+      <node id="1484">
+        <label>bcm_plp_secy_sa_ipsec_i_t</label>
+        <link refid="structbcm__plp__secy__sa__ipsec__i__t"/>
+      </node>
+      <node id="1486">
+        <label>bcm_plp_secy_sa_ipsec_e_t</label>
+        <link refid="structbcm__plp__secy__sa__ipsec__e__t"/>
+      </node>
+      <node id="1483">
+        <label>bcm_plp_secy_sa_bd_t</label>
+        <link refid="structbcm__plp__secy__sa__bd__t"/>
+      </node>
+      <node id="1481">
+        <label>bcm_plp_secy_sa_t</label>
+        <link refid="structbcm__plp__secy__sa__t"/>
+        <childnode refid="1482" relation="usage">
+          <edgelabel>ingress</edgelabel>
+        </childnode>
+        <childnode refid="1483" relation="usage">
+          <edgelabel>bypass_drop</edgelabel>
+        </childnode>
+        <childnode refid="1484" relation="usage">
+          <edgelabel>ipsec_ingress</edgelabel>
+        </childnode>
+        <childnode refid="1485" relation="usage">
+          <edgelabel>egress</edgelabel>
+        </childnode>
+        <childnode refid="1486" relation="usage">
+          <edgelabel>ipsec_egress</edgelabel>
+        </childnode>
+        <childnode refid="1487" relation="usage">
+          <edgelabel>crypt_auth</edgelabel>
+        </childnode>
+      </node>
+      <node id="1487">
+        <label>bcm_plp_secy_sa_ca_t</label>
+        <link refid="structbcm__plp__secy__sa__ca__t"/>
+      </node>
+      <node id="1482">
+        <label>bcm_plp_secy_sa_i_t</label>
+        <link refid="structbcm__plp__secy__sa__i__t"/>
+      </node>
+      <node id="1485">
+        <label>bcm_plp_secy_sa_e_t</label>
+        <link refid="structbcm__plp__secy__sa__e__t"/>
+      </node>
+    </collaborationgraph>
+    <location file="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_common_sec_defines.h" line="2075" column="1" bodyfile="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_common_sec_defines.h" bodystart="2075" bodyend="2089"/>
+    <listofallmembers>
+      <member refid="structbcm__plp__secy__sa__t_1ae53d0a08a5bb86b649d3ed3725dd338f" prot="public" virt="non-virtual"><scope>bcm_plp_secy_sa_t</scope><name>action_type</name></member>
+      <member refid="structbcm__plp__secy__sa__t_1ace1a49e8a20049647f02e42cc8544c47" prot="public" virt="non-virtual"><scope>bcm_plp_secy_sa_t</scope><name>bypass_drop</name></member>
+      <member refid="structbcm__plp__secy__sa__t_1acd35f19c1e95181efc3473b10865ccf3" prot="public" virt="non-virtual"><scope>bcm_plp_secy_sa_t</scope><name>crypt_auth</name></member>
+      <member refid="structbcm__plp__secy__sa__t_1a41db723ee00b473cbc352d5a48d97d63" prot="public" virt="non-virtual"><scope>bcm_plp_secy_sa_t</scope><name>dest_port</name></member>
+      <member refid="structbcm__plp__secy__sa__t_1ad8b9e347f4511161979b67f25f57afa4" prot="public" virt="non-virtual"><scope>bcm_plp_secy_sa_t</scope><name>drop_type</name></member>
+      <member refid="structbcm__plp__secy__sa__t_1adadc0d919468ad68dcc61efa97aaf812" prot="public" virt="non-virtual"><scope>bcm_plp_secy_sa_t</scope><name>egress</name></member>
+      <member refid="structbcm__plp__secy__sa__t_1a2937c3950c3b922ecf4c231fac2b3ab2" prot="public" virt="non-virtual"><scope>bcm_plp_secy_sa_t</scope><name>ingress</name></member>
+      <member refid="structbcm__plp__secy__sa__t_1af4e7e19121654eb2710d89a30bf8ce6a" prot="public" virt="non-virtual"><scope>bcm_plp_secy_sa_t</scope><name>ipsec_egress</name></member>
+      <member refid="structbcm__plp__secy__sa__t_1a1aa6ae3e73c42642cc2b81c662880dc5" prot="public" virt="non-virtual"><scope>bcm_plp_secy_sa_t</scope><name>ipsec_ingress</name></member>
+      <member refid="structbcm__plp__secy__sa__t_1ad41e81b087be60d05e46e30c7d58c7a1" prot="public" virt="non-virtual"><scope>bcm_plp_secy_sa_t</scope><name>params</name></member>
+      <member refid="structbcm__plp__secy__sa__t_1a9b5125a13feb949387daa1e881e75e1b" prot="public" virt="non-virtual"><scope>bcm_plp_secy_sa_t</scope><name>sa_word_count</name></member>
+      <member refid="structbcm__plp__secy__sa__t_1a4c1afdc3cb890ee439b5671090ca8d96" prot="public" virt="non-virtual"><scope>bcm_plp_secy_sa_t</scope><name>transform_record_p</name></member>
+    </listofallmembers>
+  </compounddef>
+</doxygen>

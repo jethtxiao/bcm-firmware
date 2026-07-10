@@ -1,0 +1,121 @@
+<?xml version='1.0' encoding='UTF-8' standalone='no'?>
+<doxygen xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="compound.xsd" version="1.8.5">
+  <compounddef id="unionbcm__plp__secy__sa__stat__t" kind="union" prot="public">
+    <compoundname>bcm_plp_secy_sa_stat_t</compoundname>
+    <includes local="no">epdm_bcm_common_sec_defines.h</includes>
+      <sectiondef kind="public-attrib">
+      <memberdef kind="variable" id="unionbcm__plp__secy__sa__stat__t_1ad947bea920df760c48283cffe20a2e96" prot="public" static="no" mutable="no">
+        <type><ref refid="structbcm__plp__secy__sa__stat__e__t" kindref="compound">bcm_plp_secy_sa_stat_e_t</ref></type>
+        <definition>bcm_plp_secy_sa_stat_e_t bcm_plp_secy_sa_stat_t::egress</definition>
+        <argsstring></argsstring>
+        <name>egress</name>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_common_sec_defines.h" line="2447" column="1" bodyfile="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_common_sec_defines.h" bodystart="2447" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="variable" id="unionbcm__plp__secy__sa__stat__t_1aca8dd17623075527f34597d6f58dd4fb" prot="public" static="no" mutable="no">
+        <type><ref refid="structbcm__plp__secy__sa__stat__i__t" kindref="compound">bcm_plp_secy_sa_stat_i_t</ref></type>
+        <definition>bcm_plp_secy_sa_stat_i_t bcm_plp_secy_sa_stat_t::ingress</definition>
+        <argsstring></argsstring>
+        <name>ingress</name>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_common_sec_defines.h" line="2448" column="1" bodyfile="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_common_sec_defines.h" bodystart="2448" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="variable" id="unionbcm__plp__secy__sa__stat__t_1a73f474809770a49bda36e97c36f43736" prot="public" static="no" mutable="no">
+        <type><ref refid="structbcm__plp__secy__sa__stat__ipsec__i__t" kindref="compound">bcm_plp_secy_sa_stat_ipsec_i_t</ref></type>
+        <definition>bcm_plp_secy_sa_stat_ipsec_i_t bcm_plp_secy_sa_stat_t::ipsec_ingress</definition>
+        <argsstring></argsstring>
+        <name>ipsec_ingress</name>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_common_sec_defines.h" line="2449" column="1" bodyfile="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_common_sec_defines.h" bodystart="2449" bodyend="-1"/>
+      </memberdef>
+      </sectiondef>
+    <briefdescription>
+    </briefdescription>
+    <detaileddescription>
+<para>Union for SA Statistics counters for MACsec Ingress, Egress and IPsec Ingress </para>    </detaileddescription>
+    <collaborationgraph>
+      <node id="1477">
+        <label>bcm_plp_secy_stat_counter_t</label>
+        <link refid="structbcm__plp__secy__stat__counter__t"/>
+      </node>
+      <node id="1476">
+        <label>bcm_plp_secy_sa_stat_ipsec_i_t</label>
+        <link refid="structbcm__plp__secy__sa__stat__ipsec__i__t"/>
+        <childnode refid="1477" relation="usage">
+          <edgelabel>in_pkts_ok</edgelabel>
+          <edgelabel>in_pkts_not_using_sa</edgelabel>
+          <edgelabel>in_pkts_pad_dummy</edgelabel>
+          <edgelabel>in_octets_validated</edgelabel>
+          <edgelabel>in_octets_decrypted</edgelabel>
+          <edgelabel>in_pkts_not_valid</edgelabel>
+          <edgelabel>in_pkts_pad_not_valid</edgelabel>
+          <edgelabel>in_pkts_late</edgelabel>
+          <edgelabel>in_pkts_replayed</edgelabel>
+          <edgelabel>in_pkts_pad_len_fail</edgelabel>
+          <edgelabel>...</edgelabel>
+        </childnode>
+      </node>
+      <node id="1479">
+        <label>bcm_plp_secy_sa_stat_e_t</label>
+        <link refid="structbcm__plp__secy__sa__stat__e__t"/>
+        <childnode refid="1477" relation="usage">
+          <edgelabel>out_pkts_encrypted_protected</edgelabel>
+          <edgelabel>out_pkts_sa_not_inuse</edgelabel>
+          <edgelabel>out_octets_encrypted_protected</edgelabel>
+          <edgelabel>out_pkts_too_long</edgelabel>
+        </childnode>
+      </node>
+      <node id="1478">
+        <label>bcm_plp_secy_sa_stat_i_t</label>
+        <link refid="structbcm__plp__secy__sa__stat__i__t"/>
+        <childnode refid="1477" relation="usage">
+          <edgelabel>in_pkts_ok</edgelabel>
+          <edgelabel>in_pkts_not_using_sa</edgelabel>
+          <edgelabel>in_octets_validated</edgelabel>
+          <edgelabel>in_octets_decrypted</edgelabel>
+          <edgelabel>in_pkts_not_valid</edgelabel>
+          <edgelabel>in_pkts_unchecked</edgelabel>
+          <edgelabel>in_pkts_invalid</edgelabel>
+          <edgelabel>in_pkts_delayed</edgelabel>
+          <edgelabel>in_pkts_late</edgelabel>
+          <edgelabel>in_pkts_unused_sa</edgelabel>
+          <edgelabel>...</edgelabel>
+        </childnode>
+      </node>
+      <node id="1475">
+        <label>bcm_plp_secy_sa_stat_t</label>
+        <link refid="unionbcm__plp__secy__sa__stat__t"/>
+        <childnode refid="1476" relation="usage">
+          <edgelabel>ipsec_ingress</edgelabel>
+        </childnode>
+        <childnode refid="1478" relation="usage">
+          <edgelabel>ingress</edgelabel>
+        </childnode>
+        <childnode refid="1479" relation="usage">
+          <edgelabel>egress</edgelabel>
+        </childnode>
+      </node>
+    </collaborationgraph>
+    <location file="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_common_sec_defines.h" line="2446" column="1" bodyfile="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_common_sec_defines.h" bodystart="2446" bodyend="2450"/>
+    <listofallmembers>
+      <member refid="unionbcm__plp__secy__sa__stat__t_1ad947bea920df760c48283cffe20a2e96" prot="public" virt="non-virtual"><scope>bcm_plp_secy_sa_stat_t</scope><name>egress</name></member>
+      <member refid="unionbcm__plp__secy__sa__stat__t_1aca8dd17623075527f34597d6f58dd4fb" prot="public" virt="non-virtual"><scope>bcm_plp_secy_sa_stat_t</scope><name>ingress</name></member>
+      <member refid="unionbcm__plp__secy__sa__stat__t_1a73f474809770a49bda36e97c36f43736" prot="public" virt="non-virtual"><scope>bcm_plp_secy_sa_stat_t</scope><name>ipsec_ingress</name></member>
+    </listofallmembers>
+  </compounddef>
+</doxygen>

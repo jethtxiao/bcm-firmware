@@ -1,0 +1,181 @@
+<?xml version='1.0' encoding='UTF-8' standalone='no'?>
+<doxygen xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="compound.xsd" version="1.8.5">
+  <compounddef id="structbcm__plp__secy__device__params__t" kind="struct" prot="public">
+    <compoundname>bcm_plp_secy_device_params_t</compoundname>
+    <includes local="no">epdm_bcm_common_sec_defines.h</includes>
+      <sectiondef kind="public-attrib">
+      <memberdef kind="variable" id="structbcm__plp__secy__device__params__t_1a3a4ed2f9f6feb0b84e1ca7946fd8a2e8" prot="public" static="no" mutable="no">
+        <type><ref refid="structbcm__plp__secy__statistics__control__t" kindref="compound">bcm_plp_secy_statistics_control_t</ref> *</type>
+        <definition>bcm_plp_secy_statistics_control_t* bcm_plp_secy_device_params_t::stat_control_p</definition>
+        <argsstring></argsstring>
+        <name>stat_control_p</name>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_common_sec_defines.h" line="2989" column="1" bodyfile="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_common_sec_defines.h" bodystart="2989" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="variable" id="structbcm__plp__secy__device__params__t_1a5cc1d9dd7c6ef50381f6391b6a289362" prot="public" static="no" mutable="no">
+        <type><ref refid="structbcm__plp__secy__channel__params__t" kindref="compound">bcm_plp_secy_channel_params_t</ref></type>
+        <definition>bcm_plp_secy_channel_params_t bcm_plp_secy_device_params_t::params</definition>
+        <argsstring></argsstring>
+        <name>params</name>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_common_sec_defines.h" line="2990" column="1" bodyfile="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_common_sec_defines.h" bodystart="2990" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="variable" id="structbcm__plp__secy__device__params__t_1ac9b324a63f1602c007d589a602e36000" prot="public" static="no" mutable="no">
+        <type><ref refid="structbcm__plp__secy__eop__conf__t" kindref="compound">bcm_plp_secy_eop_conf_t</ref> *</type>
+        <definition>bcm_plp_secy_eop_conf_t* bcm_plp_secy_device_params_t::eop_conf_p</definition>
+        <argsstring></argsstring>
+        <name>eop_conf_p</name>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_common_sec_defines.h" line="2991" column="1" bodyfile="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_common_sec_defines.h" bodystart="2991" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="variable" id="structbcm__plp__secy__device__params__t_1ae6d6b4115530ef8f061d3d55f0e7acc9" prot="public" static="no" mutable="no">
+        <type><ref refid="structbcm__plp__secy__ecc__conf__t" kindref="compound">bcm_plp_secy_ecc_conf_t</ref> *</type>
+        <definition>bcm_plp_secy_ecc_conf_t* bcm_plp_secy_device_params_t::ecc_conf_p</definition>
+        <argsstring></argsstring>
+        <name>ecc_conf_p</name>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_common_sec_defines.h" line="2992" column="1" bodyfile="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_common_sec_defines.h" bodystart="2992" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="variable" id="structbcm__plp__secy__device__params__t_1a0b732225d45b316b1981a48dcae6b591" prot="public" static="no" mutable="no">
+        <type><ref refid="structbcm__plp__secy__sa__retire__conf__t" kindref="compound">bcm_plp_secy_sa_retire_conf_t</ref> *</type>
+        <definition>bcm_plp_secy_sa_retire_conf_t* bcm_plp_secy_device_params_t::sa_retire_conf_p</definition>
+        <argsstring></argsstring>
+        <name>sa_retire_conf_p</name>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_common_sec_defines.h" line="2993" column="1" bodyfile="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_common_sec_defines.h" bodystart="2993" bodyend="-1"/>
+      </memberdef>
+      </sectiondef>
+    <briefdescription>
+    </briefdescription>
+    <detaileddescription>
+<para>Device control <itemizedlist>
+<listitem><para>stat_control_p Statistics settings. Set to NULL if no update is required</para></listitem>
+</itemizedlist>
+<itemizedlist>
+<listitem><para>params Channel configuration parameters</para></listitem>
+</itemizedlist>
+<itemizedlist>
+<listitem><para>eop_conf_p Control of automatic EOP insertion.</para></listitem>
+</itemizedlist>
+<itemizedlist>
+<listitem><para>ecc_conf_p ECC configuration parameters</para></listitem>
+</itemizedlist>
+<itemizedlist>
+<listitem><para>sa_retire_conf_p SA retire settings, Set to NULL if no update is required </para></listitem>
+</itemizedlist>
+</para>    </detaileddescription>
+    <collaborationgraph>
+      <node id="1410">
+        <label>bcm_plp_secy_stat_counter_t</label>
+        <link refid="structbcm__plp__secy__stat__counter__t"/>
+      </node>
+      <node id="1408">
+        <label>bcm_plp_secy_eop_conf_t</label>
+        <link refid="structbcm__plp__secy__eop__conf__t"/>
+      </node>
+      <node id="1416">
+        <label>bcm_plp_secy_channel_stat_control_t</label>
+        <link refid="structbcm__plp__secy__channel__stat__control__t"/>
+        <childnode refid="1410" relation="usage">
+          <edgelabel>seq_nr_threshold_64</edgelabel>
+        </childnode>
+      </node>
+      <node id="1415">
+        <label>bcm_plp_secy_rule_sectag_t</label>
+        <link refid="structbcm__plp__secy__rule__sectag__t"/>
+      </node>
+      <node id="1414">
+        <label>bcm_plp_secy_channel_t</label>
+        <link refid="structbcm__plp__secy__channel__t"/>
+        <childnode refid="1415" relation="usage">
+          <edgelabel>rule_sectag</edgelabel>
+        </childnode>
+        <childnode refid="1416" relation="usage">
+          <edgelabel>stat_ctrl</edgelabel>
+        </childnode>
+      </node>
+      <node id="1409">
+        <label>bcm_plp_secy_statistics_control_t</label>
+        <link refid="structbcm__plp__secy__statistics__control__t"/>
+        <childnode refid="1410" relation="usage">
+          <edgelabel>rx_cam_count_frame_thr</edgelabel>
+          <edgelabel>secy_count_frame_thr</edgelabel>
+          <edgelabel>ifc_count_frame_thr</edgelabel>
+          <edgelabel>sa_count_frame_thr</edgelabel>
+          <edgelabel>sa_count_octet_thr</edgelabel>
+          <edgelabel>ifc1_count_octet_thr</edgelabel>
+          <edgelabel>ifc_count_octet_thr</edgelabel>
+          <edgelabel>ifc1_count_frame_thr</edgelabel>
+          <edgelabel>seq_nr_threshold_64</edgelabel>
+        </childnode>
+      </node>
+      <node id="1411">
+        <label>bcm_plp_secy_ecc_conf_t</label>
+        <link refid="structbcm__plp__secy__ecc__conf__t"/>
+      </node>
+      <node id="1412">
+        <label>bcm_plp_secy_sa_retire_conf_t</label>
+        <link refid="structbcm__plp__secy__sa__retire__conf__t"/>
+      </node>
+      <node id="1413">
+        <label>bcm_plp_secy_channel_params_t</label>
+        <link refid="structbcm__plp__secy__channel__params__t"/>
+        <childnode refid="1414" relation="usage">
+          <edgelabel>channel_p</edgelabel>
+        </childnode>
+      </node>
+      <node id="1407">
+        <label>bcm_plp_secy_device_params_t</label>
+        <link refid="structbcm__plp__secy__device__params__t"/>
+        <childnode refid="1408" relation="usage">
+          <edgelabel>eop_conf_p</edgelabel>
+        </childnode>
+        <childnode refid="1409" relation="usage">
+          <edgelabel>stat_control_p</edgelabel>
+        </childnode>
+        <childnode refid="1411" relation="usage">
+          <edgelabel>ecc_conf_p</edgelabel>
+        </childnode>
+        <childnode refid="1412" relation="usage">
+          <edgelabel>sa_retire_conf_p</edgelabel>
+        </childnode>
+        <childnode refid="1413" relation="usage">
+          <edgelabel>params</edgelabel>
+        </childnode>
+      </node>
+    </collaborationgraph>
+    <location file="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_common_sec_defines.h" line="2988" column="1" bodyfile="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_common_sec_defines.h" bodystart="2988" bodyend="2994"/>
+    <listofallmembers>
+      <member refid="structbcm__plp__secy__device__params__t_1ae6d6b4115530ef8f061d3d55f0e7acc9" prot="public" virt="non-virtual"><scope>bcm_plp_secy_device_params_t</scope><name>ecc_conf_p</name></member>
+      <member refid="structbcm__plp__secy__device__params__t_1ac9b324a63f1602c007d589a602e36000" prot="public" virt="non-virtual"><scope>bcm_plp_secy_device_params_t</scope><name>eop_conf_p</name></member>
+      <member refid="structbcm__plp__secy__device__params__t_1a5cc1d9dd7c6ef50381f6391b6a289362" prot="public" virt="non-virtual"><scope>bcm_plp_secy_device_params_t</scope><name>params</name></member>
+      <member refid="structbcm__plp__secy__device__params__t_1a0b732225d45b316b1981a48dcae6b591" prot="public" virt="non-virtual"><scope>bcm_plp_secy_device_params_t</scope><name>sa_retire_conf_p</name></member>
+      <member refid="structbcm__plp__secy__device__params__t_1a3a4ed2f9f6feb0b84e1ca7946fd8a2e8" prot="public" virt="non-virtual"><scope>bcm_plp_secy_device_params_t</scope><name>stat_control_p</name></member>
+    </listofallmembers>
+  </compounddef>
+</doxygen>

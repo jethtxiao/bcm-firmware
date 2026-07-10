@@ -1,0 +1,72 @@
+<?xml version='1.0' encoding='UTF-8' standalone='no'?>
+<doxygen xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="compound.xsd" version="1.8.5">
+  <compounddef id="structbcm__plp__timestamp__univ__s" kind="struct" prot="public">
+    <compoundname>bcm_plp_timestamp_univ_s</compoundname>
+    <includes local="no">epdm_bcm_common_defines.h</includes>
+      <sectiondef kind="public-attrib">
+      <memberdef kind="variable" id="structbcm__plp__timestamp__univ__s_1a62b3b2324da1f9127a532e5b22c6dadc" prot="public" static="no" mutable="no">
+        <type>int</type>
+        <definition>int bcm_plp_timestamp_univ_s::op</definition>
+        <argsstring></argsstring>
+        <name>op</name>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+<para>operations for the timer </para>        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_common_defines.h" line="3385" column="1" bodyfile="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_common_defines.h" bodystart="3385" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="variable" id="structbcm__plp__timestamp__univ__s_1a0c0854e9a8cdcf43e9abdf146f2cf0a5" prot="public" static="no" mutable="no">
+        <type><ref refid="epdm__bcm__common__defines_8h_1a3ee1c25876a0e309dec7178685f73f14" kindref="member">plp_uint64_t</ref></type>
+        <definition>plp_uint64_t bcm_plp_timestamp_univ_s::nanosecond</definition>
+        <argsstring></argsstring>
+        <name>nanosecond</name>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+<para>low bits [63:00] of the nanosecond value </para>        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_common_defines.h" line="3386" column="1" bodyfile="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_common_defines.h" bodystart="3386" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="variable" id="structbcm__plp__timestamp__univ__s_1a4bea19f4750e44fff8a778503a4dccf0" prot="public" static="no" mutable="no">
+        <type><ref refid="epdm__bcm__common__defines_8h_1a3ee1c25876a0e309dec7178685f73f14" kindref="member">plp_uint64_t</ref></type>
+        <definition>plp_uint64_t bcm_plp_timestamp_univ_s::subnanosecond</definition>
+        <argsstring></argsstring>
+        <name>subnanosecond</name>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+<para>sub-nanosecond value </para>        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_common_defines.h" line="3387" column="1" bodyfile="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_common_defines.h" bodystart="3387" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="variable" id="structbcm__plp__timestamp__univ__s_1a6670ab5fe035876d1ba3c7973193c5a4" prot="public" static="no" mutable="no">
+        <type><ref refid="epdm__bcm__common__defines_8h_1a3ee1c25876a0e309dec7178685f73f14" kindref="member">plp_uint64_t</ref></type>
+        <definition>plp_uint64_t bcm_plp_timestamp_univ_s::hi_nanosecond</definition>
+        <argsstring></argsstring>
+        <name>hi_nanosecond</name>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+<para>high bits [127:64] of the nanosecond value </para>        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_common_defines.h" line="3388" column="1" bodyfile="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_common_defines.h" bodystart="3388" bodyend="-1"/>
+      </memberdef>
+      </sectiondef>
+    <briefdescription>
+    </briefdescription>
+    <detaileddescription>
+    </detaileddescription>
+    <location file="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_common_defines.h" line="3384" column="1" bodyfile="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_common_defines.h" bodystart="3384" bodyend="3389"/>
+    <listofallmembers>
+      <member refid="structbcm__plp__timestamp__univ__s_1a6670ab5fe035876d1ba3c7973193c5a4" prot="public" virt="non-virtual"><scope>bcm_plp_timestamp_univ_s</scope><name>hi_nanosecond</name></member>
+      <member refid="structbcm__plp__timestamp__univ__s_1a0c0854e9a8cdcf43e9abdf146f2cf0a5" prot="public" virt="non-virtual"><scope>bcm_plp_timestamp_univ_s</scope><name>nanosecond</name></member>
+      <member refid="structbcm__plp__timestamp__univ__s_1a62b3b2324da1f9127a532e5b22c6dadc" prot="public" virt="non-virtual"><scope>bcm_plp_timestamp_univ_s</scope><name>op</name></member>
+      <member refid="structbcm__plp__timestamp__univ__s_1a4bea19f4750e44fff8a778503a4dccf0" prot="public" virt="non-virtual"><scope>bcm_plp_timestamp_univ_s</scope><name>subnanosecond</name></member>
+    </listofallmembers>
+  </compounddef>
+</doxygen>

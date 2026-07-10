@@ -1,0 +1,100 @@
+<?xml version='1.0' encoding='UTF-8' standalone='no'?>
+<doxygen xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="compound.xsd" version="1.8.5">
+  <compounddef id="structbcm__plp__timesync__framesync__s" kind="struct" prot="public">
+    <compoundname>bcm_plp_timesync_framesync_s</compoundname>
+    <includes local="no">epdm_bcm_common_defines.h</includes>
+      <sectiondef kind="public-attrib">
+      <memberdef kind="variable" id="structbcm__plp__timesync__framesync__s_1a06c2644c2a0d2ec5401d6a29c2fca55a" prot="public" static="no" mutable="no">
+        <type><ref refid="epdm__bcm__common__defines_8h_1a67923e2edeaeee2fbb740915c1252512" kindref="member">bcm_plp_timesync_framesync_mode_t</ref></type>
+        <definition>bcm_plp_timesync_framesync_mode_t bcm_plp_timesync_framesync_s::mode</definition>
+        <argsstring></argsstring>
+        <name>mode</name>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+<para>Framesync Mode </para>        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_common_defines.h" line="3440" column="1" bodyfile="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_common_defines.h" bodystart="3440" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="variable" id="structbcm__plp__timesync__framesync__s_1ac60bbaba23bf90c91b59371beecc69e9" prot="public" static="no" mutable="no">
+        <type>unsigned int</type>
+        <definition>unsigned int bcm_plp_timesync_framesync_s::length_threshold</definition>
+        <argsstring></argsstring>
+        <name>length_threshold</name>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+<para>Threshold </para>        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_common_defines.h" line="3441" column="1" bodyfile="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_common_defines.h" bodystart="3441" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="variable" id="structbcm__plp__timesync__framesync__s_1aa3c6d4eaba8c693423d8fd855b0a57df" prot="public" static="no" mutable="no">
+        <type>unsigned int</type>
+        <definition>unsigned int bcm_plp_timesync_framesync_s::event_offset</definition>
+        <argsstring></argsstring>
+        <name>event_offset</name>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+<para>Even offset </para>        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_common_defines.h" line="3442" column="1" bodyfile="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_common_defines.h" bodystart="3442" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="variable" id="structbcm__plp__timesync__framesync__s_1a854a00dff1bdecde788920c0750e6db3" prot="public" static="no" mutable="no">
+        <type>unsigned int</type>
+        <definition>unsigned int bcm_plp_timesync_framesync_s::flags</definition>
+        <argsstring></argsstring>
+        <name>flags</name>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+<para>NSE options </para>        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_common_defines.h" line="3443" column="1" bodyfile="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_common_defines.h" bodystart="3443" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="variable" id="structbcm__plp__timesync__framesync__s_1ae6147585f25f66a7828b79acba5de107" prot="public" static="no" mutable="no">
+        <type><ref refid="epdm__bcm__common__defines_8h_1a48c13d8920d02333579f450c2fb5ae2d" kindref="member">bcm_plp_timesync_global_mode_t</ref></type>
+        <definition>bcm_plp_timesync_global_mode_t bcm_plp_timesync_framesync_s::gmode</definition>
+        <argsstring></argsstring>
+        <name>gmode</name>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+<para>NSE global mode </para>        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_common_defines.h" line="3444" column="1" bodyfile="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_common_defines.h" bodystart="3444" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="variable" id="structbcm__plp__timesync__framesync__s_1a6dc0cb0c70f791c689a2c536a0891f07" prot="public" static="no" mutable="no">
+        <type><ref refid="epdm__bcm__common__defines_8h_1a98cbe9f5b10d72ed424dabc44882cf8d" kindref="member">bcm_plp_timesync_syncout_mode_t</ref></type>
+        <definition>bcm_plp_timesync_syncout_mode_t bcm_plp_timesync_framesync_s::syncout_mode</definition>
+        <argsstring></argsstring>
+        <name>syncout_mode</name>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+<para>SyncOut mode </para>        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_common_defines.h" line="3445" column="1" bodyfile="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_common_defines.h" bodystart="3445" bodyend="-1"/>
+      </memberdef>
+      </sectiondef>
+    <briefdescription>
+    </briefdescription>
+    <detaileddescription>
+<para>TimeSync 1588 FrameSync control data structure </para>    </detaileddescription>
+    <location file="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_common_defines.h" line="3439" column="1" bodyfile="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_common_defines.h" bodystart="3439" bodyend="3446"/>
+    <listofallmembers>
+      <member refid="structbcm__plp__timesync__framesync__s_1aa3c6d4eaba8c693423d8fd855b0a57df" prot="public" virt="non-virtual"><scope>bcm_plp_timesync_framesync_s</scope><name>event_offset</name></member>
+      <member refid="structbcm__plp__timesync__framesync__s_1a854a00dff1bdecde788920c0750e6db3" prot="public" virt="non-virtual"><scope>bcm_plp_timesync_framesync_s</scope><name>flags</name></member>
+      <member refid="structbcm__plp__timesync__framesync__s_1ae6147585f25f66a7828b79acba5de107" prot="public" virt="non-virtual"><scope>bcm_plp_timesync_framesync_s</scope><name>gmode</name></member>
+      <member refid="structbcm__plp__timesync__framesync__s_1ac60bbaba23bf90c91b59371beecc69e9" prot="public" virt="non-virtual"><scope>bcm_plp_timesync_framesync_s</scope><name>length_threshold</name></member>
+      <member refid="structbcm__plp__timesync__framesync__s_1a06c2644c2a0d2ec5401d6a29c2fca55a" prot="public" virt="non-virtual"><scope>bcm_plp_timesync_framesync_s</scope><name>mode</name></member>
+      <member refid="structbcm__plp__timesync__framesync__s_1a6dc0cb0c70f791c689a2c536a0891f07" prot="public" virt="non-virtual"><scope>bcm_plp_timesync_framesync_s</scope><name>syncout_mode</name></member>
+    </listofallmembers>
+  </compounddef>
+</doxygen>

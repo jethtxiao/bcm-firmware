@@ -1,0 +1,64 @@
+<?xml version='1.0' encoding='UTF-8' standalone='no'?>
+<doxygen xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="compound.xsd" version="1.8.5">
+  <compounddef id="structbcm__plp__secy__channel__stat__t" kind="struct" prot="public">
+    <compoundname>bcm_plp_secy_channel_stat_t</compoundname>
+    <includes local="no">epdm_bcm_common_sec_defines.h</includes>
+      <sectiondef kind="public-attrib">
+      <memberdef kind="variable" id="structbcm__plp__secy__channel__stat__t_1a35af2ce3052660e9937cb20fa9cb6521" prot="public" static="no" mutable="no">
+        <type><ref refid="structbcm__plp__secy__stat__counter__t" kindref="compound">bcm_plp_secy_stat_counter_t</ref></type>
+        <definition>bcm_plp_secy_stat_counter_t bcm_plp_secy_channel_stat_t::pkts_data_overrun</definition>
+        <argsstring></argsstring>
+        <name>pkts_data_overrun</name>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_common_sec_defines.h" line="2919" column="1" bodyfile="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_common_sec_defines.h" bodystart="2919" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="variable" id="structbcm__plp__secy__channel__stat__t_1ad6ec3bcdd16a875b85757a2ac3c97913" prot="public" static="no" mutable="no">
+        <type><ref refid="structbcm__plp__secy__stat__counter__t" kindref="compound">bcm_plp_secy_stat_counter_t</ref></type>
+        <definition>bcm_plp_secy_stat_counter_t bcm_plp_secy_channel_stat_t::pkts_class_overrun</definition>
+        <argsstring></argsstring>
+        <name>pkts_class_overrun</name>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_common_sec_defines.h" line="2920" column="1" bodyfile="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_common_sec_defines.h" bodystart="2920" bodyend="-1"/>
+      </memberdef>
+      </sectiondef>
+    <briefdescription>
+    </briefdescription>
+    <detaileddescription>
+<para>Channel statistics <itemizedlist>
+<listitem><para>pkts_data_overrun Data Overrun Packet counters</para></listitem>
+</itemizedlist>
+<itemizedlist>
+<listitem><para>pkts_class_overrun Class Overrun Packet counters </para></listitem>
+</itemizedlist>
+</para>    </detaileddescription>
+    <collaborationgraph>
+      <node id="1400">
+        <label>bcm_plp_secy_stat_counter_t</label>
+        <link refid="structbcm__plp__secy__stat__counter__t"/>
+      </node>
+      <node id="1399">
+        <label>bcm_plp_secy_channel_stat_t</label>
+        <link refid="structbcm__plp__secy__channel__stat__t"/>
+        <childnode refid="1400" relation="usage">
+          <edgelabel>pkts_data_overrun</edgelabel>
+          <edgelabel>pkts_class_overrun</edgelabel>
+        </childnode>
+      </node>
+    </collaborationgraph>
+    <location file="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_common_sec_defines.h" line="2918" column="1" bodyfile="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_common_sec_defines.h" bodystart="2918" bodyend="2921"/>
+    <listofallmembers>
+      <member refid="structbcm__plp__secy__channel__stat__t_1ad6ec3bcdd16a875b85757a2ac3c97913" prot="public" virt="non-virtual"><scope>bcm_plp_secy_channel_stat_t</scope><name>pkts_class_overrun</name></member>
+      <member refid="structbcm__plp__secy__channel__stat__t_1a35af2ce3052660e9937cb20fa9cb6521" prot="public" virt="non-virtual"><scope>bcm_plp_secy_channel_stat_t</scope><name>pkts_data_overrun</name></member>
+    </listofallmembers>
+  </compounddef>
+</doxygen>

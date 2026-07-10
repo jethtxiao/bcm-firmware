@@ -1,0 +1,5 @@
+#ifndef MILLENIO2_CHIP_TYPE_H
+#define MILLENIO2_CHIP_TYPE_H
+
+#endif
+

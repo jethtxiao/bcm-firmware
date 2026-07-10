@@ -1,0 +1,72 @@
+<?xml version='1.0' encoding='UTF-8' standalone='no'?>
+<doxygen xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="compound.xsd" version="1.8.5">
+  <compounddef id="structbcm__plp__autoneg__status__s" kind="struct" prot="public">
+    <compoundname>bcm_plp_autoneg_status_s</compoundname>
+    <includes local="no">epdm_bcm_common_defines.h</includes>
+      <sectiondef kind="public-attrib">
+      <memberdef kind="variable" id="structbcm__plp__autoneg__status__s_1a57721837d42bda31d00247b05fd39f1d" prot="public" static="no" mutable="no">
+        <type>unsigned int</type>
+        <definition>unsigned int bcm_plp_autoneg_status_s::enabled</definition>
+        <argsstring></argsstring>
+        <name>enabled</name>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+<para>Autoneg enable status </para>        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_common_defines.h" line="661" column="1" bodyfile="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_common_defines.h" bodystart="661" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="variable" id="structbcm__plp__autoneg__status__s_1a0a8d4961c922c405a5c9f5baab139afd" prot="public" static="no" mutable="no">
+        <type>unsigned int</type>
+        <definition>unsigned int bcm_plp_autoneg_status_s::an_status</definition>
+        <argsstring></argsstring>
+        <name>an_status</name>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+<para>Autoneg status </para>        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_common_defines.h" line="662" column="1" bodyfile="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_common_defines.h" bodystart="662" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="variable" id="structbcm__plp__autoneg__status__s_1a56f4c7275dd33536c2e2ba94bf51198a" prot="public" static="no" mutable="no">
+        <type>unsigned int</type>
+        <definition>unsigned int bcm_plp_autoneg_status_s::an_data_rate</definition>
+        <argsstring></argsstring>
+        <name>an_data_rate</name>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+<para>Auto Negotiated data rate </para>        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_common_defines.h" line="663" column="1" bodyfile="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_common_defines.h" bodystart="663" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="variable" id="structbcm__plp__autoneg__status__s_1a56c9daef3359c8ef4d34a6d76b456c53" prot="public" static="no" mutable="no">
+        <type>unsigned int</type>
+        <definition>unsigned int bcm_plp_autoneg_status_s::an_neg_fec</definition>
+        <argsstring></argsstring>
+        <name>an_neg_fec</name>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+<para>Auto Negotiated FEC </para>        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_common_defines.h" line="664" column="1" bodyfile="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_common_defines.h" bodystart="664" bodyend="-1"/>
+      </memberdef>
+      </sectiondef>
+    <briefdescription>
+    </briefdescription>
+    <detaileddescription>
+    </detaileddescription>
+    <location file="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_common_defines.h" line="660" column="1" bodyfile="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_common_defines.h" bodystart="660" bodyend="665"/>
+    <listofallmembers>
+      <member refid="structbcm__plp__autoneg__status__s_1a56f4c7275dd33536c2e2ba94bf51198a" prot="public" virt="non-virtual"><scope>bcm_plp_autoneg_status_s</scope><name>an_data_rate</name></member>
+      <member refid="structbcm__plp__autoneg__status__s_1a56c9daef3359c8ef4d34a6d76b456c53" prot="public" virt="non-virtual"><scope>bcm_plp_autoneg_status_s</scope><name>an_neg_fec</name></member>
+      <member refid="structbcm__plp__autoneg__status__s_1a0a8d4961c922c405a5c9f5baab139afd" prot="public" virt="non-virtual"><scope>bcm_plp_autoneg_status_s</scope><name>an_status</name></member>
+      <member refid="structbcm__plp__autoneg__status__s_1a57721837d42bda31d00247b05fd39f1d" prot="public" virt="non-virtual"><scope>bcm_plp_autoneg_status_s</scope><name>enabled</name></member>
+    </listofallmembers>
+  </compounddef>
+</doxygen>

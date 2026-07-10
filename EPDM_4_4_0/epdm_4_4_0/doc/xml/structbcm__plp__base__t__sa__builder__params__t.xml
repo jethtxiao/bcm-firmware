@@ -1,0 +1,252 @@
+<?xml version='1.0' encoding='UTF-8' standalone='no'?>
+<doxygen xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="compound.xsd" version="1.8.5">
+  <compounddef id="structbcm__plp__base__t__sa__builder__params__t" kind="struct" prot="public">
+    <compoundname>bcm_plp_base_t_sa_builder_params_t</compoundname>
+    <includes local="no">epdm_bcm_base_t_common_sec_defines.h</includes>
+      <sectiondef kind="public-attrib">
+      <memberdef kind="variable" id="structbcm__plp__base__t__sa__builder__params__t_1a680d556c4045b21ed5a47c025e58496a" prot="public" static="no" mutable="no">
+        <type>unsigned int</type>
+        <definition>unsigned int bcm_plp_base_t_sa_builder_params_t::flags</definition>
+        <argsstring></argsstring>
+        <name>flags</name>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_base_t_common_sec_defines.h" line="1996" column="1" bodyfile="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_base_t_common_sec_defines.h" bodystart="1996" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="variable" id="structbcm__plp__base__t__sa__builder__params__t_1ac08d4cae162a21d8217c0ec575261b2f" prot="public" static="no" mutable="no">
+        <type><ref refid="epdm__bcm__base__t__common__sec__defines_8h_1afb7fe300d9823384ffb61029f1ca6b1b" kindref="member">bcm_plp_base_t_sa_builder_direction_t</ref></type>
+        <definition>bcm_plp_base_t_sa_builder_direction_t bcm_plp_base_t_sa_builder_params_t::direction</definition>
+        <argsstring></argsstring>
+        <name>direction</name>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_base_t_common_sec_defines.h" line="1997" column="1" bodyfile="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_base_t_common_sec_defines.h" bodystart="1997" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="variable" id="structbcm__plp__base__t__sa__builder__params__t_1ae37d91fd06ea6689ee95ea493a4344b1" prot="public" static="no" mutable="no">
+        <type><ref refid="epdm__bcm__base__t__common__sec__defines_8h_1a4f6a9b5ce1c6a31812fbbe3ad1df4366" kindref="member">bcm_plp_base_t_sa_builder_operation_t</ref></type>
+        <definition>bcm_plp_base_t_sa_builder_operation_t bcm_plp_base_t_sa_builder_params_t::operation</definition>
+        <argsstring></argsstring>
+        <name>operation</name>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_base_t_common_sec_defines.h" line="1998" column="1" bodyfile="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_base_t_common_sec_defines.h" bodystart="1998" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="variable" id="structbcm__plp__base__t__sa__builder__params__t_1a917ce0d31e376eb77d0680dd96347837" prot="public" static="no" mutable="no">
+        <type>unsigned char</type>
+        <definition>unsigned char bcm_plp_base_t_sa_builder_params_t::an</definition>
+        <argsstring></argsstring>
+        <name>an</name>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_base_t_common_sec_defines.h" line="1999" column="1" bodyfile="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_base_t_common_sec_defines.h" bodystart="1999" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="variable" id="structbcm__plp__base__t__sa__builder__params__t_1aa17dad115ad3015da852aa8838f47347" prot="public" static="no" mutable="no">
+        <type>unsigned char *</type>
+        <definition>unsigned char* bcm_plp_base_t_sa_builder_params_t::key_p</definition>
+        <argsstring></argsstring>
+        <name>key_p</name>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_base_t_common_sec_defines.h" line="2000" column="1" bodyfile="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_base_t_common_sec_defines.h" bodystart="2000" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="variable" id="structbcm__plp__base__t__sa__builder__params__t_1a4fa1ce8a514c7518e2a37e37e7a320ab" prot="public" static="no" mutable="no">
+        <type>unsigned int</type>
+        <definition>unsigned int bcm_plp_base_t_sa_builder_params_t::key_byte_count</definition>
+        <argsstring></argsstring>
+        <name>key_byte_count</name>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_base_t_common_sec_defines.h" line="2001" column="1" bodyfile="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_base_t_common_sec_defines.h" bodystart="2001" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="variable" id="structbcm__plp__base__t__sa__builder__params__t_1a5eb3769923c37c4445d851d0109953a4" prot="public" static="no" mutable="no">
+        <type>unsigned char *</type>
+        <definition>unsigned char* bcm_plp_base_t_sa_builder_params_t::h_key_p</definition>
+        <argsstring></argsstring>
+        <name>h_key_p</name>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_base_t_common_sec_defines.h" line="2002" column="1" bodyfile="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_base_t_common_sec_defines.h" bodystart="2002" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="variable" id="structbcm__plp__base__t__sa__builder__params__t_1afe0645169df5b2a3d9cdec2e49c4375a" prot="public" static="no" mutable="no">
+        <type>unsigned char *</type>
+        <definition>unsigned char* bcm_plp_base_t_sa_builder_params_t::salt_p</definition>
+        <argsstring></argsstring>
+        <name>salt_p</name>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_base_t_common_sec_defines.h" line="2003" column="1" bodyfile="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_base_t_common_sec_defines.h" bodystart="2003" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="variable" id="structbcm__plp__base__t__sa__builder__params__t_1aef341a828c07eedbc078544973606e17" prot="public" static="no" mutable="no">
+        <type>unsigned char *</type>
+        <definition>unsigned char* bcm_plp_base_t_sa_builder_params_t::ssci_p</definition>
+        <argsstring></argsstring>
+        <name>ssci_p</name>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_base_t_common_sec_defines.h" line="2004" column="1" bodyfile="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_base_t_common_sec_defines.h" bodystart="2004" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="variable" id="structbcm__plp__base__t__sa__builder__params__t_1a0cd4b6911cb056899ca6a23905480429" prot="public" static="no" mutable="no">
+        <type>unsigned char *</type>
+        <definition>unsigned char* bcm_plp_base_t_sa_builder_params_t::sci_p</definition>
+        <argsstring></argsstring>
+        <name>sci_p</name>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_base_t_common_sec_defines.h" line="2005" column="1" bodyfile="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_base_t_common_sec_defines.h" bodystart="2005" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="variable" id="structbcm__plp__base__t__sa__builder__params__t_1aa4ba6d5caceff7cb7d985710ca1939e7" prot="public" static="no" mutable="no">
+        <type>unsigned int</type>
+        <definition>unsigned int bcm_plp_base_t_sa_builder_params_t::seq_num_lo</definition>
+        <argsstring></argsstring>
+        <name>seq_num_lo</name>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_base_t_common_sec_defines.h" line="2006" column="1" bodyfile="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_base_t_common_sec_defines.h" bodystart="2006" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="variable" id="structbcm__plp__base__t__sa__builder__params__t_1a6dc1b0dece8998e842293712836822cb" prot="public" static="no" mutable="no">
+        <type>unsigned int</type>
+        <definition>unsigned int bcm_plp_base_t_sa_builder_params_t::seq_num_hi</definition>
+        <argsstring></argsstring>
+        <name>seq_num_hi</name>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_base_t_common_sec_defines.h" line="2007" column="1" bodyfile="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_base_t_common_sec_defines.h" bodystart="2007" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="variable" id="structbcm__plp__base__t__sa__builder__params__t_1a6636a4d485ba9f910bc60542dde19b1c" prot="public" static="no" mutable="no">
+        <type>unsigned int</type>
+        <definition>unsigned int bcm_plp_base_t_sa_builder_params_t::window_size</definition>
+        <argsstring></argsstring>
+        <name>window_size</name>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_base_t_common_sec_defines.h" line="2008" column="1" bodyfile="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_base_t_common_sec_defines.h" bodystart="2008" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="variable" id="structbcm__plp__base__t__sa__builder__params__t_1a7bc6453b4af573f3a63a8b8d06e49b4d" prot="public" static="no" mutable="no">
+        <type>unsigned int</type>
+        <definition>unsigned int bcm_plp_base_t_sa_builder_params_t::icv_byte_count</definition>
+        <argsstring></argsstring>
+        <name>icv_byte_count</name>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_base_t_common_sec_defines.h" line="2009" column="1" bodyfile="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_base_t_common_sec_defines.h" bodystart="2009" bodyend="-1"/>
+      </memberdef>
+      </sectiondef>
+    <briefdescription>
+    </briefdescription>
+    <detaileddescription>
+<para>Input parameters for the SA Builder <itemizedlist>
+<listitem><para>flags flags, either 0 or the bitwise or of one or more flag values described above SAB_MACSEC_FLAG defined flag </para></listitem>
+<listitem><para>direction Direction, egress or ingress</para></listitem>
+</itemizedlist>
+<itemizedlist>
+<listitem><para>operation Operation type</para></listitem>
+</itemizedlist>
+<itemizedlist>
+<listitem><para>an AN inserted in SecTAG (egress).</para></listitem>
+</itemizedlist>
+<itemizedlist>
+<listitem><para>key_p MACsec Key.</para></listitem>
+</itemizedlist>
+<itemizedlist>
+<listitem><para>key_byte_count Size of the MACsec key in bytes.</para></listitem>
+</itemizedlist>
+<itemizedlist>
+<listitem><para>h_key_p authentication key, derived from MACsec key.</para></listitem>
+</itemizedlist>
+<itemizedlist>
+<listitem><para>salt_p 12-byte salt (64-bit sequence numbers).</para></listitem>
+</itemizedlist>
+<itemizedlist>
+<listitem><para>ssci_p 4-byte SSCI value (64-bit sequence numbers).</para></listitem>
+</itemizedlist>
+<itemizedlist>
+<listitem><para>sci_p 8-byte SCI.</para></listitem>
+</itemizedlist>
+<itemizedlist>
+<listitem><para>seq_num_lo sequence number.</para></listitem>
+</itemizedlist>
+<itemizedlist>
+<listitem><para>seq_num_hi High part of sequence number (64-bit sequence numbers)</para></listitem>
+</itemizedlist>
+<itemizedlist>
+<listitem><para>window_size Size of the replay window (ingress).</para></listitem>
+</itemizedlist>
+<itemizedlist>
+<listitem><para>icv_byte_count digest length for ENCAUTH operation only. </para></listitem>
+</itemizedlist>
+</para>    </detaileddescription>
+    <location file="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_base_t_common_sec_defines.h" line="1995" column="1" bodyfile="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_base_t_common_sec_defines.h" bodystart="1995" bodyend="2010"/>
+    <listofallmembers>
+      <member refid="structbcm__plp__base__t__sa__builder__params__t_1a917ce0d31e376eb77d0680dd96347837" prot="public" virt="non-virtual"><scope>bcm_plp_base_t_sa_builder_params_t</scope><name>an</name></member>
+      <member refid="structbcm__plp__base__t__sa__builder__params__t_1ac08d4cae162a21d8217c0ec575261b2f" prot="public" virt="non-virtual"><scope>bcm_plp_base_t_sa_builder_params_t</scope><name>direction</name></member>
+      <member refid="structbcm__plp__base__t__sa__builder__params__t_1a680d556c4045b21ed5a47c025e58496a" prot="public" virt="non-virtual"><scope>bcm_plp_base_t_sa_builder_params_t</scope><name>flags</name></member>
+      <member refid="structbcm__plp__base__t__sa__builder__params__t_1a5eb3769923c37c4445d851d0109953a4" prot="public" virt="non-virtual"><scope>bcm_plp_base_t_sa_builder_params_t</scope><name>h_key_p</name></member>
+      <member refid="structbcm__plp__base__t__sa__builder__params__t_1a7bc6453b4af573f3a63a8b8d06e49b4d" prot="public" virt="non-virtual"><scope>bcm_plp_base_t_sa_builder_params_t</scope><name>icv_byte_count</name></member>
+      <member refid="structbcm__plp__base__t__sa__builder__params__t_1a4fa1ce8a514c7518e2a37e37e7a320ab" prot="public" virt="non-virtual"><scope>bcm_plp_base_t_sa_builder_params_t</scope><name>key_byte_count</name></member>
+      <member refid="structbcm__plp__base__t__sa__builder__params__t_1aa17dad115ad3015da852aa8838f47347" prot="public" virt="non-virtual"><scope>bcm_plp_base_t_sa_builder_params_t</scope><name>key_p</name></member>
+      <member refid="structbcm__plp__base__t__sa__builder__params__t_1ae37d91fd06ea6689ee95ea493a4344b1" prot="public" virt="non-virtual"><scope>bcm_plp_base_t_sa_builder_params_t</scope><name>operation</name></member>
+      <member refid="structbcm__plp__base__t__sa__builder__params__t_1afe0645169df5b2a3d9cdec2e49c4375a" prot="public" virt="non-virtual"><scope>bcm_plp_base_t_sa_builder_params_t</scope><name>salt_p</name></member>
+      <member refid="structbcm__plp__base__t__sa__builder__params__t_1a0cd4b6911cb056899ca6a23905480429" prot="public" virt="non-virtual"><scope>bcm_plp_base_t_sa_builder_params_t</scope><name>sci_p</name></member>
+      <member refid="structbcm__plp__base__t__sa__builder__params__t_1a6dc1b0dece8998e842293712836822cb" prot="public" virt="non-virtual"><scope>bcm_plp_base_t_sa_builder_params_t</scope><name>seq_num_hi</name></member>
+      <member refid="structbcm__plp__base__t__sa__builder__params__t_1aa4ba6d5caceff7cb7d985710ca1939e7" prot="public" virt="non-virtual"><scope>bcm_plp_base_t_sa_builder_params_t</scope><name>seq_num_lo</name></member>
+      <member refid="structbcm__plp__base__t__sa__builder__params__t_1aef341a828c07eedbc078544973606e17" prot="public" virt="non-virtual"><scope>bcm_plp_base_t_sa_builder_params_t</scope><name>ssci_p</name></member>
+      <member refid="structbcm__plp__base__t__sa__builder__params__t_1a6636a4d485ba9f910bc60542dde19b1c" prot="public" virt="non-virtual"><scope>bcm_plp_base_t_sa_builder_params_t</scope><name>window_size</name></member>
+    </listofallmembers>
+  </compounddef>
+</doxygen>

@@ -1,0 +1,100 @@
+<?xml version='1.0' encoding='UTF-8' standalone='no'?>
+<doxygen xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="compound.xsd" version="1.8.5">
+  <compounddef id="structbcm__plp__pm__diag__slicer__offset__s" kind="struct" prot="public">
+    <compoundname>bcm_plp_pm_diag_slicer_offset_s</compoundname>
+    <includes local="no">epdm_bcm_common_defines.h</includes>
+      <sectiondef kind="public-attrib">
+      <memberdef kind="variable" id="structbcm__plp__pm__diag__slicer__offset__s_1ad29b1c11a78fa8183abf4d6a7b487d37" prot="public" static="no" mutable="no">
+        <type>unsigned int</type>
+        <definition>unsigned int bcm_plp_pm_diag_slicer_offset_s::offset_pe</definition>
+        <argsstring></argsstring>
+        <name>offset_pe</name>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_common_defines.h" line="1588" column="1" bodyfile="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_common_defines.h" bodystart="1588" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="variable" id="structbcm__plp__pm__diag__slicer__offset__s_1af1034a0c9e1866fc4940ffabb3411b6b" prot="public" static="no" mutable="no">
+        <type>unsigned int</type>
+        <definition>unsigned int bcm_plp_pm_diag_slicer_offset_s::offset_ze</definition>
+        <argsstring></argsstring>
+        <name>offset_ze</name>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_common_defines.h" line="1589" column="1" bodyfile="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_common_defines.h" bodystart="1589" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="variable" id="structbcm__plp__pm__diag__slicer__offset__s_1adae9aef8f4df5428fc0357b51db5055c" prot="public" static="no" mutable="no">
+        <type>unsigned int</type>
+        <definition>unsigned int bcm_plp_pm_diag_slicer_offset_s::offset_me</definition>
+        <argsstring></argsstring>
+        <name>offset_me</name>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_common_defines.h" line="1590" column="1" bodyfile="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_common_defines.h" bodystart="1590" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="variable" id="structbcm__plp__pm__diag__slicer__offset__s_1ab53f72017f39336dc949628f534df25d" prot="public" static="no" mutable="no">
+        <type>unsigned int</type>
+        <definition>unsigned int bcm_plp_pm_diag_slicer_offset_s::offset_po</definition>
+        <argsstring></argsstring>
+        <name>offset_po</name>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_common_defines.h" line="1591" column="1" bodyfile="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_common_defines.h" bodystart="1591" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="variable" id="structbcm__plp__pm__diag__slicer__offset__s_1aa7c3a42fc534273147ae38be18a527d7" prot="public" static="no" mutable="no">
+        <type>unsigned int</type>
+        <definition>unsigned int bcm_plp_pm_diag_slicer_offset_s::offset_zo</definition>
+        <argsstring></argsstring>
+        <name>offset_zo</name>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_common_defines.h" line="1592" column="1" bodyfile="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_common_defines.h" bodystart="1592" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="variable" id="structbcm__plp__pm__diag__slicer__offset__s_1a9a7eda3fad72e72ea0bc8a937d7a2a4c" prot="public" static="no" mutable="no">
+        <type>unsigned int</type>
+        <definition>unsigned int bcm_plp_pm_diag_slicer_offset_s::offset_mo</definition>
+        <argsstring></argsstring>
+        <name>offset_mo</name>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_common_defines.h" line="1593" column="1" bodyfile="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_common_defines.h" bodystart="1593" bodyend="-1"/>
+      </memberdef>
+      </sectiondef>
+    <briefdescription>
+    </briefdescription>
+    <detaileddescription>
+    </detaileddescription>
+    <location file="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_common_defines.h" line="1587" column="1" bodyfile="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_common_defines.h" bodystart="1587" bodyend="1594"/>
+    <listofallmembers>
+      <member refid="structbcm__plp__pm__diag__slicer__offset__s_1adae9aef8f4df5428fc0357b51db5055c" prot="public" virt="non-virtual"><scope>bcm_plp_pm_diag_slicer_offset_s</scope><name>offset_me</name></member>
+      <member refid="structbcm__plp__pm__diag__slicer__offset__s_1a9a7eda3fad72e72ea0bc8a937d7a2a4c" prot="public" virt="non-virtual"><scope>bcm_plp_pm_diag_slicer_offset_s</scope><name>offset_mo</name></member>
+      <member refid="structbcm__plp__pm__diag__slicer__offset__s_1ad29b1c11a78fa8183abf4d6a7b487d37" prot="public" virt="non-virtual"><scope>bcm_plp_pm_diag_slicer_offset_s</scope><name>offset_pe</name></member>
+      <member refid="structbcm__plp__pm__diag__slicer__offset__s_1ab53f72017f39336dc949628f534df25d" prot="public" virt="non-virtual"><scope>bcm_plp_pm_diag_slicer_offset_s</scope><name>offset_po</name></member>
+      <member refid="structbcm__plp__pm__diag__slicer__offset__s_1af1034a0c9e1866fc4940ffabb3411b6b" prot="public" virt="non-virtual"><scope>bcm_plp_pm_diag_slicer_offset_s</scope><name>offset_ze</name></member>
+      <member refid="structbcm__plp__pm__diag__slicer__offset__s_1aa7c3a42fc534273147ae38be18a527d7" prot="public" virt="non-virtual"><scope>bcm_plp_pm_diag_slicer_offset_s</scope><name>offset_zo</name></member>
+    </listofallmembers>
+  </compounddef>
+</doxygen>

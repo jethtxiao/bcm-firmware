@@ -1,0 +1,4 @@
+<map id="bcm_plp_aperta2_fw_init_params_s" name="bcm_plp_aperta2_fw_init_params_s">
+<area shape="rect" id="node2" href="$structbcm__plp__laneswap__map__s.html" title="bcm_plp_laneswap_map_s" alt="" coords="5,13,201,39"/>
+<area shape="rect" id="node3" href="$structbcm__plp__aperta2__pll__vco__config__s.html" title="bcm_plp_aperta2_pll\l_vco_config_s" alt="" coords="226,5,383,47"/>
+</map>

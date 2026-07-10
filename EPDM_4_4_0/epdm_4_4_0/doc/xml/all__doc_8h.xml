@@ -1,0 +1,19 @@
+<?xml version='1.0' encoding='UTF-8' standalone='no'?>
+<doxygen xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="compound.xsd" version="1.8.5">
+  <compounddef id="all__doc_8h" kind="file">
+    <compoundname>all_doc.h</compoundname>
+    <briefdescription>
+    </briefdescription>
+    <detaileddescription>
+    </detaileddescription>
+    <programlisting>
+<codeline lineno="1"><highlight class="comment">/*</highlight></codeline>
+<codeline lineno="2"><highlight class="comment"><sp/>*<sp/>$Id$</highlight></codeline>
+<codeline lineno="3"><highlight class="comment"><sp/>*<sp/>$Copyright:<sp/>(c)<sp/>2020<sp/>Broadcom.</highlight></codeline>
+<codeline lineno="4"><highlight class="comment"><sp/>*<sp/>Broadcom<sp/>Proprietary<sp/>and<sp/>Confidential.<sp/>All<sp/>rights<sp/>reserved.$</highlight></codeline>
+<codeline lineno="5"><highlight class="comment">*/</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="6"><highlight class="normal"></highlight></codeline>
+    </programlisting>
+    <location file="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/all_doc.h"/>
+  </compounddef>
+</doxygen>

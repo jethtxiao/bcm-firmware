@@ -1,0 +1,58 @@
+<?xml version='1.0' encoding='UTF-8' standalone='no'?>
+<doxygen xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="compound.xsd" version="1.8.5">
+  <compounddef id="structbcm__plp__fec__ber__s" kind="struct" prot="public">
+    <compoundname>bcm_plp_fec_ber_s</compoundname>
+    <includes local="no">epdm_bcm_common_defines.h</includes>
+      <sectiondef kind="public-attrib">
+      <memberdef kind="variable" id="structbcm__plp__fec__ber__s_1ada43ae7d2153956fd7b49e00a1986be1" prot="public" static="no" mutable="no">
+        <type><ref refid="epdm__bcm__common__defines_8h_1a8a22ff71f5e5506303770c93bff7bf9b" kindref="member">plp_float_t</ref></type>
+        <definition>plp_float_t bcm_plp_fec_ber_s::pre_fec_ber</definition>
+        <argsstring></argsstring>
+        <name>pre_fec_ber</name>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+<para>pre fec BER </para>        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_common_defines.h" line="2429" column="1" bodyfile="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_common_defines.h" bodystart="2429" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="variable" id="structbcm__plp__fec__ber__s_1a64ee5c04ae2f393283c0a9b4f5121f4c" prot="public" static="no" mutable="no">
+        <type><ref refid="epdm__bcm__common__defines_8h_1a8a22ff71f5e5506303770c93bff7bf9b" kindref="member">plp_float_t</ref></type>
+        <definition>plp_float_t bcm_plp_fec_ber_s::post_fec_ber</definition>
+        <argsstring></argsstring>
+        <name>post_fec_ber</name>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+<para>post fec BER </para>        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_common_defines.h" line="2430" column="1" bodyfile="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_common_defines.h" bodystart="2430" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="variable" id="structbcm__plp__fec__ber__s_1a831d1f6352e2f4eb4f884c72092e5281" prot="public" static="no" mutable="no">
+        <type><ref refid="epdm__bcm__common__defines_8h_1a8a22ff71f5e5506303770c93bff7bf9b" kindref="member">plp_float_t</ref></type>
+        <definition>plp_float_t bcm_plp_fec_ber_s::post_fec_ber_proj</definition>
+        <argsstring></argsstring>
+        <name>post_fec_ber_proj</name>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+<para>projected post fec BER </para>        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_common_defines.h" line="2431" column="1" bodyfile="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_common_defines.h" bodystart="2431" bodyend="-1"/>
+      </memberdef>
+      </sectiondef>
+    <briefdescription>
+    </briefdescription>
+    <detaileddescription>
+    </detaileddescription>
+    <location file="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_common_defines.h" line="2428" column="1" bodyfile="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_common_defines.h" bodystart="2428" bodyend="2432"/>
+    <listofallmembers>
+      <member refid="structbcm__plp__fec__ber__s_1a64ee5c04ae2f393283c0a9b4f5121f4c" prot="public" virt="non-virtual"><scope>bcm_plp_fec_ber_s</scope><name>post_fec_ber</name></member>
+      <member refid="structbcm__plp__fec__ber__s_1a831d1f6352e2f4eb4f884c72092e5281" prot="public" virt="non-virtual"><scope>bcm_plp_fec_ber_s</scope><name>post_fec_ber_proj</name></member>
+      <member refid="structbcm__plp__fec__ber__s_1ada43ae7d2153956fd7b49e00a1986be1" prot="public" virt="non-virtual"><scope>bcm_plp_fec_ber_s</scope><name>pre_fec_ber</name></member>
+    </listofallmembers>
+  </compounddef>
+</doxygen>

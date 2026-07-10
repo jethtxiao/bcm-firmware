@@ -1,0 +1,58 @@
+<?xml version='1.0' encoding='UTF-8' standalone='no'?>
+<doxygen xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="compound.xsd" version="1.8.5">
+  <compounddef id="structbcm__plp__timesync__pkt__cnt__sel__s" kind="struct" prot="public">
+    <compoundname>bcm_plp_timesync_pkt_cnt_sel_s</compoundname>
+    <includes local="no">epdm_bcm_common_defines.h</includes>
+      <sectiondef kind="public-attrib">
+      <memberdef kind="variable" id="structbcm__plp__timesync__pkt__cnt__sel__s_1a7478cf2d5560091ab109283d008d4a14" prot="public" static="no" mutable="no">
+        <type>unsigned char</type>
+        <definition>unsigned char bcm_plp_timesync_pkt_cnt_sel_s::crc_cnt_sel</definition>
+        <argsstring></argsstring>
+        <name>crc_cnt_sel</name>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+<para>count CRC error packets </para>        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_common_defines.h" line="3491" column="1" bodyfile="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_common_defines.h" bodystart="3491" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="variable" id="structbcm__plp__timesync__pkt__cnt__sel__s_1a9779f0d794527bb585ef25a148e3c3d4" prot="public" static="no" mutable="no">
+        <type>unsigned int</type>
+        <definition>unsigned int bcm_plp_timesync_pkt_cnt_sel_s::tx_pkt_cnt_sel</definition>
+        <argsstring></argsstring>
+        <name>tx_pkt_cnt_sel</name>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+<para>select packet type to be counted on Tx </para>        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_common_defines.h" line="3492" column="1" bodyfile="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_common_defines.h" bodystart="3492" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="variable" id="structbcm__plp__timesync__pkt__cnt__sel__s_1a2bfe10baa204bf200ef00e235b5459b6" prot="public" static="no" mutable="no">
+        <type>unsigned int</type>
+        <definition>unsigned int bcm_plp_timesync_pkt_cnt_sel_s::rx_pkt_cnt_sel</definition>
+        <argsstring></argsstring>
+        <name>rx_pkt_cnt_sel</name>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+<para>select packet type to ve counted on Rx </para>        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_common_defines.h" line="3493" column="1" bodyfile="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_common_defines.h" bodystart="3493" bodyend="-1"/>
+      </memberdef>
+      </sectiondef>
+    <briefdescription>
+    </briefdescription>
+    <detaileddescription>
+<para>PTP 1588 packet count selection </para>    </detaileddescription>
+    <location file="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_common_defines.h" line="3490" column="1" bodyfile="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_common_defines.h" bodystart="3490" bodyend="3494"/>
+    <listofallmembers>
+      <member refid="structbcm__plp__timesync__pkt__cnt__sel__s_1a7478cf2d5560091ab109283d008d4a14" prot="public" virt="non-virtual"><scope>bcm_plp_timesync_pkt_cnt_sel_s</scope><name>crc_cnt_sel</name></member>
+      <member refid="structbcm__plp__timesync__pkt__cnt__sel__s_1a2bfe10baa204bf200ef00e235b5459b6" prot="public" virt="non-virtual"><scope>bcm_plp_timesync_pkt_cnt_sel_s</scope><name>rx_pkt_cnt_sel</name></member>
+      <member refid="structbcm__plp__timesync__pkt__cnt__sel__s_1a9779f0d794527bb585ef25a148e3c3d4" prot="public" virt="non-virtual"><scope>bcm_plp_timesync_pkt_cnt_sel_s</scope><name>tx_pkt_cnt_sel</name></member>
+    </listofallmembers>
+  </compounddef>
+</doxygen>

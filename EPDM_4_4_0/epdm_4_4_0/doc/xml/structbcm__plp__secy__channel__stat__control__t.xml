@@ -1,0 +1,63 @@
+<?xml version='1.0' encoding='UTF-8' standalone='no'?>
+<doxygen xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="compound.xsd" version="1.8.5">
+  <compounddef id="structbcm__plp__secy__channel__stat__control__t" kind="struct" prot="public">
+    <compoundname>bcm_plp_secy_channel_stat_control_t</compoundname>
+    <includes local="no">epdm_bcm_common_sec_defines.h</includes>
+      <sectiondef kind="public-attrib">
+      <memberdef kind="variable" id="structbcm__plp__secy__channel__stat__control__t_1af49f6d4b061576d86fbc7c142c3830dc" prot="public" static="no" mutable="no">
+        <type>unsigned int</type>
+        <definition>unsigned int bcm_plp_secy_channel_stat_control_t::seq_nr_threshold</definition>
+        <argsstring></argsstring>
+        <name>seq_nr_threshold</name>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_common_sec_defines.h" line="2815" column="1" bodyfile="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_common_sec_defines.h" bodystart="2815" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="variable" id="structbcm__plp__secy__channel__stat__control__t_1a92d2845805bfac730dbb69b7833a4a19" prot="public" static="no" mutable="no">
+        <type><ref refid="structbcm__plp__secy__stat__counter__t" kindref="compound">bcm_plp_secy_stat_counter_t</ref></type>
+        <definition>bcm_plp_secy_stat_counter_t bcm_plp_secy_channel_stat_control_t::seq_nr_threshold_64</definition>
+        <argsstring></argsstring>
+        <name>seq_nr_threshold_64</name>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_common_sec_defines.h" line="2816" column="1" bodyfile="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_common_sec_defines.h" bodystart="2816" bodyend="-1"/>
+      </memberdef>
+      </sectiondef>
+    <briefdescription>
+    </briefdescription>
+    <detaileddescription>
+<para>Channel statistics control (thresholds)</para><para><itemizedlist>
+<listitem><para>seq_nr_threshold Outbound sequence number threshold value When non-0 the SecY device will generate a notification to indicate the threshold event which can be used to start the re-keying procedure. The notification will be generated only if it is requested NONE: This is a global parameter for all the SA&apos;s added to one SecY device.</para></listitem>
+</itemizedlist>
+<itemizedlist>
+<listitem><para>seq_nr_threshold_64 Outbound sequence number threshold value for 64-bit packet numbering. </para></listitem>
+</itemizedlist>
+</para>    </detaileddescription>
+    <collaborationgraph>
+      <node id="1397">
+        <label>bcm_plp_secy_stat_counter_t</label>
+        <link refid="structbcm__plp__secy__stat__counter__t"/>
+      </node>
+      <node id="1396">
+        <label>bcm_plp_secy_channel_stat_control_t</label>
+        <link refid="structbcm__plp__secy__channel__stat__control__t"/>
+        <childnode refid="1397" relation="usage">
+          <edgelabel>seq_nr_threshold_64</edgelabel>
+        </childnode>
+      </node>
+    </collaborationgraph>
+    <location file="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_common_sec_defines.h" line="2814" column="1" bodyfile="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_common_sec_defines.h" bodystart="2814" bodyend="2817"/>
+    <listofallmembers>
+      <member refid="structbcm__plp__secy__channel__stat__control__t_1af49f6d4b061576d86fbc7c142c3830dc" prot="public" virt="non-virtual"><scope>bcm_plp_secy_channel_stat_control_t</scope><name>seq_nr_threshold</name></member>
+      <member refid="structbcm__plp__secy__channel__stat__control__t_1a92d2845805bfac730dbb69b7833a4a19" prot="public" virt="non-virtual"><scope>bcm_plp_secy_channel_stat_control_t</scope><name>seq_nr_threshold_64</name></member>
+    </listofallmembers>
+  </compounddef>
+</doxygen>

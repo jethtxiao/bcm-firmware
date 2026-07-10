@@ -1,0 +1,58 @@
+<?xml version='1.0' encoding='UTF-8' standalone='no'?>
+<doxygen xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="compound.xsd" version="1.8.5">
+  <compounddef id="structbcm__plp__logical__lane__map__s" kind="struct" prot="public">
+    <compoundname>bcm_plp_logical_lane_map_s</compoundname>
+    <includes local="no">epdm_bcm_common_defines.h</includes>
+      <sectiondef kind="public-attrib">
+      <memberdef kind="variable" id="structbcm__plp__logical__lane__map__s_1a39b430bb05c121ecff524dc4306570c8" prot="public" static="no" mutable="no">
+        <type>unsigned char</type>
+        <definition>unsigned char bcm_plp_logical_lane_map_s::num_of_lanes</definition>
+        <argsstring></argsstring>
+        <name>num_of_lanes</name>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+<para>Number of elements in lane_map_rx/tx arrays </para>        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_common_defines.h" line="3781" column="1" bodyfile="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_common_defines.h" bodystart="3781" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="variable" id="structbcm__plp__logical__lane__map__s_1ab2a671f2a25d04f3a5e468c0a3b38fe6" prot="public" static="no" mutable="no">
+        <type>unsigned char</type>
+        <definition>unsigned char bcm_plp_logical_lane_map_s::rx_lane_list[16]</definition>
+        <argsstring>[16]</argsstring>
+        <name>rx_lane_list</name>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+<para>rx_lane_list[x]=y means that logical lane x Rx mapped to package lane y Rx </para>        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_common_defines.h" line="3782" column="1" bodyfile="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_common_defines.h" bodystart="3782" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="variable" id="structbcm__plp__logical__lane__map__s_1aef41b5776fc34cc37dd7e5c22dbeba39" prot="public" static="no" mutable="no">
+        <type>unsigned char</type>
+        <definition>unsigned char bcm_plp_logical_lane_map_s::tx_lane_list[16]</definition>
+        <argsstring>[16]</argsstring>
+        <name>tx_lane_list</name>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+<para>tx_lane_list[x]=y means that logical lane x Tx mapped to package lane y Tx </para>        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_common_defines.h" line="3783" column="1" bodyfile="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_common_defines.h" bodystart="3783" bodyend="-1"/>
+      </memberdef>
+      </sectiondef>
+    <briefdescription>
+    </briefdescription>
+    <detaileddescription>
+    </detaileddescription>
+    <location file="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_common_defines.h" line="3780" column="1" bodyfile="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_common_defines.h" bodystart="3780" bodyend="3784"/>
+    <listofallmembers>
+      <member refid="structbcm__plp__logical__lane__map__s_1a39b430bb05c121ecff524dc4306570c8" prot="public" virt="non-virtual"><scope>bcm_plp_logical_lane_map_s</scope><name>num_of_lanes</name></member>
+      <member refid="structbcm__plp__logical__lane__map__s_1ab2a671f2a25d04f3a5e468c0a3b38fe6" prot="public" virt="non-virtual"><scope>bcm_plp_logical_lane_map_s</scope><name>rx_lane_list</name></member>
+      <member refid="structbcm__plp__logical__lane__map__s_1aef41b5776fc34cc37dd7e5c22dbeba39" prot="public" virt="non-virtual"><scope>bcm_plp_logical_lane_map_s</scope><name>tx_lane_list</name></member>
+    </listofallmembers>
+  </compounddef>
+</doxygen>

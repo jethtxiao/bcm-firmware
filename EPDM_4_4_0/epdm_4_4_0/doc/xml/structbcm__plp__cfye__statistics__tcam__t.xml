@@ -1,0 +1,48 @@
+<?xml version='1.0' encoding='UTF-8' standalone='no'?>
+<doxygen xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="compound.xsd" version="1.8.5">
+  <compounddef id="structbcm__plp__cfye__statistics__tcam__t" kind="struct" prot="public">
+    <compoundname>bcm_plp_cfye_statistics_tcam_t</compoundname>
+    <includes local="no">epdm_bcm_common_sec_defines.h</includes>
+      <sectiondef kind="public-attrib">
+      <memberdef kind="variable" id="structbcm__plp__cfye__statistics__tcam__t_1ab78590199f3ecb812c0fe3ebb234f8a3" prot="public" static="no" mutable="no">
+        <type><ref refid="structbcm__plp__cfye__stat__counter__t" kindref="compound">bcm_plp_cfye_stat_counter_t</ref></type>
+        <definition>bcm_plp_cfye_stat_counter_t bcm_plp_cfye_statistics_tcam_t::counter</definition>
+        <argsstring></argsstring>
+        <name>counter</name>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_common_sec_defines.h" line="3234" column="1" bodyfile="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_common_sec_defines.h" bodystart="3234" bodyend="-1"/>
+      </memberdef>
+      </sectiondef>
+    <briefdescription>
+    </briefdescription>
+    <detaileddescription>
+<para>Statistics counter per TCAM entry</para><para><itemizedlist>
+<listitem><para>counter <linebreak/>
+ Statistics counter. <linebreak/>
+</para></listitem>
+</itemizedlist>
+</para>    </detaileddescription>
+    <collaborationgraph>
+      <node id="1209">
+        <label>bcm_plp_cfye_statistics_tcam_t</label>
+        <link refid="structbcm__plp__cfye__statistics__tcam__t"/>
+        <childnode refid="1210" relation="usage">
+          <edgelabel>counter</edgelabel>
+        </childnode>
+      </node>
+      <node id="1210">
+        <label>bcm_plp_cfye_stat_counter_t</label>
+        <link refid="structbcm__plp__cfye__stat__counter__t"/>
+      </node>
+    </collaborationgraph>
+    <location file="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_common_sec_defines.h" line="3233" column="1" bodyfile="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_common_sec_defines.h" bodystart="3233" bodyend="3235"/>
+    <listofallmembers>
+      <member refid="structbcm__plp__cfye__statistics__tcam__t_1ab78590199f3ecb812c0fe3ebb234f8a3" prot="public" virt="non-virtual"><scope>bcm_plp_cfye_statistics_tcam_t</scope><name>counter</name></member>
+    </listofallmembers>
+  </compounddef>
+</doxygen>

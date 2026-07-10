@@ -1,0 +1,122 @@
+<?xml version='1.0' encoding='UTF-8' standalone='no'?>
+<doxygen xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="compound.xsd" version="1.8.5">
+  <compounddef id="structbcm__plp__synce__cfg__s" kind="struct" prot="public">
+    <compoundname>bcm_plp_synce_cfg_s</compoundname>
+    <includes local="no">epdm_bcm_common_defines.h</includes>
+      <sectiondef kind="public-attrib">
+      <memberdef kind="variable" id="structbcm__plp__synce__cfg__s_1af20e68c6d83ac6e39495d75dcf7cb594" prot="public" static="no" mutable="no">
+        <type>unsigned int</type>
+        <definition>unsigned int bcm_plp_synce_cfg_s::clkGenSquelchCfg</definition>
+        <argsstring></argsstring>
+        <name>clkGenSquelchCfg</name>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_common_defines.h" line="3925" column="1" bodyfile="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_common_defines.h" bodystart="3925" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="variable" id="structbcm__plp__synce__cfg__s_1a3864f87456ec60aaa8436537b22bab15" prot="public" static="no" mutable="no">
+        <type>unsigned int</type>
+        <definition>unsigned int bcm_plp_synce_cfg_s::recoveredClkLane</definition>
+        <argsstring></argsstring>
+        <name>recoveredClkLane</name>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_common_defines.h" line="3926" column="1" bodyfile="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_common_defines.h" bodystart="3926" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="variable" id="structbcm__plp__synce__cfg__s_1a2f7518893df47f2a7867872dd5f7a9a7" prot="public" static="no" mutable="no">
+        <type>unsigned int</type>
+        <definition>unsigned int bcm_plp_synce_cfg_s::squelchMonitorLanemap</definition>
+        <argsstring></argsstring>
+        <name>squelchMonitorLanemap</name>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_common_defines.h" line="3927" column="1" bodyfile="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_common_defines.h" bodystart="3927" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="variable" id="structbcm__plp__synce__cfg__s_1a3746b83299ddd7a297bf897a187b6b70" prot="public" static="no" mutable="no">
+        <type>unsigned int</type>
+        <definition>unsigned int bcm_plp_synce_cfg_s::divider</definition>
+        <argsstring></argsstring>
+        <name>divider</name>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_common_defines.h" line="3928" column="1" bodyfile="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_common_defines.h" bodystart="3928" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="variable" id="structbcm__plp__synce__cfg__s_1a74bb19fd24aa94a74a8331b5e3367ba4" prot="public" static="no" mutable="no">
+        <type>unsigned int</type>
+        <definition>unsigned int bcm_plp_synce_cfg_s::rclk_out_pin_sel</definition>
+        <argsstring></argsstring>
+        <name>rclk_out_pin_sel</name>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_common_defines.h" line="3929" column="1" bodyfile="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_common_defines.h" bodystart="3929" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="variable" id="structbcm__plp__synce__cfg__s_1a20e1781d8a2eafbb09a23dc7df252f92" prot="public" static="no" mutable="no">
+        <type>unsigned int</type>
+        <definition>unsigned int bcm_plp_synce_cfg_s::rclk_if_side</definition>
+        <argsstring></argsstring>
+        <name>rclk_if_side</name>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_common_defines.h" line="3930" column="1" bodyfile="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_common_defines.h" bodystart="3930" bodyend="-1"/>
+      </memberdef>
+      </sectiondef>
+    <briefdescription>
+    </briefdescription>
+    <detaileddescription>
+<para>SyncE configuration</para><para><itemizedlist>
+<listitem><para>clkGenSquelchCfg <linebreak/>
+ Recovered Clock Generation enable/disable and Squelch Mode Configuration. Use bcm_plp_clkgen_squelch_cfg_t enum. <linebreak/>
+ </para></listitem>
+<listitem><para>recoveredClkLane <linebreak/>
+ Recovered Clock Lane selection. Use bcm_plp_recovered_clk_lane_t enum. <linebreak/>
+ </para></listitem>
+<listitem><para>squelchMonitorLanemap <linebreak/>
+ Package Lanes that need to be monitored for Loss of Signal or Loss of Line. <linebreak/>
+ </para></listitem>
+<listitem><para>divider <linebreak/>
+ Divider selection to apply on Line/Lane rate before outputting clock. Use bcm_plp_synce_divider_t enum<linebreak/>
+ </para></listitem>
+<listitem><para>rclk_out_pin_sel <linebreak/>
+ Recovered clock output pins are rclk0, rclk1 and rclk2. Use bcm_plp_rclk_pin_sel_t enum<linebreak/>
+ User must select one of the output pins. This is always input<linebreak/>
+ </para></listitem>
+<listitem><para>rclk_if_side <linebreak/>
+ [Output only] Indicates if the recovered clock lane is on line side or system side<linebreak/>
+ 0 : Line side, 1 : System side lanes are used for source of the divider which will be output as one of the rclks<linebreak/>
+</para></listitem>
+</itemizedlist>
+</para>    </detaileddescription>
+    <location file="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_common_defines.h" line="3924" column="1" bodyfile="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_common_defines.h" bodystart="3924" bodyend="3931"/>
+    <listofallmembers>
+      <member refid="structbcm__plp__synce__cfg__s_1af20e68c6d83ac6e39495d75dcf7cb594" prot="public" virt="non-virtual"><scope>bcm_plp_synce_cfg_s</scope><name>clkGenSquelchCfg</name></member>
+      <member refid="structbcm__plp__synce__cfg__s_1a3746b83299ddd7a297bf897a187b6b70" prot="public" virt="non-virtual"><scope>bcm_plp_synce_cfg_s</scope><name>divider</name></member>
+      <member refid="structbcm__plp__synce__cfg__s_1a20e1781d8a2eafbb09a23dc7df252f92" prot="public" virt="non-virtual"><scope>bcm_plp_synce_cfg_s</scope><name>rclk_if_side</name></member>
+      <member refid="structbcm__plp__synce__cfg__s_1a74bb19fd24aa94a74a8331b5e3367ba4" prot="public" virt="non-virtual"><scope>bcm_plp_synce_cfg_s</scope><name>rclk_out_pin_sel</name></member>
+      <member refid="structbcm__plp__synce__cfg__s_1a3864f87456ec60aaa8436537b22bab15" prot="public" virt="non-virtual"><scope>bcm_plp_synce_cfg_s</scope><name>recoveredClkLane</name></member>
+      <member refid="structbcm__plp__synce__cfg__s_1a2f7518893df47f2a7867872dd5f7a9a7" prot="public" virt="non-virtual"><scope>bcm_plp_synce_cfg_s</scope><name>squelchMonitorLanemap</name></member>
+    </listofallmembers>
+  </compounddef>
+</doxygen>

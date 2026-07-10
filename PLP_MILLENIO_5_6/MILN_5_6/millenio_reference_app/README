@@ -1,0 +1,44 @@
+#
+# $Id$
+# $Copyright: (c) 2020 Broadcom.
+# Broadcom Proprietary and Confidential. All rights reserved.$
+#
+
+---------------------------------------------------------------------------
+- README file for millenio reference applicaion                              -
+- Last changes: 2017-02-01                                                -
+---------------------------------------------------------------------------
+
+Description
+-----------
+This README was intended to explain the use of millenio reference application
+
+-> Millenio reference applications are intended to show how to configure millenio using BCM API. 
+This reference application works only under Broadcom test environment.
+
+-> User may not get desired outcome if they try to re-use reference application as-is.
+
+-> Users should feel free to modify the files in this folder for any customization.
+
+-> Please contact Broadcom AE's for further queries on millenio reference application.
+
+P400_RED / m300 forward-loopback application
+---------------------------------------------
+`millenio_reference_app_81724_forward_loopback` is the board bring-up path for
+the corrected BCM81724 orientation.  It performs these operations in order:
+
+1. Loads firmware with `phy_mode_reverse=0` and raw-verifies 0x1E.B1C3 == 0.
+2. Configures system side first as 8x53.125G PAM4, then line side as
+   16x26.5625G NRZ (400G forward gearbox, no on-chip FEC processing).
+3. Clears every PMD loop and enables only line-side Remote PMD loopback across
+   lane mask 0xFFFF, giving a direct RX-to-TX loop on the FPGA-facing pins.
+4. Emits an initial L1 PHY dump, then logs orientation, aggregate link,
+   per-lane PMD lock mask, loopback readback, and TX control every two seconds.
+
+An optional first argument changes the monitor interval in seconds.  Stop with
+SIGINT/SIGTERM; the application intentionally leaves the PHY configured.
+
+The vendor `millenio_common.c` in this package only implements the FTDI test
+adapter.  Its non-FTDI functions return BCM_PM_IF_UNAVAIL.  The m300 firmware's
+real MDIO open/read/write/close implementation must replace those four stubs (or
+the application will fail immediately and say that the MDIO backend is absent).

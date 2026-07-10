@@ -1,0 +1,46 @@
+<?xml version='1.0' encoding='UTF-8' standalone='no'?>
+<doxygen xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="compound.xsd" version="1.8.5">
+  <compounddef id="structbcm__plp__base__t__secy__sc__rule__mtu__check__t" kind="struct" prot="public">
+    <compoundname>bcm_plp_base_t_secy_sc_rule_mtu_check_t</compoundname>
+    <includes local="no">epdm_bcm_base_t_common_sec_defines.h</includes>
+      <sectiondef kind="public-attrib">
+      <memberdef kind="variable" id="structbcm__plp__base__t__secy__sc__rule__mtu__check__t_1a31e5c5c675b53b10549696533a7286b3" prot="public" static="no" mutable="no">
+        <type>unsigned short int</type>
+        <definition>unsigned short int bcm_plp_base_t_secy_sc_rule_mtu_check_t::packet_max_byte_count</definition>
+        <argsstring></argsstring>
+        <name>packet_max_byte_count</name>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+<para>Maximum allowed packet size (in bytes) </para>        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_base_t_common_sec_defines.h" line="846" column="1" bodyfile="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_base_t_common_sec_defines.h" bodystart="846" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="variable" id="structbcm__plp__base__t__secy__sc__rule__mtu__check__t_1af3692a62dce94d2f8f9fcf9b622ada1f" prot="public" static="no" mutable="no">
+        <type>unsigned char</type>
+        <definition>unsigned char bcm_plp_base_t_secy_sc_rule_mtu_check_t::fover_size_drop</definition>
+        <argsstring></argsstring>
+        <name>fover_size_drop</name>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+<para>Action indication, if a packets is longer:<linebreak/>
+true - Drop packet (by corrupting the CRC)<linebreak/>
+false - Pass packet on anyway </para>        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_base_t_common_sec_defines.h" line="851" column="1" bodyfile="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_base_t_common_sec_defines.h" bodystart="851" bodyend="-1"/>
+      </memberdef>
+      </sectiondef>
+    <briefdescription>
+    </briefdescription>
+    <detaileddescription>
+<para>MTU checking rule for packet post-processing of a Secure Channel (egress only) </para>    </detaileddescription>
+    <location file="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_base_t_common_sec_defines.h" line="844" column="1" bodyfile="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_base_t_common_sec_defines.h" bodystart="843" bodyend="853"/>
+    <listofallmembers>
+      <member refid="structbcm__plp__base__t__secy__sc__rule__mtu__check__t_1af3692a62dce94d2f8f9fcf9b622ada1f" prot="public" virt="non-virtual"><scope>bcm_plp_base_t_secy_sc_rule_mtu_check_t</scope><name>fover_size_drop</name></member>
+      <member refid="structbcm__plp__base__t__secy__sc__rule__mtu__check__t_1a31e5c5c675b53b10549696533a7286b3" prot="public" virt="non-virtual"><scope>bcm_plp_base_t_secy_sc_rule_mtu_check_t</scope><name>packet_max_byte_count</name></member>
+    </listofallmembers>
+  </compounddef>
+</doxygen>

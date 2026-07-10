@@ -1,0 +1,100 @@
+<?xml version='1.0' encoding='UTF-8' standalone='no'?>
+<doxygen xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="compound.xsd" version="1.8.5">
+  <compounddef id="structbcm__plp__cfye__mtt__t" kind="struct" prot="public">
+    <compoundname>bcm_plp_cfye_mtt_t</compoundname>
+    <includes local="no">epdm_bcm_common_sec_defines.h</includes>
+      <sectiondef kind="public-attrib">
+      <memberdef kind="variable" id="structbcm__plp__cfye__mtt__t_1a2b9aa3beb69b3ec346c38a12922ac784" prot="public" static="no" mutable="no">
+        <type><ref refid="structbcm__plp__cfye__mtt__keymask__t" kindref="compound">bcm_plp_cfye_mtt_keymask_t</ref></type>
+        <definition>bcm_plp_cfye_mtt_keymask_t bcm_plp_cfye_mtt_t::key</definition>
+        <argsstring></argsstring>
+        <name>key</name>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_common_sec_defines.h" line="3677" column="1" bodyfile="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_common_sec_defines.h" bodystart="3677" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="variable" id="structbcm__plp__cfye__mtt__t_1a7a387896ecf3a4a1115d0a46cb0203af" prot="public" static="no" mutable="no">
+        <type><ref refid="structbcm__plp__cfye__mtt__keymask__t" kindref="compound">bcm_plp_cfye_mtt_keymask_t</ref></type>
+        <definition>bcm_plp_cfye_mtt_keymask_t bcm_plp_cfye_mtt_t::mask</definition>
+        <argsstring></argsstring>
+        <name>mask</name>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_common_sec_defines.h" line="3678" column="1" bodyfile="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_common_sec_defines.h" bodystart="3678" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="variable" id="structbcm__plp__cfye__mtt__t_1a902018889b444edae263cd04e382c038" prot="public" static="no" mutable="no">
+        <type>unsigned int</type>
+        <definition>unsigned int bcm_plp_cfye_mtt_t::ip_addr[4]</definition>
+        <argsstring>[4]</argsstring>
+        <name>ip_addr</name>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_common_sec_defines.h" line="3679" column="1" bodyfile="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_common_sec_defines.h" bodystart="3679" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="variable" id="structbcm__plp__cfye__mtt__t_1a21254105acf287031e1955a38cc4103a" prot="public" static="no" mutable="no">
+        <type>unsigned int</type>
+        <definition>unsigned int bcm_plp_cfye_mtt_t::ip_addr_mask[4]</definition>
+        <argsstring>[4]</argsstring>
+        <name>ip_addr_mask</name>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_common_sec_defines.h" line="3680" column="1" bodyfile="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_common_sec_defines.h" bodystart="3680" bodyend="-1"/>
+      </memberdef>
+      </sectiondef>
+    <briefdescription>
+    </briefdescription>
+    <detaileddescription>
+<para>MTT matching rule data structure</para><para><itemizedlist>
+<listitem><para>key <linebreak/>
+ Sets matching values as specified in <ref refid="structbcm__plp__cfye__mtt__keymask__t" kindref="compound">bcm_plp_cfye_mtt_keymask_t</ref> <linebreak/>
+ </para></listitem>
+<listitem><para>mask <linebreak/>
+ Mask for matching values, can be used to mask out irrelevant Key bits <linebreak/>
+ </para></listitem>
+<listitem><para>ip_addr <linebreak/>
+ IP address (source for egress, destination for ingress) to match. <linebreak/>
+ </para></listitem>
+<listitem><para>ip_addr_mask <linebreak/>
+ Mask for data values, can be used to mask out irrelevant Data bits <linebreak/>
+</para></listitem>
+</itemizedlist>
+</para>    </detaileddescription>
+    <collaborationgraph>
+      <node id="1176">
+        <label>bcm_plp_cfye_mtt_t</label>
+        <link refid="structbcm__plp__cfye__mtt__t"/>
+        <childnode refid="1177" relation="usage">
+          <edgelabel>key</edgelabel>
+          <edgelabel>mask</edgelabel>
+        </childnode>
+      </node>
+      <node id="1177">
+        <label>bcm_plp_cfye_mtt_keymask_t</label>
+        <link refid="structbcm__plp__cfye__mtt__keymask__t"/>
+      </node>
+    </collaborationgraph>
+    <location file="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_common_sec_defines.h" line="3676" column="1" bodyfile="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_common_sec_defines.h" bodystart="3675" bodyend="3681"/>
+    <listofallmembers>
+      <member refid="structbcm__plp__cfye__mtt__t_1a902018889b444edae263cd04e382c038" prot="public" virt="non-virtual"><scope>bcm_plp_cfye_mtt_t</scope><name>ip_addr</name></member>
+      <member refid="structbcm__plp__cfye__mtt__t_1a21254105acf287031e1955a38cc4103a" prot="public" virt="non-virtual"><scope>bcm_plp_cfye_mtt_t</scope><name>ip_addr_mask</name></member>
+      <member refid="structbcm__plp__cfye__mtt__t_1a2b9aa3beb69b3ec346c38a12922ac784" prot="public" virt="non-virtual"><scope>bcm_plp_cfye_mtt_t</scope><name>key</name></member>
+      <member refid="structbcm__plp__cfye__mtt__t_1a7a387896ecf3a4a1115d0a46cb0203af" prot="public" virt="non-virtual"><scope>bcm_plp_cfye_mtt_t</scope><name>mask</name></member>
+    </listofallmembers>
+  </compounddef>
+</doxygen>

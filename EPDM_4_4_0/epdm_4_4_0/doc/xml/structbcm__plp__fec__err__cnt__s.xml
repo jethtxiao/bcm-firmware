@@ -1,0 +1,212 @@
+<?xml version='1.0' encoding='UTF-8' standalone='no'?>
+<doxygen xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="compound.xsd" version="1.8.5">
+  <compounddef id="structbcm__plp__fec__err__cnt__s" kind="struct" prot="public">
+    <compoundname>bcm_plp_fec_err_cnt_s</compoundname>
+    <includes local="no">epdm_bcm_common_defines.h</includes>
+      <sectiondef kind="public-attrib">
+      <memberdef kind="variable" id="structbcm__plp__fec__err__cnt__s_1ac48b3514e5b0da4a066acd9eb423c363" prot="public" static="no" mutable="no">
+        <type>unsigned int</type>
+        <definition>unsigned int bcm_plp_fec_err_cnt_s::ieee_uncorr_cnt</definition>
+        <argsstring></argsstring>
+        <name>ieee_uncorr_cnt</name>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_common_defines.h" line="2352" column="1" bodyfile="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_common_defines.h" bodystart="2352" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="variable" id="structbcm__plp__fec__err__cnt__s_1a2f9ba0384b0d48d27743c312865b55f2" prot="public" static="no" mutable="no">
+        <type>unsigned int</type>
+        <definition>unsigned int bcm_plp_fec_err_cnt_s::ieee_symbols_corr_cnt</definition>
+        <argsstring></argsstring>
+        <name>ieee_symbols_corr_cnt</name>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_common_defines.h" line="2353" column="1" bodyfile="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_common_defines.h" bodystart="2353" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="variable" id="structbcm__plp__fec__err__cnt__s_1a0a8d24b3d547d472ccbeb89be11791cf" prot="public" static="no" mutable="no">
+        <type>unsigned int</type>
+        <definition>unsigned int bcm_plp_fec_err_cnt_s::sys_am_lock</definition>
+        <argsstring></argsstring>
+        <name>sys_am_lock</name>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_common_defines.h" line="2354" column="1" bodyfile="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_common_defines.h" bodystart="2354" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="variable" id="structbcm__plp__fec__err__cnt__s_1aef190c7ecc54f2f8815020f38c7fe7a4" prot="public" static="no" mutable="no">
+        <type>unsigned int</type>
+        <definition>unsigned int bcm_plp_fec_err_cnt_s::line_am_lock</definition>
+        <argsstring></argsstring>
+        <name>line_am_lock</name>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_common_defines.h" line="2355" column="1" bodyfile="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_common_defines.h" bodystart="2355" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="variable" id="structbcm__plp__fec__err__cnt__s_1a5ac09fdacf43caf3ff53b9e416dd3354" prot="public" static="no" mutable="no">
+        <type>unsigned int</type>
+        <definition>unsigned int bcm_plp_fec_err_cnt_s::ieee_kp4_dec_ctrl</definition>
+        <argsstring></argsstring>
+        <name>ieee_kp4_dec_ctrl</name>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_common_defines.h" line="2356" column="1" bodyfile="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_common_defines.h" bodystart="2356" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="variable" id="structbcm__plp__fec__err__cnt__s_1a1dc3b45a5323d4368cc84ea39bafa284" prot="public" static="no" mutable="no">
+        <type>unsigned int</type>
+        <definition>unsigned int bcm_plp_fec_err_cnt_s::ieee_kp4_stat_ctrl</definition>
+        <argsstring></argsstring>
+        <name>ieee_kp4_stat_ctrl</name>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_common_defines.h" line="2357" column="1" bodyfile="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_common_defines.h" bodystart="2357" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="variable" id="structbcm__plp__fec__err__cnt__s_1aa71c60ed824d3b7815b77aea575c9077" prot="public" static="no" mutable="no">
+        <type>unsigned int</type>
+        <definition>unsigned int bcm_plp_fec_err_cnt_s::ieee_fec_lane_mapping</definition>
+        <argsstring></argsstring>
+        <name>ieee_fec_lane_mapping</name>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_common_defines.h" line="2358" column="1" bodyfile="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_common_defines.h" bodystart="2358" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="variable" id="structbcm__plp__fec__err__cnt__s_1a378f57bebd396eda9c628e290c567c41" prot="public" static="no" mutable="no">
+        <type>unsigned int</type>
+        <definition>unsigned int bcm_plp_fec_err_cnt_s::ieee_kp4_hi_ser_th_sp</definition>
+        <argsstring></argsstring>
+        <name>ieee_kp4_hi_ser_th_sp</name>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_common_defines.h" line="2359" column="1" bodyfile="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_common_defines.h" bodystart="2359" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="variable" id="structbcm__plp__fec__err__cnt__s_1a2649046b4ef71d643561c0ed12e3340f" prot="public" static="no" mutable="no">
+        <type><ref refid="epdm__bcm__common__defines_8h_1a3ee1c25876a0e309dec7178685f73f14" kindref="member">plp_uint64_t</ref></type>
+        <definition>plp_uint64_t bcm_plp_fec_err_cnt_s::tot_frame_rev_cnt</definition>
+        <argsstring></argsstring>
+        <name>tot_frame_rev_cnt</name>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_common_defines.h" line="2360" column="1" bodyfile="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_common_defines.h" bodystart="2360" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="variable" id="structbcm__plp__fec__err__cnt__s_1ac943dff7ca1858aa4e3f1803a90dbb8a" prot="public" static="no" mutable="no">
+        <type><ref refid="epdm__bcm__common__defines_8h_1a3ee1c25876a0e309dec7178685f73f14" kindref="member">plp_uint64_t</ref></type>
+        <definition>plp_uint64_t bcm_plp_fec_err_cnt_s::tot_frame_corr_cnt</definition>
+        <argsstring></argsstring>
+        <name>tot_frame_corr_cnt</name>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_common_defines.h" line="2361" column="1" bodyfile="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_common_defines.h" bodystart="2361" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="variable" id="structbcm__plp__fec__err__cnt__s_1a93332be88a76a96092c02e1a7369cb5a" prot="public" static="no" mutable="no">
+        <type><ref refid="epdm__bcm__common__defines_8h_1a3ee1c25876a0e309dec7178685f73f14" kindref="member">plp_uint64_t</ref></type>
+        <definition>plp_uint64_t bcm_plp_fec_err_cnt_s::tot_frame_uncorr_cnt</definition>
+        <argsstring></argsstring>
+        <name>tot_frame_uncorr_cnt</name>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_common_defines.h" line="2362" column="1" bodyfile="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_common_defines.h" bodystart="2362" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="variable" id="structbcm__plp__fec__err__cnt__s_1af7c027e1c42c5b244609bac1708bfb83" prot="public" static="no" mutable="no">
+        <type><ref refid="epdm__bcm__common__defines_8h_1a3ee1c25876a0e309dec7178685f73f14" kindref="member">plp_uint64_t</ref></type>
+        <definition>plp_uint64_t bcm_plp_fec_err_cnt_s::tot_symbols_corr_cnt</definition>
+        <argsstring></argsstring>
+        <name>tot_symbols_corr_cnt</name>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_common_defines.h" line="2363" column="1" bodyfile="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_common_defines.h" bodystart="2363" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="variable" id="structbcm__plp__fec__err__cnt__s_1a48dde5de7259685053bb0c5220b94e95" prot="public" static="no" mutable="no">
+        <type><ref refid="epdm__bcm__common__defines_8h_1a3ee1c25876a0e309dec7178685f73f14" kindref="member">plp_uint64_t</ref></type>
+        <definition>plp_uint64_t bcm_plp_fec_err_cnt_s::tot_bits_corr_cnt[BCM_PLP_FEC_TOT_BITS_CORR_NUM]</definition>
+        <argsstring>[BCM_PLP_FEC_TOT_BITS_CORR_NUM]</argsstring>
+        <name>tot_bits_corr_cnt</name>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_common_defines.h" line="2364" column="1" bodyfile="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_common_defines.h" bodystart="2364" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="variable" id="structbcm__plp__fec__err__cnt__s_1a55d1414d4035936ca69caf1826635c1e" prot="public" static="no" mutable="no">
+        <type><ref refid="epdm__bcm__common__defines_8h_1a3ee1c25876a0e309dec7178685f73f14" kindref="member">plp_uint64_t</ref></type>
+        <definition>plp_uint64_t bcm_plp_fec_err_cnt_s::bcm_plp_tot_frames_err_cnt[BCM_PLP_FEC_TOT_FRAMES_ERR_NUM]</definition>
+        <argsstring>[BCM_PLP_FEC_TOT_FRAMES_ERR_NUM]</argsstring>
+        <name>bcm_plp_tot_frames_err_cnt</name>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_common_defines.h" line="2365" column="1" bodyfile="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_common_defines.h" bodystart="2365" bodyend="-1"/>
+      </memberdef>
+      </sectiondef>
+    <briefdescription>
+    </briefdescription>
+    <detaileddescription>
+<para>FEC status structure to support both KP4 and JFEC </para>    </detaileddescription>
+    <location file="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_common_defines.h" line="2351" column="1" bodyfile="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_common_defines.h" bodystart="2351" bodyend="2366"/>
+    <listofallmembers>
+      <member refid="structbcm__plp__fec__err__cnt__s_1a55d1414d4035936ca69caf1826635c1e" prot="public" virt="non-virtual"><scope>bcm_plp_fec_err_cnt_s</scope><name>bcm_plp_tot_frames_err_cnt</name></member>
+      <member refid="structbcm__plp__fec__err__cnt__s_1aa71c60ed824d3b7815b77aea575c9077" prot="public" virt="non-virtual"><scope>bcm_plp_fec_err_cnt_s</scope><name>ieee_fec_lane_mapping</name></member>
+      <member refid="structbcm__plp__fec__err__cnt__s_1a5ac09fdacf43caf3ff53b9e416dd3354" prot="public" virt="non-virtual"><scope>bcm_plp_fec_err_cnt_s</scope><name>ieee_kp4_dec_ctrl</name></member>
+      <member refid="structbcm__plp__fec__err__cnt__s_1a378f57bebd396eda9c628e290c567c41" prot="public" virt="non-virtual"><scope>bcm_plp_fec_err_cnt_s</scope><name>ieee_kp4_hi_ser_th_sp</name></member>
+      <member refid="structbcm__plp__fec__err__cnt__s_1a1dc3b45a5323d4368cc84ea39bafa284" prot="public" virt="non-virtual"><scope>bcm_plp_fec_err_cnt_s</scope><name>ieee_kp4_stat_ctrl</name></member>
+      <member refid="structbcm__plp__fec__err__cnt__s_1a2f9ba0384b0d48d27743c312865b55f2" prot="public" virt="non-virtual"><scope>bcm_plp_fec_err_cnt_s</scope><name>ieee_symbols_corr_cnt</name></member>
+      <member refid="structbcm__plp__fec__err__cnt__s_1ac48b3514e5b0da4a066acd9eb423c363" prot="public" virt="non-virtual"><scope>bcm_plp_fec_err_cnt_s</scope><name>ieee_uncorr_cnt</name></member>
+      <member refid="structbcm__plp__fec__err__cnt__s_1aef190c7ecc54f2f8815020f38c7fe7a4" prot="public" virt="non-virtual"><scope>bcm_plp_fec_err_cnt_s</scope><name>line_am_lock</name></member>
+      <member refid="structbcm__plp__fec__err__cnt__s_1a0a8d24b3d547d472ccbeb89be11791cf" prot="public" virt="non-virtual"><scope>bcm_plp_fec_err_cnt_s</scope><name>sys_am_lock</name></member>
+      <member refid="structbcm__plp__fec__err__cnt__s_1a48dde5de7259685053bb0c5220b94e95" prot="public" virt="non-virtual"><scope>bcm_plp_fec_err_cnt_s</scope><name>tot_bits_corr_cnt</name></member>
+      <member refid="structbcm__plp__fec__err__cnt__s_1ac943dff7ca1858aa4e3f1803a90dbb8a" prot="public" virt="non-virtual"><scope>bcm_plp_fec_err_cnt_s</scope><name>tot_frame_corr_cnt</name></member>
+      <member refid="structbcm__plp__fec__err__cnt__s_1a2649046b4ef71d643561c0ed12e3340f" prot="public" virt="non-virtual"><scope>bcm_plp_fec_err_cnt_s</scope><name>tot_frame_rev_cnt</name></member>
+      <member refid="structbcm__plp__fec__err__cnt__s_1a93332be88a76a96092c02e1a7369cb5a" prot="public" virt="non-virtual"><scope>bcm_plp_fec_err_cnt_s</scope><name>tot_frame_uncorr_cnt</name></member>
+      <member refid="structbcm__plp__fec__err__cnt__s_1af7c027e1c42c5b244609bac1708bfb83" prot="public" virt="non-virtual"><scope>bcm_plp_fec_err_cnt_s</scope><name>tot_symbols_corr_cnt</name></member>
+    </listofallmembers>
+  </compounddef>
+</doxygen>

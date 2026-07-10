@@ -1,0 +1,68 @@
+<?xml version='1.0' encoding='UTF-8' standalone='no'?>
+<doxygen xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="compound.xsd" version="1.8.5">
+  <compounddef id="structbcm__plp__base__t__secy__non__matching__control__t" kind="struct" prot="public">
+    <compoundname>bcm_plp_base_t_secy_non_matching_control_t</compoundname>
+    <includes local="no">epdm_bcm_base_t_common_sec_defines.h</includes>
+      <sectiondef kind="public-attrib">
+      <memberdef kind="variable" id="structbcm__plp__base__t__secy__non__matching__control__t_1ad234cc0432b26cc24c91ed8c9283f843" prot="public" static="no" mutable="no">
+        <type><ref refid="structbcm__plp__base__t__secy__rules__sa__non__match__t" kindref="compound">bcm_plp_base_t_secy_rules_sa_non_match_t</ref></type>
+        <definition>bcm_plp_base_t_secy_rules_sa_non_match_t bcm_plp_base_t_secy_non_matching_control_t::non_control_drop_bypass</definition>
+        <argsstring></argsstring>
+        <name>non_control_drop_bypass</name>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+<para>Non-matching rules (drop, bypass) Non-control (all vPorts) </para>        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_base_t_common_sec_defines.h" line="1777" column="1" bodyfile="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_base_t_common_sec_defines.h" bodystart="1777" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="variable" id="structbcm__plp__base__t__secy__non__matching__control__t_1a648f766757f870cb39b3c201f16af63d" prot="public" static="no" mutable="no">
+        <type><ref refid="structbcm__plp__base__t__secy__rules__sa__non__match__t" kindref="compound">bcm_plp_base_t_secy_rules_sa_non_match_t</ref></type>
+        <definition>bcm_plp_base_t_secy_rules_sa_non_match_t bcm_plp_base_t_secy_non_matching_control_t::control_drop_bypass</definition>
+        <argsstring></argsstring>
+        <name>control_drop_bypass</name>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+<para>Non-matching rules (drop, bypass) control (all vPorts) </para>        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_base_t_common_sec_defines.h" line="1780" column="1" bodyfile="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_base_t_common_sec_defines.h" bodystart="1780" bodyend="-1"/>
+      </memberdef>
+      </sectiondef>
+    <briefdescription>
+    </briefdescription>
+    <detaileddescription>
+<para>Non matching rule settings </para>    </detaileddescription>
+    <collaborationgraph>
+      <node id="974">
+        <label>bcm_plp_base_t_secy_rules_non_sa_t</label>
+        <link refid="structbcm__plp__base__t__secy__rules__non__sa__t"/>
+      </node>
+      <node id="973">
+        <label>bcm_plp_base_t_secy_rules_sa_non_match_t</label>
+        <link refid="structbcm__plp__base__t__secy__rules__sa__non__match__t"/>
+        <childnode refid="974" relation="usage">
+          <edgelabel>bad_tag</edgelabel>
+          <edgelabel>untagged</edgelabel>
+          <edgelabel>kaY</edgelabel>
+          <edgelabel>tagged</edgelabel>
+        </childnode>
+      </node>
+      <node id="972">
+        <label>bcm_plp_base_t_secy_non_matching_control_t</label>
+        <link refid="structbcm__plp__base__t__secy__non__matching__control__t"/>
+        <childnode refid="973" relation="usage">
+          <edgelabel>control_drop_bypass</edgelabel>
+          <edgelabel>non_control_drop_bypass</edgelabel>
+        </childnode>
+      </node>
+    </collaborationgraph>
+    <location file="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_base_t_common_sec_defines.h" line="1775" column="1" bodyfile="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_base_t_common_sec_defines.h" bodystart="1774" bodyend="1782"/>
+    <listofallmembers>
+      <member refid="structbcm__plp__base__t__secy__non__matching__control__t_1a648f766757f870cb39b3c201f16af63d" prot="public" virt="non-virtual"><scope>bcm_plp_base_t_secy_non_matching_control_t</scope><name>control_drop_bypass</name></member>
+      <member refid="structbcm__plp__base__t__secy__non__matching__control__t_1ad234cc0432b26cc24c91ed8c9283f843" prot="public" virt="non-virtual"><scope>bcm_plp_base_t_secy_non_matching_control_t</scope><name>non_control_drop_bypass</name></member>
+    </listofallmembers>
+  </compounddef>
+</doxygen>

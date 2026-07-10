@@ -1,0 +1,8 @@
+<map id="bcm_plp_secy_sa_t" name="bcm_plp_secy_sa_t">
+<area shape="rect" id="node2" href="$structbcm__plp__secy__sa__i__t.html" title="bcm_plp_secy_sa_i_t" alt="" coords="28,5,187,32"/>
+<area shape="rect" id="node3" href="$structbcm__plp__secy__sa__bd__t.html" title="bcm_plp_secy_sa_bd_t" alt="" coords="22,56,193,83"/>
+<area shape="rect" id="node4" href="$structbcm__plp__secy__sa__ipsec__i__t.html" title="bcm_plp_secy_sa_ipsec_i_t" alt="" coords="7,107,207,133"/>
+<area shape="rect" id="node5" href="$structbcm__plp__secy__sa__e__t.html" title="bcm_plp_secy_sa_e_t" alt="" coords="26,157,189,184"/>
+<area shape="rect" id="node6" href="$structbcm__plp__secy__sa__ipsec__e__t.html" title="bcm_plp_secy_sa_ipsec_e_t" alt="" coords="5,208,209,235"/>
+<area shape="rect" id="node7" href="$structbcm__plp__secy__sa__ca__t.html" title="bcm_plp_secy_sa_ca_t" alt="" coords="22,259,193,285"/>
+</map>

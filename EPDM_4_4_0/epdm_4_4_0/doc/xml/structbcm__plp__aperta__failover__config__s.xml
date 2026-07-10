@@ -1,0 +1,52 @@
+<?xml version='1.0' encoding='UTF-8' standalone='no'?>
+<doxygen xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="compound.xsd" version="1.8.5">
+  <compounddef id="structbcm__plp__aperta__failover__config__s" kind="struct" prot="public">
+    <compoundname>bcm_plp_aperta_failover_config_s</compoundname>
+    <includes local="no">epdm_bcm_common_defines.h</includes>
+      <sectiondef kind="public-attrib">
+      <memberdef kind="variable" id="structbcm__plp__aperta__failover__config__s_1a3d452e774626d6a4fa54ffe6e363c4ad" prot="public" static="no" mutable="no">
+        <type>unsigned int</type>
+        <definition>unsigned int bcm_plp_aperta_failover_config_s::lane_map</definition>
+        <argsstring></argsstring>
+        <name>lane_map</name>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_common_defines.h" line="1138" column="1" bodyfile="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_common_defines.h" bodystart="1138" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="variable" id="structbcm__plp__aperta__failover__config__s_1af3ebcd37450818750cb267524ebe68f6" prot="public" static="no" mutable="no">
+        <type>unsigned int</type>
+        <definition>unsigned int bcm_plp_aperta_failover_config_s::mux_location</definition>
+        <argsstring></argsstring>
+        <name>mux_location</name>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_common_defines.h" line="1139" column="1" bodyfile="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_common_defines.h" bodystart="1139" bodyend="-1"/>
+      </memberdef>
+      </sectiondef>
+    <briefdescription>
+    </briefdescription>
+    <detaileddescription>
+<para>Aperta Failover config</para><para><itemizedlist>
+<listitem><para>lane_map <linebreak/>
+ Lane map of the failover port</para></listitem>
+</itemizedlist>
+<itemizedlist>
+<listitem><para>mux_location <linebreak/>
+ This parameter indicates whether mux needs be enabled before or after MACSEC, 0 : After MACSEC 1 : Before MACSEC </para></listitem>
+</itemizedlist>
+</para>    </detaileddescription>
+    <location file="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_common_defines.h" line="1137" column="1" bodyfile="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_common_defines.h" bodystart="1137" bodyend="1140"/>
+    <listofallmembers>
+      <member refid="structbcm__plp__aperta__failover__config__s_1a3d452e774626d6a4fa54ffe6e363c4ad" prot="public" virt="non-virtual"><scope>bcm_plp_aperta_failover_config_s</scope><name>lane_map</name></member>
+      <member refid="structbcm__plp__aperta__failover__config__s_1af3ebcd37450818750cb267524ebe68f6" prot="public" virt="non-virtual"><scope>bcm_plp_aperta_failover_config_s</scope><name>mux_location</name></member>
+    </listofallmembers>
+  </compounddef>
+</doxygen>

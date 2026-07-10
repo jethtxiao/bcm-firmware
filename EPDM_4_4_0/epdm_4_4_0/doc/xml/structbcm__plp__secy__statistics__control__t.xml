@@ -1,0 +1,222 @@
+<?xml version='1.0' encoding='UTF-8' standalone='no'?>
+<doxygen xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="compound.xsd" version="1.8.5">
+  <compounddef id="structbcm__plp__secy__statistics__control__t" kind="struct" prot="public">
+    <compoundname>bcm_plp_secy_statistics_control_t</compoundname>
+    <includes local="no">epdm_bcm_common_sec_defines.h</includes>
+      <sectiondef kind="public-attrib">
+      <memberdef kind="variable" id="structbcm__plp__secy__statistics__control__t_1a750562416aff62f55d5be78a170f8cf7" prot="public" static="no" mutable="no">
+        <type>unsigned char</type>
+        <definition>unsigned char bcm_plp_secy_statistics_control_t::fauto_stat_cntrs_reset</definition>
+        <argsstring></argsstring>
+        <name>fauto_stat_cntrs_reset</name>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_common_sec_defines.h" line="2787" column="1" bodyfile="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_common_sec_defines.h" bodystart="2787" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="variable" id="structbcm__plp__secy__statistics__control__t_1abb8c12585d167e3367849d98f7617fbc" prot="public" static="no" mutable="no">
+        <type>unsigned int</type>
+        <definition>unsigned int bcm_plp_secy_statistics_control_t::seq_nr_threshold</definition>
+        <argsstring></argsstring>
+        <name>seq_nr_threshold</name>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_common_sec_defines.h" line="2788" column="1" bodyfile="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_common_sec_defines.h" bodystart="2788" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="variable" id="structbcm__plp__secy__statistics__control__t_1a8e735c3f17cf2e558c8ad9758fa10ea2" prot="public" static="no" mutable="no">
+        <type><ref refid="structbcm__plp__secy__stat__counter__t" kindref="compound">bcm_plp_secy_stat_counter_t</ref></type>
+        <definition>bcm_plp_secy_stat_counter_t bcm_plp_secy_statistics_control_t::seq_nr_threshold_64</definition>
+        <argsstring></argsstring>
+        <name>seq_nr_threshold_64</name>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_common_sec_defines.h" line="2789" column="1" bodyfile="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_common_sec_defines.h" bodystart="2789" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="variable" id="structbcm__plp__secy__statistics__control__t_1a488ba904f85d11e04f64027eb1564e3f" prot="public" static="no" mutable="no">
+        <type><ref refid="structbcm__plp__secy__stat__counter__t" kindref="compound">bcm_plp_secy_stat_counter_t</ref></type>
+        <definition>bcm_plp_secy_stat_counter_t bcm_plp_secy_statistics_control_t::sa_count_frame_thr</definition>
+        <argsstring></argsstring>
+        <name>sa_count_frame_thr</name>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_common_sec_defines.h" line="2790" column="1" bodyfile="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_common_sec_defines.h" bodystart="2790" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="variable" id="structbcm__plp__secy__statistics__control__t_1ab7cec664d4a03a525d4287c842d2c834" prot="public" static="no" mutable="no">
+        <type><ref refid="structbcm__plp__secy__stat__counter__t" kindref="compound">bcm_plp_secy_stat_counter_t</ref></type>
+        <definition>bcm_plp_secy_stat_counter_t bcm_plp_secy_statistics_control_t::secy_count_frame_thr</definition>
+        <argsstring></argsstring>
+        <name>secy_count_frame_thr</name>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_common_sec_defines.h" line="2791" column="1" bodyfile="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_common_sec_defines.h" bodystart="2791" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="variable" id="structbcm__plp__secy__statistics__control__t_1a1cd3353ae8c6e9613928c30e1703d330" prot="public" static="no" mutable="no">
+        <type><ref refid="structbcm__plp__secy__stat__counter__t" kindref="compound">bcm_plp_secy_stat_counter_t</ref></type>
+        <definition>bcm_plp_secy_stat_counter_t bcm_plp_secy_statistics_control_t::ifc_count_frame_thr</definition>
+        <argsstring></argsstring>
+        <name>ifc_count_frame_thr</name>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_common_sec_defines.h" line="2792" column="1" bodyfile="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_common_sec_defines.h" bodystart="2792" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="variable" id="structbcm__plp__secy__statistics__control__t_1a7d2c7c7730df5699407d3807af17cd22" prot="public" static="no" mutable="no">
+        <type><ref refid="structbcm__plp__secy__stat__counter__t" kindref="compound">bcm_plp_secy_stat_counter_t</ref></type>
+        <definition>bcm_plp_secy_stat_counter_t bcm_plp_secy_statistics_control_t::ifc1_count_frame_thr</definition>
+        <argsstring></argsstring>
+        <name>ifc1_count_frame_thr</name>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_common_sec_defines.h" line="2793" column="1" bodyfile="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_common_sec_defines.h" bodystart="2793" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="variable" id="structbcm__plp__secy__statistics__control__t_1ab7de8b3105e0188cad7596f249f7a6fc" prot="public" static="no" mutable="no">
+        <type><ref refid="structbcm__plp__secy__stat__counter__t" kindref="compound">bcm_plp_secy_stat_counter_t</ref></type>
+        <definition>bcm_plp_secy_stat_counter_t bcm_plp_secy_statistics_control_t::rx_cam_count_frame_thr</definition>
+        <argsstring></argsstring>
+        <name>rx_cam_count_frame_thr</name>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_common_sec_defines.h" line="2794" column="1" bodyfile="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_common_sec_defines.h" bodystart="2794" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="variable" id="structbcm__plp__secy__statistics__control__t_1ad1667ef7767c400d40ba27fbbbc78a1f" prot="public" static="no" mutable="no">
+        <type><ref refid="structbcm__plp__secy__stat__counter__t" kindref="compound">bcm_plp_secy_stat_counter_t</ref></type>
+        <definition>bcm_plp_secy_stat_counter_t bcm_plp_secy_statistics_control_t::sa_count_octet_thr</definition>
+        <argsstring></argsstring>
+        <name>sa_count_octet_thr</name>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_common_sec_defines.h" line="2795" column="1" bodyfile="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_common_sec_defines.h" bodystart="2795" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="variable" id="structbcm__plp__secy__statistics__control__t_1a4e4c3b2cc476594fd96e25a0c6ffe428" prot="public" static="no" mutable="no">
+        <type><ref refid="structbcm__plp__secy__stat__counter__t" kindref="compound">bcm_plp_secy_stat_counter_t</ref></type>
+        <definition>bcm_plp_secy_stat_counter_t bcm_plp_secy_statistics_control_t::ifc_count_octet_thr</definition>
+        <argsstring></argsstring>
+        <name>ifc_count_octet_thr</name>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_common_sec_defines.h" line="2796" column="1" bodyfile="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_common_sec_defines.h" bodystart="2796" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="variable" id="structbcm__plp__secy__statistics__control__t_1af03c81819ac4898194bf43392a88319a" prot="public" static="no" mutable="no">
+        <type><ref refid="structbcm__plp__secy__stat__counter__t" kindref="compound">bcm_plp_secy_stat_counter_t</ref></type>
+        <definition>bcm_plp_secy_stat_counter_t bcm_plp_secy_statistics_control_t::ifc1_count_octet_thr</definition>
+        <argsstring></argsstring>
+        <name>ifc1_count_octet_thr</name>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_common_sec_defines.h" line="2797" column="1" bodyfile="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_common_sec_defines.h" bodystart="2797" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="variable" id="structbcm__plp__secy__statistics__control__t_1a749bfd72552b128a05eac4c1f02459c5" prot="public" static="no" mutable="no">
+        <type>unsigned char</type>
+        <definition>unsigned char bcm_plp_secy_statistics_control_t::count_inc_dis_ctrl</definition>
+        <argsstring></argsstring>
+        <name>count_inc_dis_ctrl</name>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_common_sec_defines.h" line="2798" column="1" bodyfile="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_common_sec_defines.h" bodystart="2798" bodyend="-1"/>
+      </memberdef>
+      </sectiondef>
+    <briefdescription>
+    </briefdescription>
+    <detaileddescription>
+<para>Device statistics control</para><para><itemizedlist>
+<listitem><para>fauto_stat_cntrs_reset true - statistics counters are automatically reset on a read operation<linebreak/>
+ false - no reset on a read operation </para></listitem>
+<listitem><para>seq_nr_threshold Outbound sequence number threshold value (one global for all SA&apos;s)<linebreak/>
+ When non-0 the SecY device will generate a notification to indicate the threshold event which can be used to start the re-keying procedure.<linebreak/>
+ Note: This is a global parameter for all the SA&apos;s added to one SecY device. </para></listitem>
+<listitem><para>seq_nr_threshold_64 Outbound sequence number threshold value for 64-bit packet numbering </para></listitem>
+<listitem><para>sa_count_frame_thr Threshold for the SA frame counters </para></listitem>
+<listitem><para>secy_count_frame_thr Threshold for the SecY frame counters </para></listitem>
+<listitem><para>ifc_count_frame_thr Threshold for the IFC frame counters </para></listitem>
+<listitem><para>ifc1_count_frame_thr Threshold for the IFC1 frame counters </para></listitem>
+<listitem><para>rx_cam_count_frame_thr Threshold for the RxCAM frame counters </para></listitem>
+<listitem><para>sa_count_octet_thr Threshold for the SA octet counters </para></listitem>
+<listitem><para>ifc_count_octet_thr Threshold for the IFC octet counters </para></listitem>
+<listitem><para>ifc1_count_octet_thr Threshold for the IFC1 octet counters </para></listitem>
+<listitem><para>count_inc_dis_ctrl Counter increment enable control </para></listitem>
+</itemizedlist>
+</para>    </detaileddescription>
+    <collaborationgraph>
+      <node id="1516">
+        <label>bcm_plp_secy_stat_counter_t</label>
+        <link refid="structbcm__plp__secy__stat__counter__t"/>
+      </node>
+      <node id="1515">
+        <label>bcm_plp_secy_statistics_control_t</label>
+        <link refid="structbcm__plp__secy__statistics__control__t"/>
+        <childnode refid="1516" relation="usage">
+          <edgelabel>rx_cam_count_frame_thr</edgelabel>
+          <edgelabel>secy_count_frame_thr</edgelabel>
+          <edgelabel>ifc_count_frame_thr</edgelabel>
+          <edgelabel>sa_count_frame_thr</edgelabel>
+          <edgelabel>sa_count_octet_thr</edgelabel>
+          <edgelabel>ifc1_count_octet_thr</edgelabel>
+          <edgelabel>ifc_count_octet_thr</edgelabel>
+          <edgelabel>ifc1_count_frame_thr</edgelabel>
+          <edgelabel>seq_nr_threshold_64</edgelabel>
+        </childnode>
+      </node>
+    </collaborationgraph>
+    <location file="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_common_sec_defines.h" line="2786" column="1" bodyfile="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_common_sec_defines.h" bodystart="2786" bodyend="2799"/>
+    <listofallmembers>
+      <member refid="structbcm__plp__secy__statistics__control__t_1a749bfd72552b128a05eac4c1f02459c5" prot="public" virt="non-virtual"><scope>bcm_plp_secy_statistics_control_t</scope><name>count_inc_dis_ctrl</name></member>
+      <member refid="structbcm__plp__secy__statistics__control__t_1a750562416aff62f55d5be78a170f8cf7" prot="public" virt="non-virtual"><scope>bcm_plp_secy_statistics_control_t</scope><name>fauto_stat_cntrs_reset</name></member>
+      <member refid="structbcm__plp__secy__statistics__control__t_1a7d2c7c7730df5699407d3807af17cd22" prot="public" virt="non-virtual"><scope>bcm_plp_secy_statistics_control_t</scope><name>ifc1_count_frame_thr</name></member>
+      <member refid="structbcm__plp__secy__statistics__control__t_1af03c81819ac4898194bf43392a88319a" prot="public" virt="non-virtual"><scope>bcm_plp_secy_statistics_control_t</scope><name>ifc1_count_octet_thr</name></member>
+      <member refid="structbcm__plp__secy__statistics__control__t_1a1cd3353ae8c6e9613928c30e1703d330" prot="public" virt="non-virtual"><scope>bcm_plp_secy_statistics_control_t</scope><name>ifc_count_frame_thr</name></member>
+      <member refid="structbcm__plp__secy__statistics__control__t_1a4e4c3b2cc476594fd96e25a0c6ffe428" prot="public" virt="non-virtual"><scope>bcm_plp_secy_statistics_control_t</scope><name>ifc_count_octet_thr</name></member>
+      <member refid="structbcm__plp__secy__statistics__control__t_1ab7de8b3105e0188cad7596f249f7a6fc" prot="public" virt="non-virtual"><scope>bcm_plp_secy_statistics_control_t</scope><name>rx_cam_count_frame_thr</name></member>
+      <member refid="structbcm__plp__secy__statistics__control__t_1a488ba904f85d11e04f64027eb1564e3f" prot="public" virt="non-virtual"><scope>bcm_plp_secy_statistics_control_t</scope><name>sa_count_frame_thr</name></member>
+      <member refid="structbcm__plp__secy__statistics__control__t_1ad1667ef7767c400d40ba27fbbbc78a1f" prot="public" virt="non-virtual"><scope>bcm_plp_secy_statistics_control_t</scope><name>sa_count_octet_thr</name></member>
+      <member refid="structbcm__plp__secy__statistics__control__t_1ab7cec664d4a03a525d4287c842d2c834" prot="public" virt="non-virtual"><scope>bcm_plp_secy_statistics_control_t</scope><name>secy_count_frame_thr</name></member>
+      <member refid="structbcm__plp__secy__statistics__control__t_1abb8c12585d167e3367849d98f7617fbc" prot="public" virt="non-virtual"><scope>bcm_plp_secy_statistics_control_t</scope><name>seq_nr_threshold</name></member>
+      <member refid="structbcm__plp__secy__statistics__control__t_1a8e735c3f17cf2e558c8ad9758fa10ea2" prot="public" virt="non-virtual"><scope>bcm_plp_secy_statistics_control_t</scope><name>seq_nr_threshold_64</name></member>
+    </listofallmembers>
+  </compounddef>
+</doxygen>

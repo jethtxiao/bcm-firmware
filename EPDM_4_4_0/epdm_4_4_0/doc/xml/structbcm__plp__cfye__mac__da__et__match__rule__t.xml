@@ -1,0 +1,52 @@
+<?xml version='1.0' encoding='UTF-8' standalone='no'?>
+<doxygen xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="compound.xsd" version="1.8.5">
+  <compounddef id="structbcm__plp__cfye__mac__da__et__match__rule__t" kind="struct" prot="public">
+    <compoundname>bcm_plp_cfye_mac_da_et_match_rule_t</compoundname>
+    <includes local="no">epdm_bcm_common_sec_defines.h</includes>
+      <sectiondef kind="public-attrib">
+      <memberdef kind="variable" id="structbcm__plp__cfye__mac__da__et__match__rule__t_1a20e163a54ebadffa299bbd66a8c9981b" prot="public" static="no" mutable="no">
+        <type>unsigned char *</type>
+        <definition>unsigned char* bcm_plp_cfye_mac_da_et_match_rule_t::mac_da_p</definition>
+        <argsstring></argsstring>
+        <name>mac_da_p</name>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_common_sec_defines.h" line="565" column="1" bodyfile="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_common_sec_defines.h" bodystart="565" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="variable" id="structbcm__plp__cfye__mac__da__et__match__rule__t_1aa4f46d478c95582ca974c9279264f14b" prot="public" static="no" mutable="no">
+        <type>unsigned short int</type>
+        <definition>unsigned short int bcm_plp_cfye_mac_da_et_match_rule_t::ether_type</definition>
+        <argsstring></argsstring>
+        <name>ether_type</name>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_common_sec_defines.h" line="566" column="1" bodyfile="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_common_sec_defines.h" bodystart="566" bodyend="-1"/>
+      </memberdef>
+      </sectiondef>
+    <briefdescription>
+    </briefdescription>
+    <detaileddescription>
+<para>Packet match rule using MAC destination address and ether_type</para><para><itemizedlist>
+<listitem><para>mac_da_p <linebreak/>
+ MAC destination address, 6 bytes, Set to NULL if not used <linebreak/>
+ </para></listitem>
+<listitem><para>ether_type <linebreak/>
+ ether_type <linebreak/>
+</para></listitem>
+</itemizedlist>
+</para>    </detaileddescription>
+    <location file="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_common_sec_defines.h" line="564" column="1" bodyfile="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_common_sec_defines.h" bodystart="564" bodyend="567"/>
+    <listofallmembers>
+      <member refid="structbcm__plp__cfye__mac__da__et__match__rule__t_1aa4f46d478c95582ca974c9279264f14b" prot="public" virt="non-virtual"><scope>bcm_plp_cfye_mac_da_et_match_rule_t</scope><name>ether_type</name></member>
+      <member refid="structbcm__plp__cfye__mac__da__et__match__rule__t_1a20e163a54ebadffa299bbd66a8c9981b" prot="public" virt="non-virtual"><scope>bcm_plp_cfye_mac_da_et_match_rule_t</scope><name>mac_da_p</name></member>
+    </listofallmembers>
+  </compounddef>
+</doxygen>

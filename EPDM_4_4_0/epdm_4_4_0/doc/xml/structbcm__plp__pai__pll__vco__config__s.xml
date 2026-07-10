@@ -1,0 +1,44 @@
+<?xml version='1.0' encoding='UTF-8' standalone='no'?>
+<doxygen xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="compound.xsd" version="1.8.5">
+  <compounddef id="structbcm__plp__pai__pll__vco__config__s" kind="struct" prot="public">
+    <compoundname>bcm_plp_pai_pll_vco_config_s</compoundname>
+    <includes local="no">epdm_bcm_common_defines.h</includes>
+      <sectiondef kind="public-attrib">
+      <memberdef kind="variable" id="structbcm__plp__pai__pll__vco__config__s_1a72418297b00c77ccd737648d54e8e9b5" prot="public" static="no" mutable="no">
+        <type><ref refid="epdm__bcm__common__defines_8h_1ab1c582e09888ba97f983497a25ad062a" kindref="member">bcm_plp_pll_vco_t</ref></type>
+        <definition>bcm_plp_pll_vco_t bcm_plp_pai_pll_vco_config_s::sys_vco</definition>
+        <argsstring></argsstring>
+        <name>sys_vco</name>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+<para>System side VCO </para>        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_common_defines.h" line="4064" column="1" bodyfile="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_common_defines.h" bodystart="4064" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="variable" id="structbcm__plp__pai__pll__vco__config__s_1afcdba919348ea3df585aecbc20119537" prot="public" static="no" mutable="no">
+        <type><ref refid="epdm__bcm__common__defines_8h_1ab1c582e09888ba97f983497a25ad062a" kindref="member">bcm_plp_pll_vco_t</ref></type>
+        <definition>bcm_plp_pll_vco_t bcm_plp_pai_pll_vco_config_s::line_vco</definition>
+        <argsstring></argsstring>
+        <name>line_vco</name>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+<para>Line Side VCO </para>        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_common_defines.h" line="4065" column="1" bodyfile="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_common_defines.h" bodystart="4065" bodyend="-1"/>
+      </memberdef>
+      </sectiondef>
+    <briefdescription>
+    </briefdescription>
+    <detaileddescription>
+<para>Line and system side VCO selection </para>    </detaileddescription>
+    <location file="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_common_defines.h" line="4063" column="1" bodyfile="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_common_defines.h" bodystart="4063" bodyend="4066"/>
+    <listofallmembers>
+      <member refid="structbcm__plp__pai__pll__vco__config__s_1afcdba919348ea3df585aecbc20119537" prot="public" virt="non-virtual"><scope>bcm_plp_pai_pll_vco_config_s</scope><name>line_vco</name></member>
+      <member refid="structbcm__plp__pai__pll__vco__config__s_1a72418297b00c77ccd737648d54e8e9b5" prot="public" virt="non-virtual"><scope>bcm_plp_pai_pll_vco_config_s</scope><name>sys_vco</name></member>
+    </listofallmembers>
+  </compounddef>
+</doxygen>

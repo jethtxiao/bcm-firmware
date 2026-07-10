@@ -1,0 +1,104 @@
+<?xml version='1.0' encoding='UTF-8' standalone='no'?>
+<doxygen xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="compound.xsd" version="1.8.5">
+  <compounddef id="structbcm__plp__base__t__sec__phy__access__s" kind="struct" prot="public">
+    <compoundname>bcm_plp_base_t_sec_phy_access_s</compoundname>
+    <includes local="no">epdm_bcm_base_t_common_sec_defines.h</includes>
+      <sectiondef kind="public-attrib">
+      <memberdef kind="variable" id="structbcm__plp__base__t__sec__phy__access__s_1a96a2ce073de914543b110ebcdda4cfff" prot="public" static="no" mutable="no">
+        <type><ref refid="epdm__bcm__base__t__common__sec__defines_8h_1a920fe5be15e7c8893b692d9c7a56fc9f" kindref="member">bcm_plp_base_t_access_t</ref></type>
+        <definition>bcm_plp_base_t_access_t bcm_plp_base_t_sec_phy_access_s::phy_info</definition>
+        <argsstring></argsstring>
+        <name>phy_info</name>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_base_t_common_sec_defines.h" line="125" column="1" bodyfile="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_base_t_common_sec_defines.h" bodystart="125" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="variable" id="structbcm__plp__base__t__sec__phy__access__s_1aee335c597e482949ac349bba21fea2d1" prot="public" static="no" mutable="no">
+        <type><ref refid="epdm__bcm__base__t__common__sec__defines_8h_1ad13008f18a674daed6272bf2abb4c484" kindref="member">bcm_plp_base_t_sec_mutex_t</ref></type>
+        <definition>bcm_plp_base_t_sec_mutex_t bcm_plp_base_t_sec_phy_access_s::mutex</definition>
+        <argsstring></argsstring>
+        <name>mutex</name>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+<para>mutex lock for SecY APIs </para>        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_base_t_common_sec_defines.h" line="126" column="1" bodyfile="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_base_t_common_sec_defines.h" bodystart="126" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="variable" id="structbcm__plp__base__t__sec__phy__access__s_1a0d0f5f270e75dd1dae9be619bbe259f2" prot="public" static="no" mutable="no">
+        <type>unsigned int</type>
+        <definition>unsigned int bcm_plp_base_t_sec_phy_access_s::macsec_side</definition>
+        <argsstring></argsstring>
+        <name>macsec_side</name>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_base_t_common_sec_defines.h" line="127" column="1" bodyfile="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_base_t_common_sec_defines.h" bodystart="127" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="variable" id="structbcm__plp__base__t__sec__phy__access__s_1af3af5875d480a2cfec9479a904365783" prot="public" static="no" mutable="no">
+        <type>unsigned int</type>
+        <definition>unsigned int bcm_plp_base_t_sec_phy_access_s::macsec_dev_addr</definition>
+        <argsstring></argsstring>
+        <name>macsec_dev_addr</name>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_base_t_common_sec_defines.h" line="128" column="1" bodyfile="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_base_t_common_sec_defines.h" bodystart="128" bodyend="-1"/>
+      </memberdef>
+      </sectiondef>
+    <briefdescription>
+    </briefdescription>
+    <detaileddescription>
+<para>bcm_plp_base_t_sec_access_t bcm_plp_base_t_sec access struct</para><para><itemizedlist>
+<listitem><para>phy_info bcm_plp_base_t_access_t structure</para></listitem>
+</itemizedlist>
+<itemizedlist>
+<listitem><para>bcm_plp_base_t_sec_mutex_t mutex; mutex lock for SecY</para></listitem>
+</itemizedlist>
+<itemizedlist>
+<listitem><para>macsec_side (input) Device identifier of the classification device to be used.<linebreak/>
+ macsec_side can be &quot;0&quot; or &quot;1&quot; <linebreak/>
+ macsec_side = 1 for Ingress only, <linebreak/>
+ macsec_side = 0 for Egress only </para></listitem>
+</itemizedlist>
+</para>    </detaileddescription>
+    <collaborationgraph>
+      <node id="879">
+        <label>bcm_plp_base_t_access_s</label>
+        <link refid="structbcm__plp__base__t__access__s"/>
+      </node>
+      <node id="880">
+        <label>bcm_plp_base_t_sec_mutex_s</label>
+        <link refid="structbcm__plp__base__t__sec__mutex__s"/>
+      </node>
+      <node id="878">
+        <label>bcm_plp_base_t_sec_phy_access_s</label>
+        <link refid="structbcm__plp__base__t__sec__phy__access__s"/>
+        <childnode refid="879" relation="usage">
+          <edgelabel>phy_info</edgelabel>
+        </childnode>
+        <childnode refid="880" relation="usage">
+          <edgelabel>mutex</edgelabel>
+        </childnode>
+      </node>
+    </collaborationgraph>
+    <location file="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_base_t_common_sec_defines.h" line="124" column="1" bodyfile="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_base_t_common_sec_defines.h" bodystart="124" bodyend="133"/>
+    <listofallmembers>
+      <member refid="structbcm__plp__base__t__sec__phy__access__s_1af3af5875d480a2cfec9479a904365783" prot="public" virt="non-virtual"><scope>bcm_plp_base_t_sec_phy_access_s</scope><name>macsec_dev_addr</name></member>
+      <member refid="structbcm__plp__base__t__sec__phy__access__s_1a0d0f5f270e75dd1dae9be619bbe259f2" prot="public" virt="non-virtual"><scope>bcm_plp_base_t_sec_phy_access_s</scope><name>macsec_side</name></member>
+      <member refid="structbcm__plp__base__t__sec__phy__access__s_1aee335c597e482949ac349bba21fea2d1" prot="public" virt="non-virtual"><scope>bcm_plp_base_t_sec_phy_access_s</scope><name>mutex</name></member>
+      <member refid="structbcm__plp__base__t__sec__phy__access__s_1a96a2ce073de914543b110ebcdda4cfff" prot="public" virt="non-virtual"><scope>bcm_plp_base_t_sec_phy_access_s</scope><name>phy_info</name></member>
+    </listofallmembers>
+  </compounddef>
+</doxygen>

@@ -1,0 +1,85 @@
+<?xml version='1.0' encoding='UTF-8' standalone='no'?>
+<doxygen xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="compound.xsd" version="1.8.5">
+  <compounddef id="structbcm__plp__base__t__secy__snap__llc__parser__t" kind="struct" prot="public">
+    <compoundname>bcm_plp_base_t_secy_snap_llc_parser_t</compoundname>
+    <includes local="no">epdm_bcm_base_t_common_sec_defines.h</includes>
+      <sectiondef kind="public-attrib">
+      <memberdef kind="variable" id="structbcm__plp__base__t__secy__snap__llc__parser__t_1a88562ea6b599953306fc38a881c35256" prot="public" static="no" mutable="no">
+        <type><ref refid="structbcm__plp__base__t__secy__snap__llc__parse__jumbo__t" kindref="compound">bcm_plp_base_t_secy_snap_llc_parse_jumbo_t</ref></type>
+        <definition>bcm_plp_base_t_secy_snap_llc_parse_jumbo_t bcm_plp_base_t_secy_snap_llc_parser_t::jumbo_etype</definition>
+        <argsstring></argsstring>
+        <name>jumbo_etype</name>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+<para>SNAP LLC Jumbo Ethertype </para>        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_base_t_common_sec_defines.h" line="1578" column="1" bodyfile="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_base_t_common_sec_defines.h" bodystart="1578" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="variable" id="structbcm__plp__base__t__secy__snap__llc__parser__t_1afc1a05f7173ad3294fd0d83021e21a77" prot="public" static="no" mutable="no">
+        <type><ref refid="structbcm__plp__base__t__secy__llc__parser__t" kindref="compound">bcm_plp_base_t_secy_llc_parser_t</ref></type>
+        <definition>bcm_plp_base_t_secy_llc_parser_t bcm_plp_base_t_secy_snap_llc_parser_t::llc_parser</definition>
+        <argsstring></argsstring>
+        <name>llc_parser</name>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+<para>LLC Parsing </para>        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_base_t_common_sec_defines.h" line="1581" column="1" bodyfile="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_base_t_common_sec_defines.h" bodystart="1581" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="variable" id="structbcm__plp__base__t__secy__snap__llc__parser__t_1a91dfb97f4858380504a79c2d5a6a481f" prot="public" static="no" mutable="no">
+        <type><ref refid="structbcm__plp__base__t__secy__snap__parser__t" kindref="compound">bcm_plp_base_t_secy_snap_parser_t</ref></type>
+        <definition>bcm_plp_base_t_secy_snap_parser_t bcm_plp_base_t_secy_snap_llc_parser_t::snap_parser</definition>
+        <argsstring></argsstring>
+        <name>snap_parser</name>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+<para>SNAP Parser </para>        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_base_t_common_sec_defines.h" line="1584" column="1" bodyfile="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_base_t_common_sec_defines.h" bodystart="1584" bodyend="-1"/>
+      </memberdef>
+      </sectiondef>
+    <briefdescription>
+    </briefdescription>
+    <detaileddescription>
+<para>LLC/SNAP Parsing control </para>    </detaileddescription>
+    <collaborationgraph>
+      <node id="1065">
+        <label>bcm_plp_base_t_secy_snap_llc_parse_jumbo_t</label>
+        <link refid="structbcm__plp__base__t__secy__snap__llc__parse__jumbo__t"/>
+      </node>
+      <node id="1064">
+        <label>bcm_plp_base_t_secy_llc_parser_t</label>
+        <link refid="structbcm__plp__base__t__secy__llc__parser__t"/>
+      </node>
+      <node id="1062">
+        <label>bcm_plp_base_t_secy_snap_llc_parser_t</label>
+        <link refid="structbcm__plp__base__t__secy__snap__llc__parser__t"/>
+        <childnode refid="1063" relation="usage">
+          <edgelabel>snap_parser</edgelabel>
+        </childnode>
+        <childnode refid="1064" relation="usage">
+          <edgelabel>llc_parser</edgelabel>
+        </childnode>
+        <childnode refid="1065" relation="usage">
+          <edgelabel>jumbo_etype</edgelabel>
+        </childnode>
+      </node>
+      <node id="1063">
+        <label>bcm_plp_base_t_secy_snap_parser_t</label>
+        <link refid="structbcm__plp__base__t__secy__snap__parser__t"/>
+      </node>
+    </collaborationgraph>
+    <location file="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_base_t_common_sec_defines.h" line="1576" column="1" bodyfile="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_base_t_common_sec_defines.h" bodystart="1575" bodyend="1586"/>
+    <listofallmembers>
+      <member refid="structbcm__plp__base__t__secy__snap__llc__parser__t_1a88562ea6b599953306fc38a881c35256" prot="public" virt="non-virtual"><scope>bcm_plp_base_t_secy_snap_llc_parser_t</scope><name>jumbo_etype</name></member>
+      <member refid="structbcm__plp__base__t__secy__snap__llc__parser__t_1afc1a05f7173ad3294fd0d83021e21a77" prot="public" virt="non-virtual"><scope>bcm_plp_base_t_secy_snap_llc_parser_t</scope><name>llc_parser</name></member>
+      <member refid="structbcm__plp__base__t__secy__snap__llc__parser__t_1a91dfb97f4858380504a79c2d5a6a481f" prot="public" virt="non-virtual"><scope>bcm_plp_base_t_secy_snap_llc_parser_t</scope><name>snap_parser</name></member>
+    </listofallmembers>
+  </compounddef>
+</doxygen>

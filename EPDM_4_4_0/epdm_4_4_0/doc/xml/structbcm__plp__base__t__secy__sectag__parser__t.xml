@@ -1,0 +1,142 @@
+<?xml version='1.0' encoding='UTF-8' standalone='no'?>
+<doxygen xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="compound.xsd" version="1.8.5">
+  <compounddef id="structbcm__plp__base__t__secy__sectag__parser__t" kind="struct" prot="public">
+    <compoundname>bcm_plp_base_t_secy_sectag_parser_t</compoundname>
+    <includes local="no">epdm_bcm_base_t_common_sec_defines.h</includes>
+      <sectiondef kind="public-attrib">
+      <memberdef kind="variable" id="structbcm__plp__base__t__secy__sectag__parser__t_1a4f044b8e1b05164af478159b0c5733b3" prot="public" static="no" mutable="no">
+        <type>unsigned char</type>
+        <definition>unsigned char bcm_plp_base_t_secy_sectag_parser_t::fcomp_type</definition>
+        <argsstring></argsstring>
+        <name>fcomp_type</name>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+<para>true - compare ether_type in packet against ether_type value </para>        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_base_t_common_sec_defines.h" line="1338" column="1" bodyfile="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_base_t_common_sec_defines.h" bodystart="1338" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="variable" id="structbcm__plp__base__t__secy__sectag__parser__t_1afa19326768020bfaec55815591a343fb" prot="public" static="no" mutable="no">
+        <type>unsigned char</type>
+        <definition>unsigned char bcm_plp_base_t_secy_sectag_parser_t::fcheck_version</definition>
+        <argsstring></argsstring>
+        <name>fcheck_version</name>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+<para>true - check V (Version) bit to be 0 </para>        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_base_t_common_sec_defines.h" line="1341" column="1" bodyfile="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_base_t_common_sec_defines.h" bodystart="1341" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="variable" id="structbcm__plp__base__t__secy__sectag__parser__t_1a50271a6a98e38f7386bbf938ce8439c9" prot="public" static="no" mutable="no">
+        <type>unsigned char</type>
+        <definition>unsigned char bcm_plp_base_t_secy_sectag_parser_t::fcheck_kay</definition>
+        <argsstring></argsstring>
+        <name>fcheck_kay</name>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+<para>true - check if packet is meant to be handled by KaY (C &amp; E bits) </para>        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_base_t_common_sec_defines.h" line="1344" column="1" bodyfile="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_base_t_common_sec_defines.h" bodystart="1344" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="variable" id="structbcm__plp__base__t__secy__sectag__parser__t_1a07ec36806d31a5206080d1a522211c85" prot="public" static="no" mutable="no">
+        <type>unsigned char</type>
+        <definition>unsigned char bcm_plp_base_t_secy_sectag_parser_t::fcheck_ce</definition>
+        <argsstring></argsstring>
+        <name>fcheck_ce</name>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+<para>true - check illegal C==1 &amp; E==0 flags combinations </para>        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_base_t_common_sec_defines.h" line="1347" column="1" bodyfile="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_base_t_common_sec_defines.h" bodystart="1347" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="variable" id="structbcm__plp__base__t__secy__sectag__parser__t_1a9bd97813fc94619df2709c3a137f891e" prot="public" static="no" mutable="no">
+        <type>unsigned char</type>
+        <definition>unsigned char bcm_plp_base_t_secy_sectag_parser_t::fcheck_sc</definition>
+        <argsstring></argsstring>
+        <name>fcheck_sc</name>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+<para>true - check illegal SC/ES/SCB bit combinations </para>        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_base_t_common_sec_defines.h" line="1350" column="1" bodyfile="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_base_t_common_sec_defines.h" bodystart="1350" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="variable" id="structbcm__plp__base__t__secy__sectag__parser__t_1a3aa7e7c40d4519441bd8cab093190785" prot="public" static="no" mutable="no">
+        <type>unsigned char</type>
+        <definition>unsigned char bcm_plp_base_t_secy_sectag_parser_t::fcheck_sl</definition>
+        <argsstring></argsstring>
+        <name>fcheck_sl</name>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+<para>true - check SL (Short Length) field contents out-of-range </para>        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_base_t_common_sec_defines.h" line="1353" column="1" bodyfile="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_base_t_common_sec_defines.h" bodystart="1353" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="variable" id="structbcm__plp__base__t__secy__sectag__parser__t_1a4f2d494d3dd120964376d2c552a40850" prot="public" static="no" mutable="no">
+        <type>unsigned char</type>
+        <definition>unsigned char bcm_plp_base_t_secy_sectag_parser_t::fcheck_pn</definition>
+        <argsstring></argsstring>
+        <name>fcheck_pn</name>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+<para>true - check PN (Frame number) to be non-zero for all cipher suites and regardless of SA hit </para>        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_base_t_common_sec_defines.h" line="1357" column="1" bodyfile="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_base_t_common_sec_defines.h" bodystart="1357" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="variable" id="structbcm__plp__base__t__secy__sectag__parser__t_1a539eefe2c1e1423e9533af647b4ed017" prot="public" static="no" mutable="no">
+        <type>unsigned char</type>
+        <definition>unsigned char bcm_plp_base_t_secy_sectag_parser_t::fcheck_sl_ext</definition>
+        <argsstring></argsstring>
+        <name>fcheck_sl_ext</name>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+<para>true - extended SL (Short length) check enabled. </para>        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_base_t_common_sec_defines.h" line="1360" column="1" bodyfile="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_base_t_common_sec_defines.h" bodystart="1360" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="variable" id="structbcm__plp__base__t__secy__sectag__parser__t_1a2b72c240695402541ca985eb35c9e639" prot="public" static="no" mutable="no">
+        <type>unsigned short int</type>
+        <definition>unsigned short int bcm_plp_base_t_secy_sectag_parser_t::ether_type</definition>
+        <argsstring></argsstring>
+        <name>ether_type</name>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+<para>ether_type value used for MACsec tag type comparison </para>        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_base_t_common_sec_defines.h" line="1363" column="1" bodyfile="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_base_t_common_sec_defines.h" bodystart="1363" bodyend="-1"/>
+      </memberdef>
+      </sectiondef>
+    <briefdescription>
+    </briefdescription>
+    <detaileddescription>
+<para>MACsec SecTAG parser control </para>    </detaileddescription>
+    <location file="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_base_t_common_sec_defines.h" line="1336" column="1" bodyfile="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_base_t_common_sec_defines.h" bodystart="1335" bodyend="1365"/>
+    <listofallmembers>
+      <member refid="structbcm__plp__base__t__secy__sectag__parser__t_1a2b72c240695402541ca985eb35c9e639" prot="public" virt="non-virtual"><scope>bcm_plp_base_t_secy_sectag_parser_t</scope><name>ether_type</name></member>
+      <member refid="structbcm__plp__base__t__secy__sectag__parser__t_1a07ec36806d31a5206080d1a522211c85" prot="public" virt="non-virtual"><scope>bcm_plp_base_t_secy_sectag_parser_t</scope><name>fcheck_ce</name></member>
+      <member refid="structbcm__plp__base__t__secy__sectag__parser__t_1a50271a6a98e38f7386bbf938ce8439c9" prot="public" virt="non-virtual"><scope>bcm_plp_base_t_secy_sectag_parser_t</scope><name>fcheck_kay</name></member>
+      <member refid="structbcm__plp__base__t__secy__sectag__parser__t_1a4f2d494d3dd120964376d2c552a40850" prot="public" virt="non-virtual"><scope>bcm_plp_base_t_secy_sectag_parser_t</scope><name>fcheck_pn</name></member>
+      <member refid="structbcm__plp__base__t__secy__sectag__parser__t_1a9bd97813fc94619df2709c3a137f891e" prot="public" virt="non-virtual"><scope>bcm_plp_base_t_secy_sectag_parser_t</scope><name>fcheck_sc</name></member>
+      <member refid="structbcm__plp__base__t__secy__sectag__parser__t_1a3aa7e7c40d4519441bd8cab093190785" prot="public" virt="non-virtual"><scope>bcm_plp_base_t_secy_sectag_parser_t</scope><name>fcheck_sl</name></member>
+      <member refid="structbcm__plp__base__t__secy__sectag__parser__t_1a539eefe2c1e1423e9533af647b4ed017" prot="public" virt="non-virtual"><scope>bcm_plp_base_t_secy_sectag_parser_t</scope><name>fcheck_sl_ext</name></member>
+      <member refid="structbcm__plp__base__t__secy__sectag__parser__t_1afa19326768020bfaec55815591a343fb" prot="public" virt="non-virtual"><scope>bcm_plp_base_t_secy_sectag_parser_t</scope><name>fcheck_version</name></member>
+      <member refid="structbcm__plp__base__t__secy__sectag__parser__t_1a4f044b8e1b05164af478159b0c5733b3" prot="public" virt="non-virtual"><scope>bcm_plp_base_t_secy_sectag_parser_t</scope><name>fcomp_type</name></member>
+    </listofallmembers>
+  </compounddef>
+</doxygen>

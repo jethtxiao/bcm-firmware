@@ -1,0 +1,212 @@
+<?xml version='1.0' encoding='UTF-8' standalone='no'?>
+<doxygen xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="compound.xsd" version="1.8.5">
+  <compounddef id="structbcm__plp__fec__rx__status__s" kind="struct" prot="public">
+    <compoundname>bcm_plp_fec_rx_status_s</compoundname>
+    <includes local="no">epdm_bcm_common_defines.h</includes>
+      <sectiondef kind="public-attrib">
+      <memberdef kind="variable" id="structbcm__plp__fec__rx__status__s_1a9363bdeea55a8667140f6dde79dac06a" prot="public" static="no" mutable="no">
+        <type>unsigned char</type>
+        <definition>unsigned char bcm_plp_fec_rx_status_s::igbox_clsn_sticky</definition>
+        <argsstring></argsstring>
+        <name>igbox_clsn_sticky</name>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+<para>NOTE: Not all the members of this structure applicable to all PHY families. Please refer to corresponding user guides for more information one-hot encoded intf-gbox clsn per fec lane - read followed by clear </para>        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_common_defines.h" line="2412" column="1" bodyfile="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_common_defines.h" bodystart="2412" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="variable" id="structbcm__plp__fec__rx__status__s_1aef4ba36b0c1820d4492d447ac1202356" prot="public" static="no" mutable="no">
+        <type>unsigned char</type>
+        <definition>unsigned char bcm_plp_fec_rx_status_s::am_lolock_sticky</definition>
+        <argsstring></argsstring>
+        <name>am_lolock_sticky</name>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+<para>one-hot encoded am_lolock per fec lane - read followed by clear </para>        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_common_defines.h" line="2413" column="1" bodyfile="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_common_defines.h" bodystart="2413" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="variable" id="structbcm__plp__fec__rx__status__s_1a52afa1d3abf6a15b1c49ec832be446a9" prot="public" static="no" mutable="no">
+        <type>unsigned char</type>
+        <definition>unsigned char bcm_plp_fec_rx_status_s::dgbox_clsn_sticky</definition>
+        <argsstring></argsstring>
+        <name>dgbox_clsn_sticky</name>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+<para>dgbox clsn for aggr fec traffic - read followed by clear </para>        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_common_defines.h" line="2414" column="1" bodyfile="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_common_defines.h" bodystart="2414" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="variable" id="structbcm__plp__fec__rx__status__s_1ab39125298d72ab6b3630f4cc77fe15f5" prot="public" static="no" mutable="no">
+        <type>unsigned char</type>
+        <definition>unsigned char bcm_plp_fec_rx_status_s::hi_ser_sticky</definition>
+        <argsstring></argsstring>
+        <name>hi_ser_sticky</name>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+<para>high SER for aggr fec traffic - read followed by clear </para>        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_common_defines.h" line="2415" column="1" bodyfile="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_common_defines.h" bodystart="2415" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="variable" id="structbcm__plp__fec__rx__status__s_1ab4300631adb398d26b93c94976dab577" prot="public" static="no" mutable="no">
+        <type>unsigned char</type>
+        <definition>unsigned char bcm_plp_fec_rx_status_s::xdec_err_sticky</definition>
+        <argsstring></argsstring>
+        <name>xdec_err_sticky</name>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+<para>Xdecoder error for aggr fec traffic - read followed by clear </para>        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_common_defines.h" line="2416" column="1" bodyfile="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_common_defines.h" bodystart="2416" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="variable" id="structbcm__plp__fec__rx__status__s_1a06c416f94b210bd559ad7ff040b71c7d" prot="public" static="no" mutable="no">
+        <type>unsigned char</type>
+        <definition>unsigned char bcm_plp_fec_rx_status_s::fec_link_stat</definition>
+        <argsstring></argsstring>
+        <name>fec_link_stat</name>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+<para>1: link up; 0: link down </para>        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_common_defines.h" line="2417" column="1" bodyfile="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_common_defines.h" bodystart="2417" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="variable" id="structbcm__plp__fec__rx__status__s_1a73c1fcc3e6db73a7c7298f72d139ffc3" prot="public" static="no" mutable="no">
+        <type>unsigned char</type>
+        <definition>unsigned char bcm_plp_fec_rx_status_s::fec_link_stat_sticky</definition>
+        <argsstring></argsstring>
+        <name>fec_link_stat_sticky</name>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+<para>1: link up; 0: link down - read followed by clear </para>        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_common_defines.h" line="2418" column="1" bodyfile="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_common_defines.h" bodystart="2418" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="variable" id="structbcm__plp__fec__rx__status__s_1a50b143b189a69348005344932da26ed0" prot="public" static="no" mutable="no">
+        <type>unsigned int</type>
+        <definition>unsigned int bcm_plp_fec_rx_status_s::intf_gbox_clsn_sticky</definition>
+        <argsstring></argsstring>
+        <name>intf_gbox_clsn_sticky</name>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+<para>one-hot encoded intf-gbox clsn per fec lane - read followed by clear </para>        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_common_defines.h" line="2419" column="1" bodyfile="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_common_defines.h" bodystart="2419" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="variable" id="structbcm__plp__fec__rx__status__s_1afd85f8bf878b81ab9792c8931d469d8e" prot="public" static="no" mutable="no">
+        <type>unsigned int</type>
+        <definition>unsigned int bcm_plp_fec_rx_status_s::am_lo_lock_sticky</definition>
+        <argsstring></argsstring>
+        <name>am_lo_lock_sticky</name>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+<para>one-hot encoded am_lolock per fec lane - read followed by clear </para>        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_common_defines.h" line="2420" column="1" bodyfile="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_common_defines.h" bodystart="2420" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="variable" id="structbcm__plp__fec__rx__status__s_1a4406c068b02a89828514ad0c897a8426" prot="public" static="no" mutable="no">
+        <type>unsigned int</type>
+        <definition>unsigned int bcm_plp_fec_rx_status_s::xdec_gbox_clsn_sticky</definition>
+        <argsstring></argsstring>
+        <name>xdec_gbox_clsn_sticky</name>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+<para>xdec gearbox collison per fec port - read followed by clear </para>        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_common_defines.h" line="2421" column="1" bodyfile="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_common_defines.h" bodystart="2421" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="variable" id="structbcm__plp__fec__rx__status__s_1a127270ef650f41bceb51c0c9918383cc" prot="public" static="no" mutable="no">
+        <type>unsigned int</type>
+        <definition>unsigned int bcm_plp_fec_rx_status_s::xenc_gbox_clsn_sticky</definition>
+        <argsstring></argsstring>
+        <name>xenc_gbox_clsn_sticky</name>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+<para>xenc gearbox collison per fec port - read followed by clear </para>        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_common_defines.h" line="2422" column="1" bodyfile="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_common_defines.h" bodystart="2422" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="variable" id="structbcm__plp__fec__rx__status__s_1afb7daa1a9986099d3cb4480d6c6e8bff" prot="public" static="no" mutable="no">
+        <type>unsigned int</type>
+        <definition>unsigned int bcm_plp_fec_rx_status_s::ogbox_clsn_sticky</definition>
+        <argsstring></argsstring>
+        <name>ogbox_clsn_sticky</name>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+<para>xdec gearbox collison per fec port - read followed by clear </para>        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_common_defines.h" line="2423" column="1" bodyfile="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_common_defines.h" bodystart="2423" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="variable" id="structbcm__plp__fec__rx__status__s_1ab5959a65453721eeadfc57eca9d06770" prot="public" static="no" mutable="no">
+        <type>unsigned int</type>
+        <definition>unsigned int bcm_plp_fec_rx_status_s::fec_algn_lol_sticky</definition>
+        <argsstring></argsstring>
+        <name>fec_algn_lol_sticky</name>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+<para>alignment lol sticky per fec port - read followed by clear </para>        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_common_defines.h" line="2424" column="1" bodyfile="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_common_defines.h" bodystart="2424" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="variable" id="structbcm__plp__fec__rx__status__s_1af17eb7a4b701be73c87e02719350bbd3" prot="public" static="no" mutable="no">
+        <type>unsigned int</type>
+        <definition>unsigned int bcm_plp_fec_rx_status_s::fec_algn_stat</definition>
+        <argsstring></argsstring>
+        <name>fec_algn_stat</name>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+<para>alignment lock live status </para>        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_common_defines.h" line="2425" column="1" bodyfile="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_common_defines.h" bodystart="2425" bodyend="-1"/>
+      </memberdef>
+      </sectiondef>
+    <briefdescription>
+    </briefdescription>
+    <detaileddescription>
+    </detaileddescription>
+    <location file="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_common_defines.h" line="2409" column="1" bodyfile="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_common_defines.h" bodystart="2409" bodyend="2426"/>
+    <listofallmembers>
+      <member refid="structbcm__plp__fec__rx__status__s_1afd85f8bf878b81ab9792c8931d469d8e" prot="public" virt="non-virtual"><scope>bcm_plp_fec_rx_status_s</scope><name>am_lo_lock_sticky</name></member>
+      <member refid="structbcm__plp__fec__rx__status__s_1aef4ba36b0c1820d4492d447ac1202356" prot="public" virt="non-virtual"><scope>bcm_plp_fec_rx_status_s</scope><name>am_lolock_sticky</name></member>
+      <member refid="structbcm__plp__fec__rx__status__s_1a52afa1d3abf6a15b1c49ec832be446a9" prot="public" virt="non-virtual"><scope>bcm_plp_fec_rx_status_s</scope><name>dgbox_clsn_sticky</name></member>
+      <member refid="structbcm__plp__fec__rx__status__s_1ab5959a65453721eeadfc57eca9d06770" prot="public" virt="non-virtual"><scope>bcm_plp_fec_rx_status_s</scope><name>fec_algn_lol_sticky</name></member>
+      <member refid="structbcm__plp__fec__rx__status__s_1af17eb7a4b701be73c87e02719350bbd3" prot="public" virt="non-virtual"><scope>bcm_plp_fec_rx_status_s</scope><name>fec_algn_stat</name></member>
+      <member refid="structbcm__plp__fec__rx__status__s_1a06c416f94b210bd559ad7ff040b71c7d" prot="public" virt="non-virtual"><scope>bcm_plp_fec_rx_status_s</scope><name>fec_link_stat</name></member>
+      <member refid="structbcm__plp__fec__rx__status__s_1a73c1fcc3e6db73a7c7298f72d139ffc3" prot="public" virt="non-virtual"><scope>bcm_plp_fec_rx_status_s</scope><name>fec_link_stat_sticky</name></member>
+      <member refid="structbcm__plp__fec__rx__status__s_1ab39125298d72ab6b3630f4cc77fe15f5" prot="public" virt="non-virtual"><scope>bcm_plp_fec_rx_status_s</scope><name>hi_ser_sticky</name></member>
+      <member refid="structbcm__plp__fec__rx__status__s_1a9363bdeea55a8667140f6dde79dac06a" prot="public" virt="non-virtual"><scope>bcm_plp_fec_rx_status_s</scope><name>igbox_clsn_sticky</name></member>
+      <member refid="structbcm__plp__fec__rx__status__s_1a50b143b189a69348005344932da26ed0" prot="public" virt="non-virtual"><scope>bcm_plp_fec_rx_status_s</scope><name>intf_gbox_clsn_sticky</name></member>
+      <member refid="structbcm__plp__fec__rx__status__s_1afb7daa1a9986099d3cb4480d6c6e8bff" prot="public" virt="non-virtual"><scope>bcm_plp_fec_rx_status_s</scope><name>ogbox_clsn_sticky</name></member>
+      <member refid="structbcm__plp__fec__rx__status__s_1ab4300631adb398d26b93c94976dab577" prot="public" virt="non-virtual"><scope>bcm_plp_fec_rx_status_s</scope><name>xdec_err_sticky</name></member>
+      <member refid="structbcm__plp__fec__rx__status__s_1a4406c068b02a89828514ad0c897a8426" prot="public" virt="non-virtual"><scope>bcm_plp_fec_rx_status_s</scope><name>xdec_gbox_clsn_sticky</name></member>
+      <member refid="structbcm__plp__fec__rx__status__s_1a127270ef650f41bceb51c0c9918383cc" prot="public" virt="non-virtual"><scope>bcm_plp_fec_rx_status_s</scope><name>xenc_gbox_clsn_sticky</name></member>
+    </listofallmembers>
+  </compounddef>
+</doxygen>

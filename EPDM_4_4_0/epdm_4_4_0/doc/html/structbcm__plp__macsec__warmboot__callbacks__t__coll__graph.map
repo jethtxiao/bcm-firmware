@@ -1,0 +1,5 @@
+<map id="bcm_plp_macsec_warmboot_callbacks_t" name="bcm_plp_macsec_warmboot_callbacks_t">
+<area shape="rect" id="node2" href="$structbcm__plp__sec__phy__access__s.html" title="bcm_plp_sec_phy_access_s" alt="" coords="78,95,281,121"/>
+<area shape="rect" id="node3" href="$structbcm__plp__sec__mutex__s.html" title="bcm_plp_sec_mutex_s" alt="" coords="5,5,175,32"/>
+<area shape="rect" id="node4" href="$structbcm__plp__access__s.html" title="bcm_plp_access_s" alt="" coords="199,5,341,32"/>
+</map>

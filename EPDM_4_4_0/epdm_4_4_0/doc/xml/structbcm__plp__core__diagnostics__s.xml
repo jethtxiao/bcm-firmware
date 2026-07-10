@@ -1,0 +1,68 @@
+<?xml version='1.0' encoding='UTF-8' standalone='no'?>
+<doxygen xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="compound.xsd" version="1.8.5">
+  <compounddef id="structbcm__plp__core__diagnostics__s" kind="struct" prot="public">
+    <compoundname>bcm_plp_core_diagnostics_s</compoundname>
+    <includes local="no">epdm_bcm_common_defines.h</includes>
+      <sectiondef kind="public-attrib">
+      <memberdef kind="variable" id="structbcm__plp__core__diagnostics__s_1afed958fe02139fe6ba26930f54e29f51" prot="public" static="no" mutable="no">
+        <type>int</type>
+        <definition>int bcm_plp_core_diagnostics_s::temperature</definition>
+        <argsstring></argsstring>
+        <name>temperature</name>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_common_defines.h" line="1803" column="1" bodyfile="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_common_defines.h" bodystart="1803" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="variable" id="structbcm__plp__core__diagnostics__s_1a9dcb59e1771c09be25d75d95775fb360" prot="public" static="no" mutable="no">
+        <type>unsigned int</type>
+        <definition>unsigned int bcm_plp_core_diagnostics_s::voltage</definition>
+        <argsstring></argsstring>
+        <name>voltage</name>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_common_defines.h" line="1804" column="1" bodyfile="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_common_defines.h" bodystart="1804" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="variable" id="structbcm__plp__core__diagnostics__s_1a7e27c9feb088df418659fba76aa9d77e" prot="public" static="no" mutable="no">
+        <type>unsigned int</type>
+        <definition>unsigned int bcm_plp_core_diagnostics_s::pll_range</definition>
+        <argsstring></argsstring>
+        <name>pll_range</name>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_common_defines.h" line="1805" column="1" bodyfile="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_common_defines.h" bodystart="1805" bodyend="-1"/>
+      </memberdef>
+      </sectiondef>
+    <briefdescription>
+    </briefdescription>
+    <detaileddescription>
+<para>Core diagnostics</para><para><itemizedlist>
+<listitem><para>temperature <linebreak/>
+ Core Temperature in Celcius.<linebreak/>
+</para></listitem>
+<listitem><para>voltage <linebreak/>
+ Core voltage in millivolts(mV). </para></listitem>
+<listitem><para>pll_range <linebreak/>
+ PLL Range value for applicable PHYs. Refer to respective user guide for more details.<linebreak/>
+</para></listitem>
+</itemizedlist>
+</para>    </detaileddescription>
+    <location file="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_common_defines.h" line="1802" column="1" bodyfile="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_common_defines.h" bodystart="1802" bodyend="1806"/>
+    <listofallmembers>
+      <member refid="structbcm__plp__core__diagnostics__s_1a7e27c9feb088df418659fba76aa9d77e" prot="public" virt="non-virtual"><scope>bcm_plp_core_diagnostics_s</scope><name>pll_range</name></member>
+      <member refid="structbcm__plp__core__diagnostics__s_1afed958fe02139fe6ba26930f54e29f51" prot="public" virt="non-virtual"><scope>bcm_plp_core_diagnostics_s</scope><name>temperature</name></member>
+      <member refid="structbcm__plp__core__diagnostics__s_1a9dcb59e1771c09be25d75d95775fb360" prot="public" virt="non-virtual"><scope>bcm_plp_core_diagnostics_s</scope><name>voltage</name></member>
+    </listofallmembers>
+  </compounddef>
+</doxygen>

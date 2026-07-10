@@ -1,0 +1,225 @@
+<?xml version='1.0' encoding='UTF-8' standalone='no'?>
+<doxygen xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="compound.xsd" version="1.8.5">
+  <compounddef id="structbcm__plp__pam4__tx__s" kind="struct" prot="public">
+    <compoundname>bcm_plp_pam4_tx_s</compoundname>
+    <includes local="no">epdm_bcm_common_defines.h</includes>
+      <sectiondef kind="public-attrib">
+      <memberdef kind="variable" id="structbcm__plp__pam4__tx__s_1a34ee149ae17aef18f1be9f83ad0d8f4a" prot="public" static="no" mutable="no">
+        <type>int</type>
+        <definition>int bcm_plp_pam4_tx_s::pre</definition>
+        <argsstring></argsstring>
+        <name>pre</name>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+<para>Pretap value </para>        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_common_defines.h" line="1571" column="1" bodyfile="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_common_defines.h" bodystart="1571" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="variable" id="structbcm__plp__pam4__tx__s_1a527f31f6fa09179684eaeb34c50b01f2" prot="public" static="no" mutable="no">
+        <type>int</type>
+        <definition>int bcm_plp_pam4_tx_s::main</definition>
+        <argsstring></argsstring>
+        <name>main</name>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+<para>Maintap value </para>        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_common_defines.h" line="1572" column="1" bodyfile="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_common_defines.h" bodystart="1572" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="variable" id="structbcm__plp__pam4__tx__s_1a9ae6bd3a18e006671336cf222764e19b" prot="public" static="no" mutable="no">
+        <type>int</type>
+        <definition>int bcm_plp_pam4_tx_s::post</definition>
+        <argsstring></argsstring>
+        <name>post</name>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+<para>Posttap value </para>        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_common_defines.h" line="1573" column="1" bodyfile="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_common_defines.h" bodystart="1573" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="variable" id="structbcm__plp__pam4__tx__s_1ac321dc1d7c20641295b0f6ea3deb13b9" prot="public" static="no" mutable="no">
+        <type>int</type>
+        <definition>int bcm_plp_pam4_tx_s::post2</definition>
+        <argsstring></argsstring>
+        <name>post2</name>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+<para>Post2tap value </para>        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_common_defines.h" line="1574" column="1" bodyfile="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_common_defines.h" bodystart="1574" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="variable" id="structbcm__plp__pam4__tx__s_1ad6a7a22699ac0ea3274f97e538f028b6" prot="public" static="no" mutable="no">
+        <type>int</type>
+        <definition>int bcm_plp_pam4_tx_s::post3</definition>
+        <argsstring></argsstring>
+        <name>post3</name>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+<para>Post3tap value </para>        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_common_defines.h" line="1575" column="1" bodyfile="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_common_defines.h" bodystart="1575" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="variable" id="structbcm__plp__pam4__tx__s_1a495fa113e7080063226167dab091760b" prot="public" static="no" mutable="no">
+        <type>int</type>
+        <definition>int bcm_plp_pam4_tx_s::amp</definition>
+        <argsstring></argsstring>
+        <name>amp</name>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+<para>current value </para>        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_common_defines.h" line="1576" column="1" bodyfile="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_common_defines.h" bodystart="1576" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="variable" id="structbcm__plp__pam4__tx__s_1abb136f3be470034d00cc02cb2bfe7d72" prot="public" static="no" mutable="no">
+        <type>int</type>
+        <definition>int bcm_plp_pam4_tx_s::drivermode</definition>
+        <argsstring></argsstring>
+        <name>drivermode</name>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+<para>drivermode value </para>        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_common_defines.h" line="1577" column="1" bodyfile="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_common_defines.h" bodystart="1577" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="variable" id="structbcm__plp__pam4__tx__s_1abb6936dfb202ceff8980527952a1a03d" prot="public" static="no" mutable="no">
+        <type>int</type>
+        <definition>int bcm_plp_pam4_tx_s::pre2</definition>
+        <argsstring></argsstring>
+        <name>pre2</name>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+<para>Pre2tap value </para>        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_common_defines.h" line="1578" column="1" bodyfile="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_common_defines.h" bodystart="1578" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="variable" id="structbcm__plp__pam4__tx__s_1ab8cc1fe2b6923e7a707fb5706141a5f6" prot="public" static="no" mutable="no">
+        <type><ref refid="epdm__bcm__common__defines_8h_1a4c537e8252a6e00f694a4e7ce2827723" kindref="member">bcm_plp_serdes_tx_tap_mode_t</ref></type>
+        <definition>bcm_plp_serdes_tx_tap_mode_t bcm_plp_pam4_tx_s::serdes_tx_tap_mode</definition>
+        <argsstring></argsstring>
+        <name>serdes_tx_tap_mode</name>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+<para>Number of elements need to be selected based on chip mode </para>        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_common_defines.h" line="1579" column="1" bodyfile="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_common_defines.h" bodystart="1579" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="variable" id="structbcm__plp__pam4__tx__s_1a22cc52863a44bbf8506112c89a848d57" prot="public" static="no" mutable="no">
+        <type><ref refid="epdm__bcm__common__defines_8h_1a368bc7ca42d5cea222923f5f714052ba" kindref="member">bcm_plp_indep_tx_precode_t</ref></type>
+        <definition>bcm_plp_indep_tx_precode_t bcm_plp_pam4_tx_s::tx_precode</definition>
+        <argsstring></argsstring>
+        <name>tx_precode</name>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+<para>Independent mode, TX PRECODE option </para>        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_common_defines.h" line="1580" column="1" bodyfile="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_common_defines.h" bodystart="1580" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="variable" id="structbcm__plp__pam4__tx__s_1a15213182654cfb03112ca19c9cdb0d43" prot="public" static="no" mutable="no">
+        <type>int</type>
+        <definition>int bcm_plp_pam4_tx_s::pre3</definition>
+        <argsstring></argsstring>
+        <name>pre3</name>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_common_defines.h" line="1581" column="1" bodyfile="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_common_defines.h" bodystart="1581" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="variable" id="structbcm__plp__pam4__tx__s_1a7023b1656604d431e76a5db904441c79" prot="public" static="no" mutable="no">
+        <type>int</type>
+        <definition>int bcm_plp_pam4_tx_s::tx_symbol_swap</definition>
+        <argsstring></argsstring>
+        <name>tx_symbol_swap</name>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+<para>Pre3tap value Tx symbol_swap for PAM4 mode: 0- No swap 1- Swap </para>        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_common_defines.h" line="1582" column="1" bodyfile="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_common_defines.h" bodystart="1582" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="variable" id="structbcm__plp__pam4__tx__s_1af8cdcc6ace763039e31c9e4c467e2d9d" prot="public" static="no" mutable="no">
+        <type>int</type>
+        <definition>int bcm_plp_pam4_tx_s::tx_graycode</definition>
+        <argsstring></argsstring>
+        <name>tx_graycode</name>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+<para>Tx gray code enable for PAM4 mode: 0- Disable; 1- Enable </para>        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_common_defines.h" line="1583" column="1" bodyfile="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_common_defines.h" bodystart="1583" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="variable" id="structbcm__plp__pam4__tx__s_1ab2c1e8b7b2413112d8eb1f4b0903e4c2" prot="public" static="no" mutable="no">
+        <type><ref refid="epdm__bcm__common__defines_8h_1ae8ab4243528f214b3c7a6f589fd02547" kindref="member">bcm_plp_value_override_t</ref></type>
+        <definition>bcm_plp_value_override_t bcm_plp_pam4_tx_s::tx_pi_freq_override</definition>
+        <argsstring></argsstring>
+        <name>tx_pi_freq_override</name>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+<para>TX Phase interpolator frequency override </para>        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_common_defines.h" line="1584" column="1" bodyfile="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_common_defines.h" bodystart="1584" bodyend="-1"/>
+      </memberdef>
+      </sectiondef>
+    <briefdescription>
+    </briefdescription>
+    <detaileddescription>
+    </detaileddescription>
+    <collaborationgraph>
+      <node id="1337">
+        <label>bcm_plp_pam4_tx_s</label>
+        <link refid="structbcm__plp__pam4__tx__s"/>
+        <childnode refid="1338" relation="usage">
+          <edgelabel>tx_pi_freq_override</edgelabel>
+        </childnode>
+      </node>
+      <node id="1338">
+        <label>bcm_plp_value_override_s</label>
+        <link refid="structbcm__plp__value__override__s"/>
+      </node>
+    </collaborationgraph>
+    <location file="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_common_defines.h" line="1570" column="1" bodyfile="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_common_defines.h" bodystart="1570" bodyend="1585"/>
+    <listofallmembers>
+      <member refid="structbcm__plp__pam4__tx__s_1a495fa113e7080063226167dab091760b" prot="public" virt="non-virtual"><scope>bcm_plp_pam4_tx_s</scope><name>amp</name></member>
+      <member refid="structbcm__plp__pam4__tx__s_1abb136f3be470034d00cc02cb2bfe7d72" prot="public" virt="non-virtual"><scope>bcm_plp_pam4_tx_s</scope><name>drivermode</name></member>
+      <member refid="structbcm__plp__pam4__tx__s_1a527f31f6fa09179684eaeb34c50b01f2" prot="public" virt="non-virtual"><scope>bcm_plp_pam4_tx_s</scope><name>main</name></member>
+      <member refid="structbcm__plp__pam4__tx__s_1a9ae6bd3a18e006671336cf222764e19b" prot="public" virt="non-virtual"><scope>bcm_plp_pam4_tx_s</scope><name>post</name></member>
+      <member refid="structbcm__plp__pam4__tx__s_1ac321dc1d7c20641295b0f6ea3deb13b9" prot="public" virt="non-virtual"><scope>bcm_plp_pam4_tx_s</scope><name>post2</name></member>
+      <member refid="structbcm__plp__pam4__tx__s_1ad6a7a22699ac0ea3274f97e538f028b6" prot="public" virt="non-virtual"><scope>bcm_plp_pam4_tx_s</scope><name>post3</name></member>
+      <member refid="structbcm__plp__pam4__tx__s_1a34ee149ae17aef18f1be9f83ad0d8f4a" prot="public" virt="non-virtual"><scope>bcm_plp_pam4_tx_s</scope><name>pre</name></member>
+      <member refid="structbcm__plp__pam4__tx__s_1abb6936dfb202ceff8980527952a1a03d" prot="public" virt="non-virtual"><scope>bcm_plp_pam4_tx_s</scope><name>pre2</name></member>
+      <member refid="structbcm__plp__pam4__tx__s_1a15213182654cfb03112ca19c9cdb0d43" prot="public" virt="non-virtual"><scope>bcm_plp_pam4_tx_s</scope><name>pre3</name></member>
+      <member refid="structbcm__plp__pam4__tx__s_1ab8cc1fe2b6923e7a707fb5706141a5f6" prot="public" virt="non-virtual"><scope>bcm_plp_pam4_tx_s</scope><name>serdes_tx_tap_mode</name></member>
+      <member refid="structbcm__plp__pam4__tx__s_1af8cdcc6ace763039e31c9e4c467e2d9d" prot="public" virt="non-virtual"><scope>bcm_plp_pam4_tx_s</scope><name>tx_graycode</name></member>
+      <member refid="structbcm__plp__pam4__tx__s_1ab2c1e8b7b2413112d8eb1f4b0903e4c2" prot="public" virt="non-virtual"><scope>bcm_plp_pam4_tx_s</scope><name>tx_pi_freq_override</name></member>
+      <member refid="structbcm__plp__pam4__tx__s_1a22cc52863a44bbf8506112c89a848d57" prot="public" virt="non-virtual"><scope>bcm_plp_pam4_tx_s</scope><name>tx_precode</name></member>
+      <member refid="structbcm__plp__pam4__tx__s_1a7023b1656604d431e76a5db904441c79" prot="public" virt="non-virtual"><scope>bcm_plp_pam4_tx_s</scope><name>tx_symbol_swap</name></member>
+    </listofallmembers>
+  </compounddef>
+</doxygen>

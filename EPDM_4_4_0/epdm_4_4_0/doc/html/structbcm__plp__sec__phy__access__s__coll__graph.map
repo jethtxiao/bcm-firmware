@@ -1,0 +1,4 @@
+<map id="bcm_plp_sec_phy_access_s" name="bcm_plp_sec_phy_access_s">
+<area shape="rect" id="node2" href="$structbcm__plp__sec__mutex__s.html" title="bcm_plp_sec_mutex_s" alt="" coords="5,5,175,32"/>
+<area shape="rect" id="node3" href="$structbcm__plp__access__s.html" title="bcm_plp_access_s" alt="" coords="199,5,341,32"/>
+</map>

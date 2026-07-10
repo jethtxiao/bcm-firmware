@@ -1,0 +1,100 @@
+<?xml version='1.0' encoding='UTF-8' standalone='no'?>
+<doxygen xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="compound.xsd" version="1.8.5">
+  <compounddef id="structbcm__plp__cfye__ecc__status__t" kind="struct" prot="public">
+    <compoundname>bcm_plp_cfye_ecc_status_t</compoundname>
+    <includes local="no">epdm_bcm_common_sec_defines.h</includes>
+      <sectiondef kind="public-attrib">
+      <memberdef kind="variable" id="structbcm__plp__cfye__ecc__status__t_1a4c3cbe4412fe482b9ec56d517ef8d434" prot="public" static="no" mutable="no">
+        <type>unsigned int</type>
+        <definition>unsigned int bcm_plp_cfye_ecc_status_t::correctable_count</definition>
+        <argsstring></argsstring>
+        <name>correctable_count</name>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_common_sec_defines.h" line="3204" column="1" bodyfile="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_common_sec_defines.h" bodystart="3204" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="variable" id="structbcm__plp__cfye__ecc__status__t_1a7eb8b03989015edc6b7bf2643aa6d0e1" prot="public" static="no" mutable="no">
+        <type>unsigned int</type>
+        <definition>unsigned int bcm_plp_cfye_ecc_status_t::uncorrectable_count</definition>
+        <argsstring></argsstring>
+        <name>uncorrectable_count</name>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_common_sec_defines.h" line="3205" column="1" bodyfile="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_common_sec_defines.h" bodystart="3205" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="variable" id="structbcm__plp__cfye__ecc__status__t_1a5a02b27507ab348ebf482038d743f4b8" prot="public" static="no" mutable="no">
+        <type>unsigned char</type>
+        <definition>unsigned char bcm_plp_cfye_ecc_status_t::fcorrectable_thr</definition>
+        <argsstring></argsstring>
+        <name>fcorrectable_thr</name>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_common_sec_defines.h" line="3206" column="1" bodyfile="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_common_sec_defines.h" bodystart="3206" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="variable" id="structbcm__plp__cfye__ecc__status__t_1a819f4e2bc4ca41b844b85bd1793256ba" prot="public" static="no" mutable="no">
+        <type>unsigned char</type>
+        <definition>unsigned char bcm_plp_cfye_ecc_status_t::funcorrectable_thr</definition>
+        <argsstring></argsstring>
+        <name>funcorrectable_thr</name>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_common_sec_defines.h" line="3207" column="1" bodyfile="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_common_sec_defines.h" bodystart="3207" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="variable" id="structbcm__plp__cfye__ecc__status__t_1a833f24a74fe8ff219eef5e80d0139c7b" prot="public" static="no" mutable="no">
+        <type>struct bcm_plp_cfye_ecc_status_t::@3</type>
+        <definition>struct bcm_plp_cfye_ecc_status_t::@3  bcm_plp_cfye_ecc_status_t::Counters[BCM_PLP_CFYE_ECC_NOF_STATUS_COUNTERS]</definition>
+        <argsstring>[BCM_PLP_CFYE_ECC_NOF_STATUS_COUNTERS]</argsstring>
+        <name>Counters</name>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_common_sec_defines.h" line="3208" column="1"/>
+      </memberdef>
+      </sectiondef>
+    <briefdescription>
+    </briefdescription>
+    <detaileddescription>
+<para>CfyE ECC error status. Array of status records per status counter</para><para><itemizedlist>
+<listitem><para>correctable_count <linebreak/>
+ Number of correctable errors. <linebreak/>
+ </para></listitem>
+<listitem><para>uncorrectable_count <linebreak/>
+ Number of uncorrectable errors. <linebreak/>
+ </para></listitem>
+<listitem><para>fcorrectable_thr <linebreak/>
+ Threshold for correctable errors exceeded. <linebreak/>
+ </para></listitem>
+<listitem><para>funcorrectable_thr <linebreak/>
+ Threshold for uncorrectable errors exceeded. <linebreak/>
+</para></listitem>
+</itemizedlist>
+</para>    </detaileddescription>
+    <location file="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_common_sec_defines.h" line="3202" column="1" bodyfile="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_common_sec_defines.h" bodystart="3202" bodyend="3209"/>
+    <listofallmembers>
+      <member refid="structbcm__plp__cfye__ecc__status__t_1a4c3cbe4412fe482b9ec56d517ef8d434" prot="public" virt="non-virtual"><scope>bcm_plp_cfye_ecc_status_t</scope><name>correctable_count</name></member>
+      <member refid="structbcm__plp__cfye__ecc__status__t_1a833f24a74fe8ff219eef5e80d0139c7b" prot="public" virt="non-virtual"><scope>bcm_plp_cfye_ecc_status_t</scope><name>Counters</name></member>
+      <member refid="structbcm__plp__cfye__ecc__status__t_1a5a02b27507ab348ebf482038d743f4b8" prot="public" virt="non-virtual"><scope>bcm_plp_cfye_ecc_status_t</scope><name>fcorrectable_thr</name></member>
+      <member refid="structbcm__plp__cfye__ecc__status__t_1a819f4e2bc4ca41b844b85bd1793256ba" prot="public" virt="non-virtual"><scope>bcm_plp_cfye_ecc_status_t</scope><name>funcorrectable_thr</name></member>
+      <member refid="structbcm__plp__cfye__ecc__status__t_1a7eb8b03989015edc6b7bf2643aa6d0e1" prot="public" virt="non-virtual"><scope>bcm_plp_cfye_ecc_status_t</scope><name>uncorrectable_count</name></member>
+    </listofallmembers>
+  </compounddef>
+</doxygen>

@@ -1,0 +1,131 @@
+<?xml version='1.0' encoding='UTF-8' standalone='no'?>
+<doxygen xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="compound.xsd" version="1.8.5">
+  <compounddef id="structbcm__plp__cfye__rule__t" kind="struct" prot="public">
+    <compoundname>bcm_plp_cfye_rule_t</compoundname>
+    <includes local="no">epdm_bcm_common_sec_defines.h</includes>
+      <sectiondef kind="public-attrib">
+      <memberdef kind="variable" id="structbcm__plp__cfye__rule__t_1aca6f46554f7629c86f037c6bffb379eb" prot="public" static="no" mutable="no">
+        <type><ref refid="structbcm__plp__cfye__rule__key__mask__t" kindref="compound">bcm_plp_cfye_rule_key_mask_t</ref></type>
+        <definition>bcm_plp_cfye_rule_key_mask_t bcm_plp_cfye_rule_t::key</definition>
+        <argsstring></argsstring>
+        <name>key</name>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_common_sec_defines.h" line="1074" column="1" bodyfile="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_common_sec_defines.h" bodystart="1074" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="variable" id="structbcm__plp__cfye__rule__t_1aef10f2a8f78202f81182ccdfcdbfa8cf" prot="public" static="no" mutable="no">
+        <type><ref refid="structbcm__plp__cfye__rule__key__mask__t" kindref="compound">bcm_plp_cfye_rule_key_mask_t</ref></type>
+        <definition>bcm_plp_cfye_rule_key_mask_t bcm_plp_cfye_rule_t::mask</definition>
+        <argsstring></argsstring>
+        <name>mask</name>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_common_sec_defines.h" line="1075" column="1" bodyfile="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_common_sec_defines.h" bodystart="1075" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="variable" id="structbcm__plp__cfye__rule__t_1a6f44bb397af6f74709af87d91c9588e1" prot="public" static="no" mutable="no">
+        <type>unsigned int</type>
+        <definition>unsigned int bcm_plp_cfye_rule_t::data[BCM_PLP_CFYE_RULE_NON_CTRL_WORD_COUNT]</definition>
+        <argsstring>[BCM_PLP_CFYE_RULE_NON_CTRL_WORD_COUNT]</argsstring>
+        <name>data</name>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_common_sec_defines.h" line="1076" column="1" bodyfile="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_common_sec_defines.h" bodystart="1076" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="variable" id="structbcm__plp__cfye__rule__t_1abf2013f0949fbffe8c30c795c9588072" prot="public" static="no" mutable="no">
+        <type>unsigned int</type>
+        <definition>unsigned int bcm_plp_cfye_rule_t::data_mask[BCM_PLP_CFYE_RULE_NON_CTRL_WORD_COUNT]</definition>
+        <argsstring>[BCM_PLP_CFYE_RULE_NON_CTRL_WORD_COUNT]</argsstring>
+        <name>data_mask</name>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_common_sec_defines.h" line="1077" column="1" bodyfile="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_common_sec_defines.h" bodystart="1077" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="variable" id="structbcm__plp__cfye__rule__t_1a45c108eb125e3e32458fc83ab9a0cf42" prot="public" static="no" mutable="no">
+        <type><ref refid="structbcm__plp__cfye__rule__policy__t" kindref="compound">bcm_plp_cfye_rule_policy_t</ref></type>
+        <definition>bcm_plp_cfye_rule_policy_t bcm_plp_cfye_rule_t::policy</definition>
+        <argsstring></argsstring>
+        <name>policy</name>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_common_sec_defines.h" line="1078" column="1" bodyfile="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_common_sec_defines.h" bodystart="1078" bodyend="-1"/>
+      </memberdef>
+      </sectiondef>
+    <briefdescription>
+    </briefdescription>
+    <detaileddescription>
+<para>vPort matching rule data structure</para><para><itemizedlist>
+<listitem><para>key <linebreak/>
+ Sets matching values as specified in <ref refid="structbcm__plp__cfye__rule__key__mask__t" kindref="compound">bcm_plp_cfye_rule_key_mask_t</ref> <linebreak/>
+ </para></listitem>
+<listitem><para>mask <linebreak/>
+ Mask for matching values, can be used to mask out irrelevant key bits <linebreak/>
+ </para></listitem>
+<listitem><para>data <linebreak/>
+ Data[0] : MAC Destination Address least significant bytes (3..0) <linebreak/>
+ Data[1] : MAC Destination Address most significant bytes (5, 4) <linebreak/>
+ For IPsec:<linebreak/>
+ Data[2] : SPI in network byte order (6)<linebreak/>
+ Data[3] : [35:32] : MyTunnelId. [55:36] : Write zeroes and ignore on read<linebreak/>
+ For any other protocols:<linebreak/>
+ Data[2] : Packet data (ether_type, VLAN tag, MPLS label) <linebreak/>
+ Data[3] : Packet data (ether_type, VLAN tag, MPLS label) <linebreak/>
+ </para></listitem>
+<listitem><para>data_mask <linebreak/>
+ Mask for data values, can be used to mask out irrelevant Data bits <linebreak/>
+ </para></listitem>
+<listitem><para>policy <linebreak/>
+ Rule policy <linebreak/>
+</para></listitem>
+</itemizedlist>
+</para>    </detaileddescription>
+    <collaborationgraph>
+      <node id="1191">
+        <label>bcm_plp_cfye_rule_policy_t</label>
+        <link refid="structbcm__plp__cfye__rule__policy__t"/>
+      </node>
+      <node id="1192">
+        <label>bcm_plp_cfye_rule_key_mask_t</label>
+        <link refid="structbcm__plp__cfye__rule__key__mask__t"/>
+      </node>
+      <node id="1190">
+        <label>bcm_plp_cfye_rule_t</label>
+        <link refid="structbcm__plp__cfye__rule__t"/>
+        <childnode refid="1191" relation="usage">
+          <edgelabel>policy</edgelabel>
+        </childnode>
+        <childnode refid="1192" relation="usage">
+          <edgelabel>key</edgelabel>
+          <edgelabel>mask</edgelabel>
+        </childnode>
+      </node>
+    </collaborationgraph>
+    <location file="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_common_sec_defines.h" line="1073" column="1" bodyfile="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_common_sec_defines.h" bodystart="1073" bodyend="1079"/>
+    <listofallmembers>
+      <member refid="structbcm__plp__cfye__rule__t_1a6f44bb397af6f74709af87d91c9588e1" prot="public" virt="non-virtual"><scope>bcm_plp_cfye_rule_t</scope><name>data</name></member>
+      <member refid="structbcm__plp__cfye__rule__t_1abf2013f0949fbffe8c30c795c9588072" prot="public" virt="non-virtual"><scope>bcm_plp_cfye_rule_t</scope><name>data_mask</name></member>
+      <member refid="structbcm__plp__cfye__rule__t_1aca6f46554f7629c86f037c6bffb379eb" prot="public" virt="non-virtual"><scope>bcm_plp_cfye_rule_t</scope><name>key</name></member>
+      <member refid="structbcm__plp__cfye__rule__t_1aef10f2a8f78202f81182ccdfcdbfa8cf" prot="public" virt="non-virtual"><scope>bcm_plp_cfye_rule_t</scope><name>mask</name></member>
+      <member refid="structbcm__plp__cfye__rule__t_1a45c108eb125e3e32458fc83ab9a0cf42" prot="public" virt="non-virtual"><scope>bcm_plp_cfye_rule_t</scope><name>policy</name></member>
+    </listofallmembers>
+  </compounddef>
+</doxygen>

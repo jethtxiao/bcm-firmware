@@ -1,0 +1,50 @@
+<?xml version='1.0' encoding='UTF-8' standalone='no'?>
+<doxygen xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="compound.xsd" version="1.8.5">
+  <compounddef id="structbcm__plp__cfye__intr__t" kind="struct" prot="public">
+    <compoundname>bcm_plp_cfye_intr_t</compoundname>
+    <includes local="no">epdm_bcm_common_sec_defines.h</includes>
+      <sectiondef kind="public-attrib">
+      <memberdef kind="variable" id="structbcm__plp__cfye__intr__t_1a020ad00067e34f075437613a829dd637" prot="public" static="no" mutable="no">
+        <type>unsigned int</type>
+        <definition>unsigned int bcm_plp_cfye_intr_t::event_mask</definition>
+        <argsstring></argsstring>
+        <name>event_mask</name>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_common_sec_defines.h" line="1120" column="1" bodyfile="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_common_sec_defines.h" bodystart="1120" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="variable" id="structbcm__plp__cfye__intr__t_1adaa0c8fa9c96a5ac36af74114934a899" prot="public" static="no" mutable="no">
+        <type>unsigned char</type>
+        <definition>unsigned char bcm_plp_cfye_intr_t::f_global</definition>
+        <argsstring></argsstring>
+        <name>f_global</name>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_common_sec_defines.h" line="1121" column="1" bodyfile="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_common_sec_defines.h" bodystart="1121" bodyend="-1"/>
+      </memberdef>
+      </sectiondef>
+    <briefdescription>
+    </briefdescription>
+    <detaileddescription>
+<para>cfye device interrupt</para><para><itemizedlist>
+<listitem><para>event_mask The requested events, bitwise OR of BCM_PLP_SECY_EVENT_* global events or BCM_PLP_SECY_EVENT_CHAN_* channel-specific events</para></listitem>
+</itemizedlist>
+<itemizedlist>
+<listitem><para>[IN] f_global True if notification is for the device Global AIC, otherwise the notification is for the device Channel AIC </para></listitem>
+</itemizedlist>
+</para>    </detaileddescription>
+    <location file="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_common_sec_defines.h" line="1119" column="1" bodyfile="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_common_sec_defines.h" bodystart="1119" bodyend="1122"/>
+    <listofallmembers>
+      <member refid="structbcm__plp__cfye__intr__t_1a020ad00067e34f075437613a829dd637" prot="public" virt="non-virtual"><scope>bcm_plp_cfye_intr_t</scope><name>event_mask</name></member>
+      <member refid="structbcm__plp__cfye__intr__t_1adaa0c8fa9c96a5ac36af74114934a899" prot="public" virt="non-virtual"><scope>bcm_plp_cfye_intr_t</scope><name>f_global</name></member>
+    </listofallmembers>
+  </compounddef>
+</doxygen>

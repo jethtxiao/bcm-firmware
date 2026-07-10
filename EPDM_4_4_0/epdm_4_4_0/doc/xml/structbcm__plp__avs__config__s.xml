@@ -1,0 +1,211 @@
+<?xml version='1.0' encoding='UTF-8' standalone='no'?>
+<doxygen xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="compound.xsd" version="1.8.5">
+  <compounddef id="structbcm__plp__avs__config__s" kind="struct" prot="public">
+    <compoundname>bcm_plp_avs_config_s</compoundname>
+    <includes local="no">epdm_bcm_common_defines.h</includes>
+      <sectiondef kind="public-attrib">
+      <memberdef kind="variable" id="structbcm__plp__avs__config__s_1ad2579ab00943f45bcced0759bfc2ef0b" prot="public" static="no" mutable="no">
+        <type>unsigned int</type>
+        <definition>unsigned int bcm_plp_avs_config_s::enable</definition>
+        <argsstring></argsstring>
+        <name>enable</name>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+<para>AVS enable/disable </para>        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_common_defines.h" line="3756" column="1" bodyfile="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_common_defines.h" bodystart="3756" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="variable" id="structbcm__plp__avs__config__s_1a3b8d97d33627e57b66857123c27c60e3" prot="public" static="no" mutable="no">
+        <type><ref refid="epdm__bcm__common__defines_8h_1a77bbf7e97d4a8ec4335aa592487351a7" kindref="member">bcm_plp_avs_disable_type_t</ref></type>
+        <definition>bcm_plp_avs_disable_type_t bcm_plp_avs_config_s::avs_disable_type</definition>
+        <argsstring></argsstring>
+        <name>avs_disable_type</name>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+<para>AVS disable either no firmware control or firmware control </para>        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_common_defines.h" line="3757" column="1" bodyfile="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_common_defines.h" bodystart="3757" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="variable" id="structbcm__plp__avs__config__s_1a52a1d75bfc64d0f6737271b249d2d839" prot="public" static="no" mutable="no">
+        <type><ref refid="epdm__bcm__common__defines_8h_1aa70523b978c00b8696c2274447271be6" kindref="member">bcm_plp_avs_control_t</ref></type>
+        <definition>bcm_plp_avs_control_t bcm_plp_avs_config_s::avs_ctrl</definition>
+        <argsstring></argsstring>
+        <name>avs_ctrl</name>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+<para>AVS control </para>        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_common_defines.h" line="3758" column="1" bodyfile="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_common_defines.h" bodystart="3758" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="variable" id="structbcm__plp__avs__config__s_1a3c67085b81b32f06f508c5ab822e6873" prot="public" static="no" mutable="no">
+        <type><ref refid="epdm__bcm__common__defines_8h_1a7d0966cf694daba1baa98e124501a0cb" kindref="member">bcm_plp_avs_pkg_share_t</ref></type>
+        <definition>bcm_plp_avs_pkg_share_t bcm_plp_avs_config_s::avs_pkg_share</definition>
+        <argsstring></argsstring>
+        <name>avs_pkg_share</name>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+<para>AVS number of package share AVS </para>        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_common_defines.h" line="3759" column="1" bodyfile="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_common_defines.h" bodystart="3759" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="variable" id="structbcm__plp__avs__config__s_1abf67127b8b3f3a185c53c4b6641bc79c" prot="public" static="no" mutable="no">
+        <type><ref refid="epdm__bcm__common__defines_8h_1ae0c96188535b363e983ca9e3b1fe3e8a" kindref="member">bcm_plp_avs_board_dc_margin_t</ref></type>
+        <definition>bcm_plp_avs_board_dc_margin_t bcm_plp_avs_config_s::avs_dc_margin</definition>
+        <argsstring></argsstring>
+        <name>avs_dc_margin</name>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+<para>Board DC Margin </para>        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_common_defines.h" line="3760" column="1" bodyfile="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_common_defines.h" bodystart="3760" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="variable" id="structbcm__plp__avs__config__s_1a4336272cd49b6f1ebbe491fa35a2fc6e" prot="public" static="no" mutable="no">
+        <type><ref refid="epdm__bcm__common__defines_8h_1a9743b633ae011070b2960b59f10aa8f3" kindref="member">bcm_plp_avs_regulator_t</ref></type>
+        <definition>bcm_plp_avs_regulator_t bcm_plp_avs_config_s::avs_regulator</definition>
+        <argsstring></argsstring>
+        <name>avs_regulator</name>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+<para>Different type of regulator </para>        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_common_defines.h" line="3761" column="1" bodyfile="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_common_defines.h" bodystart="3761" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="variable" id="structbcm__plp__avs__config__s_1ab0bc99fe558e8dac71b9e916c0c60deb" prot="public" static="no" mutable="no">
+        <type><ref refid="epdm__bcm__common__defines_8h_1a3b617b82a40af0013bac341b1cf34b6c" kindref="member">bcm_plp_pm_ref_clk_t</ref></type>
+        <definition>bcm_plp_pm_ref_clk_t bcm_plp_avs_config_s::ref_clk</definition>
+        <argsstring></argsstring>
+        <name>ref_clk</name>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+<para>Reference clock </para>        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_common_defines.h" line="3762" column="1" bodyfile="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_common_defines.h" bodystart="3762" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="variable" id="structbcm__plp__avs__config__s_1a40bad49d56639e7d728f01912ccd04b2" prot="public" static="no" mutable="no">
+        <type>unsigned char</type>
+        <definition>unsigned char bcm_plp_avs_config_s::i2c_slave_address[3]</definition>
+        <argsstring>[3]</argsstring>
+        <name>i2c_slave_address</name>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+<para>i2c slave address in case of external avs regulator as master </para>        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_common_defines.h" line="3763" column="1" bodyfile="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_common_defines.h" bodystart="3763" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="variable" id="structbcm__plp__avs__config__s_1a076e12e3a4f9c78a8f9765f925453a2b" prot="public" static="no" mutable="no">
+        <type><ref refid="epdm__bcm__common__defines_8h_1aaad15ac52150ecceda137cefe29fae13" kindref="member">bcm_plp_avs_external_ctrl_step_t</ref></type>
+        <definition>bcm_plp_avs_external_ctrl_step_t bcm_plp_avs_config_s::external_ctrl_step</definition>
+        <argsstring></argsstring>
+        <name>external_ctrl_step</name>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+<para>AVS external control step control </para>        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_common_defines.h" line="3765" column="1" bodyfile="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_common_defines.h" bodystart="3765" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="variable" id="structbcm__plp__avs__config__s_1a23c8660bf60a8e5240cc413aa7249751" prot="public" static="no" mutable="no">
+        <type>unsigned char</type>
+        <definition>unsigned char bcm_plp_avs_config_s::regulator_i2c_address</definition>
+        <argsstring></argsstring>
+        <name>regulator_i2c_address</name>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+<para>Set Regulator i2c slave address or DVDD rail address for multiple regulators, if not set, keep it 0 to use default regulator slave address </para>        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_common_defines.h" line="3766" column="1" bodyfile="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_common_defines.h" bodystart="3766" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="variable" id="structbcm__plp__avs__config__s_1adfac7a6a7286cfeb8930f41e40e5bc69" prot="public" static="no" mutable="no">
+        <type>unsigned char</type>
+        <definition>unsigned char bcm_plp_avs_config_s::regulator_legs</definition>
+        <argsstring></argsstring>
+        <name>regulator_legs</name>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+<para>Regulator legs set to 0 by default. Enables user to use any of the two legs for supplying DVDD </para>        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_common_defines.h" line="3769" column="1" bodyfile="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_common_defines.h" bodystart="3769" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="variable" id="structbcm__plp__avs__config__s_1a9e30da04985a3cb3d4fdbbeb01bdd83a" prot="public" static="no" mutable="no">
+        <type>unsigned char</type>
+        <definition>unsigned char bcm_plp_avs_config_s::internal_master_slave_package</definition>
+        <argsstring></argsstring>
+        <name>internal_master_slave_package</name>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_common_defines.h" line="3771" column="1" bodyfile="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_common_defines.h" bodystart="3771" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="variable" id="structbcm__plp__avs__config__s_1ade85e1cb933a84d320e761e85d27f46f" prot="public" static="no" mutable="no">
+        <type><ref refid="epdm__bcm__common__defines_8h_1a8473605b7cc442709a7e6f1fda3f438c" kindref="member">bcm_plp_avs_regulator_config_t</ref></type>
+        <definition>bcm_plp_avs_regulator_config_t bcm_plp_avs_config_s::regulator_config[BCM_PLP_AVS_REGULATORS_MAX]</definition>
+        <argsstring>[BCM_PLP_AVS_REGULATORS_MAX]</argsstring>
+        <name>regulator_config</name>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+<para>&lt; 0:slave package; 1:master package Regulator Info structure only applicable for multiple regulators support </para>        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_common_defines.h" line="3772" column="1" bodyfile="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_common_defines.h" bodystart="3772" bodyend="-1"/>
+      </memberdef>
+      </sectiondef>
+    <briefdescription>
+    </briefdescription>
+    <detaileddescription>
+    </detaileddescription>
+    <collaborationgraph>
+      <node id="843">
+        <label>bcm_plp_avs_config_s</label>
+        <link refid="structbcm__plp__avs__config__s"/>
+        <childnode refid="844" relation="usage">
+          <edgelabel>regulator_config</edgelabel>
+        </childnode>
+      </node>
+      <node id="844">
+        <label>bcm_plp_avs_regulator_config_s</label>
+        <link refid="structbcm__plp__avs__regulator__config__s"/>
+      </node>
+    </collaborationgraph>
+    <location file="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_common_defines.h" line="3755" column="1" bodyfile="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_common_defines.h" bodystart="3755" bodyend="3774"/>
+    <listofallmembers>
+      <member refid="structbcm__plp__avs__config__s_1a52a1d75bfc64d0f6737271b249d2d839" prot="public" virt="non-virtual"><scope>bcm_plp_avs_config_s</scope><name>avs_ctrl</name></member>
+      <member refid="structbcm__plp__avs__config__s_1abf67127b8b3f3a185c53c4b6641bc79c" prot="public" virt="non-virtual"><scope>bcm_plp_avs_config_s</scope><name>avs_dc_margin</name></member>
+      <member refid="structbcm__plp__avs__config__s_1a3b8d97d33627e57b66857123c27c60e3" prot="public" virt="non-virtual"><scope>bcm_plp_avs_config_s</scope><name>avs_disable_type</name></member>
+      <member refid="structbcm__plp__avs__config__s_1a3c67085b81b32f06f508c5ab822e6873" prot="public" virt="non-virtual"><scope>bcm_plp_avs_config_s</scope><name>avs_pkg_share</name></member>
+      <member refid="structbcm__plp__avs__config__s_1a4336272cd49b6f1ebbe491fa35a2fc6e" prot="public" virt="non-virtual"><scope>bcm_plp_avs_config_s</scope><name>avs_regulator</name></member>
+      <member refid="structbcm__plp__avs__config__s_1ad2579ab00943f45bcced0759bfc2ef0b" prot="public" virt="non-virtual"><scope>bcm_plp_avs_config_s</scope><name>enable</name></member>
+      <member refid="structbcm__plp__avs__config__s_1a076e12e3a4f9c78a8f9765f925453a2b" prot="public" virt="non-virtual"><scope>bcm_plp_avs_config_s</scope><name>external_ctrl_step</name></member>
+      <member refid="structbcm__plp__avs__config__s_1a40bad49d56639e7d728f01912ccd04b2" prot="public" virt="non-virtual"><scope>bcm_plp_avs_config_s</scope><name>i2c_slave_address</name></member>
+      <member refid="structbcm__plp__avs__config__s_1a9e30da04985a3cb3d4fdbbeb01bdd83a" prot="public" virt="non-virtual"><scope>bcm_plp_avs_config_s</scope><name>internal_master_slave_package</name></member>
+      <member refid="structbcm__plp__avs__config__s_1ab0bc99fe558e8dac71b9e916c0c60deb" prot="public" virt="non-virtual"><scope>bcm_plp_avs_config_s</scope><name>ref_clk</name></member>
+      <member refid="structbcm__plp__avs__config__s_1ade85e1cb933a84d320e761e85d27f46f" prot="public" virt="non-virtual"><scope>bcm_plp_avs_config_s</scope><name>regulator_config</name></member>
+      <member refid="structbcm__plp__avs__config__s_1a23c8660bf60a8e5240cc413aa7249751" prot="public" virt="non-virtual"><scope>bcm_plp_avs_config_s</scope><name>regulator_i2c_address</name></member>
+      <member refid="structbcm__plp__avs__config__s_1adfac7a6a7286cfeb8930f41e40e5bc69" prot="public" virt="non-virtual"><scope>bcm_plp_avs_config_s</scope><name>regulator_legs</name></member>
+    </listofallmembers>
+  </compounddef>
+</doxygen>

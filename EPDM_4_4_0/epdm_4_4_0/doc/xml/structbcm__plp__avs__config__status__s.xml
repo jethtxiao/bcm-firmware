@@ -1,0 +1,66 @@
+<?xml version='1.0' encoding='UTF-8' standalone='no'?>
+<doxygen xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="compound.xsd" version="1.8.5">
+  <compounddef id="structbcm__plp__avs__config__status__s" kind="struct" prot="public">
+    <compoundname>bcm_plp_avs_config_status_s</compoundname>
+    <includes local="no">epdm_bcm_common_defines.h</includes>
+      <sectiondef kind="public-attrib">
+      <memberdef kind="variable" id="structbcm__plp__avs__config__status__s_1a4c2cdda7321e21b719cb1fe7b739eec3" prot="public" static="no" mutable="no">
+        <type>unsigned int</type>
+        <definition>unsigned int bcm_plp_avs_config_status_s::enable</definition>
+        <argsstring></argsstring>
+        <name>enable</name>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_common_defines.h" line="3750" column="1" bodyfile="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_common_defines.h" bodystart="3750" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="variable" id="structbcm__plp__avs__config__status__s_1a967ed6abaf3ebbead4b6f35a7112a9d3" prot="public" static="no" mutable="no">
+        <type><ref refid="epdm__bcm__common__defines_8h_1ab35603f0e0d3026a63043c3b2ebbd455" kindref="member">bcm_plp_avs_status_t</ref></type>
+        <definition>bcm_plp_avs_status_t bcm_plp_avs_config_status_s::avs_status</definition>
+        <argsstring></argsstring>
+        <name>avs_status</name>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_common_defines.h" line="3751" column="1" bodyfile="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_common_defines.h" bodystart="3751" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="variable" id="structbcm__plp__avs__config__status__s_1a1744e72f9c4be17fc25f169466c550cb" prot="public" static="no" mutable="no">
+        <type><ref refid="epdm__bcm__common__defines_8h_1a472138867eaf55dc242620d1884ec16d" kindref="member">bcm_plp_avs_track_status_t</ref></type>
+        <definition>bcm_plp_avs_track_status_t bcm_plp_avs_config_status_s::avs_track_status</definition>
+        <argsstring></argsstring>
+        <name>avs_track_status</name>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_common_defines.h" line="3752" column="1" bodyfile="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_common_defines.h" bodystart="3752" bodyend="-1"/>
+      </memberdef>
+      </sectiondef>
+    <briefdescription>
+    </briefdescription>
+    <detaileddescription>
+<para>bcm_plp_avs_config_status structure <linebreak/>
+<itemizedlist>
+<listitem><para>enable <linebreak/>
+ enable/disable AVS configuration<linebreak/>
+</para></listitem>
+<listitem><para>avs_status <linebreak/>
+ AVS Status </para></listitem>
+</itemizedlist>
+</para>    </detaileddescription>
+    <location file="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_common_defines.h" line="3749" column="1" bodyfile="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_common_defines.h" bodystart="3749" bodyend="3753"/>
+    <listofallmembers>
+      <member refid="structbcm__plp__avs__config__status__s_1a967ed6abaf3ebbead4b6f35a7112a9d3" prot="public" virt="non-virtual"><scope>bcm_plp_avs_config_status_s</scope><name>avs_status</name></member>
+      <member refid="structbcm__plp__avs__config__status__s_1a1744e72f9c4be17fc25f169466c550cb" prot="public" virt="non-virtual"><scope>bcm_plp_avs_config_status_s</scope><name>avs_track_status</name></member>
+      <member refid="structbcm__plp__avs__config__status__s_1a4c2cdda7321e21b719cb1fe7b739eec3" prot="public" virt="non-virtual"><scope>bcm_plp_avs_config_status_s</scope><name>enable</name></member>
+    </listofallmembers>
+  </compounddef>
+</doxygen>

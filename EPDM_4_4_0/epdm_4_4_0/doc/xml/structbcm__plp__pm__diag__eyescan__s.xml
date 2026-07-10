@@ -1,0 +1,72 @@
+<?xml version='1.0' encoding='UTF-8' standalone='no'?>
+<doxygen xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="compound.xsd" version="1.8.5">
+  <compounddef id="structbcm__plp__pm__diag__eyescan__s" kind="struct" prot="public">
+    <compoundname>bcm_plp_pm_diag_eyescan_s</compoundname>
+    <includes local="no">epdm_bcm_common_defines.h</includes>
+      <sectiondef kind="public-attrib">
+      <memberdef kind="variable" id="structbcm__plp__pm__diag__eyescan__s_1ac67a4f8fd2a39f480087b8ca3921e408" prot="public" static="no" mutable="no">
+        <type>unsigned int</type>
+        <definition>unsigned int bcm_plp_pm_diag_eyescan_s::heye_left</definition>
+        <argsstring></argsstring>
+        <name>heye_left</name>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_common_defines.h" line="1597" column="1" bodyfile="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_common_defines.h" bodystart="1597" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="variable" id="structbcm__plp__pm__diag__eyescan__s_1a15b2b1b74e12a38a7d613374e91fa13e" prot="public" static="no" mutable="no">
+        <type>unsigned int</type>
+        <definition>unsigned int bcm_plp_pm_diag_eyescan_s::heye_right</definition>
+        <argsstring></argsstring>
+        <name>heye_right</name>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_common_defines.h" line="1598" column="1" bodyfile="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_common_defines.h" bodystart="1598" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="variable" id="structbcm__plp__pm__diag__eyescan__s_1a6532a22ea33a97e93d1f75fea976a89b" prot="public" static="no" mutable="no">
+        <type>unsigned int</type>
+        <definition>unsigned int bcm_plp_pm_diag_eyescan_s::veye_upper</definition>
+        <argsstring></argsstring>
+        <name>veye_upper</name>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_common_defines.h" line="1599" column="1" bodyfile="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_common_defines.h" bodystart="1599" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="variable" id="structbcm__plp__pm__diag__eyescan__s_1a21f4e4d545dd9c6f217eb414436c086a" prot="public" static="no" mutable="no">
+        <type>unsigned int</type>
+        <definition>unsigned int bcm_plp_pm_diag_eyescan_s::veye_lower</definition>
+        <argsstring></argsstring>
+        <name>veye_lower</name>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_common_defines.h" line="1600" column="1" bodyfile="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_common_defines.h" bodystart="1600" bodyend="-1"/>
+      </memberdef>
+      </sectiondef>
+    <briefdescription>
+    </briefdescription>
+    <detaileddescription>
+    </detaileddescription>
+    <location file="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_common_defines.h" line="1596" column="1" bodyfile="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_common_defines.h" bodystart="1596" bodyend="1601"/>
+    <listofallmembers>
+      <member refid="structbcm__plp__pm__diag__eyescan__s_1ac67a4f8fd2a39f480087b8ca3921e408" prot="public" virt="non-virtual"><scope>bcm_plp_pm_diag_eyescan_s</scope><name>heye_left</name></member>
+      <member refid="structbcm__plp__pm__diag__eyescan__s_1a15b2b1b74e12a38a7d613374e91fa13e" prot="public" virt="non-virtual"><scope>bcm_plp_pm_diag_eyescan_s</scope><name>heye_right</name></member>
+      <member refid="structbcm__plp__pm__diag__eyescan__s_1a21f4e4d545dd9c6f217eb414436c086a" prot="public" virt="non-virtual"><scope>bcm_plp_pm_diag_eyescan_s</scope><name>veye_lower</name></member>
+      <member refid="structbcm__plp__pm__diag__eyescan__s_1a6532a22ea33a97e93d1f75fea976a89b" prot="public" virt="non-virtual"><scope>bcm_plp_pm_diag_eyescan_s</scope><name>veye_upper</name></member>
+    </listofallmembers>
+  </compounddef>
+</doxygen>

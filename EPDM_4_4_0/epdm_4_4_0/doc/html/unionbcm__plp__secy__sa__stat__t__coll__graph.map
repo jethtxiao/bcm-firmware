@@ -1,0 +1,6 @@
+<map id="bcm_plp_secy_sa_stat_t" name="bcm_plp_secy_sa_stat_t">
+<area shape="rect" id="node2" href="$structbcm__plp__secy__sa__stat__ipsec__i__t.html" title="bcm_plp_secy_sa_stat\l_ipsec_i_t" alt="" coords="5,256,173,297"/>
+<area shape="rect" id="node3" href="$structbcm__plp__secy__stat__counter__t.html" title="bcm_plp_secy_stat_counter_t" alt="" coords="186,5,401,32"/>
+<area shape="rect" id="node4" href="$structbcm__plp__secy__sa__stat__i__t.html" title="bcm_plp_secy_sa_stat_i_t" alt="" coords="198,263,389,290"/>
+<area shape="rect" id="node5" href="$structbcm__plp__secy__sa__stat__e__t.html" title="bcm_plp_secy_sa_stat_e_t" alt="" coords="413,263,608,290"/>
+</map>

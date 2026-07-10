@@ -1,0 +1,67 @@
+<?xml version='1.0' encoding='UTF-8' standalone='no'?>
+<doxygen xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="compound.xsd" version="1.8.5">
+  <compounddef id="structbcm__plp__sec__reg__access__t" kind="struct" prot="public">
+    <compoundname>bcm_plp_sec_reg_access_t</compoundname>
+    <includes local="no">epdm_bcm_common_sec_defines.h</includes>
+      <sectiondef kind="public-attrib">
+      <memberdef kind="variable" id="structbcm__plp__sec__reg__access__t_1a6b3c76003752df8a2035b28fe85b9fbc" prot="public" static="no" mutable="no">
+        <type>unsigned int</type>
+        <definition>unsigned int bcm_plp_sec_reg_access_t::start_addr</definition>
+        <argsstring></argsstring>
+        <name>start_addr</name>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_common_sec_defines.h" line="2747" column="1" bodyfile="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_common_sec_defines.h" bodystart="2747" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="variable" id="structbcm__plp__sec__reg__access__t_1a86a93eb3bc2248de2a850063175aa2a7" prot="public" static="no" mutable="no">
+        <type>unsigned char</type>
+        <definition>unsigned char bcm_plp_sec_reg_access_t::count</definition>
+        <argsstring></argsstring>
+        <name>count</name>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_common_sec_defines.h" line="2748" column="1" bodyfile="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_common_sec_defines.h" bodystart="2748" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="variable" id="structbcm__plp__sec__reg__access__t_1a1774d592bbfd2d3a153885f5ed5d92c3" prot="public" static="no" mutable="no">
+        <type><ref refid="epdm__bcm__common__defines_8h_1a3ee1c25876a0e309dec7178685f73f14" kindref="member">plp_uint64_t</ref> *</type>
+        <definition>plp_uint64_t* bcm_plp_sec_reg_access_t::data</definition>
+        <argsstring></argsstring>
+        <name>data</name>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_common_sec_defines.h" line="2749" column="1" bodyfile="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_common_sec_defines.h" bodystart="2749" bodyend="-1"/>
+      </memberdef>
+      </sectiondef>
+    <briefdescription>
+    </briefdescription>
+    <detaileddescription>
+<para>Device register access</para><para><itemizedlist>
+<listitem><para>start_addr Starting address of the registers</para></listitem>
+</itemizedlist>
+<itemizedlist>
+<listitem><para>[IN] count Number of entries/registers to read/write Supports maximum of 30 entries/registers to read/write</para></listitem>
+</itemizedlist>
+<itemizedlist>
+<listitem><para>[IN/OUT] data Pointer to the memory where the values to be written are located based on count[Write] Pointer to the memory where the retrieved words will be stored based on count[Read] </para></listitem>
+</itemizedlist>
+</para>    </detaileddescription>
+    <location file="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_common_sec_defines.h" line="2746" column="1" bodyfile="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_common_sec_defines.h" bodystart="2746" bodyend="2750"/>
+    <listofallmembers>
+      <member refid="structbcm__plp__sec__reg__access__t_1a86a93eb3bc2248de2a850063175aa2a7" prot="public" virt="non-virtual"><scope>bcm_plp_sec_reg_access_t</scope><name>count</name></member>
+      <member refid="structbcm__plp__sec__reg__access__t_1a1774d592bbfd2d3a153885f5ed5d92c3" prot="public" virt="non-virtual"><scope>bcm_plp_sec_reg_access_t</scope><name>data</name></member>
+      <member refid="structbcm__plp__sec__reg__access__t_1a6b3c76003752df8a2035b28fe85b9fbc" prot="public" virt="non-virtual"><scope>bcm_plp_sec_reg_access_t</scope><name>start_addr</name></member>
+    </listofallmembers>
+  </compounddef>
+</doxygen>

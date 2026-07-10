@@ -1,0 +1,100 @@
+<?xml version='1.0' encoding='UTF-8' standalone='no'?>
+<doxygen xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="compound.xsd" version="1.8.5">
+  <compounddef id="structbcm__plp__mac__pfc__control__s" kind="struct" prot="public">
+    <compoundname>bcm_plp_mac_pfc_control_s</compoundname>
+    <includes local="no">epdm_bcm_common_defines.h</includes>
+      <sectiondef kind="public-attrib">
+      <memberdef kind="variable" id="structbcm__plp__mac__pfc__control__s_1afc2d6f8056415565c94a91986dc001b0" prot="public" static="no" mutable="no">
+        <type>unsigned char</type>
+        <definition>unsigned char bcm_plp_mac_pfc_control_s::rx_enable</definition>
+        <argsstring></argsstring>
+        <name>rx_enable</name>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_common_defines.h" line="2117" column="1" bodyfile="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_common_defines.h" bodystart="2117" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="variable" id="structbcm__plp__mac__pfc__control__s_1af238855f0663bf86c63adbef09434bcb" prot="public" static="no" mutable="no">
+        <type>unsigned char</type>
+        <definition>unsigned char bcm_plp_mac_pfc_control_s::tx_enable</definition>
+        <argsstring></argsstring>
+        <name>tx_enable</name>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_common_defines.h" line="2118" column="1" bodyfile="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_common_defines.h" bodystart="2118" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="variable" id="structbcm__plp__mac__pfc__control__s_1ab03110321b0d91661cc0264f6580448c" prot="public" static="no" mutable="no">
+        <type>unsigned char</type>
+        <definition>unsigned char bcm_plp_mac_pfc_control_s::stats_en</definition>
+        <argsstring></argsstring>
+        <name>stats_en</name>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+<para>enable PFC counters </para>        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_common_defines.h" line="2119" column="1" bodyfile="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_common_defines.h" bodystart="2119" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="variable" id="structbcm__plp__mac__pfc__control__s_1a78cdb92d1ab8b0cd0dbabd7c81bc5442" prot="public" static="no" mutable="no">
+        <type>unsigned char</type>
+        <definition>unsigned char bcm_plp_mac_pfc_control_s::force_xon</definition>
+        <argsstring></argsstring>
+        <name>force_xon</name>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+<para>Instructs MAC to send Xon message to all classes of service </para>        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_common_defines.h" line="2120" column="1" bodyfile="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_common_defines.h" bodystart="2120" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="variable" id="structbcm__plp__mac__pfc__control__s_1ae098d583c07dad169b832061a07cde92" prot="public" static="no" mutable="no">
+        <type>int</type>
+        <definition>int bcm_plp_mac_pfc_control_s::refresh_timer</definition>
+        <argsstring></argsstring>
+        <name>refresh_timer</name>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+<para>use -1 for disable this feature; Threshold for pause timer to cause XOFF to be resent </para>        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_common_defines.h" line="2121" column="1" bodyfile="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_common_defines.h" bodystart="2121" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="variable" id="structbcm__plp__mac__pfc__control__s_1ac9632328e6bd05f7c7377c92e3efc11b" prot="public" static="no" mutable="no">
+        <type>int</type>
+        <definition>int bcm_plp_mac_pfc_control_s::xoff_timer</definition>
+        <argsstring></argsstring>
+        <name>xoff_timer</name>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+<para>Time value sent in the Timer Field for classes in XOFF state </para>        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_common_defines.h" line="2122" column="1" bodyfile="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_common_defines.h" bodystart="2122" bodyend="-1"/>
+      </memberdef>
+      </sectiondef>
+    <briefdescription>
+    </briefdescription>
+    <detaileddescription>
+    </detaileddescription>
+    <location file="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_common_defines.h" line="2116" column="1" bodyfile="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_common_defines.h" bodystart="2116" bodyend="2123"/>
+    <listofallmembers>
+      <member refid="structbcm__plp__mac__pfc__control__s_1a78cdb92d1ab8b0cd0dbabd7c81bc5442" prot="public" virt="non-virtual"><scope>bcm_plp_mac_pfc_control_s</scope><name>force_xon</name></member>
+      <member refid="structbcm__plp__mac__pfc__control__s_1ae098d583c07dad169b832061a07cde92" prot="public" virt="non-virtual"><scope>bcm_plp_mac_pfc_control_s</scope><name>refresh_timer</name></member>
+      <member refid="structbcm__plp__mac__pfc__control__s_1afc2d6f8056415565c94a91986dc001b0" prot="public" virt="non-virtual"><scope>bcm_plp_mac_pfc_control_s</scope><name>rx_enable</name></member>
+      <member refid="structbcm__plp__mac__pfc__control__s_1ab03110321b0d91661cc0264f6580448c" prot="public" virt="non-virtual"><scope>bcm_plp_mac_pfc_control_s</scope><name>stats_en</name></member>
+      <member refid="structbcm__plp__mac__pfc__control__s_1af238855f0663bf86c63adbef09434bcb" prot="public" virt="non-virtual"><scope>bcm_plp_mac_pfc_control_s</scope><name>tx_enable</name></member>
+      <member refid="structbcm__plp__mac__pfc__control__s_1ac9632328e6bd05f7c7377c92e3efc11b" prot="public" virt="non-virtual"><scope>bcm_plp_mac_pfc_control_s</scope><name>xoff_timer</name></member>
+    </listofallmembers>
+  </compounddef>
+</doxygen>

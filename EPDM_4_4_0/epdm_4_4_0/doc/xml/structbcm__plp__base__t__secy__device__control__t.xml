@@ -1,0 +1,45 @@
+<?xml version='1.0' encoding='UTF-8' standalone='no'?>
+<doxygen xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="compound.xsd" version="1.8.5">
+  <compounddef id="structbcm__plp__base__t__secy__device__control__t" kind="struct" prot="public">
+    <compoundname>bcm_plp_base_t_secy_device_control_t</compoundname>
+    <includes local="no">epdm_bcm_base_t_common_sec_defines.h</includes>
+      <sectiondef kind="public-attrib">
+      <memberdef kind="variable" id="structbcm__plp__base__t__secy__device__control__t_1a4c7bdf3e88856dd291ea196b9203fc8a" prot="public" static="no" mutable="no">
+        <type>unsigned char</type>
+        <definition>unsigned char bcm_plp_base_t_secy_device_control_t::fbypass_no_class</definition>
+        <argsstring></argsstring>
+        <name>fbypass_no_class</name>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+<para>Indication if the classifier bypass must be enabled (true) or the classifier mode (false). </para>        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_base_t_common_sec_defines.h" line="1730" column="1" bodyfile="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_base_t_common_sec_defines.h" bodystart="1730" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="variable" id="structbcm__plp__base__t__secy__device__control__t_1a2cea681f8a26456f9c25569d951c710f" prot="public" static="no" mutable="no">
+        <type>unsigned char</type>
+        <definition>unsigned char bcm_plp_base_t_secy_device_control_t::fstatic_bypass</definition>
+        <argsstring></argsstring>
+        <name>fstatic_bypass</name>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+<para>Disable the MACsec crypto-core (EIP-62), <linebreak/>
+send the packets around it to minimize latency </para>        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_base_t_common_sec_defines.h" line="1734" column="1" bodyfile="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_base_t_common_sec_defines.h" bodystart="1734" bodyend="-1"/>
+      </memberdef>
+      </sectiondef>
+    <briefdescription>
+    </briefdescription>
+    <detaileddescription>
+<para>Device bypass control </para>    </detaileddescription>
+    <location file="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_base_t_common_sec_defines.h" line="1727" column="1" bodyfile="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_base_t_common_sec_defines.h" bodystart="1726" bodyend="1736"/>
+    <listofallmembers>
+      <member refid="structbcm__plp__base__t__secy__device__control__t_1a4c7bdf3e88856dd291ea196b9203fc8a" prot="public" virt="non-virtual"><scope>bcm_plp_base_t_secy_device_control_t</scope><name>fbypass_no_class</name></member>
+      <member refid="structbcm__plp__base__t__secy__device__control__t_1a2cea681f8a26456f9c25569d951c710f" prot="public" virt="non-virtual"><scope>bcm_plp_base_t_secy_device_control_t</scope><name>fstatic_bypass</name></member>
+    </listofallmembers>
+  </compounddef>
+</doxygen>

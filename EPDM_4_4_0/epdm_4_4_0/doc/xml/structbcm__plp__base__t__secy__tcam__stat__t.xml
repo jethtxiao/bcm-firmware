@@ -1,0 +1,43 @@
+<?xml version='1.0' encoding='UTF-8' standalone='no'?>
+<doxygen xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="compound.xsd" version="1.8.5">
+  <compounddef id="structbcm__plp__base__t__secy__tcam__stat__t" kind="struct" prot="public">
+    <compoundname>bcm_plp_base_t_secy_tcam_stat_t</compoundname>
+    <includes local="no">epdm_bcm_base_t_common_sec_defines.h</includes>
+      <sectiondef kind="public-attrib">
+      <memberdef kind="variable" id="structbcm__plp__base__t__secy__tcam__stat__t_1ac4905cd018ebfc73e7b816577433488d" prot="public" static="no" mutable="no">
+        <type><ref refid="structbcm__plp__base__t__secy__stat__counter__t" kindref="compound">bcm_plp_base_t_secy_stat_counter_t</ref></type>
+        <definition>bcm_plp_base_t_secy_stat_counter_t bcm_plp_base_t_secy_tcam_stat_t::tcam_hit</definition>
+        <argsstring></argsstring>
+        <name>tcam_hit</name>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+<para>Statistics counter </para>        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_base_t_common_sec_defines.h" line="1286" column="1" bodyfile="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_base_t_common_sec_defines.h" bodystart="1286" bodyend="-1"/>
+      </memberdef>
+      </sectiondef>
+    <briefdescription>
+    </briefdescription>
+    <detaileddescription>
+<para>TCAM statistics </para>    </detaileddescription>
+    <collaborationgraph>
+      <node id="1077">
+        <label>bcm_plp_base_t_secy_stat_counter_t</label>
+        <link refid="structbcm__plp__base__t__secy__stat__counter__t"/>
+      </node>
+      <node id="1076">
+        <label>bcm_plp_base_t_secy_tcam_stat_t</label>
+        <link refid="structbcm__plp__base__t__secy__tcam__stat__t"/>
+        <childnode refid="1077" relation="usage">
+          <edgelabel>tcam_hit</edgelabel>
+        </childnode>
+      </node>
+    </collaborationgraph>
+    <location file="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_base_t_common_sec_defines.h" line="1284" column="1" bodyfile="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_base_t_common_sec_defines.h" bodystart="1283" bodyend="1288"/>
+    <listofallmembers>
+      <member refid="structbcm__plp__base__t__secy__tcam__stat__t_1ac4905cd018ebfc73e7b816577433488d" prot="public" virt="non-virtual"><scope>bcm_plp_base_t_secy_tcam_stat_t</scope><name>tcam_hit</name></member>
+    </listofallmembers>
+  </compounddef>
+</doxygen>

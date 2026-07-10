@@ -1,0 +1,54 @@
+<?xml version='1.0' encoding='UTF-8' standalone='no'?>
+<doxygen xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="compound.xsd" version="1.8.5">
+  <compounddef id="structbcm__plp__cfye__pbb__etype__t" kind="struct" prot="public">
+    <compoundname>bcm_plp_cfye_pbb_etype_t</compoundname>
+    <includes local="no">epdm_bcm_common_sec_defines.h</includes>
+      <sectiondef kind="public-attrib">
+      <memberdef kind="variable" id="structbcm__plp__cfye__pbb__etype__t_1a4fa4932127fc20bc0a42902050baa607" prot="public" static="no" mutable="no">
+        <type>unsigned short</type>
+        <definition>unsigned short bcm_plp_cfye_pbb_etype_t::btag_etype</definition>
+        <argsstring></argsstring>
+        <name>btag_etype</name>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_common_sec_defines.h" line="304" column="1" bodyfile="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_common_sec_defines.h" bodystart="304" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="variable" id="structbcm__plp__cfye__pbb__etype__t_1a540213a428d948f7fead7e1e529eaf2c" prot="public" static="no" mutable="no">
+        <type>unsigned short</type>
+        <definition>unsigned short bcm_plp_cfye_pbb_etype_t::itag_etype</definition>
+        <argsstring></argsstring>
+        <name>itag_etype</name>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_common_sec_defines.h" line="305" column="1" bodyfile="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_common_sec_defines.h" bodystart="305" bodyend="-1"/>
+      </memberdef>
+      </sectiondef>
+    <briefdescription>
+    </briefdescription>
+    <detaileddescription>
+<para>PBB ethertype compare value</para><para><itemizedlist>
+<listitem><para>btag_etype <linebreak/>
+ Value of ethertype field to compare with &quot;BVID&quot; ethertype in an PBB packet, <linebreak/>
+ global for all channels <linebreak/>
+ </para></listitem>
+<listitem><para>itag_etype <linebreak/>
+ Value of ethertype field to compare with &quot;ISID&quot; ethertype in an PBB packet <linebreak/>
+ global for all channels <linebreak/>
+</para></listitem>
+</itemizedlist>
+</para>    </detaileddescription>
+    <location file="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_common_sec_defines.h" line="303" column="1" bodyfile="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_common_sec_defines.h" bodystart="303" bodyend="306"/>
+    <listofallmembers>
+      <member refid="structbcm__plp__cfye__pbb__etype__t_1a4fa4932127fc20bc0a42902050baa607" prot="public" virt="non-virtual"><scope>bcm_plp_cfye_pbb_etype_t</scope><name>btag_etype</name></member>
+      <member refid="structbcm__plp__cfye__pbb__etype__t_1a540213a428d948f7fead7e1e529eaf2c" prot="public" virt="non-virtual"><scope>bcm_plp_cfye_pbb_etype_t</scope><name>itag_etype</name></member>
+    </listofallmembers>
+  </compounddef>
+</doxygen>

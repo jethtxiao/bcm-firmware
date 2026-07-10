@@ -1,0 +1,95 @@
+<?xml version='1.0' encoding='UTF-8' standalone='no'?>
+<doxygen xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="compound.xsd" version="1.8.5">
+  <compounddef id="structbcm__plp__base__t__access__s" kind="struct" prot="public">
+    <compoundname>bcm_plp_base_t_access_s</compoundname>
+    <includes local="no">epdm_bcm_base_t_common_sec_defines.h</includes>
+      <sectiondef kind="public-attrib">
+      <memberdef kind="variable" id="structbcm__plp__base__t__access__s_1a5e6325c31d97f17036d10da907fcd9e0" prot="public" static="no" mutable="no">
+        <type>void *</type>
+        <definition>void* bcm_plp_base_t_access_s::platform_ctxt</definition>
+        <argsstring></argsstring>
+        <name>platform_ctxt</name>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_base_t_common_sec_defines.h" line="60" column="1" bodyfile="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_base_t_common_sec_defines.h" bodystart="60" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="variable" id="structbcm__plp__base__t__access__s_1a8304e8840f26442db64f8860828db11e" prot="public" static="no" mutable="no">
+        <type>unsigned int</type>
+        <definition>unsigned int bcm_plp_base_t_access_s::phy_addr</definition>
+        <argsstring></argsstring>
+        <name>phy_addr</name>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_base_t_common_sec_defines.h" line="61" column="1" bodyfile="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_base_t_common_sec_defines.h" bodystart="61" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="variable" id="structbcm__plp__base__t__access__s_1a214c25a27512daede8693e7e058e10b7" prot="public" static="no" mutable="no">
+        <type>unsigned int</type>
+        <definition>unsigned int bcm_plp_base_t_access_s::if_side</definition>
+        <argsstring></argsstring>
+        <name>if_side</name>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_base_t_common_sec_defines.h" line="62" column="1" bodyfile="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_base_t_common_sec_defines.h" bodystart="62" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="variable" id="structbcm__plp__base__t__access__s_1a649688509321bb0bf03b30f02a5bfde8" prot="public" static="no" mutable="no">
+        <type>unsigned int</type>
+        <definition>unsigned int bcm_plp_base_t_access_s::lane_map</definition>
+        <argsstring></argsstring>
+        <name>lane_map</name>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_base_t_common_sec_defines.h" line="63" column="1" bodyfile="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_base_t_common_sec_defines.h" bodystart="63" bodyend="-1"/>
+      </memberdef>
+      </sectiondef>
+    <briefdescription>
+    </briefdescription>
+    <detaileddescription>
+<para>PHY INFO</para><para><itemizedlist>
+<listitem><para>void *platform_ctxt <linebreak/>
+ Represents user data, platform_ctxt is passed to<linebreak/>
+ register read/write API. It can be NULL if not used in read/write register</para></listitem>
+</itemizedlist>
+<itemizedlist>
+<listitem><para>unsigned int phy_addr <linebreak/>
+ Represents Phy-id<linebreak/>
+ </para></listitem>
+<listitem><para>unsigned int if_side <linebreak/>
+ Represents the interface side <linebreak/>
+ 0 - Line side of the PHY device<linebreak/>
+ 1 - system side of the PHY device<linebreak/>
+ </para></listitem>
+<listitem><para>unsigned int lane_map <linebreak/>
+ Represents the Lane mapping of a port,<linebreak/>
+ LSB Bit 0 represents lane 0 of the specified PHY-ID.<linebreak/>
+ LSB Bit 1 represents lane 1 of the specified PHY-ID<linebreak/>
+ Similarly for lane 2 to lane N.<linebreak/>
+ where N is maximum number of lanes on a PHY. It also support multicast.<linebreak/>
+ Eg: 0x3 represent lane 0 and 1 <linebreak/>
+ 0xF represent lane 0 to lane 3 </para></listitem>
+</itemizedlist>
+</para>    </detaileddescription>
+    <location file="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_base_t_common_sec_defines.h" line="59" column="1" bodyfile="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_base_t_common_sec_defines.h" bodystart="59" bodyend="64"/>
+    <listofallmembers>
+      <member refid="structbcm__plp__base__t__access__s_1a214c25a27512daede8693e7e058e10b7" prot="public" virt="non-virtual"><scope>bcm_plp_base_t_access_s</scope><name>if_side</name></member>
+      <member refid="structbcm__plp__base__t__access__s_1a649688509321bb0bf03b30f02a5bfde8" prot="public" virt="non-virtual"><scope>bcm_plp_base_t_access_s</scope><name>lane_map</name></member>
+      <member refid="structbcm__plp__base__t__access__s_1a8304e8840f26442db64f8860828db11e" prot="public" virt="non-virtual"><scope>bcm_plp_base_t_access_s</scope><name>phy_addr</name></member>
+      <member refid="structbcm__plp__base__t__access__s_1a5e6325c31d97f17036d10da907fcd9e0" prot="public" virt="non-virtual"><scope>bcm_plp_base_t_access_s</scope><name>platform_ctxt</name></member>
+    </listofallmembers>
+  </compounddef>
+</doxygen>

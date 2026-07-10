@@ -1,0 +1,260 @@
+<?xml version='1.0' encoding='UTF-8' standalone='no'?>
+<doxygen xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="compound.xsd" version="1.8.5">
+  <compounddef id="structbcm__plp__kp4__fec__config__s" kind="struct" prot="public">
+    <compoundname>bcm_plp_kp4_fec_config_s</compoundname>
+    <includes local="no">epdm_bcm_common_defines.h</includes>
+      <sectiondef kind="public-attrib">
+      <memberdef kind="variable" id="structbcm__plp__kp4__fec__config__s_1abcf90a22b4b1c19514ae9a9c33d1a298" prot="public" static="no" mutable="no">
+        <type>unsigned int</type>
+        <definition>unsigned int bcm_plp_kp4_fec_config_s::kp4_fec_config_enable</definition>
+        <argsstring></argsstring>
+        <name>kp4_fec_config_enable</name>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+<para>KP4 FEC config enable. This field must be set 1 to configure KP4 FEC. Input only, Output is ignored </para>        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_common_defines.h" line="2322" column="1" bodyfile="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_common_defines.h" bodystart="2322" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="variable" id="structbcm__plp__kp4__fec__config__s_1a88665da55878d3eb44ea4521cf127f7e" prot="public" static="no" mutable="no">
+        <type><ref refid="epdm__bcm__common__defines_8h_1a9782a63c9e97a06b9990fa02b87bbd16" kindref="member">bcm_plp_kp4_50g_mode_t</ref></type>
+        <definition>bcm_plp_kp4_50g_mode_t bcm_plp_kp4_fec_config_s::kp4_50g_mode</definition>
+        <argsstring></argsstring>
+        <name>kp4_50g_mode</name>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+<para>KP4 50G mode </para>        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_common_defines.h" line="2324" column="1" bodyfile="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_common_defines.h" bodystart="2324" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="variable" id="structbcm__plp__kp4__fec__config__s_1a7007c094d0f32d2de6fde148b5cd3f16" prot="public" static="no" mutable="no">
+        <type><ref refid="epdm__bcm__common__defines_8h_1abe9940b758524208ab085fb83621e939" kindref="member">bcm_plp_kp4_fec_format_t</ref></type>
+        <definition>bcm_plp_kp4_fec_format_t bcm_plp_kp4_fec_config_s::kp4_fec_format</definition>
+        <argsstring></argsstring>
+        <name>kp4_fec_format</name>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+<para>KP4 FEC format </para>        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_common_defines.h" line="2325" column="1" bodyfile="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_common_defines.h" bodystart="2325" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="variable" id="structbcm__plp__kp4__fec__config__s_1a1a1b6d23c768529a32d0c6f16dfdfc25" prot="public" static="no" mutable="no">
+        <type><ref refid="epdm__bcm__common__defines_8h_1ad097386c233af43e64ebd4cc0ce301a9" kindref="member">bcm_plp_kp4_message_mode_t</ref></type>
+        <definition>bcm_plp_kp4_message_mode_t bcm_plp_kp4_fec_config_s::kp4_message_mode</definition>
+        <argsstring></argsstring>
+        <name>kp4_message_mode</name>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+<para>KP4 message mode </para>        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_common_defines.h" line="2326" column="1" bodyfile="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_common_defines.h" bodystart="2326" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="variable" id="structbcm__plp__kp4__fec__config__s_1a3b6823e5a6b14b547a93b17f5e5fd193" prot="public" static="no" mutable="no">
+        <type><ref refid="epdm__bcm__common__defines_8h_1a3fd59d1e0ccd2a46466f9f2a7894ae87" kindref="member">bcm_plp_kp4_term_encoder_bypass_t</ref></type>
+        <definition>bcm_plp_kp4_term_encoder_bypass_t bcm_plp_kp4_fec_config_s::kp4_term_encoder_bypass</definition>
+        <argsstring></argsstring>
+        <name>kp4_term_encoder_bypass</name>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+<para>KP4 term encoder </para>        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_common_defines.h" line="2327" column="1" bodyfile="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_common_defines.h" bodystart="2327" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="variable" id="structbcm__plp__kp4__fec__config__s_1a27cda9368cb4d9606f1e446acebfe310" prot="public" static="no" mutable="no">
+        <type><ref refid="epdm__bcm__common__defines_8h_1aa1c5c23290eee72411fe9809861adfcc" kindref="member">bcm_plp_kp4_fec_lane_converter_t</ref></type>
+        <definition>bcm_plp_kp4_fec_lane_converter_t bcm_plp_kp4_fec_config_s::fec_lane_converter_enable</definition>
+        <argsstring></argsstring>
+        <name>fec_lane_converter_enable</name>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+<para>FEC lane convertor </para>        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_common_defines.h" line="2328" column="1" bodyfile="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_common_defines.h" bodystart="2328" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="variable" id="structbcm__plp__kp4__fec__config__s_1a70223c49b28053ec32d3465994a57e12" prot="public" static="no" mutable="no">
+        <type><ref refid="epdm__bcm__common__defines_8h_1a72e1b0a7b25515362b67672259f049bf" kindref="member">bcm_plp_kp4_fec_convert_format_t</ref></type>
+        <definition>bcm_plp_kp4_fec_convert_format_t bcm_plp_kp4_fec_config_s::kp4_fec_lane_converter</definition>
+        <argsstring></argsstring>
+        <name>kp4_fec_lane_converter</name>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+<para>KP4 FEC convertor format </para>        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_common_defines.h" line="2329" column="1" bodyfile="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_common_defines.h" bodystart="2329" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="variable" id="structbcm__plp__kp4__fec__config__s_1a0bd20aba6e6366f0c477c1533156af09" prot="public" static="no" mutable="no">
+        <type><ref refid="epdm__bcm__common__defines_8h_1a7a04fef7d3a2f2772f423075f7198f8b" kindref="member">bcm_plp_kp4_output_fec_lane_num_t</ref></type>
+        <definition>bcm_plp_kp4_output_fec_lane_num_t bcm_plp_kp4_fec_config_s::kp4_output_fec_lane_num</definition>
+        <argsstring></argsstring>
+        <name>kp4_output_fec_lane_num</name>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+<para>This field has been obsoleted, do not use </para>        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_common_defines.h" line="2330" column="1" bodyfile="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_common_defines.h" bodystart="2330" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="variable" id="structbcm__plp__kp4__fec__config__s_1a515e13314942e0b0b55a862608f8b75c" prot="public" static="no" mutable="no">
+        <type><ref refid="epdm__bcm__common__defines_8h_1ab7f2564d799cc2daa68a4d880ca3c8d9" kindref="member">bcm_plp_kp4_freeze_align_lock_t</ref></type>
+        <definition>bcm_plp_kp4_freeze_align_lock_t bcm_plp_kp4_fec_config_s::kp4_freeze_align_lock</definition>
+        <argsstring></argsstring>
+        <name>kp4_freeze_align_lock</name>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+<para>This field has been obsoleted, do not use </para>        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_common_defines.h" line="2331" column="1" bodyfile="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_common_defines.h" bodystart="2331" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="variable" id="structbcm__plp__kp4__fec__config__s_1a6c40806c788aac6ee430121f2ee7f446" prot="public" static="no" mutable="no">
+        <type><ref refid="epdm__bcm__common__defines_8h_1a594581c1296852a8e3a2e01c07f0ee35" kindref="member">bcm_plp_kp4_prbs_t</ref></type>
+        <definition>bcm_plp_kp4_prbs_t bcm_plp_kp4_fec_config_s::kp4_prbs</definition>
+        <argsstring></argsstring>
+        <name>kp4_prbs</name>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+<para>KP4 FEC Prbs: Note: This field must be set to 1 to configure KP4 PRBS </para>        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_common_defines.h" line="2332" column="1" bodyfile="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_common_defines.h" bodystart="2332" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="variable" id="structbcm__plp__kp4__fec__config__s_1a878a980cfab776d4cb116bee200a9329" prot="public" static="no" mutable="no">
+        <type><ref refid="epdm__bcm__common__defines_8h_1a52e8f7f8bfd9d8b3f231b132b5fc5b06" kindref="member">bcm_plp_kp4_prbs_config_t</ref></type>
+        <definition>bcm_plp_kp4_prbs_config_t bcm_plp_kp4_fec_config_s::kp4_prbs_config</definition>
+        <argsstring></argsstring>
+        <name>kp4_prbs_config</name>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+<para>KP4 FEC Prbs config </para>        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_common_defines.h" line="2334" column="1" bodyfile="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_common_defines.h" bodystart="2334" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="variable" id="structbcm__plp__kp4__fec__config__s_1af69707c237f65554bdacbe198979e886" prot="public" static="no" mutable="no">
+        <type><ref refid="epdm__bcm__common__defines_8h_1a5f1e2b0487282d6f93d84613a86854fc" kindref="member">bcm_plp_kp4_prbs_status_t</ref></type>
+        <definition>bcm_plp_kp4_prbs_status_t bcm_plp_kp4_fec_config_s::kp4_prbs_status</definition>
+        <argsstring></argsstring>
+        <name>kp4_prbs_status</name>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+<para>KP4 FEC Prbs status. Output only </para>        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_common_defines.h" line="2335" column="1" bodyfile="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_common_defines.h" bodystart="2335" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="variable" id="structbcm__plp__kp4__fec__config__s_1aace01aead75aabd80f69c72cd4956b45" prot="public" static="no" mutable="no">
+        <type>unsigned int</type>
+        <definition>unsigned int bcm_plp_kp4_fec_config_s::kp4_prbs_align_tx</definition>
+        <argsstring></argsstring>
+        <name>kp4_prbs_align_tx</name>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+<para>KP4 FEC Prbs tx align, Input only, Output is ignored </para>        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_common_defines.h" line="2336" column="1" bodyfile="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_common_defines.h" bodystart="2336" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="variable" id="structbcm__plp__kp4__fec__config__s_1ac5e286b07e4a1547eebda83158213691" prot="public" static="no" mutable="no">
+        <type>unsigned int</type>
+        <definition>unsigned int bcm_plp_kp4_fec_config_s::kp4_prbs_align_rx</definition>
+        <argsstring></argsstring>
+        <name>kp4_prbs_align_rx</name>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+<para>KP4 FEC Prbs rx align Input only, Output is ignored </para>        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_common_defines.h" line="2337" column="1" bodyfile="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_common_defines.h" bodystart="2337" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="variable" id="structbcm__plp__kp4__fec__config__s_1a073b16a6532ebb73a9ef49976b1ecde3" prot="public" static="no" mutable="no">
+        <type>unsigned int</type>
+        <definition>unsigned int bcm_plp_kp4_fec_config_s::kp4_prbs_init_tx</definition>
+        <argsstring></argsstring>
+        <name>kp4_prbs_init_tx</name>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+<para>KP4 FEC Prbs tx init Input only, Output is ignored </para>        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_common_defines.h" line="2338" column="1" bodyfile="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_common_defines.h" bodystart="2338" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="variable" id="structbcm__plp__kp4__fec__config__s_1a65469eeadbeb655aec219866524308ab" prot="public" static="no" mutable="no">
+        <type>unsigned int</type>
+        <definition>unsigned int bcm_plp_kp4_fec_config_s::kp4_prbs_init_rx</definition>
+        <argsstring></argsstring>
+        <name>kp4_prbs_init_rx</name>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+<para>KP4 FEC Prbs rx init Input only, Output is ignored </para>        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_common_defines.h" line="2339" column="1" bodyfile="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_common_defines.h" bodystart="2339" bodyend="-1"/>
+      </memberdef>
+      </sectiondef>
+    <briefdescription>
+    </briefdescription>
+    <detaileddescription>
+    </detaileddescription>
+    <collaborationgraph>
+      <node id="1284">
+        <label>bcm_plp_kp4_fec_config_s</label>
+        <link refid="structbcm__plp__kp4__fec__config__s"/>
+        <childnode refid="1285" relation="usage">
+          <edgelabel>kp4_prbs_config</edgelabel>
+        </childnode>
+        <childnode refid="1286" relation="usage">
+          <edgelabel>kp4_prbs_status</edgelabel>
+        </childnode>
+      </node>
+      <node id="1285">
+        <label>bcm_plp_kp4_prbs_config_s</label>
+        <link refid="structbcm__plp__kp4__prbs__config__s"/>
+      </node>
+      <node id="1286">
+        <label>bcm_plp_kp4_prbs_status_s</label>
+        <link refid="structbcm__plp__kp4__prbs__status__s"/>
+      </node>
+    </collaborationgraph>
+    <location file="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_common_defines.h" line="2321" column="1" bodyfile="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_common_defines.h" bodystart="2321" bodyend="2340"/>
+    <listofallmembers>
+      <member refid="structbcm__plp__kp4__fec__config__s_1a27cda9368cb4d9606f1e446acebfe310" prot="public" virt="non-virtual"><scope>bcm_plp_kp4_fec_config_s</scope><name>fec_lane_converter_enable</name></member>
+      <member refid="structbcm__plp__kp4__fec__config__s_1a88665da55878d3eb44ea4521cf127f7e" prot="public" virt="non-virtual"><scope>bcm_plp_kp4_fec_config_s</scope><name>kp4_50g_mode</name></member>
+      <member refid="structbcm__plp__kp4__fec__config__s_1abcf90a22b4b1c19514ae9a9c33d1a298" prot="public" virt="non-virtual"><scope>bcm_plp_kp4_fec_config_s</scope><name>kp4_fec_config_enable</name></member>
+      <member refid="structbcm__plp__kp4__fec__config__s_1a7007c094d0f32d2de6fde148b5cd3f16" prot="public" virt="non-virtual"><scope>bcm_plp_kp4_fec_config_s</scope><name>kp4_fec_format</name></member>
+      <member refid="structbcm__plp__kp4__fec__config__s_1a70223c49b28053ec32d3465994a57e12" prot="public" virt="non-virtual"><scope>bcm_plp_kp4_fec_config_s</scope><name>kp4_fec_lane_converter</name></member>
+      <member refid="structbcm__plp__kp4__fec__config__s_1a515e13314942e0b0b55a862608f8b75c" prot="public" virt="non-virtual"><scope>bcm_plp_kp4_fec_config_s</scope><name>kp4_freeze_align_lock</name></member>
+      <member refid="structbcm__plp__kp4__fec__config__s_1a1a1b6d23c768529a32d0c6f16dfdfc25" prot="public" virt="non-virtual"><scope>bcm_plp_kp4_fec_config_s</scope><name>kp4_message_mode</name></member>
+      <member refid="structbcm__plp__kp4__fec__config__s_1a0bd20aba6e6366f0c477c1533156af09" prot="public" virt="non-virtual"><scope>bcm_plp_kp4_fec_config_s</scope><name>kp4_output_fec_lane_num</name></member>
+      <member refid="structbcm__plp__kp4__fec__config__s_1a6c40806c788aac6ee430121f2ee7f446" prot="public" virt="non-virtual"><scope>bcm_plp_kp4_fec_config_s</scope><name>kp4_prbs</name></member>
+      <member refid="structbcm__plp__kp4__fec__config__s_1ac5e286b07e4a1547eebda83158213691" prot="public" virt="non-virtual"><scope>bcm_plp_kp4_fec_config_s</scope><name>kp4_prbs_align_rx</name></member>
+      <member refid="structbcm__plp__kp4__fec__config__s_1aace01aead75aabd80f69c72cd4956b45" prot="public" virt="non-virtual"><scope>bcm_plp_kp4_fec_config_s</scope><name>kp4_prbs_align_tx</name></member>
+      <member refid="structbcm__plp__kp4__fec__config__s_1a878a980cfab776d4cb116bee200a9329" prot="public" virt="non-virtual"><scope>bcm_plp_kp4_fec_config_s</scope><name>kp4_prbs_config</name></member>
+      <member refid="structbcm__plp__kp4__fec__config__s_1a65469eeadbeb655aec219866524308ab" prot="public" virt="non-virtual"><scope>bcm_plp_kp4_fec_config_s</scope><name>kp4_prbs_init_rx</name></member>
+      <member refid="structbcm__plp__kp4__fec__config__s_1a073b16a6532ebb73a9ef49976b1ecde3" prot="public" virt="non-virtual"><scope>bcm_plp_kp4_fec_config_s</scope><name>kp4_prbs_init_tx</name></member>
+      <member refid="structbcm__plp__kp4__fec__config__s_1af69707c237f65554bdacbe198979e886" prot="public" virt="non-virtual"><scope>bcm_plp_kp4_fec_config_s</scope><name>kp4_prbs_status</name></member>
+      <member refid="structbcm__plp__kp4__fec__config__s_1a3b6823e5a6b14b547a93b17f5e5fd193" prot="public" virt="non-virtual"><scope>bcm_plp_kp4_fec_config_s</scope><name>kp4_term_encoder_bypass</name></member>
+    </listofallmembers>
+  </compounddef>
+</doxygen>

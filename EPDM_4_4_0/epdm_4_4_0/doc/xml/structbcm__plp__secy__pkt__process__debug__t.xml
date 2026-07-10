@@ -1,0 +1,239 @@
+<?xml version='1.0' encoding='UTF-8' standalone='no'?>
+<doxygen xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="compound.xsd" version="1.8.5">
+  <compounddef id="structbcm__plp__secy__pkt__process__debug__t" kind="struct" prot="public">
+    <compoundname>bcm_plp_secy_pkt_process_debug_t</compoundname>
+    <includes local="no">epdm_bcm_common_sec_defines.h</includes>
+      <sectiondef kind="public-attrib">
+      <memberdef kind="variable" id="structbcm__plp__secy__pkt__process__debug__t_1af4e4d37c9f9623c25d72bb6e392155a4" prot="public" static="no" mutable="no">
+        <type>unsigned int</type>
+        <definition>unsigned int bcm_plp_secy_pkt_process_debug_t::parsed_da_lo</definition>
+        <argsstring></argsstring>
+        <name>parsed_da_lo</name>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+<para>Parsed destination address low </para>        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_common_sec_defines.h" line="3332" column="1" bodyfile="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_common_sec_defines.h" bodystart="3332" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="variable" id="structbcm__plp__secy__pkt__process__debug__t_1a0b0606005fed2a04c532d4149424fc91" prot="public" static="no" mutable="no">
+        <type>unsigned int</type>
+        <definition>unsigned int bcm_plp_secy_pkt_process_debug_t::parsed_da_hi</definition>
+        <argsstring></argsstring>
+        <name>parsed_da_hi</name>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+<para>Parsed destination address high </para>        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_common_sec_defines.h" line="3334" column="1" bodyfile="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_common_sec_defines.h" bodystart="3334" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="variable" id="structbcm__plp__secy__pkt__process__debug__t_1a7c46b662918277961b652bf5263c67a8" prot="public" static="no" mutable="no">
+        <type>unsigned int</type>
+        <definition>unsigned int bcm_plp_secy_pkt_process_debug_t::parsed_sa_lo</definition>
+        <argsstring></argsstring>
+        <name>parsed_sa_lo</name>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+<para>Parsed source address low </para>        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_common_sec_defines.h" line="3336" column="1" bodyfile="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_common_sec_defines.h" bodystart="3336" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="variable" id="structbcm__plp__secy__pkt__process__debug__t_1af1642913b845a57efb545a22f9aac176" prot="public" static="no" mutable="no">
+        <type>unsigned int</type>
+        <definition>unsigned int bcm_plp_secy_pkt_process_debug_t::parsed_sa_hi</definition>
+        <argsstring></argsstring>
+        <name>parsed_sa_hi</name>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+<para>Parsed source address high + ether type </para>        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_common_sec_defines.h" line="3338" column="1" bodyfile="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_common_sec_defines.h" bodystart="3338" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="variable" id="structbcm__plp__secy__pkt__process__debug__t_1af6a265af16ccdc30128c3530d17f7246" prot="public" static="no" mutable="no">
+        <type>unsigned int</type>
+        <definition>unsigned int bcm_plp_secy_pkt_process_debug_t::parsed_sectag_lo</definition>
+        <argsstring></argsstring>
+        <name>parsed_sectag_lo</name>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+<para>Parsed source SecTAG low </para>        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_common_sec_defines.h" line="3340" column="1" bodyfile="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_common_sec_defines.h" bodystart="3340" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="variable" id="structbcm__plp__secy__pkt__process__debug__t_1ad90769d081a1e58b19cc90207d251aa0" prot="public" static="no" mutable="no">
+        <type>unsigned int</type>
+        <definition>unsigned int bcm_plp_secy_pkt_process_debug_t::parsed_sectag_hi</definition>
+        <argsstring></argsstring>
+        <name>parsed_sectag_hi</name>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+<para>Parsed source SecTAG high </para>        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_common_sec_defines.h" line="3342" column="1" bodyfile="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_common_sec_defines.h" bodystart="3342" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="variable" id="structbcm__plp__secy__pkt__process__debug__t_1a1d596c6436ee67cd14080c64c8c1dfbe" prot="public" static="no" mutable="no">
+        <type>unsigned int</type>
+        <definition>unsigned int bcm_plp_secy_pkt_process_debug_t::parsed_sci_lo</definition>
+        <argsstring></argsstring>
+        <name>parsed_sci_lo</name>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+<para>Parsed source SCI low </para>        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_common_sec_defines.h" line="3344" column="1" bodyfile="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_common_sec_defines.h" bodystart="3344" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="variable" id="structbcm__plp__secy__pkt__process__debug__t_1a1ef7cf4580ba2161f674d268b9656494" prot="public" static="no" mutable="no">
+        <type>unsigned int</type>
+        <definition>unsigned int bcm_plp_secy_pkt_process_debug_t::parsed_sci_hi</definition>
+        <argsstring></argsstring>
+        <name>parsed_sci_hi</name>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+<para>Parsed source SCI high </para>        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_common_sec_defines.h" line="3346" column="1" bodyfile="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_common_sec_defines.h" bodystart="3346" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="variable" id="structbcm__plp__secy__pkt__process__debug__t_1abaf6a1dac5fa32d598eca0f3bd7ee519" prot="public" static="no" mutable="no">
+        <type>unsigned int</type>
+        <definition>unsigned int bcm_plp_secy_pkt_process_debug_t::sectag_debug</definition>
+        <argsstring></argsstring>
+        <name>sectag_debug</name>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+<para>various fields related to SecTAG </para>        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_common_sec_defines.h" line="3348" column="1" bodyfile="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_common_sec_defines.h" bodystart="3348" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="variable" id="structbcm__plp__secy__pkt__process__debug__t_1a520b81b8a256562d25bce0674403fb64" prot="public" static="no" mutable="no">
+        <type>unsigned int</type>
+        <definition>unsigned int bcm_plp_secy_pkt_process_debug_t::rxcam_sci_lo</definition>
+        <argsstring></argsstring>
+        <name>rxcam_sci_lo</name>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+<para>SCI for RxCAM lookup low </para>        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_common_sec_defines.h" line="3350" column="1" bodyfile="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_common_sec_defines.h" bodystart="3350" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="variable" id="structbcm__plp__secy__pkt__process__debug__t_1a8740076f6ebdb1c72ad7fff40ac7b7cf" prot="public" static="no" mutable="no">
+        <type>unsigned int</type>
+        <definition>unsigned int bcm_plp_secy_pkt_process_debug_t::rxcam_sci_hi</definition>
+        <argsstring></argsstring>
+        <name>rxcam_sci_hi</name>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+<para>SCI for RxCAM lookup high </para>        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_common_sec_defines.h" line="3352" column="1" bodyfile="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_common_sec_defines.h" bodystart="3352" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="variable" id="structbcm__plp__secy__pkt__process__debug__t_1a53963efceec61042d22957448e447207" prot="public" static="no" mutable="no">
+        <type>unsigned int</type>
+        <definition>unsigned int bcm_plp_secy_pkt_process_debug_t::parser_in_debug</definition>
+        <argsstring></argsstring>
+        <name>parser_in_debug</name>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+<para>various fields related to RxCAM lookup </para>        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_common_sec_defines.h" line="3354" column="1" bodyfile="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_common_sec_defines.h" bodystart="3354" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="variable" id="structbcm__plp__secy__pkt__process__debug__t_1a8d19948a75389764bbedcf52711a69c4" prot="public" static="no" mutable="no">
+        <type>unsigned int</type>
+        <definition>unsigned int bcm_plp_secy_pkt_process_debug_t::sampp_dbg</definition>
+        <argsstring></argsstring>
+        <name>sampp_dbg</name>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+<para>VLAN detector debug registers </para>        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_common_sec_defines.h" line="3356" column="1" bodyfile="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_common_sec_defines.h" bodystart="3356" bodyend="-1"/>
+      </memberdef>
+      </sectiondef>
+    <briefdescription>
+    </briefdescription>
+    <detaileddescription>
+<para>Debug registers for packet classification. These can be read to find out how the last packet was classified. For details see the corresponding register definitions in Operations and Programmer&apos;s Guide.</para><para><itemizedlist>
+<listitem><para>parsed_da_lo <linebreak/>
+ Parsed destination address low <linebreak/>
+ </para></listitem>
+<listitem><para>parsed_da_hi <linebreak/>
+ Parsed destination address high <linebreak/>
+ </para></listitem>
+<listitem><para>parsed_sa_lo <linebreak/>
+ Parsed source address low <linebreak/>
+ </para></listitem>
+<listitem><para>parsed_sa_hi <linebreak/>
+ Parsed source address high + ether type <linebreak/>
+ </para></listitem>
+<listitem><para>parsed_sectag_lo <linebreak/>
+ Parsed source SecTAG low <linebreak/>
+ </para></listitem>
+<listitem><para>parsed_sectag_hi <linebreak/>
+ Parsed source SecTAG high <linebreak/>
+ </para></listitem>
+<listitem><para>parsed_sci_lo <linebreak/>
+ Parsed source SCI low <linebreak/>
+ </para></listitem>
+<listitem><para>parsed_sci_hi <linebreak/>
+ Parsed source SCI high <linebreak/>
+ </para></listitem>
+<listitem><para>sectag_debug <linebreak/>
+ various fields related to SecTAG <linebreak/>
+ </para></listitem>
+<listitem><para>rxcam_sci_lo <linebreak/>
+ SCI for RxCAM lookup low <linebreak/>
+ </para></listitem>
+<listitem><para>rxcam_sci_hi <linebreak/>
+ SCI for RxCAM lookup high <linebreak/>
+ </para></listitem>
+<listitem><para>parser_in_debug <linebreak/>
+ various fields related to RxCAM lookup <linebreak/>
+ </para></listitem>
+<listitem><para>sampp_dbg <linebreak/>
+ VLAN detector debug registers <linebreak/>
+</para></listitem>
+</itemizedlist>
+</para>    </detaileddescription>
+    <location file="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_common_sec_defines.h" line="3330" column="1" bodyfile="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_common_sec_defines.h" bodystart="3329" bodyend="3357"/>
+    <listofallmembers>
+      <member refid="structbcm__plp__secy__pkt__process__debug__t_1a0b0606005fed2a04c532d4149424fc91" prot="public" virt="non-virtual"><scope>bcm_plp_secy_pkt_process_debug_t</scope><name>parsed_da_hi</name></member>
+      <member refid="structbcm__plp__secy__pkt__process__debug__t_1af4e4d37c9f9623c25d72bb6e392155a4" prot="public" virt="non-virtual"><scope>bcm_plp_secy_pkt_process_debug_t</scope><name>parsed_da_lo</name></member>
+      <member refid="structbcm__plp__secy__pkt__process__debug__t_1af1642913b845a57efb545a22f9aac176" prot="public" virt="non-virtual"><scope>bcm_plp_secy_pkt_process_debug_t</scope><name>parsed_sa_hi</name></member>
+      <member refid="structbcm__plp__secy__pkt__process__debug__t_1a7c46b662918277961b652bf5263c67a8" prot="public" virt="non-virtual"><scope>bcm_plp_secy_pkt_process_debug_t</scope><name>parsed_sa_lo</name></member>
+      <member refid="structbcm__plp__secy__pkt__process__debug__t_1a1ef7cf4580ba2161f674d268b9656494" prot="public" virt="non-virtual"><scope>bcm_plp_secy_pkt_process_debug_t</scope><name>parsed_sci_hi</name></member>
+      <member refid="structbcm__plp__secy__pkt__process__debug__t_1a1d596c6436ee67cd14080c64c8c1dfbe" prot="public" virt="non-virtual"><scope>bcm_plp_secy_pkt_process_debug_t</scope><name>parsed_sci_lo</name></member>
+      <member refid="structbcm__plp__secy__pkt__process__debug__t_1ad90769d081a1e58b19cc90207d251aa0" prot="public" virt="non-virtual"><scope>bcm_plp_secy_pkt_process_debug_t</scope><name>parsed_sectag_hi</name></member>
+      <member refid="structbcm__plp__secy__pkt__process__debug__t_1af6a265af16ccdc30128c3530d17f7246" prot="public" virt="non-virtual"><scope>bcm_plp_secy_pkt_process_debug_t</scope><name>parsed_sectag_lo</name></member>
+      <member refid="structbcm__plp__secy__pkt__process__debug__t_1a53963efceec61042d22957448e447207" prot="public" virt="non-virtual"><scope>bcm_plp_secy_pkt_process_debug_t</scope><name>parser_in_debug</name></member>
+      <member refid="structbcm__plp__secy__pkt__process__debug__t_1a8740076f6ebdb1c72ad7fff40ac7b7cf" prot="public" virt="non-virtual"><scope>bcm_plp_secy_pkt_process_debug_t</scope><name>rxcam_sci_hi</name></member>
+      <member refid="structbcm__plp__secy__pkt__process__debug__t_1a520b81b8a256562d25bce0674403fb64" prot="public" virt="non-virtual"><scope>bcm_plp_secy_pkt_process_debug_t</scope><name>rxcam_sci_lo</name></member>
+      <member refid="structbcm__plp__secy__pkt__process__debug__t_1a8d19948a75389764bbedcf52711a69c4" prot="public" virt="non-virtual"><scope>bcm_plp_secy_pkt_process_debug_t</scope><name>sampp_dbg</name></member>
+      <member refid="structbcm__plp__secy__pkt__process__debug__t_1abaf6a1dac5fa32d598eca0f3bd7ee519" prot="public" virt="non-virtual"><scope>bcm_plp_secy_pkt_process_debug_t</scope><name>sectag_debug</name></member>
+    </listofallmembers>
+  </compounddef>
+</doxygen>

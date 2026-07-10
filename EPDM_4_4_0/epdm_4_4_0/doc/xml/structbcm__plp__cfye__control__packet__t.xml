@@ -1,0 +1,279 @@
+<?xml version='1.0' encoding='UTF-8' standalone='no'?>
+<doxygen xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="compound.xsd" version="1.8.5">
+  <compounddef id="structbcm__plp__cfye__control__packet__t" kind="struct" prot="public">
+    <compoundname>bcm_plp_cfye_control_packet_t</compoundname>
+    <includes local="no">epdm_bcm_common_sec_defines.h</includes>
+      <sectiondef kind="public-attrib">
+      <memberdef kind="variable" id="structbcm__plp__cfye__control__packet__t_1a64735b7834c373870b52cde300f2b106" prot="public" static="no" mutable="no">
+        <type><ref refid="structbcm__plp__cfye__mac__da__et__match__rule__t" kindref="compound">bcm_plp_cfye_mac_da_et_match_rule_t</ref></type>
+        <definition>bcm_plp_cfye_mac_da_et_match_rule_t bcm_plp_cfye_control_packet_t::mac_da_et_rules[BCM_PLP_CFYE_MAC_DA_ET_MATCH_RULES_COUNT]</definition>
+        <argsstring>[BCM_PLP_CFYE_MAC_DA_ET_MATCH_RULES_COUNT]</argsstring>
+        <name>mac_da_et_rules</name>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_common_sec_defines.h" line="687" column="1" bodyfile="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_common_sec_defines.h" bodystart="687" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="variable" id="structbcm__plp__cfye__control__packet__t_1a0118f09bf50408a61515ffc17d3b787c" prot="public" static="no" mutable="no">
+        <type><ref refid="structbcm__plp__cfye__mac__da__et__range__match__rule__t" kindref="compound">bcm_plp_cfye_mac_da_et_range_match_rule_t</ref></type>
+        <definition>bcm_plp_cfye_mac_da_et_range_match_rule_t bcm_plp_cfye_control_packet_t::mac_da_et_range[BCM_PLP_CFYE_MAC_DA_ET_RANGE_MATCH_RULES_COUNT]</definition>
+        <argsstring>[BCM_PLP_CFYE_MAC_DA_ET_RANGE_MATCH_RULES_COUNT]</argsstring>
+        <name>mac_da_et_range</name>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_common_sec_defines.h" line="688" column="1" bodyfile="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_common_sec_defines.h" bodystart="688" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="variable" id="structbcm__plp__cfye__control__packet__t_1a52e8c243ee3af160428c26f5612780e9" prot="public" static="no" mutable="no">
+        <type><ref refid="structbcm__plp__cfye__mac__da__range__match__rule__t" kindref="compound">bcm_plp_cfye_mac_da_range_match_rule_t</ref></type>
+        <definition>bcm_plp_cfye_mac_da_range_match_rule_t bcm_plp_cfye_control_packet_t::mac_da_range</definition>
+        <argsstring></argsstring>
+        <name>mac_da_range</name>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_common_sec_defines.h" line="689" column="1" bodyfile="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_common_sec_defines.h" bodystart="689" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="variable" id="structbcm__plp__cfye__control__packet__t_1aedb71764e201cd6ee24253fa51db2fff" prot="public" static="no" mutable="no">
+        <type>unsigned char *</type>
+        <definition>unsigned char* bcm_plp_cfye_control_packet_t::mac_da_44bit_const_p</definition>
+        <argsstring></argsstring>
+        <name>mac_da_44bit_const_p</name>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_common_sec_defines.h" line="690" column="1" bodyfile="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_common_sec_defines.h" bodystart="690" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="variable" id="structbcm__plp__cfye__control__packet__t_1a6279698daaca1d8eddf1801b63864613" prot="public" static="no" mutable="no">
+        <type>unsigned char *</type>
+        <definition>unsigned char* bcm_plp_cfye_control_packet_t::mac_da_48bit_const_p</definition>
+        <argsstring></argsstring>
+        <name>mac_da_48bit_const_p</name>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_common_sec_defines.h" line="691" column="1" bodyfile="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_common_sec_defines.h" bodystart="691" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="variable" id="structbcm__plp__cfye__control__packet__t_1a9f99fcbc84f56e562423f214f23b3fac" prot="public" static="no" mutable="no">
+        <type>unsigned int</type>
+        <definition>unsigned int bcm_plp_cfye_control_packet_t::cp_match_mode_mask</definition>
+        <argsstring></argsstring>
+        <name>cp_match_mode_mask</name>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_common_sec_defines.h" line="692" column="1" bodyfile="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_common_sec_defines.h" bodystart="692" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="variable" id="structbcm__plp__cfye__control__packet__t_1a231631447c5d15c5c6a5386e1db69af2" prot="public" static="no" mutable="no">
+        <type>unsigned int</type>
+        <definition>unsigned int bcm_plp_cfye_control_packet_t::scp_match_mode_mask</definition>
+        <argsstring></argsstring>
+        <name>scp_match_mode_mask</name>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_common_sec_defines.h" line="693" column="1" bodyfile="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_common_sec_defines.h" bodystart="693" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="variable" id="structbcm__plp__cfye__control__packet__t_1a7eee3ccda65566ec8d9797238b21a833" prot="public" static="no" mutable="no">
+        <type>unsigned int</type>
+        <definition>unsigned int bcm_plp_cfye_control_packet_t::cp_match_enable_mask</definition>
+        <argsstring></argsstring>
+        <name>cp_match_enable_mask</name>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_common_sec_defines.h" line="694" column="1" bodyfile="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_common_sec_defines.h" bodystart="694" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="variable" id="structbcm__plp__cfye__control__packet__t_1a0889e6baacfe4b2c79dd2a5e7248be2a" prot="public" static="no" mutable="no">
+        <type>unsigned int</type>
+        <definition>unsigned int bcm_plp_cfye_control_packet_t::scp_match_enable_mask</definition>
+        <argsstring></argsstring>
+        <name>scp_match_enable_mask</name>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_common_sec_defines.h" line="695" column="1" bodyfile="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_common_sec_defines.h" bodystart="695" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="variable" id="structbcm__plp__cfye__control__packet__t_1a7b6e724c0a1af70b54b5689f0824ba4d" prot="public" static="no" mutable="no">
+        <type>unsigned int</type>
+        <definition>unsigned int bcm_plp_cfye_control_packet_t::cp_match_sub_mask</definition>
+        <argsstring></argsstring>
+        <name>cp_match_sub_mask</name>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_common_sec_defines.h" line="696" column="1" bodyfile="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_common_sec_defines.h" bodystart="696" bodyend="-1"/>
+      </memberdef>
+      </sectiondef>
+    <briefdescription>
+    </briefdescription>
+    <detaileddescription>
+<para>Control Packet Detector settings</para><para><itemizedlist>
+<listitem><para>mac_da_et_rules <linebreak/>
+ MAC destination address and ether_type <linebreak/>
+ Set mac_da_et_rules[n].mac_da_p to NULL if no update is required, <linebreak/>
+ corresponding bits in cp_match_enable_mask and Scp_match_enable_mask should be set to 0 <linebreak/>
+ </para></listitem>
+<listitem><para>mac_da_et_range <linebreak/>
+ Range of MAC destination address used with ether_type <linebreak/>
+ Set mac_da_et_range[n].Range.mac_da_start_p and <linebreak/>
+ mac_da_et_range[n].Range.mac_da_end_p to NULL if no update is required, <linebreak/>
+ corresponding bits in cp_match_enable_mask and Scp_match_enable_mask should be set to 0 <linebreak/>
+ </para></listitem>
+<listitem><para>mac_da_range <linebreak/>
+ Range of MAC destination address (no ether_type) <linebreak/>
+ Set mac_da_range[n].mac_da_start_p and mac_da_range[n].mac_da_end_p to NULL <linebreak/>
+ if no update is required, corresponding bits in cp_match_enable_mask and <linebreak/>
+ Scp_match_enable_mask should be set to 0 <linebreak/>
+ </para></listitem>
+<listitem><para>mac_da_44bit_const_p <linebreak/>
+ 44-bit MAC destination address constant, 6 bytes <linebreak/>
+ Set to NULL if no updated is required, corresponding bits in <linebreak/>
+ cp_match_enable_mask and Scp_match_enable_mask should be set to 0 <linebreak/>
+ </para></listitem>
+<listitem><para>mac_da_48bit_const_p <linebreak/>
+ 48-bit MAC destination address constant, 6 bytes <linebreak/>
+ Set to NULL if no updated is required <linebreak/>
+ Set to NULL if no updated is required, corresponding bits in <linebreak/>
+ cp_match_enable_mask and Scp_match_enable_mask should be set to 0 <linebreak/>
+</para></listitem>
+<listitem><para>cp_match_mode_mask <linebreak/>
+</para></listitem>
+<listitem><para>scp_match_mode_mask <linebreak/>
+ Match mask used to select which ether_type to compare with the ether_type <linebreak/>
+ value in the matching rule <linebreak/>
+ bit i (0-7): 1 enables packet MAC destination address comparison with <linebreak/>
+ the respective mac_da_et_rules[i].ether_type address <linebreak/>
+ bit j (8-9): 1 enables packet MAC destination address comparison with <linebreak/>
+ the respective mac_da_et_range[j-8].ether_type address <linebreak/>
+ Primary Control Packet Detector <linebreak/>
+ Secondary Control Packet Detector <linebreak/>
+ </para></listitem>
+<listitem><para>cp_match_enable_mask <linebreak/>
+</para></listitem>
+<listitem><para>scp_match_enable_mask <linebreak/>
+ Match mask which can be used to enable/disable control packet matching rules <linebreak/>
+ bit i (0-7): 1 enables packet MAC destination address comparison with <linebreak/>
+ the respective mac_da_et_rules[i].mac_da_p address <linebreak/>
+ bit j (8-15): 1 enables packet Ethernet Type value comparison with <linebreak/>
+ the respective mac_da_et_rules[j-8].ether_type value <linebreak/>
+ bit 16: 1 enables range of packet MAC destination address as well as <linebreak/>
+ Ethernet Type value comparison with the respective <linebreak/>
+ mac_da_et_range[0].Range.mac_da_start_p and <linebreak/>
+ mac_da_et_range[0].Range.mac_da_end_p values as well as <linebreak/>
+ mac_da_et_range[0].ether_type value <linebreak/>
+ bit 17: 1 enables range of packet MAC destination address as well as <linebreak/>
+ Ethernet Type value comparison with the respective <linebreak/>
+ mac_da_et_range[1].Range.mac_da_start_p and <linebreak/>
+ mac_da_et_range[1].Range.mac_da_end_p values as well as <linebreak/>
+ mac_da_et_range[1].ether_type value <linebreak/>
+ bit 18: 1 enables range of packet MAC destination addresses comparison <linebreak/>
+ with mac_da_range.mac_da_start_p and mac_da_range.mac_da_end_p <linebreak/>
+ bit 19: 1 enables packet MAC destination addresses comparison with <linebreak/>
+ mac_da_44bit_const_p constant <linebreak/>
+ bit 20: 1 enables packet MAC destination addresses comparison with <linebreak/>
+ mac_da_48bit_const_p constant <linebreak/>
+ bit 31: 1 enables MACsec KaY packets as control packets <linebreak/>
+ </para></listitem>
+<listitem><para>cp_match_sub_mask <linebreak/>
+ Match mask which can be used to mark control packets with the <linebreak/>
+ Sub Control Packet signal, for each matching rule. <linebreak/>
+ bit i (0-7): 1 enables packet MAC destination address comparison with <linebreak/>
+ the respective mac_da_et_rules[i].mac_da_p address <linebreak/>
+ bit j (8-15): 1 enables packet Ethernet Type value comparison with <linebreak/>
+ the respective mac_da_et_rules[j-8].ether_type value <linebreak/>
+ bit 16: 1 enables range of packet MAC destination address as well as <linebreak/>
+ Ethernet Type value comparison with the respective <linebreak/>
+ mac_da_et_range[0].Range.mac_da_start_p and <linebreak/>
+ mac_da_et_range[0].Range.mac_da_end_p values as well as <linebreak/>
+ mac_da_et_range[0].ether_type value <linebreak/>
+ bit 17: 1 enables range of packet MAC destination address as well as <linebreak/>
+ Ethernet Type value comparison with the respective <linebreak/>
+ mac_da_et_range[1].Range.mac_da_start_p and <linebreak/>
+ mac_da_et_range[1].Range.mac_da_end_p values as well as <linebreak/>
+ mac_da_et_range[1].ether_type value <linebreak/>
+ bit 18: 1 enables range of packet MAC destination addresses comparison <linebreak/>
+ with mac_da_range.mac_da_start_p and mac_da_range.mac_da_end_p <linebreak/>
+ bit 19: 1 enables packet MAC destination addresses comparison with <linebreak/>
+ mac_da_44bit_const_p constant <linebreak/>
+ bit 20: 1 enables packet MAC destination addresses comparison with <linebreak/>
+ mac_da_48bit_const_p constant <linebreak/>
+ bit 31: 1 enables MACsec KaY packets as control packets <linebreak/>
+</para></listitem>
+</itemizedlist>
+</para>    </detaileddescription>
+    <collaborationgraph>
+      <node id="1090">
+        <label>bcm_plp_cfye_control_packet_t</label>
+        <link refid="structbcm__plp__cfye__control__packet__t"/>
+        <childnode refid="1091" relation="usage">
+          <edgelabel>mac_da_et_range</edgelabel>
+        </childnode>
+        <childnode refid="1093" relation="usage">
+          <edgelabel>mac_da_et_rules</edgelabel>
+        </childnode>
+        <childnode refid="1092" relation="usage">
+          <edgelabel>mac_da_range</edgelabel>
+        </childnode>
+      </node>
+      <node id="1093">
+        <label>bcm_plp_cfye_mac_da_et_match_rule_t</label>
+        <link refid="structbcm__plp__cfye__mac__da__et__match__rule__t"/>
+      </node>
+      <node id="1092">
+        <label>bcm_plp_cfye_mac_da_range_match_rule_t</label>
+        <link refid="structbcm__plp__cfye__mac__da__range__match__rule__t"/>
+      </node>
+      <node id="1091">
+        <label>bcm_plp_cfye_mac_da_et_range_match_rule_t</label>
+        <link refid="structbcm__plp__cfye__mac__da__et__range__match__rule__t"/>
+        <childnode refid="1092" relation="usage">
+          <edgelabel>range</edgelabel>
+        </childnode>
+      </node>
+    </collaborationgraph>
+    <location file="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_common_sec_defines.h" line="686" column="1" bodyfile="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_common_sec_defines.h" bodystart="686" bodyend="697"/>
+    <listofallmembers>
+      <member refid="structbcm__plp__cfye__control__packet__t_1a7eee3ccda65566ec8d9797238b21a833" prot="public" virt="non-virtual"><scope>bcm_plp_cfye_control_packet_t</scope><name>cp_match_enable_mask</name></member>
+      <member refid="structbcm__plp__cfye__control__packet__t_1a9f99fcbc84f56e562423f214f23b3fac" prot="public" virt="non-virtual"><scope>bcm_plp_cfye_control_packet_t</scope><name>cp_match_mode_mask</name></member>
+      <member refid="structbcm__plp__cfye__control__packet__t_1a7b6e724c0a1af70b54b5689f0824ba4d" prot="public" virt="non-virtual"><scope>bcm_plp_cfye_control_packet_t</scope><name>cp_match_sub_mask</name></member>
+      <member refid="structbcm__plp__cfye__control__packet__t_1aedb71764e201cd6ee24253fa51db2fff" prot="public" virt="non-virtual"><scope>bcm_plp_cfye_control_packet_t</scope><name>mac_da_44bit_const_p</name></member>
+      <member refid="structbcm__plp__cfye__control__packet__t_1a6279698daaca1d8eddf1801b63864613" prot="public" virt="non-virtual"><scope>bcm_plp_cfye_control_packet_t</scope><name>mac_da_48bit_const_p</name></member>
+      <member refid="structbcm__plp__cfye__control__packet__t_1a0118f09bf50408a61515ffc17d3b787c" prot="public" virt="non-virtual"><scope>bcm_plp_cfye_control_packet_t</scope><name>mac_da_et_range</name></member>
+      <member refid="structbcm__plp__cfye__control__packet__t_1a64735b7834c373870b52cde300f2b106" prot="public" virt="non-virtual"><scope>bcm_plp_cfye_control_packet_t</scope><name>mac_da_et_rules</name></member>
+      <member refid="structbcm__plp__cfye__control__packet__t_1a52e8c243ee3af160428c26f5612780e9" prot="public" virt="non-virtual"><scope>bcm_plp_cfye_control_packet_t</scope><name>mac_da_range</name></member>
+      <member refid="structbcm__plp__cfye__control__packet__t_1a0889e6baacfe4b2c79dd2a5e7248be2a" prot="public" virt="non-virtual"><scope>bcm_plp_cfye_control_packet_t</scope><name>scp_match_enable_mask</name></member>
+      <member refid="structbcm__plp__cfye__control__packet__t_1a231631447c5d15c5c6a5386e1db69af2" prot="public" virt="non-virtual"><scope>bcm_plp_cfye_control_packet_t</scope><name>scp_match_mode_mask</name></member>
+    </listofallmembers>
+  </compounddef>
+</doxygen>

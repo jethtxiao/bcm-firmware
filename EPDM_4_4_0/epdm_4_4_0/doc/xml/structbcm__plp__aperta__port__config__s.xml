@@ -1,0 +1,57 @@
+<?xml version='1.0' encoding='UTF-8' standalone='no'?>
+<doxygen xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="compound.xsd" version="1.8.5">
+  <compounddef id="structbcm__plp__aperta__port__config__s" kind="struct" prot="public">
+    <compoundname>bcm_plp_aperta_port_config_s</compoundname>
+    <includes local="no">epdm_bcm_common_defines.h</includes>
+      <sectiondef kind="public-attrib">
+      <memberdef kind="variable" id="structbcm__plp__aperta__port__config__s_1a07e87da199551ea2f375eb9905fa7029" prot="public" static="no" mutable="no">
+        <type><ref refid="epdm__bcm__common__defines_8h_1a627f8e9046048533ea61abf131465b0e" kindref="member">bcm_plp_aperta_fixed_latency_config_t</ref></type>
+        <definition>bcm_plp_aperta_fixed_latency_config_t bcm_plp_aperta_port_config_s::fixed_latency_config</definition>
+        <argsstring></argsstring>
+        <name>fixed_latency_config</name>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_common_defines.h" line="4271" column="1" bodyfile="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_common_defines.h" bodystart="4271" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="variable" id="structbcm__plp__aperta__port__config__s_1a28468927d9a31ad4622edb8cbb69f1d4" prot="public" static="no" mutable="no">
+        <type>int</type>
+        <definition>int bcm_plp_aperta_port_config_s::egr_ptp_fixed_latency</definition>
+        <argsstring></argsstring>
+        <name>egr_ptp_fixed_latency</name>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+<para>Applicable for Chip Rev B0 </para>        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_common_defines.h" line="4272" column="1" bodyfile="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_common_defines.h" bodystart="4272" bodyend="-1"/>
+      </memberdef>
+      </sectiondef>
+    <briefdescription>
+    </briefdescription>
+    <detaileddescription>
+    </detaileddescription>
+    <collaborationgraph>
+      <node id="834">
+        <label>bcm_plp_aperta_port_config_s</label>
+        <link refid="structbcm__plp__aperta__port__config__s"/>
+        <childnode refid="835" relation="usage">
+          <edgelabel>fixed_latency_config</edgelabel>
+        </childnode>
+      </node>
+      <node id="835">
+        <label>bcm_plp_aperta_fixed_latency_config_s</label>
+        <link refid="structbcm__plp__aperta__fixed__latency__config__s"/>
+      </node>
+    </collaborationgraph>
+    <location file="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_common_defines.h" line="4270" column="1" bodyfile="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_common_defines.h" bodystart="4270" bodyend="4273"/>
+    <listofallmembers>
+      <member refid="structbcm__plp__aperta__port__config__s_1a28468927d9a31ad4622edb8cbb69f1d4" prot="public" virt="non-virtual"><scope>bcm_plp_aperta_port_config_s</scope><name>egr_ptp_fixed_latency</name></member>
+      <member refid="structbcm__plp__aperta__port__config__s_1a07e87da199551ea2f375eb9905fa7029" prot="public" virt="non-virtual"><scope>bcm_plp_aperta_port_config_s</scope><name>fixed_latency_config</name></member>
+    </listofallmembers>
+  </compounddef>
+</doxygen>

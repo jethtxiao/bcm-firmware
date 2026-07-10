@@ -1,0 +1,50 @@
+<?xml version='1.0' encoding='UTF-8' standalone='no'?>
+<doxygen xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="compound.xsd" version="1.8.5">
+  <compounddef id="structbcm__plp__agera2__fw__init__params__s" kind="struct" prot="public">
+    <compoundname>bcm_plp_agera2_fw_init_params_s</compoundname>
+    <includes local="no">epdm_bcm_common_defines.h</includes>
+      <sectiondef kind="public-attrib">
+      <memberdef kind="variable" id="structbcm__plp__agera2__fw__init__params__s_1a42585590538c3f56d9123eb720264112" prot="public" static="no" mutable="no">
+        <type><ref refid="epdm__bcm__common__defines_8h_1a3b617b82a40af0013bac341b1cf34b6c" kindref="member">bcm_plp_pm_ref_clk_t</ref></type>
+        <definition>bcm_plp_pm_ref_clk_t bcm_plp_agera2_fw_init_params_s::ref_clk</definition>
+        <argsstring></argsstring>
+        <name>ref_clk</name>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_common_defines.h" line="2036" column="1" bodyfile="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_common_defines.h" bodystart="2036" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="variable" id="structbcm__plp__agera2__fw__init__params__s_1af875d146af2ef6566d4047eaca1be81c" prot="public" static="no" mutable="no">
+        <type><ref refid="epdm__bcm__common__defines_8h_1a34fd140d7ba1aa5d3def02413729b3f7" kindref="member">bcm_plp_phy_mode_sel_t</ref></type>
+        <definition>bcm_plp_phy_mode_sel_t bcm_plp_agera2_fw_init_params_s::phy_mode</definition>
+        <argsstring></argsstring>
+        <name>phy_mode</name>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_common_defines.h" line="2037" column="1" bodyfile="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_common_defines.h" bodystart="2037" bodyend="-1"/>
+      </memberdef>
+      </sectiondef>
+    <briefdescription>
+    </briefdescription>
+    <detaileddescription>
+<para>bcm_plp_agera2_fw_init_params_t This structure is intended to configure agera PHY after FW download <itemizedlist>
+<listitem><para>ref_clk : Reference clock information required for PHY configuration.<linebreak/>
+ </para></listitem>
+<listitem><para>phy_mode : Select phy mode of operation <linebreak/>
+</para></listitem>
+</itemizedlist>
+</para>    </detaileddescription>
+    <location file="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_common_defines.h" line="2035" column="1" bodyfile="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_common_defines.h" bodystart="2035" bodyend="2038"/>
+    <listofallmembers>
+      <member refid="structbcm__plp__agera2__fw__init__params__s_1af875d146af2ef6566d4047eaca1be81c" prot="public" virt="non-virtual"><scope>bcm_plp_agera2_fw_init_params_s</scope><name>phy_mode</name></member>
+      <member refid="structbcm__plp__agera2__fw__init__params__s_1a42585590538c3f56d9123eb720264112" prot="public" virt="non-virtual"><scope>bcm_plp_agera2_fw_init_params_s</scope><name>ref_clk</name></member>
+    </listofallmembers>
+  </compounddef>
+</doxygen>

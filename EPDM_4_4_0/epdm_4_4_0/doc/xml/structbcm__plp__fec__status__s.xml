@@ -1,0 +1,151 @@
+<?xml version='1.0' encoding='UTF-8' standalone='no'?>
+<doxygen xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="compound.xsd" version="1.8.5">
+  <compounddef id="structbcm__plp__fec__status__s" kind="struct" prot="public">
+    <compoundname>bcm_plp_fec_status_s</compoundname>
+    <includes local="no">epdm_bcm_common_defines.h</includes>
+      <sectiondef kind="public-attrib">
+      <memberdef kind="variable" id="structbcm__plp__fec__status__s_1a58333882b7fe706015d72eae04e532d4" prot="public" static="no" mutable="no">
+        <type><ref refid="epdm__bcm__common__defines_8h_1ae0f091c9e15a6b58f718bca69814fa78" kindref="member">bcm_plp_align_lol_t</ref></type>
+        <definition>bcm_plp_align_lol_t bcm_plp_fec_status_s::align_lol_sticky</definition>
+        <argsstring></argsstring>
+        <name>align_lol_sticky</name>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+<para>NOTE: Not all the members of this structure applicable to all PHY families. Please refer to corresponding user guides for more information whether align LOL sticky set or not </para>        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_common_defines.h" line="2462" column="1" bodyfile="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_common_defines.h" bodystart="2462" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="variable" id="structbcm__plp__fec__status__s_1a6f4a65a5b06daaade7eda3e550765f7f" prot="public" static="no" mutable="no">
+        <type><ref refid="epdm__bcm__common__defines_8h_1a16b6a0b3a3938ee7f7d742ff9c0cb47b" kindref="member">bcm_plp_align_lock_t</ref></type>
+        <definition>bcm_plp_align_lock_t bcm_plp_fec_status_s::align_lock</definition>
+        <argsstring></argsstring>
+        <name>align_lock</name>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+<para>whether align is locked or not </para>        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_common_defines.h" line="2463" column="1" bodyfile="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_common_defines.h" bodystart="2463" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="variable" id="structbcm__plp__fec__status__s_1a164126e6ec4b44fed9101ebf087834ee" prot="public" static="no" mutable="no">
+        <type><ref refid="epdm__bcm__common__defines_8h_1a9e17a4bc8653f6ea283ade5fc7bea645" kindref="member">bcm_plp_fec_err_cnt_t</ref></type>
+        <definition>bcm_plp_fec_err_cnt_t bcm_plp_fec_status_s::fec_err_cnt</definition>
+        <argsstring></argsstring>
+        <name>fec_err_cnt</name>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+<para>fec err counter struct </para>        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_common_defines.h" line="2464" column="1" bodyfile="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_common_defines.h" bodystart="2464" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="variable" id="structbcm__plp__fec__status__s_1a460f3a431047af0f271ec08494683a80" prot="public" static="no" mutable="no">
+        <type><ref refid="epdm__bcm__common__defines_8h_1a01f23971a06169be9e9628c339f6a318" kindref="member">bcm_plp_fec_dump_status_t</ref></type>
+        <definition>bcm_plp_fec_dump_status_t bcm_plp_fec_status_s::fec_dump_status</definition>
+        <argsstring></argsstring>
+        <name>fec_dump_status</name>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+<para>Fec status along with IEEE status dump </para>        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_common_defines.h" line="2465" column="1" bodyfile="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_common_defines.h" bodystart="2465" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="variable" id="structbcm__plp__fec__status__s_1ac40f2553dfa39b722a26881370135090" prot="public" static="no" mutable="no">
+        <type>unsigned char</type>
+        <definition>unsigned char bcm_plp_fec_status_s::fec_status_clear</definition>
+        <argsstring></argsstring>
+        <name>fec_status_clear</name>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+<para>used to clear the fec status </para>        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_common_defines.h" line="2466" column="1" bodyfile="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_common_defines.h" bodystart="2466" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="variable" id="structbcm__plp__fec__status__s_1a4f5f32caee5a3551fe2ae37e1cfadf85" prot="public" static="no" mutable="no">
+        <type><ref refid="epdm__bcm__common__defines_8h_1af40f6894cc9555978054f57600a8ffbb" kindref="member">bcm_plp_fec_status_init_t</ref></type>
+        <definition>bcm_plp_fec_status_init_t bcm_plp_fec_status_s::fec_status_init</definition>
+        <argsstring></argsstring>
+        <name>fec_status_init</name>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+<para>used to enable/disable the fec status counters </para>        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_common_defines.h" line="2467" column="1" bodyfile="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_common_defines.h" bodystart="2467" bodyend="-1"/>
+      </memberdef>
+      </sectiondef>
+    <briefdescription>
+    </briefdescription>
+    <detaileddescription>
+<para>The struct of fec status supports both Kp4 and Jfec </para>    </detaileddescription>
+    <collaborationgraph>
+      <node id="1260">
+        <label>bcm_plp_fec_ber_s</label>
+        <link refid="structbcm__plp__fec__ber__s"/>
+      </node>
+      <node id="1258">
+        <label>bcm_plp_fec_dump_status_s</label>
+        <link refid="structbcm__plp__fec__dump__status__s"/>
+        <childnode refid="1259" relation="usage">
+          <edgelabel>ieee_fec_sts</edgelabel>
+        </childnode>
+        <childnode refid="1260" relation="usage">
+          <edgelabel>fec_ber</edgelabel>
+        </childnode>
+        <childnode refid="1261" relation="usage">
+          <edgelabel>fec_a_err_cnt</edgelabel>
+          <edgelabel>fec_c_err_cnt</edgelabel>
+          <edgelabel>fec_b_err_cnt</edgelabel>
+          <edgelabel>fec_d_err_cnt</edgelabel>
+        </childnode>
+        <childnode refid="1262" relation="usage">
+          <edgelabel>fec_sts</edgelabel>
+        </childnode>
+      </node>
+      <node id="1257">
+        <label>bcm_plp_fec_err_cnt_s</label>
+        <link refid="structbcm__plp__fec__err__cnt__s"/>
+      </node>
+      <node id="1259">
+        <label>bcm_plp_ieee_fec_rx_status_s</label>
+        <link refid="structbcm__plp__ieee__fec__rx__status__s"/>
+      </node>
+      <node id="1261">
+        <label>bcm_plp_fec_rx_err_cnt_s</label>
+        <link refid="structbcm__plp__fec__rx__err__cnt__s"/>
+      </node>
+      <node id="1256">
+        <label>bcm_plp_fec_status_s</label>
+        <link refid="structbcm__plp__fec__status__s"/>
+        <childnode refid="1257" relation="usage">
+          <edgelabel>fec_err_cnt</edgelabel>
+        </childnode>
+        <childnode refid="1258" relation="usage">
+          <edgelabel>fec_dump_status</edgelabel>
+        </childnode>
+      </node>
+      <node id="1262">
+        <label>bcm_plp_fec_rx_status_s</label>
+        <link refid="structbcm__plp__fec__rx__status__s"/>
+      </node>
+    </collaborationgraph>
+    <location file="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_common_defines.h" line="2459" column="1" bodyfile="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_common_defines.h" bodystart="2459" bodyend="2468"/>
+    <listofallmembers>
+      <member refid="structbcm__plp__fec__status__s_1a6f4a65a5b06daaade7eda3e550765f7f" prot="public" virt="non-virtual"><scope>bcm_plp_fec_status_s</scope><name>align_lock</name></member>
+      <member refid="structbcm__plp__fec__status__s_1a58333882b7fe706015d72eae04e532d4" prot="public" virt="non-virtual"><scope>bcm_plp_fec_status_s</scope><name>align_lol_sticky</name></member>
+      <member refid="structbcm__plp__fec__status__s_1a460f3a431047af0f271ec08494683a80" prot="public" virt="non-virtual"><scope>bcm_plp_fec_status_s</scope><name>fec_dump_status</name></member>
+      <member refid="structbcm__plp__fec__status__s_1a164126e6ec4b44fed9101ebf087834ee" prot="public" virt="non-virtual"><scope>bcm_plp_fec_status_s</scope><name>fec_err_cnt</name></member>
+      <member refid="structbcm__plp__fec__status__s_1ac40f2553dfa39b722a26881370135090" prot="public" virt="non-virtual"><scope>bcm_plp_fec_status_s</scope><name>fec_status_clear</name></member>
+      <member refid="structbcm__plp__fec__status__s_1a4f5f32caee5a3551fe2ae37e1cfadf85" prot="public" virt="non-virtual"><scope>bcm_plp_fec_status_s</scope><name>fec_status_init</name></member>
+    </listofallmembers>
+  </compounddef>
+</doxygen>

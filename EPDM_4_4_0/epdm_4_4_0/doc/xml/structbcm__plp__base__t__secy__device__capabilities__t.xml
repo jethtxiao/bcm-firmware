@@ -1,0 +1,100 @@
+<?xml version='1.0' encoding='UTF-8' standalone='no'?>
+<doxygen xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="compound.xsd" version="1.8.5">
+  <compounddef id="structbcm__plp__base__t__secy__device__capabilities__t" kind="struct" prot="public">
+    <compoundname>bcm_plp_base_t_secy_device_capabilities_t</compoundname>
+    <includes local="no">epdm_bcm_base_t_common_sec_defines.h</includes>
+      <sectiondef kind="public-attrib">
+      <memberdef kind="variable" id="structbcm__plp__base__t__secy__device__capabilities__t_1aa08f3bae5a3b224ded04d678bf8ffb85" prot="public" static="no" mutable="no">
+        <type>unsigned char</type>
+        <definition>unsigned char bcm_plp_base_t_secy_device_capabilities_t::major_version</definition>
+        <argsstring></argsstring>
+        <name>major_version</name>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+<para>Major HW version </para>        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_base_t_common_sec_defines.h" line="2016" column="1" bodyfile="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_base_t_common_sec_defines.h" bodystart="2016" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="variable" id="structbcm__plp__base__t__secy__device__capabilities__t_1a02d20ebce5c05697adf7daf5354ede57" prot="public" static="no" mutable="no">
+        <type>unsigned char</type>
+        <definition>unsigned char bcm_plp_base_t_secy_device_capabilities_t::minor_version</definition>
+        <argsstring></argsstring>
+        <name>minor_version</name>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+<para>Minor HW version </para>        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_base_t_common_sec_defines.h" line="2019" column="1" bodyfile="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_base_t_common_sec_defines.h" bodystart="2019" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="variable" id="structbcm__plp__base__t__secy__device__capabilities__t_1a2f7c54c96825ff6a54ad636232f3eae9" prot="public" static="no" mutable="no">
+        <type>unsigned char</type>
+        <definition>unsigned char bcm_plp_base_t_secy_device_capabilities_t::patch_level</definition>
+        <argsstring></argsstring>
+        <name>patch_level</name>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+<para>HW patch level </para>        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_base_t_common_sec_defines.h" line="2022" column="1" bodyfile="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_base_t_common_sec_defines.h" bodystart="2022" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="variable" id="structbcm__plp__base__t__secy__device__capabilities__t_1a86975bd31ebf4a2a227f802dc6547dc9" prot="public" static="no" mutable="no">
+        <type>unsigned char</type>
+        <definition>unsigned char bcm_plp_base_t_secy_device_capabilities_t::eip_number</definition>
+        <argsstring></argsstring>
+        <name>eip_number</name>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+<para>EIP-number </para>        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_base_t_common_sec_defines.h" line="2025" column="1" bodyfile="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_base_t_common_sec_defines.h" bodystart="2025" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="variable" id="structbcm__plp__base__t__secy__device__capabilities__t_1a0e8d5bc0836d47d0c5387c36ab0aab59" prot="public" static="no" mutable="no">
+        <type>unsigned char</type>
+        <definition>unsigned char bcm_plp_base_t_secy_device_capabilities_t::fmacsec2018_support</definition>
+        <argsstring></argsstring>
+        <name>fmacsec2018_support</name>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+<para>true - MACsec 2018 supported false - MACsec 2018 not supported </para>        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_base_t_common_sec_defines.h" line="2029" column="1" bodyfile="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_base_t_common_sec_defines.h" bodystart="2029" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="variable" id="structbcm__plp__base__t__secy__device__capabilities__t_1a4668a3009dc349c549fd8d4b08f80fdc" prot="public" static="no" mutable="no">
+        <type>unsigned char</type>
+        <definition>unsigned char bcm_plp_base_t_secy_device_capabilities_t::fsaf_buffer</definition>
+        <argsstring></argsstring>
+        <name>fsaf_buffer</name>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+<para>true - Store-and-forward buffer available. false - Store-and-forward buffer not available </para>        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_base_t_common_sec_defines.h" line="2033" column="1" bodyfile="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_base_t_common_sec_defines.h" bodystart="2033" bodyend="-1"/>
+      </memberdef>
+      </sectiondef>
+    <briefdescription>
+    </briefdescription>
+    <detaileddescription>
+<para>SecY device limits Applicable for drivers compiled with MACSEC_BASET_V2_2 </para>    </detaileddescription>
+    <location file="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_base_t_common_sec_defines.h" line="2014" column="1" bodyfile="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_base_t_common_sec_defines.h" bodystart="2014" bodyend="2034"/>
+    <listofallmembers>
+      <member refid="structbcm__plp__base__t__secy__device__capabilities__t_1a86975bd31ebf4a2a227f802dc6547dc9" prot="public" virt="non-virtual"><scope>bcm_plp_base_t_secy_device_capabilities_t</scope><name>eip_number</name></member>
+      <member refid="structbcm__plp__base__t__secy__device__capabilities__t_1a0e8d5bc0836d47d0c5387c36ab0aab59" prot="public" virt="non-virtual"><scope>bcm_plp_base_t_secy_device_capabilities_t</scope><name>fmacsec2018_support</name></member>
+      <member refid="structbcm__plp__base__t__secy__device__capabilities__t_1a4668a3009dc349c549fd8d4b08f80fdc" prot="public" virt="non-virtual"><scope>bcm_plp_base_t_secy_device_capabilities_t</scope><name>fsaf_buffer</name></member>
+      <member refid="structbcm__plp__base__t__secy__device__capabilities__t_1aa08f3bae5a3b224ded04d678bf8ffb85" prot="public" virt="non-virtual"><scope>bcm_plp_base_t_secy_device_capabilities_t</scope><name>major_version</name></member>
+      <member refid="structbcm__plp__base__t__secy__device__capabilities__t_1a02d20ebce5c05697adf7daf5354ede57" prot="public" virt="non-virtual"><scope>bcm_plp_base_t_secy_device_capabilities_t</scope><name>minor_version</name></member>
+      <member refid="structbcm__plp__base__t__secy__device__capabilities__t_1a2f7c54c96825ff6a54ad636232f3eae9" prot="public" virt="non-virtual"><scope>bcm_plp_base_t_secy_device_capabilities_t</scope><name>patch_level</name></member>
+    </listofallmembers>
+  </compounddef>
+</doxygen>

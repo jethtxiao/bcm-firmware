@@ -1,0 +1,72 @@
+<?xml version='1.0' encoding='UTF-8' standalone='no'?>
+<doxygen xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="compound.xsd" version="1.8.5">
+  <compounddef id="structbcm__plp__timesync__option__s" kind="struct" prot="public">
+    <compoundname>bcm_plp_timesync_option_s</compoundname>
+    <includes local="no">epdm_bcm_common_defines.h</includes>
+      <sectiondef kind="public-attrib">
+      <memberdef kind="variable" id="structbcm__plp__timesync__option__s_1a1ce92b51ce33eb97c7e1c20c289a10ca" prot="public" static="no" mutable="no">
+        <type><ref refid="epdm__bcm__common__defines_8h_1a3215b92eaabe4468e7b2a78fd591b691" kindref="member">timesync_property_t</ref></type>
+        <definition>timesync_property_t bcm_plp_timesync_option_s::force_ts_to_sopmem</definition>
+        <argsstring></argsstring>
+        <name>force_ts_to_sopmem</name>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+<para>Capture TS into SOPmem regardless CRC </para>        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_common_defines.h" line="3432" column="1" bodyfile="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_common_defines.h" bodystart="3432" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="variable" id="structbcm__plp__timesync__option__s_1a0cbe733698211e429e520e86e304821a" prot="public" static="no" mutable="no">
+        <type><ref refid="epdm__bcm__common__defines_8h_1a3215b92eaabe4468e7b2a78fd591b691" kindref="member">timesync_property_t</ref></type>
+        <definition>timesync_property_t bcm_plp_timesync_option_s::ptpv2_chk_dis</definition>
+        <argsstring></argsstring>
+        <name>ptpv2_chk_dis</name>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+<para>Disable the TX PTP version 2 check </para>        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_common_defines.h" line="3433" column="1" bodyfile="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_common_defines.h" bodystart="3433" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="variable" id="structbcm__plp__timesync__option__s_1ac65a7236d51c8733bc74e5ea4c40d37f" prot="public" static="no" mutable="no">
+        <type><ref refid="epdm__bcm__common__defines_8h_1a3215b92eaabe4468e7b2a78fd591b691" kindref="member">timesync_property_t</ref></type>
+        <definition>timesync_property_t bcm_plp_timesync_option_s::timecode_to_insertion</definition>
+        <argsstring></argsstring>
+        <name>timecode_to_insertion</name>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+<para>Add timecode into the insertion field </para>        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_common_defines.h" line="3434" column="1" bodyfile="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_common_defines.h" bodystart="3434" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="variable" id="structbcm__plp__timesync__option__s_1a31f3a33049426fc24670e45a3795663d" prot="public" static="no" mutable="no">
+        <type><ref refid="epdm__bcm__common__defines_8h_1a3215b92eaabe4468e7b2a78fd591b691" kindref="member">timesync_property_t</ref></type>
+        <definition>timesync_property_t bcm_plp_timesync_option_s::keep_ori_crc</definition>
+        <argsstring></argsstring>
+        <name>keep_ori_crc</name>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+<para>Keep the original CRC on Tx/Rx </para>        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_common_defines.h" line="3435" column="1" bodyfile="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_common_defines.h" bodystart="3435" bodyend="-1"/>
+      </memberdef>
+      </sectiondef>
+    <briefdescription>
+    </briefdescription>
+    <detaileddescription>
+<para>TimeSync 1588 Tx/Rx option select </para>    </detaileddescription>
+    <location file="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_common_defines.h" line="3431" column="1" bodyfile="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_common_defines.h" bodystart="3431" bodyend="3436"/>
+    <listofallmembers>
+      <member refid="structbcm__plp__timesync__option__s_1a1ce92b51ce33eb97c7e1c20c289a10ca" prot="public" virt="non-virtual"><scope>bcm_plp_timesync_option_s</scope><name>force_ts_to_sopmem</name></member>
+      <member refid="structbcm__plp__timesync__option__s_1a31f3a33049426fc24670e45a3795663d" prot="public" virt="non-virtual"><scope>bcm_plp_timesync_option_s</scope><name>keep_ori_crc</name></member>
+      <member refid="structbcm__plp__timesync__option__s_1a0cbe733698211e429e520e86e304821a" prot="public" virt="non-virtual"><scope>bcm_plp_timesync_option_s</scope><name>ptpv2_chk_dis</name></member>
+      <member refid="structbcm__plp__timesync__option__s_1ac65a7236d51c8733bc74e5ea4c40d37f" prot="public" virt="non-virtual"><scope>bcm_plp_timesync_option_s</scope><name>timecode_to_insertion</name></member>
+    </listofallmembers>
+  </compounddef>
+</doxygen>

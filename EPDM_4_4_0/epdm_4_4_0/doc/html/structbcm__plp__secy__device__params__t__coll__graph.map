@@ -1,0 +1,11 @@
+<map id="bcm_plp_secy_device_params_t" name="bcm_plp_secy_device_params_t">
+<area shape="rect" id="node2" href="$structbcm__plp__secy__eop__conf__t.html" title="bcm_plp_secy_eop_conf_t" alt="" coords="1175,173,1367,200"/>
+<area shape="rect" id="node3" href="$structbcm__plp__secy__statistics__control__t.html" title="bcm_plp_secy_statistics\l_control_t" alt="" coords="641,217,821,258"/>
+<area shape="rect" id="node4" href="$structbcm__plp__secy__stat__counter__t.html" title="bcm_plp_secy_stat_counter_t" alt="" coords="5,253,220,280"/>
+<area shape="rect" id="node10" href="$structbcm__plp__secy__channel__stat__control__t.html" title="bcm_plp_secy_channel\l_stat_control_t" alt="" coords="427,275,599,317"/>
+<area shape="rect" id="node5" href="$structbcm__plp__secy__ecc__conf__t.html" title="bcm_plp_secy_ecc_conf_t" alt="" coords="1175,341,1366,368"/>
+<area shape="rect" id="node6" href="$structbcm__plp__secy__sa__retire__conf__t.html" title="bcm_plp_secy_sa_retire\l_conf_t" alt="" coords="1181,393,1360,434"/>
+<area shape="rect" id="node7" href="$structbcm__plp__secy__channel__params__t.html" title="bcm_plp_secy_channel\l_params_t" alt="" coords="1185,275,1357,317"/>
+<area shape="rect" id="node8" href="$structbcm__plp__secy__channel__t.html" title="bcm_plp_secy_channel_t" alt="" coords="845,283,1029,309"/>
+<area shape="rect" id="node9" href="$structbcm__plp__secy__rule__sectag__t.html" title="bcm_plp_secy_rule_sectag_t" alt="" coords="409,341,617,368"/>
+</map>

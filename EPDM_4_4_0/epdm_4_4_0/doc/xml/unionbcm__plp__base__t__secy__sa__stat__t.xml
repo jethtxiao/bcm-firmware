@@ -1,0 +1,87 @@
+<?xml version='1.0' encoding='UTF-8' standalone='no'?>
+<doxygen xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="compound.xsd" version="1.8.5">
+  <compounddef id="unionbcm__plp__base__t__secy__sa__stat__t" kind="union" prot="public">
+    <compoundname>bcm_plp_base_t_secy_sa_stat_t</compoundname>
+    <includes local="no">epdm_bcm_base_t_common_sec_defines.h</includes>
+      <sectiondef kind="public-attrib">
+      <memberdef kind="variable" id="unionbcm__plp__base__t__secy__sa__stat__t_1ad0f4063d403f6689f8436ae0a773d1b6" prot="public" static="no" mutable="no">
+        <type><ref refid="structbcm__plp__base__t__secy__sa__stat__e__t" kindref="compound">bcm_plp_base_t_secy_sa_stat_e_t</ref></type>
+        <definition>bcm_plp_base_t_secy_sa_stat_e_t bcm_plp_base_t_secy_sa_stat_t::egress</definition>
+        <argsstring></argsstring>
+        <name>egress</name>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+<para>SA Statistics for Egress </para>        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_base_t_common_sec_defines.h" line="1178" column="1" bodyfile="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_base_t_common_sec_defines.h" bodystart="1178" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="variable" id="unionbcm__plp__base__t__secy__sa__stat__t_1accec19db3cbf431ffe8e4170cf7b7140" prot="public" static="no" mutable="no">
+        <type><ref refid="structbcm__plp__base__t__secy__sa__stat__i__t" kindref="compound">bcm_plp_base_t_secy_sa_stat_i_t</ref></type>
+        <definition>bcm_plp_base_t_secy_sa_stat_i_t bcm_plp_base_t_secy_sa_stat_t::ingress</definition>
+        <argsstring></argsstring>
+        <name>ingress</name>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+<para>SA Statistics for Ingress </para>        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_base_t_common_sec_defines.h" line="1180" column="1" bodyfile="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_base_t_common_sec_defines.h" bodystart="1180" bodyend="-1"/>
+      </memberdef>
+      </sectiondef>
+    <briefdescription>
+    </briefdescription>
+    <detaileddescription>
+<para>Union for SA Statistics counters for both Ingress &amp; Egress </para>    </detaileddescription>
+    <collaborationgraph>
+      <node id="1025">
+        <label>bcm_plp_base_t_secy_stat_counter_t</label>
+        <link refid="structbcm__plp__base__t__secy__stat__counter__t"/>
+      </node>
+      <node id="1024">
+        <label>bcm_plp_base_t_secy_sa_stat_e_t</label>
+        <link refid="structbcm__plp__base__t__secy__sa__stat__e__t"/>
+        <childnode refid="1025" relation="usage">
+          <edgelabel>out_pkts_encrypted_protected</edgelabel>
+          <edgelabel>out_pkts_sa_not_inuse</edgelabel>
+          <edgelabel>out_octets_encrypted_protected</edgelabel>
+          <edgelabel>out_pkts_too_long</edgelabel>
+        </childnode>
+      </node>
+      <node id="1026">
+        <label>bcm_plp_base_t_secy_sa_stat_i_t</label>
+        <link refid="structbcm__plp__base__t__secy__sa__stat__i__t"/>
+        <childnode refid="1025" relation="usage">
+          <edgelabel>in_pkts_ok</edgelabel>
+          <edgelabel>in_pkts_not_using_sa</edgelabel>
+          <edgelabel>in_octets_validated</edgelabel>
+          <edgelabel>in_octets_decrypted</edgelabel>
+          <edgelabel>in_pkts_not_valid</edgelabel>
+          <edgelabel>in_pkts_unchecked</edgelabel>
+          <edgelabel>in_pkts_invalid</edgelabel>
+          <edgelabel>in_pkts_delayed</edgelabel>
+          <edgelabel>in_pkts_late</edgelabel>
+          <edgelabel>in_pkts_unused_sa</edgelabel>
+          <edgelabel>...</edgelabel>
+        </childnode>
+      </node>
+      <node id="1023">
+        <label>bcm_plp_base_t_secy_sa_stat_t</label>
+        <link refid="unionbcm__plp__base__t__secy__sa__stat__t"/>
+        <childnode refid="1024" relation="usage">
+          <edgelabel>egress</edgelabel>
+        </childnode>
+        <childnode refid="1026" relation="usage">
+          <edgelabel>ingress</edgelabel>
+        </childnode>
+      </node>
+    </collaborationgraph>
+    <location file="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_base_t_common_sec_defines.h" line="1176" column="1" bodyfile="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_base_t_common_sec_defines.h" bodystart="1175" bodyend="1181"/>
+    <listofallmembers>
+      <member refid="unionbcm__plp__base__t__secy__sa__stat__t_1ad0f4063d403f6689f8436ae0a773d1b6" prot="public" virt="non-virtual"><scope>bcm_plp_base_t_secy_sa_stat_t</scope><name>egress</name></member>
+      <member refid="unionbcm__plp__base__t__secy__sa__stat__t_1accec19db3cbf431ffe8e4170cf7b7140" prot="public" virt="non-virtual"><scope>bcm_plp_base_t_secy_sa_stat_t</scope><name>ingress</name></member>
+    </listofallmembers>
+  </compounddef>
+</doxygen>

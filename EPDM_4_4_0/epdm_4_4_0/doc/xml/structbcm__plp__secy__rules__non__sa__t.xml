@@ -1,0 +1,88 @@
+<?xml version='1.0' encoding='UTF-8' standalone='no'?>
+<doxygen xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="compound.xsd" version="1.8.5">
+  <compounddef id="structbcm__plp__secy__rules__non__sa__t" kind="struct" prot="public">
+    <compoundname>bcm_plp_secy_rules_non_sa_t</compoundname>
+    <includes local="no">epdm_bcm_common_sec_defines.h</includes>
+      <sectiondef kind="public-attrib">
+      <memberdef kind="variable" id="structbcm__plp__secy__rules__non__sa__t_1a0c642c4e51a7e6c7d01194cbf15900db" prot="public" static="no" mutable="no">
+        <type>unsigned char</type>
+        <definition>unsigned char bcm_plp_secy_rules_non_sa_t::fbypass</definition>
+        <argsstring></argsstring>
+        <name>fbypass</name>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_common_sec_defines.h" line="2199" column="1" bodyfile="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_common_sec_defines.h" bodystart="2199" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="variable" id="structbcm__plp__secy__rules__non__sa__t_1ac03e6aae7a77cd8086a2e1846881e191" prot="public" static="no" mutable="no">
+        <type><ref refid="epdm__bcm__common__sec__defines_8h_1a872c7a5523a9f26297676080a79380b1" kindref="member">bcm_plp_secy_drop_type_t</ref></type>
+        <definition>bcm_plp_secy_drop_type_t bcm_plp_secy_rules_non_sa_t::drop_type</definition>
+        <argsstring></argsstring>
+        <name>drop_type</name>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_common_sec_defines.h" line="2200" column="1" bodyfile="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_common_sec_defines.h" bodystart="2200" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="variable" id="structbcm__plp__secy__rules__non__sa__t_1af185f214f247785892a9733828d0bcf0" prot="public" static="no" mutable="no">
+        <type>unsigned char</type>
+        <definition>unsigned char bcm_plp_secy_rules_non_sa_t::fdrop_non_reserved</definition>
+        <argsstring></argsstring>
+        <name>fdrop_non_reserved</name>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_common_sec_defines.h" line="2201" column="1" bodyfile="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_common_sec_defines.h" bodystart="2201" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="variable" id="structbcm__plp__secy__rules__non__sa__t_1aabfe27dd4cef17c49316ec93a1db80ea" prot="public" static="no" mutable="no">
+        <type><ref refid="epdm__bcm__common__sec__defines_8h_1a1bb82f4c0ec147dd7881bd1ec25d900d" kindref="member">bcm_plp_secy_port_type_t</ref></type>
+        <definition>bcm_plp_secy_port_type_t bcm_plp_secy_rules_non_sa_t::dest_port</definition>
+        <argsstring></argsstring>
+        <name>dest_port</name>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_common_sec_defines.h" line="2202" column="1" bodyfile="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_common_sec_defines.h" bodystart="2202" bodyend="-1"/>
+      </memberdef>
+      </sectiondef>
+    <briefdescription>
+    </briefdescription>
+    <detaileddescription>
+<para>Actions per packet that did not match any SA</para><para><itemizedlist>
+<listitem><para>fbypass <linebreak/>
+ Flow action type <linebreak/>
+ true - bypass, <linebreak/>
+ false - perform drop action, see bcm_plp_secy_drop_type_t <linebreak/>
+ </para></listitem>
+<listitem><para>drop_type <linebreak/>
+ Packet drop type, see bcm_plp_secy_drop_type_t <linebreak/>
+ </para></listitem>
+<listitem><para>fdrop_non_reserved <linebreak/>
+ ingress only, Perform drop action if packet is not from the reserved port <linebreak/>
+ </para></listitem>
+<listitem><para>dest_port <linebreak/>
+ The destination port type <linebreak/>
+</para></listitem>
+</itemizedlist>
+</para>    </detaileddescription>
+    <location file="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_common_sec_defines.h" line="2198" column="1" bodyfile="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_common_sec_defines.h" bodystart="2198" bodyend="2203"/>
+    <listofallmembers>
+      <member refid="structbcm__plp__secy__rules__non__sa__t_1aabfe27dd4cef17c49316ec93a1db80ea" prot="public" virt="non-virtual"><scope>bcm_plp_secy_rules_non_sa_t</scope><name>dest_port</name></member>
+      <member refid="structbcm__plp__secy__rules__non__sa__t_1ac03e6aae7a77cd8086a2e1846881e191" prot="public" virt="non-virtual"><scope>bcm_plp_secy_rules_non_sa_t</scope><name>drop_type</name></member>
+      <member refid="structbcm__plp__secy__rules__non__sa__t_1a0c642c4e51a7e6c7d01194cbf15900db" prot="public" virt="non-virtual"><scope>bcm_plp_secy_rules_non_sa_t</scope><name>fbypass</name></member>
+      <member refid="structbcm__plp__secy__rules__non__sa__t_1af185f214f247785892a9733828d0bcf0" prot="public" virt="non-virtual"><scope>bcm_plp_secy_rules_non_sa_t</scope><name>fdrop_non_reserved</name></member>
+    </listofallmembers>
+  </compounddef>
+</doxygen>

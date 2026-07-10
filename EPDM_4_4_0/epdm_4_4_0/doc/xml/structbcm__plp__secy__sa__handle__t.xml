@@ -1,0 +1,33 @@
+<?xml version='1.0' encoding='UTF-8' standalone='no'?>
+<doxygen xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="compound.xsd" version="1.8.5">
+  <compounddef id="structbcm__plp__secy__sa__handle__t" kind="struct" prot="public">
+    <compoundname>bcm_plp_secy_sa_handle_t</compoundname>
+    <includes local="no">epdm_bcm_common_sec_defines.h</includes>
+      <sectiondef kind="public-attrib">
+      <memberdef kind="variable" id="structbcm__plp__secy__sa__handle__t_1a8c1c337fdd1b63cf2986a515fe9cdebd" prot="public" static="no" mutable="no">
+        <type>void *</type>
+        <definition>void* bcm_plp_secy_sa_handle_t::p</definition>
+        <argsstring></argsstring>
+        <name>p</name>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_common_sec_defines.h" line="1338" column="1" bodyfile="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_common_sec_defines.h" bodystart="1338" bodyend="-1"/>
+      </memberdef>
+      </sectiondef>
+    <briefdescription>
+    </briefdescription>
+    <detaileddescription>
+<para><ref refid="structbcm__plp__secy__sa__handle__t" kindref="compound">bcm_plp_secy_sa_handle_t</ref></para><para>This handle is a reference to an SA. It is returned when an SA <linebreak/>
+is added and it remains valid until the SA is removed. <linebreak/>
+ The handle is set to NULL when <ref refid="structbcm__plp__secy__sa__handle__t" kindref="compound">bcm_plp_secy_sa_handle_t</ref> handle.p is equal to NULL. <linebreak/>
+</para>    </detaileddescription>
+    <location file="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_common_sec_defines.h" line="1337" column="1" bodyfile="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_common_sec_defines.h" bodystart="1337" bodyend="1339"/>
+    <listofallmembers>
+      <member refid="structbcm__plp__secy__sa__handle__t_1a8c1c337fdd1b63cf2986a515fe9cdebd" prot="public" virt="non-virtual"><scope>bcm_plp_secy_sa_handle_t</scope><name>p</name></member>
+    </listofallmembers>
+  </compounddef>
+</doxygen>

@@ -1,0 +1,187 @@
+<?xml version='1.0' encoding='UTF-8' standalone='no'?>
+<doxygen xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="compound.xsd" version="1.8.5">
+  <compounddef id="structbcm__plp__cfye__device__limits__t" kind="struct" prot="public">
+    <compoundname>bcm_plp_cfye_device_limits_t</compoundname>
+    <includes local="no">epdm_bcm_common_sec_defines.h</includes>
+      <sectiondef kind="public-attrib">
+      <memberdef kind="variable" id="structbcm__plp__cfye__device__limits__t_1af6abbe9d0adbbcceacb5987a00e19507" prot="public" static="no" mutable="no">
+        <type>unsigned short</type>
+        <definition>unsigned short bcm_plp_cfye_device_limits_t::eip_number</definition>
+        <argsstring></argsstring>
+        <name>eip_number</name>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_common_sec_defines.h" line="3610" column="1" bodyfile="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_common_sec_defines.h" bodystart="3610" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="variable" id="structbcm__plp__cfye__device__limits__t_1a77a84880bea0402cc1fa9cedc1aa6ae5" prot="public" static="no" mutable="no">
+        <type>unsigned char</type>
+        <definition>unsigned char bcm_plp_cfye_device_limits_t::major_version</definition>
+        <argsstring></argsstring>
+        <name>major_version</name>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_common_sec_defines.h" line="3611" column="1" bodyfile="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_common_sec_defines.h" bodystart="3611" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="variable" id="structbcm__plp__cfye__device__limits__t_1a64ba7cd61859692aed3bafc638c8a240" prot="public" static="no" mutable="no">
+        <type>unsigned char</type>
+        <definition>unsigned char bcm_plp_cfye_device_limits_t::minor_version</definition>
+        <argsstring></argsstring>
+        <name>minor_version</name>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_common_sec_defines.h" line="3612" column="1" bodyfile="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_common_sec_defines.h" bodystart="3612" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="variable" id="structbcm__plp__cfye__device__limits__t_1abebb8a1eaa9e51460612626155bbef09" prot="public" static="no" mutable="no">
+        <type>unsigned char</type>
+        <definition>unsigned char bcm_plp_cfye_device_limits_t::patch_level</definition>
+        <argsstring></argsstring>
+        <name>patch_level</name>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_common_sec_defines.h" line="3613" column="1" bodyfile="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_common_sec_defines.h" bodystart="3613" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="variable" id="structbcm__plp__cfye__device__limits__t_1a987a5639913d8162cd4689e26ca9b1a8" prot="public" static="no" mutable="no">
+        <type>unsigned int</type>
+        <definition>unsigned int bcm_plp_cfye_device_limits_t::channel_count</definition>
+        <argsstring></argsstring>
+        <name>channel_count</name>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_common_sec_defines.h" line="3614" column="1" bodyfile="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_common_sec_defines.h" bodystart="3614" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="variable" id="structbcm__plp__cfye__device__limits__t_1a755ddc7cfaa7cde651b7f0f0c4668bdb" prot="public" static="no" mutable="no">
+        <type>unsigned int</type>
+        <definition>unsigned int bcm_plp_cfye_device_limits_t::vport_count</definition>
+        <argsstring></argsstring>
+        <name>vport_count</name>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_common_sec_defines.h" line="3615" column="1" bodyfile="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_common_sec_defines.h" bodystart="3615" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="variable" id="structbcm__plp__cfye__device__limits__t_1ad43f5f88a004d31ce4df28fcca6d4355" prot="public" static="no" mutable="no">
+        <type>unsigned int</type>
+        <definition>unsigned int bcm_plp_cfye_device_limits_t::rule_count</definition>
+        <argsstring></argsstring>
+        <name>rule_count</name>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_common_sec_defines.h" line="3616" column="1" bodyfile="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_common_sec_defines.h" bodystart="3616" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="variable" id="structbcm__plp__cfye__device__limits__t_1a7ed7fc2ec676bc265ada0d141ce18847" prot="public" static="no" mutable="no">
+        <type>unsigned int</type>
+        <definition>unsigned int bcm_plp_cfye_device_limits_t::mtt_count</definition>
+        <argsstring></argsstring>
+        <name>mtt_count</name>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_common_sec_defines.h" line="3617" column="1" bodyfile="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_common_sec_defines.h" bodystart="3617" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="variable" id="structbcm__plp__cfye__device__limits__t_1a34fc8004e0162a0d821ae66598490899" prot="public" static="no" mutable="no">
+        <type>unsigned char</type>
+        <definition>unsigned char bcm_plp_cfye_device_limits_t::fipsec</definition>
+        <argsstring></argsstring>
+        <name>fipsec</name>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_common_sec_defines.h" line="3618" column="1" bodyfile="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_common_sec_defines.h" bodystart="3618" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="variable" id="structbcm__plp__cfye__device__limits__t_1ad1a87f296de381402581bda67a47534b" prot="public" static="no" mutable="no">
+        <type>unsigned char</type>
+        <definition>unsigned char bcm_plp_cfye_device_limits_t::fvxlan</definition>
+        <argsstring></argsstring>
+        <name>fvxlan</name>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_common_sec_defines.h" line="3619" column="1" bodyfile="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_common_sec_defines.h" bodystart="3619" bodyend="-1"/>
+      </memberdef>
+      </sectiondef>
+    <briefdescription>
+    </briefdescription>
+    <detaileddescription>
+<para>Classification device limits</para><para><itemizedlist>
+<listitem><para>eip_number <linebreak/>
+ EIP Number (can be 363 or 163) </para></listitem>
+<listitem><para>major_version <linebreak/>
+ Major HW version <linebreak/>
+ </para></listitem>
+<listitem><para>minor_version <linebreak/>
+ Minor HW version <linebreak/>
+ </para></listitem>
+<listitem><para>patch_level <linebreak/>
+ HW patch level <linebreak/>
+ </para></listitem>
+<listitem><para>channel_count <linebreak/>
+ Number of channels <linebreak/>
+ </para></listitem>
+<listitem><para>vport_count <linebreak/>
+ Number of vPorts <linebreak/>
+ </para></listitem>
+<listitem><para>rule_count <linebreak/>
+ Number of rules <linebreak/>
+ </para></listitem>
+<listitem><para>mtt_count <linebreak/>
+ Number of MTT entries <linebreak/>
+ </para></listitem>
+<listitem><para>fipsec <linebreak/>
+ Does the device have IPsec support <linebreak/>
+ </para></listitem>
+<listitem><para>fvxlan <linebreak/>
+ Does the device have VxLAN support <linebreak/>
+</para></listitem>
+</itemizedlist>
+</para>    </detaileddescription>
+    <location file="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_common_sec_defines.h" line="3609" column="1" bodyfile="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_common_sec_defines.h" bodystart="3608" bodyend="3620"/>
+    <listofallmembers>
+      <member refid="structbcm__plp__cfye__device__limits__t_1a987a5639913d8162cd4689e26ca9b1a8" prot="public" virt="non-virtual"><scope>bcm_plp_cfye_device_limits_t</scope><name>channel_count</name></member>
+      <member refid="structbcm__plp__cfye__device__limits__t_1af6abbe9d0adbbcceacb5987a00e19507" prot="public" virt="non-virtual"><scope>bcm_plp_cfye_device_limits_t</scope><name>eip_number</name></member>
+      <member refid="structbcm__plp__cfye__device__limits__t_1a34fc8004e0162a0d821ae66598490899" prot="public" virt="non-virtual"><scope>bcm_plp_cfye_device_limits_t</scope><name>fipsec</name></member>
+      <member refid="structbcm__plp__cfye__device__limits__t_1ad1a87f296de381402581bda67a47534b" prot="public" virt="non-virtual"><scope>bcm_plp_cfye_device_limits_t</scope><name>fvxlan</name></member>
+      <member refid="structbcm__plp__cfye__device__limits__t_1a77a84880bea0402cc1fa9cedc1aa6ae5" prot="public" virt="non-virtual"><scope>bcm_plp_cfye_device_limits_t</scope><name>major_version</name></member>
+      <member refid="structbcm__plp__cfye__device__limits__t_1a64ba7cd61859692aed3bafc638c8a240" prot="public" virt="non-virtual"><scope>bcm_plp_cfye_device_limits_t</scope><name>minor_version</name></member>
+      <member refid="structbcm__plp__cfye__device__limits__t_1a7ed7fc2ec676bc265ada0d141ce18847" prot="public" virt="non-virtual"><scope>bcm_plp_cfye_device_limits_t</scope><name>mtt_count</name></member>
+      <member refid="structbcm__plp__cfye__device__limits__t_1abebb8a1eaa9e51460612626155bbef09" prot="public" virt="non-virtual"><scope>bcm_plp_cfye_device_limits_t</scope><name>patch_level</name></member>
+      <member refid="structbcm__plp__cfye__device__limits__t_1ad43f5f88a004d31ce4df28fcca6d4355" prot="public" virt="non-virtual"><scope>bcm_plp_cfye_device_limits_t</scope><name>rule_count</name></member>
+      <member refid="structbcm__plp__cfye__device__limits__t_1a755ddc7cfaa7cde651b7f0f0c4668bdb" prot="public" virt="non-virtual"><scope>bcm_plp_cfye_device_limits_t</scope><name>vport_count</name></member>
+    </listofallmembers>
+  </compounddef>
+</doxygen>

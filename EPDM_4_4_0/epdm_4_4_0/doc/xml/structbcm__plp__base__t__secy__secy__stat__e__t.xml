@@ -1,0 +1,73 @@
+<?xml version='1.0' encoding='UTF-8' standalone='no'?>
+<doxygen xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="compound.xsd" version="1.8.5">
+  <compounddef id="structbcm__plp__base__t__secy__secy__stat__e__t" kind="struct" prot="public">
+    <compoundname>bcm_plp_base_t_secy_secy_stat_e_t</compoundname>
+    <includes local="no">epdm_bcm_base_t_common_sec_defines.h</includes>
+      <sectiondef kind="public-attrib">
+      <memberdef kind="variable" id="structbcm__plp__base__t__secy__secy__stat__e__t_1a6b9783402eea3692628e07eaae709a45" prot="public" static="no" mutable="no">
+        <type><ref refid="structbcm__plp__base__t__secy__stat__counter__t" kindref="compound">bcm_plp_base_t_secy_stat_counter_t</ref></type>
+        <definition>bcm_plp_base_t_secy_stat_counter_t bcm_plp_base_t_secy_secy_stat_e_t::out_pkts_transform_error</definition>
+        <argsstring></argsstring>
+        <name>out_pkts_transform_error</name>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+<para>Packet counters - Transform Error </para>        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_base_t_common_sec_defines.h" line="1188" column="1" bodyfile="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_base_t_common_sec_defines.h" bodystart="1188" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="variable" id="structbcm__plp__base__t__secy__secy__stat__e__t_1a8792581aa8de8711d3811f0b7e62245d" prot="public" static="no" mutable="no">
+        <type><ref refid="structbcm__plp__base__t__secy__stat__counter__t" kindref="compound">bcm_plp_base_t_secy_stat_counter_t</ref></type>
+        <definition>bcm_plp_base_t_secy_stat_counter_t bcm_plp_base_t_secy_secy_stat_e_t::out_pkts_control</definition>
+        <argsstring></argsstring>
+        <name>out_pkts_control</name>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+<para>Packet counters - Control </para>        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_base_t_common_sec_defines.h" line="1190" column="1" bodyfile="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_base_t_common_sec_defines.h" bodystart="1190" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="variable" id="structbcm__plp__base__t__secy__secy__stat__e__t_1a081ecfe6162729349fc1edc28f934b28" prot="public" static="no" mutable="no">
+        <type><ref refid="structbcm__plp__base__t__secy__stat__counter__t" kindref="compound">bcm_plp_base_t_secy_stat_counter_t</ref></type>
+        <definition>bcm_plp_base_t_secy_stat_counter_t bcm_plp_base_t_secy_secy_stat_e_t::out_pkts_untagged</definition>
+        <argsstring></argsstring>
+        <name>out_pkts_untagged</name>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+<para>Packet counters - Untagged </para>        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_base_t_common_sec_defines.h" line="1192" column="1" bodyfile="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_base_t_common_sec_defines.h" bodystart="1192" bodyend="-1"/>
+      </memberdef>
+      </sectiondef>
+    <briefdescription>
+    </briefdescription>
+    <detaileddescription>
+<para>bcm_plp_base_t_secy statistics </para>    </detaileddescription>
+    <collaborationgraph>
+      <node id="1042">
+        <label>bcm_plp_base_t_secy_stat_counter_t</label>
+        <link refid="structbcm__plp__base__t__secy__stat__counter__t"/>
+      </node>
+      <node id="1041">
+        <label>bcm_plp_base_t_secy_secy_stat_e_t</label>
+        <link refid="structbcm__plp__base__t__secy__secy__stat__e__t"/>
+        <childnode refid="1042" relation="usage">
+          <edgelabel>out_pkts_untagged</edgelabel>
+          <edgelabel>out_pkts_transform_error</edgelabel>
+          <edgelabel>out_pkts_control</edgelabel>
+        </childnode>
+      </node>
+    </collaborationgraph>
+    <location file="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_base_t_common_sec_defines.h" line="1186" column="1" bodyfile="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_base_t_common_sec_defines.h" bodystart="1185" bodyend="1193"/>
+    <listofallmembers>
+      <member refid="structbcm__plp__base__t__secy__secy__stat__e__t_1a8792581aa8de8711d3811f0b7e62245d" prot="public" virt="non-virtual"><scope>bcm_plp_base_t_secy_secy_stat_e_t</scope><name>out_pkts_control</name></member>
+      <member refid="structbcm__plp__base__t__secy__secy__stat__e__t_1a6b9783402eea3692628e07eaae709a45" prot="public" virt="non-virtual"><scope>bcm_plp_base_t_secy_secy_stat_e_t</scope><name>out_pkts_transform_error</name></member>
+      <member refid="structbcm__plp__base__t__secy__secy__stat__e__t_1a081ecfe6162729349fc1edc28f934b28" prot="public" virt="non-virtual"><scope>bcm_plp_base_t_secy_secy_stat_e_t</scope><name>out_pkts_untagged</name></member>
+    </listofallmembers>
+  </compounddef>
+</doxygen>

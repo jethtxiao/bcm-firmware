@@ -1,0 +1,167 @@
+<?xml version='1.0' encoding='UTF-8' standalone='no'?>
+<doxygen xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="compound.xsd" version="1.8.5">
+  <compounddef id="structbcm__plp__estoque__device__aux__modes__s" kind="struct" prot="public">
+    <compoundname>bcm_plp_estoque_device_aux_modes_s</compoundname>
+    <includes local="no">epdm_bcm_common_defines.h</includes>
+      <sectiondef kind="public-attrib">
+      <memberdef kind="variable" id="structbcm__plp__estoque__device__aux__modes__s_1aa40addc865cfc9bf6ff625e0dd3f2737" prot="public" static="no" mutable="no">
+        <type>unsigned int</type>
+        <definition>unsigned int bcm_plp_estoque_device_aux_modes_s::lane_data_rate</definition>
+        <argsstring></argsstring>
+        <name>lane_data_rate</name>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_common_defines.h" line="845" column="1" bodyfile="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_common_defines.h" bodystart="845" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="variable" id="structbcm__plp__estoque__device__aux__modes__s_1a9a09fc21d5590dc8616e4eca54defafe" prot="public" static="no" mutable="no">
+        <type><ref refid="epdm__bcm__common__defines_8h_1a0821ba0d1bd19604fd78640af114e6d1" kindref="member">bcm_plp_modulation_mode_t</ref></type>
+        <definition>bcm_plp_modulation_mode_t bcm_plp_estoque_device_aux_modes_s::modulation_mode</definition>
+        <argsstring></argsstring>
+        <name>modulation_mode</name>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_common_defines.h" line="846" column="1" bodyfile="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_common_defines.h" bodystart="846" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="variable" id="structbcm__plp__estoque__device__aux__modes__s_1aadcf69a47fe4d79c97ed52aa8cbf6f98" prot="public" static="no" mutable="no">
+        <type><ref refid="epdm__bcm__common__defines_8h_1ab1925bcb62063472ae4908118db76cc5" kindref="member">bcm_plp_fec_mode_sel_t</ref></type>
+        <definition>bcm_plp_fec_mode_sel_t bcm_plp_estoque_device_aux_modes_s::fec_mode_sel</definition>
+        <argsstring></argsstring>
+        <name>fec_mode_sel</name>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_common_defines.h" line="847" column="1" bodyfile="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_common_defines.h" bodystart="847" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="variable" id="structbcm__plp__estoque__device__aux__modes__s_1af96b6aa883b800fc13fdb6384234abd7" prot="public" static="no" mutable="no">
+        <type><ref refid="epdm__bcm__common__defines_8h_1aea0d4e8cec00ac9662261d76a0012280" kindref="member">bcm_plp_autoneg_ability_t</ref> *</type>
+        <definition>bcm_plp_autoneg_ability_t* bcm_plp_estoque_device_aux_modes_s::an_ability</definition>
+        <argsstring></argsstring>
+        <name>an_ability</name>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_common_defines.h" line="848" column="1" bodyfile="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_common_defines.h" bodystart="848" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="variable" id="structbcm__plp__estoque__device__aux__modes__s_1a31c28ef08fa7d5d2b0f97157d47919c6" prot="public" static="no" mutable="no">
+        <type><ref refid="epdm__bcm__common__defines_8h_1a82a51b95ecf3659e071f41b6aaa50d0e" kindref="member">bcm_plp_autoneg_control_t</ref> *</type>
+        <definition>bcm_plp_autoneg_control_t* bcm_plp_estoque_device_aux_modes_s::an_control</definition>
+        <argsstring></argsstring>
+        <name>an_control</name>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_common_defines.h" line="849" column="1" bodyfile="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_common_defines.h" bodystart="849" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="variable" id="structbcm__plp__estoque__device__aux__modes__s_1a4f1590922685b64555e0cd2501bb3edc" prot="public" static="no" mutable="no">
+        <type><ref refid="epdm__bcm__common__defines_8h_1aa1b44ef62c92eea2c020d60804396412" kindref="member">bcm_plp_autoneg_status_t</ref> *</type>
+        <definition>bcm_plp_autoneg_status_t* bcm_plp_estoque_device_aux_modes_s::an_status</definition>
+        <argsstring></argsstring>
+        <name>an_status</name>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_common_defines.h" line="850" column="1" bodyfile="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_common_defines.h" bodystart="850" bodyend="-1"/>
+      </memberdef>
+      </sectiondef>
+    <briefdescription>
+    </briefdescription>
+    <detaileddescription>
+<para>Estoque device aux mode</para><para>This structure can be used to set up multiple modes that estoque supports. <linebreak/>
+ This structure is used in bcm_plp_mode_config_set/bcm_plp_mode_config_get APIs. <linebreak/>
+ Gearbox or Inverse or Passthrough modes are created based on lane_map combinations on respective sides using bcm_plp_mode_config_set API.</para><para><itemizedlist>
+<listitem><para>lane_data_rate <linebreak/>
+ estoque supports multiple lane data rates on System and Line side based on FEC modes selected (bcm_plp_fec_mode_sel_t). <linebreak/>
+ Per lane data rate of the port. Ex: For 53G. lane_data_rate = 53000 <linebreak/>
+ When port is created of more than one lane; port speed is same as PCS/MAC port speed and lane data rate will be different based on number of lanes and FEC operations. <linebreak/>
+ Please refer the chip specific data sheet for supported modes <linebreak/>
+ </para></listitem>
+<listitem><para>modulation_mode <linebreak/>
+ Type of modulation used to configure the port. Modulation mode can be PAM4 or NRZ.<linebreak/>
+ This enum bcm_plp_modulation_mode_t has supported modes. <linebreak/>
+ </para></listitem>
+<listitem><para>fec_mode_sel <linebreak/>
+ Fec mode used to configure the port. This enum bcm_plp_fec_mode_sel_t has supported mode. <linebreak/>
+ User can choose different type of FECs on System/Line side of Estoque based on the system requirements <linebreak/>
+ </para></listitem>
+<listitem><para>an_ability <linebreak/>
+ Auto Negotiation ability. Used to set the Tech Ability, Fec Ability and etc<linebreak/>
+ </para></listitem>
+<listitem><para>an_control <linebreak/>
+ Auto Negotiation enable and disable, This param is ignored for bcm_plp_mode_config_get API<linebreak/>
+ </para></listitem>
+<listitem><para>an_status <linebreak/>
+ Auto Negotiation status. This param is ignored for bcm_plp_mode_config_get API <linebreak/>
+ AN_DISABLE = 0x0, <linebreak/>
+ AN_ENABLE = 0x1, <linebreak/>
+ TRANSMIT_DISABLE = 0x2, <linebreak/>
+ ABILITY_DETECT = 0x4, <linebreak/>
+ ACKNOWLEDGE_DETECT = 0x8, <linebreak/>
+ COMPLETE_ACKNOWLEDGE = 0x10, <linebreak/>
+ NEXT_PAGE_WAIT = 0x20, <linebreak/>
+ AN_GOOD_CHECK = 0x40, <linebreak/>
+ AN_GOOD = 0x80 <linebreak/>
+ Auto Negotiated Fec NoFec = 0x0<linebreak/>
+ BaseRFec = 0x1<linebreak/>
+ BaseRSFec = 0x2<linebreak/>
+ Not all the combinations are supported. For supported combinations; please refer to product specific data sheet<linebreak/>
+</para></listitem>
+</itemizedlist>
+</para>    </detaileddescription>
+    <collaborationgraph>
+      <node id="1226">
+        <label>bcm_plp_autoneg_control_s</label>
+        <link refid="structbcm__plp__autoneg__control__s"/>
+      </node>
+      <node id="1228">
+        <label>bcm_plp_autoneg_ability_s</label>
+        <link refid="structbcm__plp__autoneg__ability__s"/>
+      </node>
+      <node id="1227">
+        <label>bcm_plp_autoneg_status_s</label>
+        <link refid="structbcm__plp__autoneg__status__s"/>
+      </node>
+      <node id="1225">
+        <label>bcm_plp_estoque_device_aux_modes_s</label>
+        <link refid="structbcm__plp__estoque__device__aux__modes__s"/>
+        <childnode refid="1226" relation="usage">
+          <edgelabel>an_control</edgelabel>
+        </childnode>
+        <childnode refid="1227" relation="usage">
+          <edgelabel>an_status</edgelabel>
+        </childnode>
+        <childnode refid="1228" relation="usage">
+          <edgelabel>an_ability</edgelabel>
+        </childnode>
+      </node>
+    </collaborationgraph>
+    <location file="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_common_defines.h" line="844" column="1" bodyfile="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_common_defines.h" bodystart="844" bodyend="851"/>
+    <listofallmembers>
+      <member refid="structbcm__plp__estoque__device__aux__modes__s_1af96b6aa883b800fc13fdb6384234abd7" prot="public" virt="non-virtual"><scope>bcm_plp_estoque_device_aux_modes_s</scope><name>an_ability</name></member>
+      <member refid="structbcm__plp__estoque__device__aux__modes__s_1a31c28ef08fa7d5d2b0f97157d47919c6" prot="public" virt="non-virtual"><scope>bcm_plp_estoque_device_aux_modes_s</scope><name>an_control</name></member>
+      <member refid="structbcm__plp__estoque__device__aux__modes__s_1a4f1590922685b64555e0cd2501bb3edc" prot="public" virt="non-virtual"><scope>bcm_plp_estoque_device_aux_modes_s</scope><name>an_status</name></member>
+      <member refid="structbcm__plp__estoque__device__aux__modes__s_1aadcf69a47fe4d79c97ed52aa8cbf6f98" prot="public" virt="non-virtual"><scope>bcm_plp_estoque_device_aux_modes_s</scope><name>fec_mode_sel</name></member>
+      <member refid="structbcm__plp__estoque__device__aux__modes__s_1aa40addc865cfc9bf6ff625e0dd3f2737" prot="public" virt="non-virtual"><scope>bcm_plp_estoque_device_aux_modes_s</scope><name>lane_data_rate</name></member>
+      <member refid="structbcm__plp__estoque__device__aux__modes__s_1a9a09fc21d5590dc8616e4eca54defafe" prot="public" virt="non-virtual"><scope>bcm_plp_estoque_device_aux_modes_s</scope><name>modulation_mode</name></member>
+    </listofallmembers>
+  </compounddef>
+</doxygen>

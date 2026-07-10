@@ -1,0 +1,86 @@
+<?xml version='1.0' encoding='UTF-8' standalone='no'?>
+<doxygen xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="compound.xsd" version="1.8.5">
+  <compounddef id="structbcm__plp__timesync__pch__s" kind="struct" prot="public">
+    <compoundname>bcm_plp_timesync_pch_s</compoundname>
+    <includes local="no">epdm_bcm_common_defines.h</includes>
+      <sectiondef kind="public-attrib">
+      <memberdef kind="variable" id="structbcm__plp__timesync__pch__s_1a909710affc017e6cb1990a2b78d2d794" prot="public" static="no" mutable="no">
+        <type><ref refid="epdm__bcm__common__defines_8h_1ae524e18f06930fd3fecf39830ec81da3" kindref="member">bcm_plp_timesync_pch_enable_t</ref></type>
+        <definition>bcm_plp_timesync_pch_enable_t bcm_plp_timesync_pch_s::en</definition>
+        <argsstring></argsstring>
+        <name>en</name>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+<para>enable Rx/Tx/IET PCH </para>        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_common_defines.h" line="3364" column="1" bodyfile="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_common_defines.h" bodystart="3364" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="variable" id="structbcm__plp__timesync__pch__s_1aa28ce483cced5ee3a4df27738b7bb40a" prot="public" static="no" mutable="no">
+        <type><ref refid="epdm__bcm__common__defines_8h_1ac92cd50e2b20848417f1ac4ad0f10586" kindref="member">bcm_plp_timesync_pch_mode_t</ref></type>
+        <definition>bcm_plp_timesync_pch_mode_t bcm_plp_timesync_pch_s::mode</definition>
+        <argsstring></argsstring>
+        <name>mode</name>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+<para>PCH mode </para>        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_common_defines.h" line="3365" column="1" bodyfile="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_common_defines.h" bodystart="3365" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="variable" id="structbcm__plp__timesync__pch__s_1aa49314d6e23213989a710307e71b0469" prot="public" static="no" mutable="no">
+        <type><ref refid="epdm__bcm__common__defines_8h_1a6eedab33c3dcd6c61c0c92b7457fe270" kindref="member">bcm_plp_timesync_pch_pktype_t</ref></type>
+        <definition>bcm_plp_timesync_pch_pktype_t bcm_plp_timesync_pch_s::pkt_type</definition>
+        <argsstring></argsstring>
+        <name>pkt_type</name>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+<para>PCH frame type </para>        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_common_defines.h" line="3366" column="1" bodyfile="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_common_defines.h" bodystart="3366" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="variable" id="structbcm__plp__timesync__pch__s_1a15d8f087f86d669d8b0a2e210314032c" prot="public" static="no" mutable="no">
+        <type><ref refid="epdm__bcm__common__defines_8h_1a46995629f76db6e8cc48e7d5ee74745d" kindref="member">bcm_plp_timesync_pch_extension_t</ref></type>
+        <definition>bcm_plp_timesync_pch_extension_t bcm_plp_timesync_pch_s::ext_field</definition>
+        <argsstring></argsstring>
+        <name>ext_field</name>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+<para>PCH extension field </para>        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_common_defines.h" line="3367" column="1" bodyfile="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_common_defines.h" bodystart="3367" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="variable" id="structbcm__plp__timesync__pch__s_1a014ef9135090b1abf15bcfb19db60fc7" prot="public" static="no" mutable="no">
+        <type>unsigned int</type>
+        <definition>unsigned int bcm_plp_timesync_pch_s::subport</definition>
+        <argsstring></argsstring>
+        <name>subport</name>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+<para>channel number </para>        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_common_defines.h" line="3368" column="1" bodyfile="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_common_defines.h" bodystart="3368" bodyend="-1"/>
+      </memberdef>
+      </sectiondef>
+    <briefdescription>
+    </briefdescription>
+    <detaileddescription>
+    </detaileddescription>
+    <location file="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_common_defines.h" line="3363" column="1" bodyfile="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_common_defines.h" bodystart="3363" bodyend="3369"/>
+    <listofallmembers>
+      <member refid="structbcm__plp__timesync__pch__s_1a909710affc017e6cb1990a2b78d2d794" prot="public" virt="non-virtual"><scope>bcm_plp_timesync_pch_s</scope><name>en</name></member>
+      <member refid="structbcm__plp__timesync__pch__s_1a15d8f087f86d669d8b0a2e210314032c" prot="public" virt="non-virtual"><scope>bcm_plp_timesync_pch_s</scope><name>ext_field</name></member>
+      <member refid="structbcm__plp__timesync__pch__s_1aa28ce483cced5ee3a4df27738b7bb40a" prot="public" virt="non-virtual"><scope>bcm_plp_timesync_pch_s</scope><name>mode</name></member>
+      <member refid="structbcm__plp__timesync__pch__s_1aa49314d6e23213989a710307e71b0469" prot="public" virt="non-virtual"><scope>bcm_plp_timesync_pch_s</scope><name>pkt_type</name></member>
+      <member refid="structbcm__plp__timesync__pch__s_1a014ef9135090b1abf15bcfb19db60fc7" prot="public" virt="non-virtual"><scope>bcm_plp_timesync_pch_s</scope><name>subport</name></member>
+    </listofallmembers>
+  </compounddef>
+</doxygen>

@@ -1,0 +1,52 @@
+<?xml version='1.0' encoding='UTF-8' standalone='no'?>
+<doxygen xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="compound.xsd" version="1.8.5">
+  <compounddef id="structbcm__plp__cfye__l4__ports__t" kind="struct" prot="public">
+    <compoundname>bcm_plp_cfye_l4_ports_t</compoundname>
+    <includes local="no">epdm_bcm_common_sec_defines.h</includes>
+      <sectiondef kind="public-attrib">
+      <memberdef kind="variable" id="structbcm__plp__cfye__l4__ports__t_1a1fe192e03d4bb6ede04946e920358c09" prot="public" static="no" mutable="no">
+        <type>unsigned short</type>
+        <definition>unsigned short bcm_plp_cfye_l4_ports_t::vxlan_port1</definition>
+        <argsstring></argsstring>
+        <name>vxlan_port1</name>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_common_sec_defines.h" line="422" column="1" bodyfile="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_common_sec_defines.h" bodystart="422" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="variable" id="structbcm__plp__cfye__l4__ports__t_1ab205eba1109af50a493c7810bcc2e77d" prot="public" static="no" mutable="no">
+        <type>unsigned short</type>
+        <definition>unsigned short bcm_plp_cfye_l4_ports_t::vxlan_port2</definition>
+        <argsstring></argsstring>
+        <name>vxlan_port2</name>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_common_sec_defines.h" line="423" column="1" bodyfile="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_common_sec_defines.h" bodystart="423" bodyend="-1"/>
+      </memberdef>
+      </sectiondef>
+    <briefdescription>
+    </briefdescription>
+    <detaileddescription>
+<para>L4 parser configuration</para><para><itemizedlist>
+<listitem><para>vxlan_port1 <linebreak/>
+ VxLAN UDP port 1 <linebreak/>
+ </para></listitem>
+<listitem><para>vxlan_port2 <linebreak/>
+ VxLAN UDP port 2 <linebreak/>
+</para></listitem>
+</itemizedlist>
+</para>    </detaileddescription>
+    <location file="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_common_sec_defines.h" line="421" column="1" bodyfile="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_common_sec_defines.h" bodystart="420" bodyend="424"/>
+    <listofallmembers>
+      <member refid="structbcm__plp__cfye__l4__ports__t_1a1fe192e03d4bb6ede04946e920358c09" prot="public" virt="non-virtual"><scope>bcm_plp_cfye_l4_ports_t</scope><name>vxlan_port1</name></member>
+      <member refid="structbcm__plp__cfye__l4__ports__t_1ab205eba1109af50a493c7810bcc2e77d" prot="public" virt="non-virtual"><scope>bcm_plp_cfye_l4_ports_t</scope><name>vxlan_port2</name></member>
+    </listofallmembers>
+  </compounddef>
+</doxygen>

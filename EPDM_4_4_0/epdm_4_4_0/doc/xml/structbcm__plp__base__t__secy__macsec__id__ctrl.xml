@@ -1,0 +1,46 @@
+<?xml version='1.0' encoding='UTF-8' standalone='no'?>
+<doxygen xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="compound.xsd" version="1.8.5">
+  <compounddef id="structbcm__plp__base__t__secy__macsec__id__ctrl" kind="struct" prot="public">
+    <compoundname>bcm_plp_base_t_secy_macsec_id_ctrl</compoundname>
+    <includes local="no">epdm_bcm_base_t_common_sec_defines.h</includes>
+      <sectiondef kind="public-attrib">
+      <memberdef kind="variable" id="structbcm__plp__base__t__secy__macsec__id__ctrl_1afebbf0604cb056ed1b144bbc2a2663c0" prot="public" static="no" mutable="no">
+        <type>unsigned char</type>
+        <definition>unsigned char bcm_plp_base_t_secy_macsec_id_ctrl::fmacsec_id_enb</definition>
+        <argsstring></argsstring>
+        <name>fmacsec_id_enb</name>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+<para>Enable replacing PN with MACSec ID value in retained sectag. </para>        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_base_t_common_sec_defines.h" line="928" column="1" bodyfile="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_base_t_common_sec_defines.h" bodystart="928" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="variable" id="structbcm__plp__base__t__secy__macsec__id__ctrl_1a00c62b9de9cfd8d4a60039d6b55448da" prot="public" static="no" mutable="no">
+        <type>unsigned short int</type>
+        <definition>unsigned short int bcm_plp_base_t_secy_macsec_id_ctrl::macsec_id</definition>
+        <argsstring></argsstring>
+        <name>macsec_id</name>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+<para>MACSec ID value to replace PN with in retained sectag if SC is not found. </para>        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_base_t_common_sec_defines.h" line="932" column="1" bodyfile="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_base_t_common_sec_defines.h" bodystart="932" bodyend="-1"/>
+      </memberdef>
+      </sectiondef>
+    <briefdescription>
+    </briefdescription>
+    <detaileddescription>
+<para>The MACSEC_ID_CTRL register is intended for the ingress-only use-case, where the Packet Number in the frame can be replaced with a MACsec ID when the SC is not found. (in case the SC is found, the MACsec ID replacement can be controlled from the attached SA).<linebreak/>
+<simplesect kind="note"><para>This requires the vPort policy to retain the sectag. </para></simplesect>
+</para>    </detaileddescription>
+    <location file="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_base_t_common_sec_defines.h" line="926" column="1" bodyfile="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_base_t_common_sec_defines.h" bodystart="925" bodyend="934"/>
+    <listofallmembers>
+      <member refid="structbcm__plp__base__t__secy__macsec__id__ctrl_1afebbf0604cb056ed1b144bbc2a2663c0" prot="public" virt="non-virtual"><scope>bcm_plp_base_t_secy_macsec_id_ctrl</scope><name>fmacsec_id_enb</name></member>
+      <member refid="structbcm__plp__base__t__secy__macsec__id__ctrl_1a00c62b9de9cfd8d4a60039d6b55448da" prot="public" virt="non-virtual"><scope>bcm_plp_base_t_secy_macsec_id_ctrl</scope><name>macsec_id</name></member>
+    </listofallmembers>
+  </compounddef>
+</doxygen>

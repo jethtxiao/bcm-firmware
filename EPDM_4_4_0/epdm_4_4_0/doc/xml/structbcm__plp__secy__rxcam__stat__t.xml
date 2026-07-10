@@ -1,0 +1,43 @@
+<?xml version='1.0' encoding='UTF-8' standalone='no'?>
+<doxygen xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="compound.xsd" version="1.8.5">
+  <compounddef id="structbcm__plp__secy__rxcam__stat__t" kind="struct" prot="public">
+    <compoundname>bcm_plp_secy_rxcam_stat_t</compoundname>
+    <includes local="no">epdm_bcm_common_sec_defines.h</includes>
+      <sectiondef kind="public-attrib">
+      <memberdef kind="variable" id="structbcm__plp__secy__rxcam__stat__t_1a37f5b246e3c8dfc5a7b00017c12ccbf1" prot="public" static="no" mutable="no">
+        <type><ref refid="structbcm__plp__secy__stat__counter__t" kindref="compound">bcm_plp_secy_stat_counter_t</ref></type>
+        <definition>bcm_plp_secy_stat_counter_t bcm_plp_secy_rxcam_stat_t::cam_hit</definition>
+        <argsstring></argsstring>
+        <name>cam_hit</name>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_common_sec_defines.h" line="2642" column="1" bodyfile="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_common_sec_defines.h" bodystart="2642" bodyend="-1"/>
+      </memberdef>
+      </sectiondef>
+    <briefdescription>
+    </briefdescription>
+    <detaileddescription>
+<para>RxCAM statistics (ingress only) </para>    </detaileddescription>
+    <collaborationgraph>
+      <node id="1448">
+        <label>bcm_plp_secy_stat_counter_t</label>
+        <link refid="structbcm__plp__secy__stat__counter__t"/>
+      </node>
+      <node id="1447">
+        <label>bcm_plp_secy_rxcam_stat_t</label>
+        <link refid="structbcm__plp__secy__rxcam__stat__t"/>
+        <childnode refid="1448" relation="usage">
+          <edgelabel>cam_hit</edgelabel>
+        </childnode>
+      </node>
+    </collaborationgraph>
+    <location file="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_common_sec_defines.h" line="2641" column="1" bodyfile="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_common_sec_defines.h" bodystart="2641" bodyend="2643"/>
+    <listofallmembers>
+      <member refid="structbcm__plp__secy__rxcam__stat__t_1a37f5b246e3c8dfc5a7b00017c12ccbf1" prot="public" virt="non-virtual"><scope>bcm_plp_secy_rxcam_stat_t</scope><name>cam_hit</name></member>
+    </listofallmembers>
+  </compounddef>
+</doxygen>

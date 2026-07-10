@@ -1,0 +1,6 @@
+<map id="bcm_plp_fec_dump_status_s" name="bcm_plp_fec_dump_status_s">
+<area shape="rect" id="node2" href="$structbcm__plp__ieee__fec__rx__status__s.html" title="bcm_plp_ieee_fec_rx\l_status_s" alt="" coords="18,5,163,47"/>
+<area shape="rect" id="node3" href="$structbcm__plp__fec__ber__s.html" title="bcm_plp_fec_ber_s" alt="" coords="23,71,158,98"/>
+<area shape="rect" id="node4" href="$structbcm__plp__fec__rx__err__cnt__s.html" title="bcm_plp_fec_rx_err\l_cnt_s" alt="" coords="23,124,159,165"/>
+<area shape="rect" id="node5" href="$structbcm__plp__fec__rx__status__s.html" title="bcm_plp_fec_rx_status_s" alt="" coords="5,190,176,217"/>
+</map>

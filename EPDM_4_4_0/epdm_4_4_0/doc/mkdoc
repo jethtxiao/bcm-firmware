@@ -1,0 +1,43 @@
+#!/bin/sh
+# $Id$
+# $Copyright: (c) 2020 Broadcom.
+# Broadcom Proprietary and Confidential. All rights reserved.$
+
+export DOXYGENVER=1.8.2
+
+# Save start directory
+CURDIR=`pwd`
+
+# Allow overrides
+if [ "$EPDM_DIR" = "" ]; then
+	EPDM_DIR=$CURDIR/..
+fi
+if [ "$BLDDIR" = "" ]; then
+    BLDDIR=$EPDM_DIR/doc
+fi
+
+# Create Doxygen source directory
+DOXYDIR=$BLDDIR/dox
+rm -rf $DOXYDIR
+mkdir -p $DOXYDIR
+
+# Populate Doxygen source directory
+cd $DOXYDIR
+cp $EPDM_DIR/epdm_bcm_common_defines.h .
+cp $EPDM_DIR/epdm_bcm_common_sec_defines.h .
+cp $EPDM_DIR/epdm_bcm_base_t_common_sec_defines.h .
+cp $EPDM_DIR/doc/all_doc.h .
+cp $EPDM_DIR/doc/epdm_doc.h .
+cp $EPDM_DIR/doc/epdm_documentation.h .
+cp $EPDM_DIR/doc/epdm_sec_documentation.h .
+
+cd $BLDDIR
+
+# Do the magic
+doxygen
+
+# Remove Doxygen source directory
+rm -rf $DOXYDIR
+
+# Return to start
+cd $CURDIR

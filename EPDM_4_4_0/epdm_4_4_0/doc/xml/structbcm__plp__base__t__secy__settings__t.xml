@@ -1,0 +1,639 @@
+<?xml version='1.0' encoding='UTF-8' standalone='no'?>
+<doxygen xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="compound.xsd" version="1.8.5">
+  <compounddef id="structbcm__plp__base__t__secy__settings__t" kind="struct" prot="public">
+    <compoundname>bcm_plp_base_t_secy_settings_t</compoundname>
+    <includes local="no">epdm_bcm_base_t_common_sec_defines.h</includes>
+      <sectiondef kind="public-attrib">
+      <memberdef kind="variable" id="structbcm__plp__base__t__secy__settings__t_1afd6fd04732003f9b0cff8f36bf402914" prot="public" static="no" mutable="no">
+        <type>unsigned char</type>
+        <definition>unsigned char bcm_plp_base_t_secy_settings_t::fstatic_bypass</definition>
+        <argsstring></argsstring>
+        <name>fstatic_bypass</name>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+<para>Disable the MACsec crypto-core (EIP-62), <linebreak/>
+send the packets around it to minimize latency </para>        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_base_t_common_sec_defines.h" line="994" column="1" bodyfile="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_base_t_common_sec_defines.h" bodystart="994" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="variable" id="structbcm__plp__base__t__secy__settings__t_1aa8bf8c4c76658a3ee8607fc3d87744c5" prot="public" static="no" mutable="no">
+        <type>unsigned int</type>
+        <definition>unsigned int bcm_plp_base_t_secy_settings_t::seqnr_threshold</definition>
+        <argsstring></argsstring>
+        <name>seqnr_threshold</name>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+<para>Outbound sequence number threshold value (one global for all SA&apos;s)<linebreak/>
+When non-0 the bcm_plp_base_t_secy device will generate a notification to indicate the threshold event which can be used to start the re-keying procedure.<linebreak/>
+The notification will be generated only if it is requested by means of the bcm_plp_base_t_secy_Notify_Request(pa) function.<linebreak/>
+If set to zero then only the sequence number roll-over notification will be generated.<linebreak/>
+Note: This is a global parameter for all the SA&apos;s added to one bcm_plp_base_t_secy device. </para>        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_base_t_common_sec_defines.h" line="1006" column="1" bodyfile="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_base_t_common_sec_defines.h" bodystart="1006" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="variable" id="structbcm__plp__base__t__secy__settings__t_1a6b24d35a403e6eb6263911bcf6e56f58" prot="public" static="no" mutable="no">
+        <type>unsigned int</type>
+        <definition>unsigned int bcm_plp_base_t_secy_settings_t::seqnr_threshold_64_lo</definition>
+        <argsstring></argsstring>
+        <name>seqnr_threshold_64_lo</name>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+<para>Outbound sequence number threshold value for low-64-bit packet numbering </para>        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_base_t_common_sec_defines.h" line="1010" column="1" bodyfile="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_base_t_common_sec_defines.h" bodystart="1010" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="variable" id="structbcm__plp__base__t__secy__settings__t_1a506ad84cbb7cf58909eafa809de11794" prot="public" static="no" mutable="no">
+        <type>unsigned int</type>
+        <definition>unsigned int bcm_plp_base_t_secy_settings_t::seqnr_threshold_64_hi</definition>
+        <argsstring></argsstring>
+        <name>seqnr_threshold_64_hi</name>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+<para>Outbound sequence number threshold value for high-64-bit packet numbering </para>        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_base_t_common_sec_defines.h" line="1013" column="1" bodyfile="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_base_t_common_sec_defines.h" bodystart="1013" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="variable" id="structbcm__plp__base__t__secy__settings__t_1a9cf5d905ca8dd3cb39749a69d4ce5454" prot="public" static="no" mutable="no">
+        <type>unsigned int</type>
+        <definition>unsigned int bcm_plp_base_t_secy_settings_t::sa_count_frame_thr_lo</definition>
+        <argsstring></argsstring>
+        <name>sa_count_frame_thr_lo</name>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+<para>Threshold for the SA frame counters low-32bits </para>        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_base_t_common_sec_defines.h" line="1016" column="1" bodyfile="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_base_t_common_sec_defines.h" bodystart="1016" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="variable" id="structbcm__plp__base__t__secy__settings__t_1a1eab8ed7f6dc531f626a19a1f3d88fc6" prot="public" static="no" mutable="no">
+        <type>unsigned int</type>
+        <definition>unsigned int bcm_plp_base_t_secy_settings_t::sa_count_frame_thr_hi</definition>
+        <argsstring></argsstring>
+        <name>sa_count_frame_thr_hi</name>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+<para>Threshold for the SA frame counters high-32bits </para>        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_base_t_common_sec_defines.h" line="1018" column="1" bodyfile="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_base_t_common_sec_defines.h" bodystart="1018" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="variable" id="structbcm__plp__base__t__secy__settings__t_1ab42f8e6138bf7ecf0c4105cde396ddc6" prot="public" static="no" mutable="no">
+        <type>unsigned int</type>
+        <definition>unsigned int bcm_plp_base_t_secy_settings_t::secy_count_frame_thr_lo</definition>
+        <argsstring></argsstring>
+        <name>secy_count_frame_thr_lo</name>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+<para>Threshold for the SecY frame counters low-32bits </para>        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_base_t_common_sec_defines.h" line="1020" column="1" bodyfile="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_base_t_common_sec_defines.h" bodystart="1020" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="variable" id="structbcm__plp__base__t__secy__settings__t_1a557261a9b271640aca1f24955cd0a99b" prot="public" static="no" mutable="no">
+        <type>unsigned int</type>
+        <definition>unsigned int bcm_plp_base_t_secy_settings_t::secy_count_frame_thr_hi</definition>
+        <argsstring></argsstring>
+        <name>secy_count_frame_thr_hi</name>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+<para>Threshold for the SecY frame counters high-32bits </para>        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_base_t_common_sec_defines.h" line="1022" column="1" bodyfile="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_base_t_common_sec_defines.h" bodystart="1022" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="variable" id="structbcm__plp__base__t__secy__settings__t_1a677b7babe52e81fc7232f2311f483904" prot="public" static="no" mutable="no">
+        <type>unsigned int</type>
+        <definition>unsigned int bcm_plp_base_t_secy_settings_t::ifc_count_frame_thr_lo</definition>
+        <argsstring></argsstring>
+        <name>ifc_count_frame_thr_lo</name>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+<para>Threshold for the IFC frame counters low-32bits </para>        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_base_t_common_sec_defines.h" line="1024" column="1" bodyfile="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_base_t_common_sec_defines.h" bodystart="1024" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="variable" id="structbcm__plp__base__t__secy__settings__t_1ad43096d918327077ce8163cc6bda532a" prot="public" static="no" mutable="no">
+        <type>unsigned int</type>
+        <definition>unsigned int bcm_plp_base_t_secy_settings_t::ifc_count_frame_thr_hi</definition>
+        <argsstring></argsstring>
+        <name>ifc_count_frame_thr_hi</name>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+<para>Threshold for the IFC frame counters high-32bits </para>        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_base_t_common_sec_defines.h" line="1026" column="1" bodyfile="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_base_t_common_sec_defines.h" bodystart="1026" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="variable" id="structbcm__plp__base__t__secy__settings__t_1afde854438ff8b9cd1347e5ff1fb49e03" prot="public" static="no" mutable="no">
+        <type>unsigned int</type>
+        <definition>unsigned int bcm_plp_base_t_secy_settings_t::rxcam_count_frame_thr_lo</definition>
+        <argsstring></argsstring>
+        <name>rxcam_count_frame_thr_lo</name>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+<para>Threshold for the RxCAM frame counters low-32bits </para>        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_base_t_common_sec_defines.h" line="1028" column="1" bodyfile="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_base_t_common_sec_defines.h" bodystart="1028" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="variable" id="structbcm__plp__base__t__secy__settings__t_1a68f996fb9c977e3a54cb640993f12eb4" prot="public" static="no" mutable="no">
+        <type>unsigned int</type>
+        <definition>unsigned int bcm_plp_base_t_secy_settings_t::rxcam_count_frame_thr_hi</definition>
+        <argsstring></argsstring>
+        <name>rxcam_count_frame_thr_hi</name>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+<para>Threshold for the RxCAM frame counters high-32bits </para>        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_base_t_common_sec_defines.h" line="1030" column="1" bodyfile="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_base_t_common_sec_defines.h" bodystart="1030" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="variable" id="structbcm__plp__base__t__secy__settings__t_1aed5161b8458ebb2a3d88b57bd59aa214" prot="public" static="no" mutable="no">
+        <type>unsigned int</type>
+        <definition>unsigned int bcm_plp_base_t_secy_settings_t::tcam_count_frame_thr_lo</definition>
+        <argsstring></argsstring>
+        <name>tcam_count_frame_thr_lo</name>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+<para>Threshold for the TCAM frame counters - Low 32-bits </para>        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_base_t_common_sec_defines.h" line="1032" column="1" bodyfile="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_base_t_common_sec_defines.h" bodystart="1032" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="variable" id="structbcm__plp__base__t__secy__settings__t_1a2d829416293150a150b72db4d412aca2" prot="public" static="no" mutable="no">
+        <type>unsigned int</type>
+        <definition>unsigned int bcm_plp_base_t_secy_settings_t::tcam_count_frame_thr_hi</definition>
+        <argsstring></argsstring>
+        <name>tcam_count_frame_thr_hi</name>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+<para>Threshold for the TCAM frame counters - High 32-bits </para>        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_base_t_common_sec_defines.h" line="1034" column="1" bodyfile="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_base_t_common_sec_defines.h" bodystart="1034" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="variable" id="structbcm__plp__base__t__secy__settings__t_1aafc8b8bd2886c41f8c59c0fae2694bfe" prot="public" static="no" mutable="no">
+        <type>unsigned int</type>
+        <definition>unsigned int bcm_plp_base_t_secy_settings_t::sa_count_octet_thr_lo</definition>
+        <argsstring></argsstring>
+        <name>sa_count_octet_thr_lo</name>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+<para>Threshold for the SA octet counters low-32bits </para>        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_base_t_common_sec_defines.h" line="1037" column="1" bodyfile="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_base_t_common_sec_defines.h" bodystart="1037" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="variable" id="structbcm__plp__base__t__secy__settings__t_1aeb9e9d7b290f501a579e6b73edfca254" prot="public" static="no" mutable="no">
+        <type>unsigned int</type>
+        <definition>unsigned int bcm_plp_base_t_secy_settings_t::sa_count_octet_thr_hi</definition>
+        <argsstring></argsstring>
+        <name>sa_count_octet_thr_hi</name>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+<para>Threshold for the SA octet counters high-32bits </para>        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_base_t_common_sec_defines.h" line="1039" column="1" bodyfile="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_base_t_common_sec_defines.h" bodystart="1039" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="variable" id="structbcm__plp__base__t__secy__settings__t_1aa16b31b2a28b6744c4bb0f885c92a49c" prot="public" static="no" mutable="no">
+        <type>unsigned int</type>
+        <definition>unsigned int bcm_plp_base_t_secy_settings_t::ifc_count_octet_thr_lo</definition>
+        <argsstring></argsstring>
+        <name>ifc_count_octet_thr_lo</name>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+<para>Threshold for the IFC octet counters low-32bits </para>        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_base_t_common_sec_defines.h" line="1041" column="1" bodyfile="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_base_t_common_sec_defines.h" bodystart="1041" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="variable" id="structbcm__plp__base__t__secy__settings__t_1a901ba551071ca195c0a0d812c82a596c" prot="public" static="no" mutable="no">
+        <type>unsigned int</type>
+        <definition>unsigned int bcm_plp_base_t_secy_settings_t::ifc_count_octet_thr_hi</definition>
+        <argsstring></argsstring>
+        <name>ifc_count_octet_thr_hi</name>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+<para>Threshold for the IFC octet counters high-32bits </para>        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_base_t_common_sec_defines.h" line="1043" column="1" bodyfile="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_base_t_common_sec_defines.h" bodystart="1043" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="variable" id="structbcm__plp__base__t__secy__settings__t_1a45107e93cbdd1cf2f98d5b65a2cb79f2" prot="public" static="no" mutable="no">
+        <type>unsigned int</type>
+        <definition>unsigned int bcm_plp_base_t_secy_settings_t::gl_time_prescale</definition>
+        <argsstring></argsstring>
+        <name>gl_time_prescale</name>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+<para>Prescale value for the time stamp tick counter </para>        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_base_t_common_sec_defines.h" line="1046" column="1" bodyfile="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_base_t_common_sec_defines.h" bodystart="1046" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="variable" id="structbcm__plp__base__t__secy__settings__t_1a1ed6e9525c410c5bf859f2154d8b85a4" prot="public" static="no" mutable="no">
+        <type>unsigned int</type>
+        <definition>unsigned int bcm_plp_base_t_secy_settings_t::gl_time_tick</definition>
+        <argsstring></argsstring>
+        <name>gl_time_tick</name>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+<para>Time tick value used for timestamping the SAs </para>        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_base_t_common_sec_defines.h" line="1048" column="1" bodyfile="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_base_t_common_sec_defines.h" bodystart="1048" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="variable" id="structbcm__plp__base__t__secy__settings__t_1ae83a5ed6fcbc6d06b5bc70c14ddfafca" prot="public" static="no" mutable="no">
+        <type><ref refid="structbcm__plp__base__t__secy__macsec__id__ctrl" kindref="compound">bcm_plp_base_t_secy_macsec_id_ctrl</ref></type>
+        <definition>bcm_plp_base_t_secy_macsec_id_ctrl bcm_plp_base_t_secy_settings_t::macsec_id_ctrl</definition>
+        <argsstring></argsstring>
+        <name>macsec_id_ctrl</name>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+<para>MACsec ID Control </para>        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_base_t_common_sec_defines.h" line="1051" column="1" bodyfile="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_base_t_common_sec_defines.h" bodystart="1051" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="variable" id="structbcm__plp__base__t__secy__settings__t_1a814e46f08fedc9e74bd66320228dd08a" prot="public" static="no" mutable="no">
+        <type><ref refid="structbcm__plp__base__t__secy__rules__sa__non__match__t" kindref="compound">bcm_plp_base_t_secy_rules_sa_non_match_t</ref></type>
+        <definition>bcm_plp_base_t_secy_rules_sa_non_match_t bcm_plp_base_t_secy_settings_t::non_control_drop_bypass</definition>
+        <argsstring></argsstring>
+        <name>non_control_drop_bypass</name>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+<para>Non-match rules (drop, bypass) Non-control (all vPorts) </para>        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_base_t_common_sec_defines.h" line="1054" column="1" bodyfile="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_base_t_common_sec_defines.h" bodystart="1054" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="variable" id="structbcm__plp__base__t__secy__settings__t_1ac4088ebef93801d4729d8d46006f273c" prot="public" static="no" mutable="no">
+        <type><ref refid="structbcm__plp__base__t__secy__rules__sa__non__match__t" kindref="compound">bcm_plp_base_t_secy_rules_sa_non_match_t</ref></type>
+        <definition>bcm_plp_base_t_secy_rules_sa_non_match_t bcm_plp_base_t_secy_settings_t::control_drop_bypass</definition>
+        <argsstring></argsstring>
+        <name>control_drop_bypass</name>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+<para>Non-match rules (drop, bypass) control (all vPorts) </para>        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_base_t_common_sec_defines.h" line="1056" column="1" bodyfile="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_base_t_common_sec_defines.h" bodystart="1056" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="variable" id="structbcm__plp__base__t__secy__settings__t_1a9cee5a09b0adf6865cee60c98a7909ab" prot="public" static="no" mutable="no">
+        <type><ref refid="structbcm__plp__base__t__secy__error__drop__settings__t" kindref="compound">bcm_plp_base_t_secy_error_drop_settings_t</ref></type>
+        <definition>bcm_plp_base_t_secy_error_drop_settings_t bcm_plp_base_t_secy_settings_t::error_drop_flow</definition>
+        <argsstring></argsstring>
+        <name>error_drop_flow</name>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+<para>Error Drop rule settings </para>        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_base_t_common_sec_defines.h" line="1059" column="1" bodyfile="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_base_t_common_sec_defines.h" bodystart="1059" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="variable" id="structbcm__plp__base__t__secy__settings__t_1ae745c8187284d3c290b6ed29760ae5eb" prot="public" static="no" mutable="no">
+        <type><ref refid="structbcm__plp__base__t__secy__saf__ctrl__t" kindref="compound">bcm_plp_base_t_secy_saf_ctrl_t</ref></type>
+        <definition>bcm_plp_base_t_secy_saf_ctrl_t bcm_plp_base_t_secy_settings_t::saf_control</definition>
+        <argsstring></argsstring>
+        <name>saf_control</name>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+<para>Store and Forward buffer control </para>        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_base_t_common_sec_defines.h" line="1062" column="1" bodyfile="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_base_t_common_sec_defines.h" bodystart="1062" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="variable" id="structbcm__plp__base__t__secy__settings__t_1aaa1d8d0ed6d795051fbf370bd116e0dc" prot="public" static="no" mutable="no">
+        <type>unsigned char</type>
+        <definition>unsigned char bcm_plp_base_t_secy_settings_t::fbypass_no_class</definition>
+        <argsstring></argsstring>
+        <name>fbypass_no_class</name>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+<para>true - initialize device to pass packets in low-latency bypass mode<linebreak/>
+false - initialize device for classification mode<linebreak/>
+ </para>        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_base_t_common_sec_defines.h" line="1066" column="1" bodyfile="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_base_t_common_sec_defines.h" bodystart="1066" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="variable" id="structbcm__plp__base__t__secy__settings__t_1a48355c71f169925eb84c512524244429" prot="public" static="no" mutable="no">
+        <type><ref refid="structbcm__plp__base__t__secy__ctx__update__ctrl__t" kindref="compound">bcm_plp_base_t_secy_ctx_update_ctrl_t</ref></type>
+        <definition>bcm_plp_base_t_secy_ctx_update_ctrl_t bcm_plp_base_t_secy_settings_t::update_ctrl</definition>
+        <argsstring></argsstring>
+        <name>update_ctrl</name>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+<para>Context update control </para>        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_base_t_common_sec_defines.h" line="1069" column="1" bodyfile="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_base_t_common_sec_defines.h" bodystart="1069" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="variable" id="structbcm__plp__base__t__secy__settings__t_1a52b72cb8ca4ae92f5b6bf241e741bbab" prot="public" static="no" mutable="no">
+        <type>unsigned char</type>
+        <definition>unsigned char bcm_plp_base_t_secy_settings_t::count_inc_dis_ctrl</definition>
+        <argsstring></argsstring>
+        <name>count_inc_dis_ctrl</name>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+<para>Counter increment disable control values<linebreak/>
+Each bit disables all the counters of one counter type. </para>        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_base_t_common_sec_defines.h" line="1073" column="1" bodyfile="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_base_t_common_sec_defines.h" bodystart="1073" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="variable" id="structbcm__plp__base__t__secy__settings__t_1acd8ef7db2cb6654d6d94fdd17a9897f1" prot="public" static="no" mutable="no">
+        <type>unsigned int *</type>
+        <definition>unsigned int* bcm_plp_base_t_secy_settings_t::input_tcam_p</definition>
+        <argsstring></argsstring>
+        <name>input_tcam_p</name>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+<para>Pointer to memory location where an array of 32-bit words is stored for the Input TCAM database of the bcm_plp_base_t_secy device.<linebreak/>
+This array will be copied to the Input TCAM memory of the bcm_plp_base_t_secy device during its initialization.<linebreak/>
+Set to NULL in order to retain to the default (or old) data in the Input TCAM memory. </para>        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_base_t_common_sec_defines.h" line="1081" column="1" bodyfile="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_base_t_common_sec_defines.h" bodystart="1081" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="variable" id="structbcm__plp__base__t__secy__settings__t_1ab7410dcf5b9f3025d676de0abad662e8" prot="public" static="no" mutable="no">
+        <type>unsigned int</type>
+        <definition>unsigned int bcm_plp_base_t_secy_settings_t::input_tcam_word_count</definition>
+        <argsstring></argsstring>
+        <name>input_tcam_word_count</name>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+<para>Size of the InputTCAM_p array in 32-bit words </para>        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_base_t_common_sec_defines.h" line="1084" column="1" bodyfile="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_base_t_common_sec_defines.h" bodystart="1084" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="variable" id="structbcm__plp__base__t__secy__settings__t_1a13dec545a4c4ce15bfe97fa1c2d36d14" prot="public" static="no" mutable="no">
+        <type>unsigned int</type>
+        <definition>unsigned int bcm_plp_base_t_secy_settings_t::word_offset</definition>
+        <argsstring></argsstring>
+        <name>word_offset</name>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+<para>32-bit word offset in the Input TCAM memory where the InputTCAM_p array must be written </para>        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_base_t_common_sec_defines.h" line="1088" column="1" bodyfile="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_base_t_common_sec_defines.h" bodystart="1088" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="variable" id="structbcm__plp__base__t__secy__settings__t_1adccc4611bac892de73e1009979fc2b18" prot="public" static="no" mutable="no">
+        <type>unsigned short int</type>
+        <definition>unsigned short int bcm_plp_base_t_secy_settings_t::Latency</definition>
+        <argsstring></argsstring>
+        <name>Latency</name>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+<para>The fixed packet latency, if set to 0 then no fixed latency will be used Latency + 4 = engine clock cycles<linebreak/>
+NOTE: do not set this value above 26 when setting the fStaticBypass. </para>        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_base_t_common_sec_defines.h" line="1092" column="1" bodyfile="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_base_t_common_sec_defines.h" bodystart="1092" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="variable" id="structbcm__plp__base__t__secy__settings__t_1a1a3d5850670e53be432dfa14469b797b" prot="public" static="no" mutable="no">
+        <type>unsigned char</type>
+        <definition>unsigned char bcm_plp_base_t_secy_settings_t::DynamicLatencyWords</definition>
+        <argsstring></argsstring>
+        <name>DynamicLatencyWords</name>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+<para>Number of words to keep in buffer for dynamic latency control </para>        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_base_t_common_sec_defines.h" line="1095" column="1" bodyfile="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_base_t_common_sec_defines.h" bodystart="1095" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="variable" id="structbcm__plp__base__t__secy__settings__t_1a832a574cd71b261a645d7d5d6bff120e" prot="public" static="no" mutable="no">
+        <type>unsigned char</type>
+        <definition>unsigned char bcm_plp_base_t_secy_settings_t::fDynamicLatency</definition>
+        <argsstring></argsstring>
+        <name>fDynamicLatency</name>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+<para>Enable dynamic latency control. </para>        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_base_t_common_sec_defines.h" line="1098" column="1" bodyfile="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_base_t_common_sec_defines.h" bodystart="1098" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="variable" id="structbcm__plp__base__t__secy__settings__t_1acc85b1cd6a71b1ed0778ebbee716a7d0" prot="public" static="no" mutable="no">
+        <type>unsigned int</type>
+        <definition>unsigned int bcm_plp_base_t_secy_settings_t::MaxvPortCount</definition>
+        <argsstring></argsstring>
+        <name>MaxvPortCount</name>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+<para>Specify the maximum number of vPorts to be used by the driver. If set to zero, use the maximum supported by the hardware. </para>        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_base_t_common_sec_defines.h" line="1102" column="1" bodyfile="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_base_t_common_sec_defines.h" bodystart="1102" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="variable" id="structbcm__plp__base__t__secy__settings__t_1ac81645b7729861ed0fcfe9e630a485d3" prot="public" static="no" mutable="no">
+        <type>unsigned int</type>
+        <definition>unsigned int bcm_plp_base_t_secy_settings_t::MaxRuleCount</definition>
+        <argsstring></argsstring>
+        <name>MaxRuleCount</name>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+<para>Specify the maximum number of Rules to be used by the driver. If set to zero, use the maximum supported by the hardware. </para>        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_base_t_common_sec_defines.h" line="1106" column="1" bodyfile="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_base_t_common_sec_defines.h" bodystart="1106" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="variable" id="structbcm__plp__base__t__secy__settings__t_1a3f8c001d2a465211c845b9e55a1199c2" prot="public" static="no" mutable="no">
+        <type>unsigned int</type>
+        <definition>unsigned int bcm_plp_base_t_secy_settings_t::MaxSACount</definition>
+        <argsstring></argsstring>
+        <name>MaxSACount</name>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+<para>Specify the maximum number of SAs to be used by the driver. If set to zero, use the maximum supported by the hardware. </para>        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_base_t_common_sec_defines.h" line="1110" column="1" bodyfile="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_base_t_common_sec_defines.h" bodystart="1110" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="variable" id="structbcm__plp__base__t__secy__settings__t_1aac6ea07db706f566d2c32177968a2965" prot="public" static="no" mutable="no">
+        <type>unsigned int</type>
+        <definition>unsigned int bcm_plp_base_t_secy_settings_t::MaxSCCount</definition>
+        <argsstring></argsstring>
+        <name>MaxSCCount</name>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+<para>Specify the maximum number of SCs to be used by the driver. If set to zero, use the maximum supported by the hardware. </para>        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_base_t_common_sec_defines.h" line="1114" column="1" bodyfile="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_base_t_common_sec_defines.h" bodystart="1114" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="variable" id="structbcm__plp__base__t__secy__settings__t_1ab9627352895eb4ac72c7557a331a4945" prot="public" static="no" mutable="no">
+        <type><ref refid="epdm__bcm__base__t__common__sec__defines_8h_1aeae61558ce2e442fe7749528146c23b1" kindref="member">bcm_plp_base_t_secy_validate_frames_t</ref></type>
+        <definition>bcm_plp_base_t_secy_validate_frames_t bcm_plp_base_t_secy_settings_t::ValidateFrames</definition>
+        <argsstring></argsstring>
+        <name>ValidateFrames</name>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+<para>Global Frame validation level: Applicable for drivers compiled with MACSEC_BASET_V2_2 00b = disabled 01b = check_command 10b = strict 11b = null </para>        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_base_t_common_sec_defines.h" line="1123" column="1" bodyfile="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_base_t_common_sec_defines.h" bodystart="1123" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="variable" id="structbcm__plp__base__t__secy__settings__t_1a28a60299dbb9c8ee1b83003b19350d67" prot="public" static="no" mutable="no">
+        <type>unsigned char</type>
+        <definition>unsigned char bcm_plp_base_t_secy_settings_t::fnm_macsec_en</definition>
+        <argsstring></argsstring>
+        <name>fnm_macsec_en</name>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+<para>true - Enable 802.1AE compliant processing for correctly tagged MACsec frames for wich no valid MACsec secure channel is found Applicable for drivers compiled with MACSEC_BASET_V2_2 </para>        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_base_t_common_sec_defines.h" line="1130" column="1" bodyfile="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_base_t_common_sec_defines.h" bodystart="1130" bodyend="-1"/>
+      </memberdef>
+      </sectiondef>
+    <briefdescription>
+    </briefdescription>
+    <detaileddescription>
+<para>bcm_plp_base_t_secy settings </para>    </detaileddescription>
+    <collaborationgraph>
+      <node id="1058">
+        <label>bcm_plp_base_t_secy_saf_ctrl_t</label>
+        <link refid="structbcm__plp__base__t__secy__saf__ctrl__t"/>
+      </node>
+      <node id="1054">
+        <label>bcm_plp_base_t_secy_rules_non_sa_t</label>
+        <link refid="structbcm__plp__base__t__secy__rules__non__sa__t"/>
+      </node>
+      <node id="1057">
+        <label>bcm_plp_base_t_secy_ctx_update_ctrl_t</label>
+        <link refid="structbcm__plp__base__t__secy__ctx__update__ctrl__t"/>
+      </node>
+      <node id="1055">
+        <label>bcm_plp_base_t_secy_macsec_id_ctrl</label>
+        <link refid="structbcm__plp__base__t__secy__macsec__id__ctrl"/>
+      </node>
+      <node id="1052">
+        <label>bcm_plp_base_t_secy_settings_t</label>
+        <link refid="structbcm__plp__base__t__secy__settings__t"/>
+        <childnode refid="1053" relation="usage">
+          <edgelabel>control_drop_bypass</edgelabel>
+          <edgelabel>non_control_drop_bypass</edgelabel>
+        </childnode>
+        <childnode refid="1055" relation="usage">
+          <edgelabel>macsec_id_ctrl</edgelabel>
+        </childnode>
+        <childnode refid="1056" relation="usage">
+          <edgelabel>error_drop_flow</edgelabel>
+        </childnode>
+        <childnode refid="1057" relation="usage">
+          <edgelabel>update_ctrl</edgelabel>
+        </childnode>
+        <childnode refid="1058" relation="usage">
+          <edgelabel>saf_control</edgelabel>
+        </childnode>
+      </node>
+      <node id="1056">
+        <label>bcm_plp_base_t_secy_error_drop_settings_t</label>
+        <link refid="structbcm__plp__base__t__secy__error__drop__settings__t"/>
+      </node>
+      <node id="1053">
+        <label>bcm_plp_base_t_secy_rules_sa_non_match_t</label>
+        <link refid="structbcm__plp__base__t__secy__rules__sa__non__match__t"/>
+        <childnode refid="1054" relation="usage">
+          <edgelabel>bad_tag</edgelabel>
+          <edgelabel>untagged</edgelabel>
+          <edgelabel>kaY</edgelabel>
+          <edgelabel>tagged</edgelabel>
+        </childnode>
+      </node>
+    </collaborationgraph>
+    <location file="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_base_t_common_sec_defines.h" line="991" column="1" bodyfile="/projects/plp-sw1/RELEASES/epdm/440/240517/epdm_4_4_0/doc/dox/epdm_bcm_base_t_common_sec_defines.h" bodystart="990" bodyend="1132"/>
+    <listofallmembers>
+      <member refid="structbcm__plp__base__t__secy__settings__t_1ac4088ebef93801d4729d8d46006f273c" prot="public" virt="non-virtual"><scope>bcm_plp_base_t_secy_settings_t</scope><name>control_drop_bypass</name></member>
+      <member refid="structbcm__plp__base__t__secy__settings__t_1a52b72cb8ca4ae92f5b6bf241e741bbab" prot="public" virt="non-virtual"><scope>bcm_plp_base_t_secy_settings_t</scope><name>count_inc_dis_ctrl</name></member>
+      <member refid="structbcm__plp__base__t__secy__settings__t_1a1a3d5850670e53be432dfa14469b797b" prot="public" virt="non-virtual"><scope>bcm_plp_base_t_secy_settings_t</scope><name>DynamicLatencyWords</name></member>
+      <member refid="structbcm__plp__base__t__secy__settings__t_1a9cee5a09b0adf6865cee60c98a7909ab" prot="public" virt="non-virtual"><scope>bcm_plp_base_t_secy_settings_t</scope><name>error_drop_flow</name></member>
+      <member refid="structbcm__plp__base__t__secy__settings__t_1aaa1d8d0ed6d795051fbf370bd116e0dc" prot="public" virt="non-virtual"><scope>bcm_plp_base_t_secy_settings_t</scope><name>fbypass_no_class</name></member>
+      <member refid="structbcm__plp__base__t__secy__settings__t_1a832a574cd71b261a645d7d5d6bff120e" prot="public" virt="non-virtual"><scope>bcm_plp_base_t_secy_settings_t</scope><name>fDynamicLatency</name></member>
+      <member refid="structbcm__plp__base__t__secy__settings__t_1a28a60299dbb9c8ee1b83003b19350d67" prot="public" virt="non-virtual"><scope>bcm_plp_base_t_secy_settings_t</scope><name>fnm_macsec_en</name></member>
+      <member refid="structbcm__plp__base__t__secy__settings__t_1afd6fd04732003f9b0cff8f36bf402914" prot="public" virt="non-virtual"><scope>bcm_plp_base_t_secy_settings_t</scope><name>fstatic_bypass</name></member>
+      <member refid="structbcm__plp__base__t__secy__settings__t_1a45107e93cbdd1cf2f98d5b65a2cb79f2" prot="public" virt="non-virtual"><scope>bcm_plp_base_t_secy_settings_t</scope><name>gl_time_prescale</name></member>
+      <member refid="structbcm__plp__base__t__secy__settings__t_1a1ed6e9525c410c5bf859f2154d8b85a4" prot="public" virt="non-virtual"><scope>bcm_plp_base_t_secy_settings_t</scope><name>gl_time_tick</name></member>
+      <member refid="structbcm__plp__base__t__secy__settings__t_1ad43096d918327077ce8163cc6bda532a" prot="public" virt="non-virtual"><scope>bcm_plp_base_t_secy_settings_t</scope><name>ifc_count_frame_thr_hi</name></member>
+      <member refid="structbcm__plp__base__t__secy__settings__t_1a677b7babe52e81fc7232f2311f483904" prot="public" virt="non-virtual"><scope>bcm_plp_base_t_secy_settings_t</scope><name>ifc_count_frame_thr_lo</name></member>
+      <member refid="structbcm__plp__base__t__secy__settings__t_1a901ba551071ca195c0a0d812c82a596c" prot="public" virt="non-virtual"><scope>bcm_plp_base_t_secy_settings_t</scope><name>ifc_count_octet_thr_hi</name></member>
+      <member refid="structbcm__plp__base__t__secy__settings__t_1aa16b31b2a28b6744c4bb0f885c92a49c" prot="public" virt="non-virtual"><scope>bcm_plp_base_t_secy_settings_t</scope><name>ifc_count_octet_thr_lo</name></member>
+      <member refid="structbcm__plp__base__t__secy__settings__t_1acd8ef7db2cb6654d6d94fdd17a9897f1" prot="public" virt="non-virtual"><scope>bcm_plp_base_t_secy_settings_t</scope><name>input_tcam_p</name></member>
+      <member refid="structbcm__plp__base__t__secy__settings__t_1ab7410dcf5b9f3025d676de0abad662e8" prot="public" virt="non-virtual"><scope>bcm_plp_base_t_secy_settings_t</scope><name>input_tcam_word_count</name></member>
+      <member refid="structbcm__plp__base__t__secy__settings__t_1adccc4611bac892de73e1009979fc2b18" prot="public" virt="non-virtual"><scope>bcm_plp_base_t_secy_settings_t</scope><name>Latency</name></member>
+      <member refid="structbcm__plp__base__t__secy__settings__t_1ae83a5ed6fcbc6d06b5bc70c14ddfafca" prot="public" virt="non-virtual"><scope>bcm_plp_base_t_secy_settings_t</scope><name>macsec_id_ctrl</name></member>
+      <member refid="structbcm__plp__base__t__secy__settings__t_1ac81645b7729861ed0fcfe9e630a485d3" prot="public" virt="non-virtual"><scope>bcm_plp_base_t_secy_settings_t</scope><name>MaxRuleCount</name></member>
+      <member refid="structbcm__plp__base__t__secy__settings__t_1a3f8c001d2a465211c845b9e55a1199c2" prot="public" virt="non-virtual"><scope>bcm_plp_base_t_secy_settings_t</scope><name>MaxSACount</name></member>
+      <member refid="structbcm__plp__base__t__secy__settings__t_1aac6ea07db706f566d2c32177968a2965" prot="public" virt="non-virtual"><scope>bcm_plp_base_t_secy_settings_t</scope><name>MaxSCCount</name></member>
+      <member refid="structbcm__plp__base__t__secy__settings__t_1acc85b1cd6a71b1ed0778ebbee716a7d0" prot="public" virt="non-virtual"><scope>bcm_plp_base_t_secy_settings_t</scope><name>MaxvPortCount</name></member>
+      <member refid="structbcm__plp__base__t__secy__settings__t_1a814e46f08fedc9e74bd66320228dd08a" prot="public" virt="non-virtual"><scope>bcm_plp_base_t_secy_settings_t</scope><name>non_control_drop_bypass</name></member>
+      <member refid="structbcm__plp__base__t__secy__settings__t_1a68f996fb9c977e3a54cb640993f12eb4" prot="public" virt="non-virtual"><scope>bcm_plp_base_t_secy_settings_t</scope><name>rxcam_count_frame_thr_hi</name></member>
+      <member refid="structbcm__plp__base__t__secy__settings__t_1afde854438ff8b9cd1347e5ff1fb49e03" prot="public" virt="non-virtual"><scope>bcm_plp_base_t_secy_settings_t</scope><name>rxcam_count_frame_thr_lo</name></member>
+      <member refid="structbcm__plp__base__t__secy__settings__t_1a1eab8ed7f6dc531f626a19a1f3d88fc6" prot="public" virt="non-virtual"><scope>bcm_plp_base_t_secy_settings_t</scope><name>sa_count_frame_thr_hi</name></member>
+      <member refid="structbcm__plp__base__t__secy__settings__t_1a9cf5d905ca8dd3cb39749a69d4ce5454" prot="public" virt="non-virtual"><scope>bcm_plp_base_t_secy_settings_t</scope><name>sa_count_frame_thr_lo</name></member>
+      <member refid="structbcm__plp__base__t__secy__settings__t_1aeb9e9d7b290f501a579e6b73edfca254" prot="public" virt="non-virtual"><scope>bcm_plp_base_t_secy_settings_t</scope><name>sa_count_octet_thr_hi</name></member>
+      <member refid="structbcm__plp__base__t__secy__settings__t_1aafc8b8bd2886c41f8c59c0fae2694bfe" prot="public" virt="non-virtual"><scope>bcm_plp_base_t_secy_settings_t</scope><name>sa_count_octet_thr_lo</name></member>
+      <member refid="structbcm__plp__base__t__secy__settings__t_1ae745c8187284d3c290b6ed29760ae5eb" prot="public" virt="non-virtual"><scope>bcm_plp_base_t_secy_settings_t</scope><name>saf_control</name></member>
+      <member refid="structbcm__plp__base__t__secy__settings__t_1a557261a9b271640aca1f24955cd0a99b" prot="public" virt="non-virtual"><scope>bcm_plp_base_t_secy_settings_t</scope><name>secy_count_frame_thr_hi</name></member>
+      <member refid="structbcm__plp__base__t__secy__settings__t_1ab42f8e6138bf7ecf0c4105cde396ddc6" prot="public" virt="non-virtual"><scope>bcm_plp_base_t_secy_settings_t</scope><name>secy_count_frame_thr_lo</name></member>
+      <member refid="structbcm__plp__base__t__secy__settings__t_1aa8bf8c4c76658a3ee8607fc3d87744c5" prot="public" virt="non-virtual"><scope>bcm_plp_base_t_secy_settings_t</scope><name>seqnr_threshold</name></member>
+      <member refid="structbcm__plp__base__t__secy__settings__t_1a506ad84cbb7cf58909eafa809de11794" prot="public" virt="non-virtual"><scope>bcm_plp_base_t_secy_settings_t</scope><name>seqnr_threshold_64_hi</name></member>
+      <member refid="structbcm__plp__base__t__secy__settings__t_1a6b24d35a403e6eb6263911bcf6e56f58" prot="public" virt="non-virtual"><scope>bcm_plp_base_t_secy_settings_t</scope><name>seqnr_threshold_64_lo</name></member>
+      <member refid="structbcm__plp__base__t__secy__settings__t_1a2d829416293150a150b72db4d412aca2" prot="public" virt="non-virtual"><scope>bcm_plp_base_t_secy_settings_t</scope><name>tcam_count_frame_thr_hi</name></member>
+      <member refid="structbcm__plp__base__t__secy__settings__t_1aed5161b8458ebb2a3d88b57bd59aa214" prot="public" virt="non-virtual"><scope>bcm_plp_base_t_secy_settings_t</scope><name>tcam_count_frame_thr_lo</name></member>
+      <member refid="structbcm__plp__base__t__secy__settings__t_1a48355c71f169925eb84c512524244429" prot="public" virt="non-virtual"><scope>bcm_plp_base_t_secy_settings_t</scope><name>update_ctrl</name></member>
+      <member refid="structbcm__plp__base__t__secy__settings__t_1ab9627352895eb4ac72c7557a331a4945" prot="public" virt="non-virtual"><scope>bcm_plp_base_t_secy_settings_t</scope><name>ValidateFrames</name></member>
+      <member refid="structbcm__plp__base__t__secy__settings__t_1a13dec545a4c4ce15bfe97fa1c2d36d14" prot="public" virt="non-virtual"><scope>bcm_plp_base_t_secy_settings_t</scope><name>word_offset</name></member>
+    </listofallmembers>
+  </compounddef>
+</doxygen>

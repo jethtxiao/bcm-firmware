@@ -1,0 +1,7 @@
+# Reproducible compiler and linker outputs
+*.o
+*.a
+*.so
+
+# Reference-application executables
+PLP_MILLENIO_5_6/MILN_5_6/millenio_reference_app/bin/
