@@ -40,8 +40,9 @@ the corrected BCM81724 orientation.  It performs these operations in order:
 4. Emits initial L1 PHY dumps for both sides, then logs raw orientation,
    both aggregate links, 16-lane and 8-lane PMD-lock masks, and all four loop
    states. Missing locks after the grace period or any unexpected runtime state
-   produces per-lane controls, polarity/mode snapshots, loop audits, and L2
-   PHY dumps for both sides.
+   produces per-lane controls, polarity/mode snapshots, loop audits, diagnostic
+   hints, and L1/L2/L3 PHY dumps for both sides. The program also reminds the
+   operator to pulse FPGA `gt_reset_all` after each loopback change.
 
 Usage is `millenio_reference_app_81724_forward_loopback [stage] [seconds] [board_label]`.
 Stage defaults to 1 and the monitor interval defaults to two seconds. Stop with

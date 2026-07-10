@@ -43,12 +43,19 @@ The application clears all loops, enables line-side Remote PMD loopback on all
 FPGA TX -> 81724 16-lane RX -> R-loop -> 81724 16-lane TX -> FPGA RX
 ```
 
+After the application changes the loop, pulse FPGA `gt_reset_all` before
+checking locks or packets. GT CDR/EQ adaptation can otherwise run on stale loop
+state and produce misleading lock flaps.
+
 PHY readiness requires `reverse_reg=0x0000`, `line_pmd_lock=0xffff`, line R-loop
 enabled, and the other three loop types disabled. FPGA PASS additionally requires
 all block/AM/deskew locks, packet receive count increasing, no sequence gaps,
 payload/length/BIP errors zero, and sticky lock-loss/overflow state zero.
 
 This stage bypasses the gearbox. Do not claim gearbox validation from stage 1.
+If a lane persistently has FPGA `block_lock=1` but `am_lock=0`, invert that
+lane's FPGA RXPOLARITY and reset/retest; this is the expected P/N-inversion
+signature because the block header check is inversion-invariant but the AM is not.
 
 ## Stage 2: deep gearbox loop
 
@@ -65,6 +72,15 @@ all eight PAM4 lanes:
 FPGA 16xNRZ TX -> forward gearbox -> 8xPAM4 TX -> G-loop ->
 8xPAM4 RX -> reverse gearbox -> FPGA 16xNRZ RX
 ```
+
+Pulse FPGA `gt_reset_all` after the loop change. As an authenticity check, pull
+the QSFP-DD/cable for 30 seconds: FPGA locks must survive because stage 2 closes
+the loop internally. If locks drop, the received stream was coming through the
+module rather than from the requested G-loop.
+
+With idle-only FPGA traffic, all 16 lanes are bit-identical and a valid PAM4
+line-side eye may show only two outer levels. Enable the FPGA packet generator
+before judging PAM4 four-level occupancy or equalizer behavior.
 
 PHY readiness requires both `line_pmd_lock=0xffff` and
 `system_pmd_lock=0xff`, system G-loop enabled, and the other loops disabled.
@@ -102,6 +118,8 @@ when:
 
 The detailed dump includes mode and polarity readback, aggregate link, PMD lock
 and TX/RX lane controls for every lane, all four loop types per lane, and the
-Broadcom L1/L2 PHY dump on both sides. Keep the FPGA statistics dump from the
+Broadcom L1/L2/L3 PHY dump on both sides. It also classifies missing lock masks,
+the FPGA inversion signature, expected stage-1 module-side LOS, and likely
+module/cable failures. Keep the FPGA statistics dump from the
 same timestamp: the BCM81724 retiming bit-mux has no Ethernet packet counters,
 so packet-level failure localization must use FPGA counters.

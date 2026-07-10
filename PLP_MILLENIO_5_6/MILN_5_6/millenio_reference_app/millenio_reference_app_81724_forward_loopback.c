@@ -399,6 +399,13 @@ static int configure_test_stage(bcm_plp_access_t *phy, unsigned int stage)
                     "stage 2 path: FPGA 16xNRZ TX -> forward gearbox -> "
                     "8xPAM4 TX -> Digital PMD loop -> 8xPAM4 RX -> reverse "
                     "gearbox -> FPGA 16xNRZ RX");
+        log_message("ACTION",
+                    "stage 2 authenticity check: pull the QSFP-DD/cable for "
+                    "30 seconds; FPGA locks must survive the internal G-loop");
+        log_message("HINT",
+                    "idle-only FPGA lanes are bit-identical and may show a "
+                    "valid two-level PAM4 eye; enable pkt_gen before judging "
+                    "PAM4 level occupancy");
         break;
 
     case STAGE_TWO_BOARD_INTERFLOW:
@@ -412,7 +419,13 @@ static int configure_test_stage(bcm_plp_access_t *phy, unsigned int stage)
         return -1;
     }
 
-    return audit_loopbacks(phy, stage);
+    rv = audit_loopbacks(phy, stage);
+    if (rv == 0) {
+        log_message("ACTION",
+                    "pulse FPGA gt_reset_all now: every loopback change "
+                    "requires a fresh GT reset before lock/packet testing");
+    }
+    return rv;
 }
 
 static int read_pmd_lock_mask(bcm_plp_access_t *phy, unsigned int side,
@@ -495,7 +508,8 @@ static int stage_locks_ready(unsigned int stage, unsigned int line_lock,
     return system_lock == SYSTEM_LANE_MASK;
 }
 
-static void diagnostic_side_snapshot(bcm_plp_access_t *phy, unsigned int side)
+static void diagnostic_side_snapshot(bcm_plp_access_t *phy, unsigned int side,
+                                     unsigned int stage)
 {
     bcm_plp_millenio_device_aux_modes_t aux;
     unsigned int lane;
@@ -504,6 +518,9 @@ static void diagnostic_side_snapshot(bcm_plp_access_t *phy, unsigned int side)
     unsigned int tx_pol = 0;
     unsigned int rx_pol = 0;
     unsigned int lock = 0;
+    unsigned int lock_mask = 0;
+    unsigned int expected_mask;
+    unsigned int missing_mask;
     bcm_pm_phy_tx_lane_control_t tx_control;
     bcm_pm_phy_rx_lane_control_t rx_control;
     int speed = 0;
@@ -549,12 +566,46 @@ static void diagnostic_side_snapshot(bcm_plp_access_t *phy, unsigned int side)
         if (rv == 0) {
             rv = bcm_plp_rx_lane_control_get(DEV_NAME, *phy, &rx_control);
         }
+        if (lock != 0) {
+            lock_mask |= 1U << lane;
+        }
         log_message(rv == 0 ? "DIAG" : "ERROR",
                     "side=%s lane=%02u mask=0x%04x rv=%d pmd_lock=%u "
                     "tx_control=%d rx_control=%d",
                     side == BCM_LINE_SIDE ? "line/FPGA" : "system/module",
                     lane, phy->lane_map, rv, lock, (int)tx_control,
                     (int)rx_control);
+    }
+
+    expected_mask = side == BCM_LINE_SIDE ? LINE_LANE_MASK :
+                    (stage == STAGE_FPGA_DIRECT_LOOP ? 0 : SYSTEM_LANE_MASK);
+    missing_mask = expected_mask & ~lock_mask;
+    if (side == BCM_LINE_SIDE && missing_mask != 0) {
+        log_message("HINT",
+                    "line/FPGA missing_pmd_lock=0x%04x: check FPGA TX/reset, "
+                    "refclk, and per-lane P/N; isolate with one-hot PRBS31",
+                    missing_mask);
+    } else if (side == BCM_LINE_SIDE) {
+        log_message("HINT",
+                    "81724 CDR locks all FPGA TX lanes; if FPGA packets still "
+                    "fail, verify gt_reset_all was pulsed and inspect FPGA "
+                    "block_lock/am_lock/deskew and TX packet counters");
+        log_message("HINT",
+                    "FPGA block_lock=1 with am_lock=0 on a lane is the "
+                    "signature of inversion: toggle that lane's FPGA "
+                    "RXPOLARITY and retest");
+    } else if (stage == STAGE_FPGA_DIRECT_LOOP) {
+        log_message("HINT",
+                    "system/module PMD lock is not required in stage 1; the "
+                    "direct 16-lane R-loop bypasses this side");
+    } else if (missing_mask != 0) {
+        log_message("HINT",
+                    "system/module missing_pmd_lock=0x%02x: stage=%u; check "
+                    "%s and use one-hot PAM4 PRBS only after saving packet logs",
+                    missing_mask, stage,
+                    stage == STAGE_GEARBOX_DEEP_LOOP ?
+                    "8-lane G-loop/LOS state" :
+                    "module, cable, and remote-board TX");
     }
 }
 
@@ -571,20 +622,20 @@ static void detailed_diagnostic_dump(bcm_plp_access_t *phy, unsigned int stage,
                 "orientation raw_read_rv=%d reg_0x1E.B1C3=0x%04x",
                 rv, reverse_reg & 0xFFFFU);
 
-    diagnostic_side_snapshot(phy, BCM_LINE_SIDE);
-    diagnostic_side_snapshot(phy, BCM_SYSTEM_SIDE);
+    diagnostic_side_snapshot(phy, BCM_LINE_SIDE, stage);
+    diagnostic_side_snapshot(phy, BCM_SYSTEM_SIDE, stage);
     (void)audit_loopbacks(phy, stage);
 
     select_side(phy, BCM_LINE_SIDE);
     phy->flags = BCM_PLP_INTERNAL_DUMP | BCM_PLP_INTERNAL_DUMP_L1 |
-                 BCM_PLP_INTERNAL_DUMP_L2;
+                 BCM_PLP_INTERNAL_DUMP_L2 | BCM_PLP_INTERNAL_DUMP_L3;
     rv = bcm_plp_phy_status_dump(DEV_NAME, *phy);
     log_message(rv == 0 ? "DIAG" : "ERROR",
                 "line/FPGA detailed PHY dump rv=%d", rv);
 
     select_side(phy, BCM_SYSTEM_SIDE);
     phy->flags = BCM_PLP_INTERNAL_DUMP | BCM_PLP_INTERNAL_DUMP_L1 |
-                 BCM_PLP_INTERNAL_DUMP_L2;
+                 BCM_PLP_INTERNAL_DUMP_L2 | BCM_PLP_INTERNAL_DUMP_L3;
     rv = bcm_plp_phy_status_dump(DEV_NAME, *phy);
     log_message(rv == 0 ? "DIAG" : "ERROR",
                 "system/module detailed PHY dump rv=%d", rv);
@@ -845,6 +896,11 @@ int main(int argc, char **argv)
                             "stage=%u PHY-level readiness reached; now confirm "
                             "FPGA block/AM/deskew locks and packet counters",
                             stage);
+                log_message("ACTION",
+                            "FPGA pass requires block_lock=am_lock=0xffff, "
+                            "deskew=1, rx_pkts increasing, and zero sticky, "
+                            "sequence-gap, payload, length, BIP, and overflow "
+                            "errors");
             } else if (unlock_diagnostic_done) {
                 log_message("PASS",
                             "stage=%u PHY locks recovered after diagnostic dump",
