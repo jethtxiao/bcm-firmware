@@ -5,8 +5,10 @@
  *   EPDM line side   (if_side=0): FPGA, 16 x 26.5625G NRZ
  *   EPDM system side (if_side=1): module, 8 x 53.125G PAM4
  *
- * The enabled test loop is Remote PMD on the line side.  It connects the
- * FPGA-facing receiver directly to the FPGA-facing transmitter (RX -> TX).
+ * Staged test flow:
+ *   1: Remote PMD on the 16-lane FPGA side (direct RX -> TX electrical test)
+ *   2: Digital PMD on the 8-lane module side (deep loop through the gearbox)
+ *   3: No loopback (two identical boards/modules connected for interflow)
  */
 
 #include "millenio_common.h"
@@ -21,6 +23,10 @@
 #include <unistd.h>
 
 #define DEV_NAME                    "millenio"
+#define APP_VERSION                 "2.0.0"
+#ifndef APP_GIT_VERSION
+#define APP_GIT_VERSION             "unknown"
+#endif
 #define FORWARD_MODE_REG_DEVAD      0x1E
 #define FORWARD_MODE_REG_ADDR       0x1EB1C3
 #define LINE_LANE_MASK              0xFFFFU
@@ -29,6 +35,12 @@
 #define LINE_REMOTE_LOOPBACK        bcmplpLpbkModeRemoteLoopback
 #define DIGITAL_LOOPBACK            bcmplpLpbkModeDigitalLoopback
 #define DEFAULT_MONITOR_INTERVAL_S  2U
+#define DEFAULT_STAGE               1U
+#define STAGE_FPGA_DIRECT_LOOP       1U
+#define STAGE_GEARBOX_DEEP_LOOP      2U
+#define STAGE_TWO_BOARD_INTERFLOW    3U
+#define LOCK_GRACE_POLLS             10U
+#define PERIODIC_FULL_AUDIT_POLLS    30U
 
 /* Polarity values carried by the existing 81724 reference configuration. */
 #define LINE_TX_POLARITY             0x8F0FU
@@ -37,6 +49,31 @@
 #define SYSTEM_RX_POLARITY           0x0000U
 
 static volatile sig_atomic_t stop_requested;
+static const char *board_label = "local";
+
+static const char *stage_name(unsigned int stage)
+{
+    switch (stage) {
+    case STAGE_FPGA_DIRECT_LOOP:
+        return "stage1-fpga-direct-rloop";
+    case STAGE_GEARBOX_DEEP_LOOP:
+        return "stage2-gearbox-deep-gloop";
+    case STAGE_TWO_BOARD_INTERFLOW:
+        return "stage3-two-board-interflow";
+    default:
+        return "invalid-stage";
+    }
+}
+
+static void print_usage(const char *program)
+{
+    fprintf(stderr,
+            "Usage: %s [stage] [monitor_interval_seconds] [board_label]\n"
+            "  stage 1: 16x26.5625G FPGA-side Remote PMD direct loop\n"
+            "  stage 2: 8x53.125G PAM4-side Digital PMD deep gearbox loop\n"
+            "  stage 3: no loopback; two-board/module interflow\n",
+            program);
+}
 
 static void log_message(const char *level, const char *format, ...)
 {
@@ -51,7 +88,7 @@ static void log_message(const char *level, const char *format, ...)
         (void)snprintf(stamp, sizeof(stamp), "time-unavailable");
     }
 
-    printf("[%s] [81724] [%-5s] ", stamp, level);
+    printf("[%s] [81724:%s] [%-5s] ", stamp, board_label, level);
     va_start(args, format);
     vprintf(format, args);
     va_end(args);
@@ -212,6 +249,8 @@ static int configure_polarity(bcm_plp_access_t *phy)
                     LINE_TX_POLARITY, LINE_RX_POLARITY);
         return rv != 0 ? rv : -1;
     }
+    log_message("INFO", "line/FPGA polarity tx=0x%04x rx=0x%04x",
+                tx_readback, rx_readback);
 
     select_side(phy, BCM_SYSTEM_SIDE);
     rv = bcm_plp_polarity_set(DEV_NAME, *phy, SYSTEM_TX_POLARITY,
@@ -228,6 +267,8 @@ static int configure_polarity(bcm_plp_access_t *phy)
                     SYSTEM_TX_POLARITY, SYSTEM_RX_POLARITY);
         return rv != 0 ? rv : -1;
     }
+    log_message("INFO", "system/module polarity tx=0x%02x rx=0x%02x",
+                tx_readback, rx_readback);
 
     log_message("OK", "polarity readback matches both sides");
     return 0;
@@ -256,7 +297,22 @@ static int clear_all_loopbacks(bcm_plp_access_t *phy)
     return 0;
 }
 
-static int audit_loopbacks(bcm_plp_access_t *phy, int require_line_remote)
+static unsigned int expected_loopback_mask(unsigned int stage,
+                                           unsigned int side,
+                                           unsigned int mode)
+{
+    if (stage == STAGE_FPGA_DIRECT_LOOP && side == BCM_LINE_SIDE &&
+        mode == LINE_REMOTE_LOOPBACK) {
+        return LINE_LANE_MASK;
+    }
+    if (stage == STAGE_GEARBOX_DEEP_LOOP && side == BCM_SYSTEM_SIDE &&
+        mode == DIGITAL_LOOPBACK) {
+        return SYSTEM_LANE_MASK;
+    }
+    return 0;
+}
+
+static int audit_loopbacks(bcm_plp_access_t *phy, unsigned int stage)
 {
     unsigned int side;
     unsigned int mode;
@@ -286,8 +342,7 @@ static int audit_loopbacks(bcm_plp_access_t *phy, int require_line_remote)
                     enabled_mask |= 1U << lane;
                 }
             }
-            expected_mask = (require_line_remote && side == BCM_LINE_SIDE &&
-                             mode == LINE_REMOTE_LOOPBACK) ? LINE_LANE_MASK : 0;
+            expected_mask = expected_loopback_mask(stage, side, mode);
             log_message("INFO", "loopback side=%s mode=%s enabled_mask=0x%04x",
                         side == BCM_LINE_SIDE ? "line/FPGA" : "system/module",
                         mode == DIGITAL_LOOPBACK ? "Digital/G" : "Remote/R",
@@ -304,7 +359,7 @@ static int audit_loopbacks(bcm_plp_access_t *phy, int require_line_remote)
     return 0;
 }
 
-static int enable_direct_line_loopback(bcm_plp_access_t *phy)
+static int configure_test_stage(bcm_plp_access_t *phy, unsigned int stage)
 {
     int rv;
 
@@ -313,37 +368,71 @@ static int enable_direct_line_loopback(bcm_plp_access_t *phy)
         return rv;
     }
 
-    select_side(phy, BCM_LINE_SIDE);
-    rv = bcm_plp_loopback_set(DEV_NAME, *phy, LINE_REMOTE_LOOPBACK, 1);
-    if (check_result(rv,
-                     "line/FPGA-side Remote PMD loopback enable (RX->TX)") != 0) {
-        return rv;
+    switch (stage) {
+    case STAGE_FPGA_DIRECT_LOOP:
+        select_side(phy, BCM_LINE_SIDE);
+        rv = bcm_plp_loopback_set(DEV_NAME, *phy, LINE_REMOTE_LOOPBACK, 1);
+        if (check_result(rv,
+                "stage 1: line/FPGA Remote PMD loop enable (RX->TX)") != 0) {
+            return rv;
+        }
+
+        /* A dark module may cross-squelch the FPGA-facing transmitter. */
+        rv = bcm_plp_tx_lane_control_set(DEV_NAME, *phy, bcmpmTxSquelchOff);
+        if (check_result(rv,
+                "stage 1: line/FPGA TX squelch override off") != 0) {
+            return rv;
+        }
+        log_message("TEST",
+                    "stage 1 path: FPGA TX -> 81724 16-lane RX -> Remote PMD "
+                    "loop -> 81724 16-lane TX -> FPGA RX");
+        break;
+
+    case STAGE_GEARBOX_DEEP_LOOP:
+        select_side(phy, BCM_SYSTEM_SIDE);
+        rv = bcm_plp_loopback_set(DEV_NAME, *phy, DIGITAL_LOOPBACK, 1);
+        if (check_result(rv,
+                "stage 2: system/module Digital PMD loop enable (TX->RX)") != 0) {
+            return rv;
+        }
+        log_message("TEST",
+                    "stage 2 path: FPGA 16xNRZ TX -> forward gearbox -> "
+                    "8xPAM4 TX -> Digital PMD loop -> 8xPAM4 RX -> reverse "
+                    "gearbox -> FPGA 16xNRZ RX");
+        break;
+
+    case STAGE_TWO_BOARD_INTERFLOW:
+        log_message("TEST",
+                    "stage 3 path: all loops off; local FPGA -> local 81724 -> "
+                    "module/cable -> remote identical board, and return traffic");
+        break;
+
+    default:
+        log_message("ERROR", "invalid stage %u", stage);
+        return -1;
     }
 
-    /* A dark module may otherwise cross-squelch the FPGA-facing transmitter. */
-    rv = bcm_plp_tx_lane_control_set(DEV_NAME, *phy, bcmpmTxSquelchOff);
-    if (check_result(rv, "line/FPGA-side TX squelch override off") != 0) {
-        return rv;
-    }
-
-    return audit_loopbacks(phy, 1);
+    return audit_loopbacks(phy, stage);
 }
 
-static int read_line_pmd_lock_mask(bcm_plp_access_t *phy,
-                                   unsigned int *lock_mask)
+static int read_pmd_lock_mask(bcm_plp_access_t *phy, unsigned int side,
+                              unsigned int *lock_mask)
 {
     unsigned int lane;
+    unsigned int lane_count = side == BCM_LINE_SIDE ? 16U : 8U;
     unsigned int locked;
     int rv;
 
     *lock_mask = 0;
-    select_side(phy, BCM_LINE_SIDE);
-    for (lane = 0; lane < 16; ++lane) {
+    select_side(phy, side);
+    for (lane = 0; lane < lane_count; ++lane) {
         phy->lane_map = 1U << lane;
         locked = 0;
         rv = bcm_plp_rx_pmd_lock_get(DEV_NAME, *phy, &locked);
         if (rv != 0) {
-            log_message("ERROR", "rx_pmd_lock_get lane=%u failed rv=%d",
+            log_message("ERROR",
+                        "rx_pmd_lock_get side=%s lane=%u failed rv=%d",
+                        side == BCM_LINE_SIDE ? "line/FPGA" : "system/module",
                         lane, rv);
             return rv;
         }
@@ -355,13 +444,168 @@ static int read_line_pmd_lock_mask(bcm_plp_access_t *phy,
     return 0;
 }
 
-static int running_status_dump(bcm_plp_access_t *phy, unsigned int sequence)
+static int read_loopback_first_lanes(bcm_plp_access_t *phy,
+                                     unsigned int *line_g,
+                                     unsigned int *line_r,
+                                     unsigned int *system_g,
+                                     unsigned int *system_r)
+{
+    int rv;
+
+    select_side(phy, BCM_LINE_SIDE);
+    rv = bcm_plp_loopback_get(DEV_NAME, *phy, DIGITAL_LOOPBACK, line_g);
+    if (rv != 0) {
+        return rv;
+    }
+    rv = bcm_plp_loopback_get(DEV_NAME, *phy, LINE_REMOTE_LOOPBACK, line_r);
+    if (rv != 0) {
+        return rv;
+    }
+
+    select_side(phy, BCM_SYSTEM_SIDE);
+    rv = bcm_plp_loopback_get(DEV_NAME, *phy, DIGITAL_LOOPBACK, system_g);
+    if (rv != 0) {
+        return rv;
+    }
+    return bcm_plp_loopback_get(DEV_NAME, *phy, LINE_REMOTE_LOOPBACK,
+                                system_r);
+}
+
+static int loopback_first_lanes_match(unsigned int stage,
+                                      unsigned int line_g,
+                                      unsigned int line_r,
+                                      unsigned int system_g,
+                                      unsigned int system_r)
+{
+    return line_g == 0 &&
+           line_r == (stage == STAGE_FPGA_DIRECT_LOOP ? 1U : 0U) &&
+           system_g == (stage == STAGE_GEARBOX_DEEP_LOOP ? 1U : 0U) &&
+           system_r == 0;
+}
+
+static int stage_locks_ready(unsigned int stage, unsigned int line_lock,
+                             unsigned int system_lock)
+{
+    if (line_lock != LINE_LANE_MASK) {
+        return 0;
+    }
+    if (stage == STAGE_FPGA_DIRECT_LOOP) {
+        return 1;
+    }
+    return system_lock == SYSTEM_LANE_MASK;
+}
+
+static void diagnostic_side_snapshot(bcm_plp_access_t *phy, unsigned int side)
+{
+    bcm_plp_millenio_device_aux_modes_t aux;
+    unsigned int lane;
+    unsigned int lane_count = side == BCM_LINE_SIDE ? 16U : 8U;
+    unsigned int link = 0;
+    unsigned int tx_pol = 0;
+    unsigned int rx_pol = 0;
+    unsigned int lock = 0;
+    bcm_pm_phy_tx_lane_control_t tx_control;
+    bcm_pm_phy_rx_lane_control_t rx_control;
+    int speed = 0;
+    int if_type = 0;
+    int ref_clk = 0;
+    int if_mode = 0;
+    int rv;
+
+    memset(&aux, 0, sizeof(aux));
+    select_side(phy, side);
+    rv = bcm_plp_mode_config_get(DEV_NAME, *phy, &speed, &if_type, &ref_clk,
+                                 &if_mode, &aux);
+    log_message(rv == 0 ? "DIAG" : "ERROR",
+                "side=%s mode rv=%d speed=%d rate=%d modulation=%d fec=%d "
+                "if_type=%d ref_clk=%d if_mode=%d",
+                side == BCM_LINE_SIDE ? "line/FPGA" : "system/module", rv,
+                speed, aux.lane_data_rate, aux.modulation_mode,
+                aux.fec_mode_sel, if_type, ref_clk, if_mode);
+
+    select_side(phy, side);
+    rv = bcm_plp_polarity_get(DEV_NAME, *phy, &tx_pol, &rx_pol);
+    log_message(rv == 0 ? "DIAG" : "ERROR",
+                "side=%s polarity rv=%d tx=0x%04x rx=0x%04x",
+                side == BCM_LINE_SIDE ? "line/FPGA" : "system/module", rv,
+                tx_pol, rx_pol);
+
+    rv = bcm_plp_link_status_get(DEV_NAME, *phy, &link);
+    log_message(rv == 0 ? "DIAG" : "ERROR",
+                "side=%s aggregate_link rv=%d link=%u",
+                side == BCM_LINE_SIDE ? "line/FPGA" : "system/module",
+                rv, link);
+
+    for (lane = 0; lane < lane_count; ++lane) {
+        select_side(phy, side);
+        phy->lane_map = 1U << lane;
+        lock = 0;
+        tx_control = bcmpmTxTrafficEnable;
+        rx_control = bcmpmRxSquelchOff;
+        rv = bcm_plp_rx_pmd_lock_get(DEV_NAME, *phy, &lock);
+        if (rv == 0) {
+            rv = bcm_plp_tx_lane_control_get(DEV_NAME, *phy, &tx_control);
+        }
+        if (rv == 0) {
+            rv = bcm_plp_rx_lane_control_get(DEV_NAME, *phy, &rx_control);
+        }
+        log_message(rv == 0 ? "DIAG" : "ERROR",
+                    "side=%s lane=%02u mask=0x%04x rv=%d pmd_lock=%u "
+                    "tx_control=%d rx_control=%d",
+                    side == BCM_LINE_SIDE ? "line/FPGA" : "system/module",
+                    lane, phy->lane_map, rv, lock, (int)tx_control,
+                    (int)rx_control);
+    }
+}
+
+static void detailed_diagnostic_dump(bcm_plp_access_t *phy, unsigned int stage,
+                                     const char *reason)
 {
     unsigned int reverse_reg = 0xFFFFFFFFU;
-    unsigned int link = 0;
-    unsigned int lock_mask = 0;
-    unsigned int loop_enabled = 0;
-    bcm_pm_phy_tx_lane_control_t tx_control = bcmpmTxSquelchOff;
+    int rv;
+
+    log_message("DIAG", "BEGIN detailed dump: stage=%u (%s), reason=%s",
+                stage, stage_name(stage), reason);
+    rv = raw_forward_mode_get(phy, &reverse_reg);
+    log_message(rv == 0 ? "DIAG" : "ERROR",
+                "orientation raw_read_rv=%d reg_0x1E.B1C3=0x%04x",
+                rv, reverse_reg & 0xFFFFU);
+
+    diagnostic_side_snapshot(phy, BCM_LINE_SIDE);
+    diagnostic_side_snapshot(phy, BCM_SYSTEM_SIDE);
+    (void)audit_loopbacks(phy, stage);
+
+    select_side(phy, BCM_LINE_SIDE);
+    phy->flags = BCM_PLP_INTERNAL_DUMP | BCM_PLP_INTERNAL_DUMP_L1 |
+                 BCM_PLP_INTERNAL_DUMP_L2;
+    rv = bcm_plp_phy_status_dump(DEV_NAME, *phy);
+    log_message(rv == 0 ? "DIAG" : "ERROR",
+                "line/FPGA detailed PHY dump rv=%d", rv);
+
+    select_side(phy, BCM_SYSTEM_SIDE);
+    phy->flags = BCM_PLP_INTERNAL_DUMP | BCM_PLP_INTERNAL_DUMP_L1 |
+                 BCM_PLP_INTERNAL_DUMP_L2;
+    rv = bcm_plp_phy_status_dump(DEV_NAME, *phy);
+    log_message(rv == 0 ? "DIAG" : "ERROR",
+                "system/module detailed PHY dump rv=%d", rv);
+    log_message("DIAG", "END detailed dump");
+}
+
+static int running_status_dump(bcm_plp_access_t *phy, unsigned int stage,
+                               unsigned int sequence, int *locks_ready)
+{
+    unsigned int reverse_reg = 0xFFFFFFFFU;
+    unsigned int line_link = 0;
+    unsigned int system_link = 0;
+    unsigned int line_lock = 0;
+    unsigned int system_lock = 0;
+    unsigned int line_g = 0;
+    unsigned int line_r = 0;
+    unsigned int system_g = 0;
+    unsigned int system_r = 0;
+    bcm_pm_phy_tx_lane_control_t line_tx_control = bcmpmTxTrafficEnable;
+    bcm_pm_phy_tx_lane_control_t system_tx_control = bcmpmTxTrafficEnable;
+    int loops_match;
     int rv;
 
     rv = raw_forward_mode_get(phy, &reverse_reg);
@@ -370,35 +614,60 @@ static int running_status_dump(bcm_plp_access_t *phy, unsigned int sequence)
     }
 
     select_side(phy, BCM_LINE_SIDE);
-    rv = bcm_plp_link_status_get(DEV_NAME, *phy, &link);
+    rv = bcm_plp_link_status_get(DEV_NAME, *phy, &line_link);
     if (rv != 0) {
         return rv;
     }
-    rv = read_line_pmd_lock_mask(phy, &lock_mask);
+    select_side(phy, BCM_SYSTEM_SIDE);
+    rv = bcm_plp_link_status_get(DEV_NAME, *phy, &system_link);
     if (rv != 0) {
         return rv;
     }
-
+    rv = read_pmd_lock_mask(phy, BCM_LINE_SIDE, &line_lock);
+    if (rv != 0) {
+        return rv;
+    }
+    rv = read_pmd_lock_mask(phy, BCM_SYSTEM_SIDE, &system_lock);
+    if (rv != 0) {
+        return rv;
+    }
+    rv = read_loopback_first_lanes(phy, &line_g, &line_r,
+                                   &system_g, &system_r);
+    if (rv != 0) {
+        return rv;
+    }
     select_side(phy, BCM_LINE_SIDE);
-    rv = bcm_plp_loopback_get(DEV_NAME, *phy, LINE_REMOTE_LOOPBACK,
-                              &loop_enabled);
+    phy->lane_map = 1;
+    rv = bcm_plp_tx_lane_control_get(DEV_NAME, *phy, &line_tx_control);
     if (rv != 0) {
         return rv;
     }
-    rv = bcm_plp_tx_lane_control_get(DEV_NAME, *phy, &tx_control);
+    select_side(phy, BCM_SYSTEM_SIDE);
+    phy->lane_map = 1;
+    rv = bcm_plp_tx_lane_control_get(DEV_NAME, *phy, &system_tx_control);
     if (rv != 0) {
         return rv;
     }
 
-    log_message((reverse_reg == 0 && loop_enabled == 1 &&
-                 lock_mask == LINE_LANE_MASK) ? "RUN" : "WARN",
-                "dump=%u reverse_reg=0x%04x line_link=%u "
-                "line_pmd_lock=0x%04x direct_rloop=%u tx_control=%d",
-                sequence, reverse_reg & 0xFFFFU, link,
-                lock_mask & LINE_LANE_MASK, loop_enabled, (int)tx_control);
+    loops_match = loopback_first_lanes_match(stage, line_g, line_r,
+                                             system_g, system_r);
+    *locks_ready = stage_locks_ready(stage, line_lock, system_lock);
+    log_message((reverse_reg == 0 && loops_match && *locks_ready) ?
+                "RUN" : "WARN",
+                "stage=%u dump=%u reverse_reg=0x%04x "
+                "line_link=%u line_pmd_lock=0x%04x "
+                "system_link=%u system_pmd_lock=0x%02x "
+                "loops={line_g:%u,line_r:%u,system_g:%u,system_r:%u} "
+                "tx_ctrl={line:%d,system:%d} locks_ready=%d",
+                stage, sequence, reverse_reg & 0xFFFFU,
+                line_link, line_lock & LINE_LANE_MASK,
+                system_link, system_lock & SYSTEM_LANE_MASK,
+                line_g, line_r, system_g, system_r,
+                (int)line_tx_control, (int)system_tx_control, *locks_ready);
 
-    if (reverse_reg != 0 || loop_enabled != 1) {
-        log_message("ERROR", "forward-mode or loopback state changed at runtime");
+    if (reverse_reg != 0 || !loops_match) {
+        log_message("ERROR",
+                    "orientation or stage loopback invariant changed at runtime");
         return -1;
     }
 
@@ -410,24 +679,52 @@ int main(int argc, char **argv)
     bcm_plp_access_t phy;
     bcm_plp_firmware_load_type_t firmware_load_type;
     bcm_plp_millenio_fw_init_params_t fw_init_params;
+    char chip_name[64];
+    char *end = NULL;
     unsigned int fw_version = 0;
     unsigned int fw_crc = 0;
     unsigned int rev_id = 0;
+    unsigned int stage = DEFAULT_STAGE;
     unsigned int interval_s = DEFAULT_MONITOR_INTERVAL_S;
     unsigned int sequence = 0;
+    unsigned short driver_major = 0;
+    unsigned short driver_minor = 0;
+    int locks_ready = 0;
+    int ever_ready = 0;
+    int unlock_diagnostic_done = 0;
+    int phy_initialized = 0;
+    int failure_dump_done = 0;
     int platform_context = 5;
     int rv;
 
     if (argc > 1) {
-        interval_s = (unsigned int)strtoul(argv[1], NULL, 0);
-        if (interval_s == 0) {
-            interval_s = DEFAULT_MONITOR_INTERVAL_S;
+        stage = (unsigned int)strtoul(argv[1], &end, 0);
+        if (end == argv[1] || *end != '\0' ||
+            stage < STAGE_FPGA_DIRECT_LOOP ||
+            stage > STAGE_TWO_BOARD_INTERFLOW) {
+            print_usage(argv[0]);
+            return EXIT_FAILURE;
         }
+    }
+    if (argc > 2) {
+        interval_s = (unsigned int)strtoul(argv[2], &end, 0);
+        if (end == argv[2] || *end != '\0' || interval_s == 0) {
+            print_usage(argv[0]);
+            return EXIT_FAILURE;
+        }
+    }
+    if (argc > 3) {
+        board_label = argv[3];
+    }
+    if (argc > 4) {
+        print_usage(argv[0]);
+        return EXIT_FAILURE;
     }
 
     memset(&phy, 0, sizeof(phy));
     memset(&firmware_load_type, 0, sizeof(firmware_load_type));
     memset(&fw_init_params, 0, sizeof(fw_init_params));
+    memset(chip_name, 0, sizeof(chip_name));
     phy.platform_ctxt = &platform_context;
     phy.phy_addr = PHY_ID;
 
@@ -435,9 +732,13 @@ int main(int argc, char **argv)
     (void)signal(SIGTERM, stop_handler);
 
     log_message("INFO",
-                "starting: forward gearbox 16x25G FPGA -> 8x50G module; "
-                "direct loopback on 16x25G side; monitor interval=%us",
-                interval_s);
+                "application_version=%s source_git=%s build=%s_%s",
+                APP_VERSION, APP_GIT_VERSION, __DATE__, __TIME__);
+    log_message("INFO",
+                "starting board=%s stage=%u (%s): forward gearbox "
+                "16x26.5625G NRZ "
+                "FPGA side <-> 8x53.125G PAM4 module side; interval=%us",
+                board_label, stage, stage_name(stage), interval_s);
 
     rv = device_init_open();
     if (rv != 0) {
@@ -459,6 +760,7 @@ int main(int argc, char **argv)
     if (check_result(rv, "firmware load + init with phy_mode_reverse=0") != 0) {
         goto fail;
     }
+    phy_initialized = 1;
 
     rv = bcm_plp_rev_id(DEV_NAME, phy, &rev_id);
     if (check_result(rv, "revision ID read") != 0) {
@@ -468,8 +770,16 @@ int main(int argc, char **argv)
     if (check_result(rv, "firmware info read") != 0) {
         goto fail;
     }
-    log_message("INFO", "revision=0x%x firmware=0x%x crc=0x%x",
-                rev_id, fw_version, fw_crc);
+    rv = bcm_plp_driver_version_get(DEV_NAME, phy, chip_name,
+                                    &driver_major, &driver_minor);
+    if (check_result(rv, "PLP driver version read") != 0) {
+        goto fail;
+    }
+    log_message("INFO",
+                "silicon_revision=0x%x firmware_version=0x%x firmware_crc=0x%x "
+                "driver_chip=%s driver_version=%u.%u",
+                rev_id, fw_version, fw_crc, chip_name,
+                driver_major, driver_minor);
 
     rv = verify_forward_mode(&phy, "after firmware init");
     if (rv != 0) {
@@ -495,8 +805,11 @@ int main(int argc, char **argv)
     if (rv != 0) {
         goto fail;
     }
-    rv = enable_direct_line_loopback(&phy);
+    rv = configure_test_stage(&phy, stage);
     if (rv != 0) {
+        detailed_diagnostic_dump(&phy, stage,
+                                 "stage loopback configuration/audit failed");
+        failure_dump_done = 1;
         goto fail;
     }
 
@@ -504,16 +817,60 @@ int main(int argc, char **argv)
     phy.flags = BCM_PLP_INTERNAL_DUMP | BCM_PLP_INTERNAL_DUMP_L1;
     rv = bcm_plp_phy_status_dump(DEV_NAME, phy);
     if (rv != 0) {
-        log_message("WARN", "initial detailed PHY dump failed rv=%d", rv);
+        log_message("WARN", "initial line/FPGA PHY dump failed rv=%d", rv);
+    }
+    select_side(&phy, BCM_SYSTEM_SIDE);
+    phy.flags = BCM_PLP_INTERNAL_DUMP | BCM_PLP_INTERNAL_DUMP_L1;
+    rv = bcm_plp_phy_status_dump(DEV_NAME, phy);
+    if (rv != 0) {
+        log_message("WARN", "initial system/module PHY dump failed rv=%d", rv);
     }
 
-    log_message("RUN", "configuration complete; entering runtime monitor");
+    log_message("RUN",
+                "stage=%u configuration complete; entering runtime monitor",
+                stage);
     while (!stop_requested) {
-        rv = running_status_dump(&phy, sequence++);
+        rv = running_status_dump(&phy, stage, sequence, &locks_ready);
         if (rv != 0) {
             log_message("ERROR", "runtime status dump failed rv=%d", rv);
+            detailed_diagnostic_dump(&phy, stage,
+                                     "runtime orientation/loopback invariant failed");
+            failure_dump_done = 1;
             goto fail;
         }
+
+        if (locks_ready) {
+            if (!ever_ready) {
+                log_message("PASS",
+                            "stage=%u PHY-level readiness reached; now confirm "
+                            "FPGA block/AM/deskew locks and packet counters",
+                            stage);
+            } else if (unlock_diagnostic_done) {
+                log_message("PASS",
+                            "stage=%u PHY locks recovered after diagnostic dump",
+                            stage);
+            }
+            ever_ready = 1;
+            unlock_diagnostic_done = 0;
+        } else if (!unlock_diagnostic_done &&
+                   (ever_ready || sequence + 1U >= LOCK_GRACE_POLLS)) {
+            detailed_diagnostic_dump(&phy, stage,
+                    ever_ready ? "PHY lock lost after reaching ready" :
+                                 "PHY locks absent after startup grace period");
+            unlock_diagnostic_done = 1;
+        }
+
+        if (sequence != 0 &&
+            sequence % PERIODIC_FULL_AUDIT_POLLS == 0) {
+            rv = audit_loopbacks(&phy, stage);
+            if (rv != 0) {
+                detailed_diagnostic_dump(&phy, stage,
+                                         "periodic per-lane loop audit failed");
+                failure_dump_done = 1;
+                goto fail;
+            }
+        }
+        ++sequence;
         sleep(interval_s);
     }
 
@@ -523,6 +880,10 @@ int main(int argc, char **argv)
 
 fail:
     log_message("ERROR", "bring-up aborted; last rv=%d", rv);
+    if (phy_initialized && !failure_dump_done) {
+        detailed_diagnostic_dump(&phy, stage,
+                                 "fatal API/configuration failure");
+    }
     (void)device_close();
     return EXIT_FAILURE;
 }

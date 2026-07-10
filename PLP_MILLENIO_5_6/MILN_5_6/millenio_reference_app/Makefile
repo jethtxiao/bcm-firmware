@@ -13,6 +13,9 @@ FTDI_HOME =
 
 ADD_FLAGS = -g -Wall -Werror -Wno-uninitialized -Wno-unused-function -L. -ldl -lrt -lpthread -Wl,-whole-archive ./../build/libphymodepil.a $(EPDM_HOME)/libepdm.a  -Wl,-no-whole-archive -lm -DPLP_MILLENIO_SUPPORT -DPLP_EPDM_MILLENIO 
 ADD_FLAGS += -DSERDES_API_FLOATING_POINT
+GIT_VERSION ?= $(shell v=$$(git rev-parse --short HEAD 2>/dev/null || echo unknown); \
+	test -z "$$(git status --porcelain 2>/dev/null)" || v="$${v}-dirty"; echo "$$v")
+ADD_FLAGS += -DAPP_GIT_VERSION=\"$(GIT_VERSION)\"
 ifneq ($(FTDI_HOME), )
 ADD_FLAGS += -DUSE_FTDI
 ADD_FLAGS += -L. $(FTDI_HOME)/libftd2xx.a

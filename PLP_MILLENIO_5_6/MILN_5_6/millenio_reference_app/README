@@ -30,13 +30,25 @@ the corrected BCM81724 orientation.  It performs these operations in order:
 1. Loads firmware with `phy_mode_reverse=0` and raw-verifies 0x1E.B1C3 == 0.
 2. Configures system side first as 8x53.125G PAM4, then line side as
    16x26.5625G NRZ (400G forward gearbox, no on-chip FEC processing).
-3. Clears every PMD loop and enables only line-side Remote PMD loopback across
-   lane mask 0xFFFF, giving a direct RX-to-TX loop on the FPGA-facing pins.
-4. Emits an initial L1 PHY dump, then logs orientation, aggregate link,
-   per-lane PMD lock mask, loopback readback, and TX control every two seconds.
+3. Applies the selected staged test:
+   - stage 1: line-side Remote PMD loop on 0xFFFF, a direct FPGA-side RX-to-TX
+     electrical loop that bypasses the gearbox;
+   - stage 2: system-side Digital PMD loop on 0xFF, a deep packet path through
+     the 16xNRZ-to-8xPAM4 gearbox and back;
+   - stage 3: all loops disabled for module/cable interflow between two
+     identically configured boards.
+4. Emits initial L1 PHY dumps for both sides, then logs raw orientation,
+   both aggregate links, 16-lane and 8-lane PMD-lock masks, and all four loop
+   states. Missing locks after the grace period or any unexpected runtime state
+   produces per-lane controls, polarity/mode snapshots, loop audits, and L2
+   PHY dumps for both sides.
 
-An optional first argument changes the monitor interval in seconds.  Stop with
-SIGINT/SIGTERM; the application intentionally leaves the PHY configured.
+Usage is `millenio_reference_app_81724_forward_loopback [stage] [seconds] [board_label]`.
+Stage defaults to 1 and the monitor interval defaults to two seconds. Stop with
+SIGINT/SIGTERM; the application intentionally leaves the PHY configured. Every
+run prints application version, Git source revision, build timestamp, PLP driver
+version, silicon revision, firmware version, and firmware CRC. Supply labels
+such as `boardA` and `boardB` so merged stage-3 logs remain attributable.
 
 The vendor `millenio_common.c` in this package only implements the FTDI test
 adapter.  Its non-FTDI functions return BCM_PM_IF_UNAVAIL.  The m300 firmware's
